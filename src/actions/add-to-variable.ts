@@ -1,6 +1,6 @@
 import {renderValue} from "~/value";
 import {renderActionHeader} from "~/render";
-import {SetVariableParameters} from "~/actions/set-variable";
+import type {SetVariableParameters} from "~/actions/set-variable";
 import {actions, actionText} from "~/actions";
 
 import {Colors} from "~/colors";

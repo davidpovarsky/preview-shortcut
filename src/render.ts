@@ -1,11 +1,14 @@
-import {ActionData, dev, ShortcutData} from "~/main";
-import {ActionDefinition, actions, actionText, missingFormalDefinition} from "~/actions";
+import {dev} from "~/main";
+import type {ActionData, ShortcutData} from "~/main";
+import {actions, actionText, missingFormalDefinition} from "~/actions";
+import type {ActionDefinition} from "~/actions";
 import {hasExternalMetadata, metadataFor} from "~/metadata";
 import {genericParameterEntries, resolveCardSource} from "~/generic-card";
 import {renderInlineRef, renderUnstyledValue, renderValue} from "~/value";
-import {DictionaryItem} from "~/actions/dictionary";
+import type {DictionaryItem} from "~/actions/dictionary";
 import {applyStyles, renderClass, renderElement, renderText} from "~/element";
 import {Colors} from "~/colors";
+import {actionHeaderPresentation} from "~/presentation";
 
 export let container: HTMLElement;
 export let containers: HTMLElement[] = [];
@@ -228,7 +231,8 @@ export function renderActionIcon(icon: string = 'gear', color?: string, backgrou
 }
 
 export function renderActionHeader(actionData: ActionDefinition, ...content: HTMLElement[]) {
-    const icon = renderActionIcon(actionData.icon ?? 'gear', actionData.color ?? 'white', actionData.background ?? 'darkgray');
+    const presentation = actionHeaderPresentation(actionData);
+    const icon = renderActionIcon(presentation.icon, presentation.color, presentation.background);
 
     const container = document.createElement('div');
 

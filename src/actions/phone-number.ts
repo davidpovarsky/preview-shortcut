@@ -1,4 +1,5 @@
-import {ContactValue, renderContactValue, renderValue} from "~/value";
+import {renderContactValue, renderValue} from "~/value";
+import type {ContactValue} from "~/value";
 import {renderActionHeader} from "~/render";
 import {actions} from "~/actions";
 

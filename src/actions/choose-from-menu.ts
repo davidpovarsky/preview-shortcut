@@ -13,7 +13,10 @@ interface ChooseFromMenuParameters {
     WFMenuItemAttributedTitle: string | object
 }
 
+const presentation = {kind: 'group', start: 'Choose from Menu', middle: 'Menu Item', end: 'End Menu'} as const;
+
 export default {
+    layout: presentation,
     icon: 'square_list',
     background: Colors.LightBlue,
     render: (container: HTMLElement, params: ChooseFromMenuParameters) => {
@@ -50,7 +53,7 @@ export default {
             const header: HTMLElement[] = [];
 
             if (params.WFControlFlowMode == 2) {
-                header.push(actionText('End Menu'));
+                header.push(actionText(presentation.end));
             } else if (params.WFControlFlowMode == 1) {
                 const value = renderUnstyledValue(params.WFMenuItemTitle ?? params.WFMenuItemAttributedTitle ?? null, 'Item');
                 value.setAttribute('style', 'font-weight: bold');

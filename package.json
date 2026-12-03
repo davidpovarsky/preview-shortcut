@@ -33,6 +33,7 @@
     ],
     "scripts": {
         "build": "tsc && vite build",
+        "export:presentation": "node scripts/export-presentation.mjs",
         "build:watch": "tsc && vite build --watch",
         "dev": "vite",
         "test": "node --experimental-strip-types --test \"test/**/*.test.ts\"",

@@ -102,3 +102,12 @@ available on Apple Platforms, as the official icons (SF Symbols) can only be use
 
 This package includes CSS from [Framework7](https://github.com/framework7io/framework7) to make it look as close to iOS
 as possible with some custom styling added on top to make sure it also looks as close to the Shortcuts app as possible.
+
+### Renderer-neutral presentation export
+
+Run `npm run export:presentation` with Node 22.17 or newer. The exporter loads
+the web registry and projects the shared header fields and group templates to
+JSON without invoking any web render callbacks. The receipt records the file
+SHA-256 and the actual descriptor and template counts. Browser-only layouts
+and artwork remain in the web renderer. The glyph names refer to
+[Framework7 Icons](https://github.com/framework7io/framework7-icons/blob/master/LICENSE).

@@ -1,5 +1,5 @@
 import {contentItemTypes, getActionByUUID, renderDictionary, renderInlineIcon} from "~/render";
-import {Aggrandizement, Value} from "~/actions/dictionary";
+import type {Aggrandizement, Value} from "~/actions/dictionary";
 import {renderElement} from "~/element";
 
 export function renderValue(value?: any, placeholder: string = 'Value'): HTMLElement {

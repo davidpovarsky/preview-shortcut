@@ -76,22 +76,16 @@ import SelectFile from "~/actions/file-select";
 import SelectPhoto from "~/actions/select-photo";
 import AskLLM from "~/actions/ask-llm";
 
+import type {ActionPresentation} from "~/presentation";
+
 interface ActionDefinitions {
     [key: string]: ActionDefinition
 }
 
-export interface ActionDefinition {
-    title?: string
-    icon?: string
-    color?: string
-    background?: string
-    params?: ActionParameterMap
+export interface ActionDefinition extends ActionPresentation {
     render?: (container: HTMLElement, params: any) => HTMLElement
 }
 
-interface ActionParameterMap {
-    [key: string]: string
-}
 
 export let actions: ActionDefinitions = {
     'gettext': Text,
