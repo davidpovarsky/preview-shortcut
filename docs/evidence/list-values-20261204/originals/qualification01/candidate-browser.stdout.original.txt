@@ -1,0 +1,39 @@
+{
+  "status": "PASS_ACTUAL_RENDERER",
+  "exitCode": 0,
+  "sourceBytesPreserved": true,
+  "cases": [
+    {
+      "id": "list-values/original-text-and-typed-reference-controls",
+      "status": "PASS"
+    },
+    {
+      "id": "list-values/canonical-and-legacy-nested-dictionaries",
+      "status": "PASS"
+    },
+    {
+      "id": "list-values/nested-array-rich-values",
+      "status": "PASS"
+    },
+    {
+      "id": "list-values/booleans-zero-and-empty-text",
+      "status": "PASS"
+    },
+    {
+      "id": "list-values/opaque-row-and-value-preservation",
+      "status": "PASS"
+    },
+    {
+      "id": "list-values/malformed-row-isolation",
+      "status": "PASS"
+    },
+    {
+      "id": "list-values/empty-list-count",
+      "status": "PASS"
+    },
+    {
+      "id": "list-values/unsupported-items-container-fallback",
+      "status": "PASS"
+    }
+  ]
+}

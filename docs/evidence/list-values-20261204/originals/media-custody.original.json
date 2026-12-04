@@ -1,0 +1,31 @@
+{
+  "schema": "preview-list-private-media-custody/1",
+  "at": "2026-12-04T10:49:57.693119+00:00",
+  "status": "VERIFIED_EXACT_ORIGINALS",
+  "files": [
+    {
+      "path": "/mnt/development/projects/evidence/cherri-preview-list-values-67096aab-20261204/baseline-browser/original-text-and-typed-reference-controls.png",
+      "sha256": "963dd7f7971aeb5d209fd964ea13d36c3efeaa3e2b7ae4746016a658bfabc12e",
+      "bytes": 25805,
+      "mode": "0o600"
+    },
+    {
+      "path": "/mnt/development/projects/evidence/cherri-preview-list-values-67096aab-20261204/baseline-browser/nested-array-rich-values.png",
+      "sha256": "2f4a0b2823cbcb1b400f5b574c2c31d526a1ea14feeec7df04a963af286cd56c",
+      "bytes": 25863,
+      "mode": "0o600"
+    },
+    {
+      "path": "/mnt/development/projects/evidence/cherri-preview-list-values-67096aab-20261204/candidate-browser/original-text-and-typed-reference-controls.png",
+      "sha256": "963dd7f7971aeb5d209fd964ea13d36c3efeaa3e2b7ae4746016a658bfabc12e",
+      "bytes": 25805,
+      "mode": "0o600"
+    },
+    {
+      "path": "/mnt/development/projects/evidence/cherri-preview-list-values-67096aab-20261204/candidate-browser/nested-array-rich-values.png",
+      "sha256": "8b56ff86cda4aea74668d869364b443c2cba71ebea2ee384bcf82ad809ef1a5b",
+      "bytes": 28100,
+      "mode": "0o600"
+    }
+  ]
+}

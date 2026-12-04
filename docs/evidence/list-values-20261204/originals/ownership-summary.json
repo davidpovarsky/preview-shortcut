@@ -1,0 +1,60 @@
+{
+  "schema": "preview-list-values-ownership/1",
+  "observedAt": "2026-12-04T10:41:07.307Z",
+  "conversationId": "conv-67096aab4fcf4c208a0587c6f0d9327e",
+  "agentId": "agent-66531c3ee654421b83ce2b6917f6df98",
+  "heartbeatRun": "chat-848ef1880cba482ab2bf3ddc12c2a152",
+  "asanaComment": "1221163425615979",
+  "context": {
+    "id": "sxc_8GZ6GHEQ",
+    "revision": 369,
+    "updatedAt": "2026-12-04T10:33:36+00:00"
+  },
+  "branch": "supplementary/preview-list-values-67096aab",
+  "base": "21c1595d8bc88fdd66c2224b31198d8425378f1d",
+  "sourceScope": [
+    "src/actions/list.ts",
+    "test/browser-list-values.mjs"
+  ],
+  "unchangedDependencies": [
+    "src/dictionary-value.ts",
+    "src/render.ts",
+    "src/value.ts",
+    "src/token-string.ts"
+  ],
+  "excluded": [
+    "frozen dictionary branch",
+    "native code",
+    "compiler code",
+    "catalog definitions",
+    "pins",
+    "primary integration",
+    "deployment"
+  ],
+  "observations": [
+    {
+      "source": "GitHub branch read",
+      "finding": "Frozen dictionary branch21c159 and shared base d6b4 retained; no competing List branch observed."
+    },
+    {
+      "source": "Windows live source/process inspection at2026-12-04T10:37:16Z",
+      "finding": "Both observed preview checkouts clean; no matching preview source/export process. Original Windows file bytes retained separately; no inference from stale Heartbeat alone."
+    },
+    {
+      "source": "Heartbeat read at2026-12-04T10:37:20Z",
+      "finding": "Our run remains working; root Inspector, actions Palette and native peer scopes are separate."
+    },
+    {
+      "source": "Asana master/UI comments refreshed before mutation",
+      "finding": "No List source owner; primary retains S/adoption/pin/deploy."
+    }
+  ],
+  "originalReadHashes": {
+    "ownership-context.original.json": "2700d75dfa2a79b8ceb33b022c7de90ef28c7ccbc74477e34a15e89efd45bf0f",
+    "ownership-asana-comment.original.json": "7242b58f4c0f8e221c188bebb6ec223b49d92869f47c63a2038bfdeea91701b2",
+    "ownership-heartbeat.original.json": "ae74d9853ab6c5ec4a4b998e212f175cde77ee036191111a435b396cd72f28e8",
+    "ownership-windows.original.json": "a34bd32d10f138aec9d0a4d2f0f98d426d03553a771ea996cbe79486b3c5c73e",
+    "ownership-heartbeat-update.original.json": "fa4d55d0d50abf78cf6f146a95cca683c9eec8e59ba0c8daceab8e7e90b8920d"
+  },
+  "primaryBoundary": "Parent authorized a separate owner-verified web successor. No delay or new prerequisite for primary integration gates."
+}

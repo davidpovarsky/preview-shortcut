@@ -1,0 +1,58 @@
+{
+  "reviewKind": "Independent source and qualification-driver review; no test execution by reviewer",
+  "reviewer": "root agent-b5a08773b3304aac922676f2300bb169",
+  "reviewedAt": "2026-12-04T10:48:45.936594+00:00",
+  "baseCommit": "21c1595d8bc88fdd66c2224b31198d8425378f1d",
+  "sourceInputs": {
+    "src/actions/list.ts": "328122841ff7393844ac8a813b851b7eb011f0602a71f470de69f3e0886b31fa",
+    "test/browser-list-values.mjs": "0eb9b8cc9fcc4fb03e722f3bb88fe6a4919c1764f6c9d1c4015d3006017aaa18",
+    "src/render.ts": "ee5342fc451732fc614820ea924396b3c9f6dee37e80166a9670ace66f5226ef",
+    "src/dictionary-value.ts": "bb817db3aa423496ca6f0cc691c7426559d853f79f823a992c420f27ff76b7a5",
+    "src/value.ts": "65d534ad485f957c9004eab017bcfff38a0424304d85860e46d28ee3530eeae1",
+    "src/token-string.ts": "4ba615ea5f1bda20f83a26b92f593a30fb299be75619cc4696f2ee0d8d8c0a30",
+    "package.json": "52d16b5310a97c8d0a5650204199e4e20885e17b91fa05d0b6918a9dd129e3b3",
+    "yarn.lock": "cfd1c26f9e7500b808832d953ab644be2692ef7f6eb74cc503bbad8e584b55ef",
+    "tsconfig.json": "79b1d4afa45c1134b9d5facc2a0014d00b0bfba2d4600af0f5ce740ff1ea24be",
+    "vite.config.ts": "d54d4be2bc6199f392d8dae2ddf12a9ea69bd473c6ef3d08e41dd2edd39d8515",
+    "presentation/presentation.json": "e5d7c9b0350feff5af8524fdd9f82f7be8e88f59cb566c62b3e885093410c1bf",
+    "presentation/presentation-receipt.json": "93a43d96fa33b6f605fca3c0501ab81aa7057814b901e860050cfd7bd658161f"
+  },
+  "driverSHA256": "a43e847ebefd84ba31d07f4b3aa629df5d9a18cef4fffeaa1fe6034a6b61d393",
+  "inputManifestSHA256": "7bc2cde2bd8459b8ca5a6585be074200a76ccaecd582c305a1e80aa22f77c55d",
+  "encoderSourceReadback": {
+    "pin": "06bc39dd245e7fafb4f641d6eb8035bec01b23cb",
+    "files": {
+      "language_emit_adapter.go": "f42cdf1c287bd646575c5852c170f0c5aebe57885e70c9fcfa8246ffa8b48d30",
+      "language_backend_adapter.go": "70ec91455015c8490f2863b9057be38eb7e43ce5711b4f7baa7696e9ddf514cb",
+      "shortcutgen.go": "2540100bb03eb66d375a7937e971d8bf1abc82f37bd50216bab8724523564e2a",
+      "language_typed_literal_adapter.go": "338e98666f9b8a5534345824b4c06625279b66e28c1b00fe21cab7388b425a80",
+      "shared_codec.go": "a616495ad4869525f3fac3fc811b2893fd8cc0bd62a42cdfb2b0a5fedc8c1bdb"
+    },
+    "compilerExecuted": false
+  },
+  "caseIds": [
+    "list-values/original-text-and-typed-reference-controls",
+    "list-values/canonical-and-legacy-nested-dictionaries",
+    "list-values/nested-array-rich-values",
+    "list-values/booleans-zero-and-empty-text",
+    "list-values/opaque-row-and-value-preservation",
+    "list-values/malformed-row-isolation",
+    "list-values/empty-list-count",
+    "list-values/unsupported-items-container-fallback"
+  ],
+  "findings": [],
+  "status": "PASS_SOURCE_REVIEW",
+  "observations": [
+    "Only List renderer and its new browser harness change; original dictionary helper, tree widget, value/token renderer and generated metadata remain exact.",
+    "Each native list cell reuses the established field-shape projection. Malformed, keyed or opaque rows render their complete JSON locally instead of downgrading healthy siblings.",
+    "Nested Dictionary/Array rows use the original tree widget, while typed references continue through the existing renderer without reconstructing script or action data.",
+    "Empty text, Boolean false, numeric zero and exact0/1/plural item counts are covered; source JSON, catalog, action indices, UUIDs and real Nothing card are asserted unchanged.",
+    "Same8 actual-renderer cases run against original and candidate; original text/reference case must remain PASS, seven causal failures are retained.",
+    "Driver preserves original outputs and nonzero statuses, exact-source snapshots and same-test identity; no assertions, time budgets or existing tests were relaxed.",
+    "Source clearance was sent before qualification; this persisted record also includes subsequent independent canonical encoder-source byte readback."
+  ],
+  "limitations": [
+    "Review is not a browser execution result or Apple/native acceptance.",
+    "Raw PNG and archive artifacts remain private under the existing publication policy."
+  ]
+}
