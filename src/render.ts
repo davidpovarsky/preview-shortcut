@@ -279,7 +279,7 @@ export function renderActionHeader(actionData: ActionDefinition, ...content: HTM
     const actionTitle = document.createElement('div');
     if (actionData.title) {
         actionTitle.className = 'sp-action-title';
-        actionTitle.innerHTML = actionData.title ?? '';
+        actionTitle.textContent = actionData.title ?? '';
     }
 
     if (content) {
@@ -326,7 +326,7 @@ export function renderContainer(...content: HTMLElement[]) {
 export function renderHeader(media: string | null, title: string): HTMLElement {
     const actionTitle = document.createElement('div');
     actionTitle.className = 'sp-action-title';
-    actionTitle.innerHTML = title;
+    actionTitle.textContent = title;
 
     return renderListItem(media, title ? actionTitle.outerHTML : '');
 }
