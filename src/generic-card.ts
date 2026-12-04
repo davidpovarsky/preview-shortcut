@@ -29,7 +29,9 @@ export function genericParameterEntries(
         }
         entries.push({
             key,
-            label: labels?.[key] ?? key,
+            // Catalog labels must be explicitly declared for this parameter.
+            // Object prototype members are not action metadata.
+            label: (labels && Object.prototype.hasOwnProperty.call(labels, key) ? labels[key] : undefined) ?? key,
             value: parameters[key],
         });
     }
