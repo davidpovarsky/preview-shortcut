@@ -1,0 +1,149 @@
+{
+  "schema": "preview-action-title-text-public-qualification-summary/1",
+  "scope": "Literal authored action titles in renderActionHeader and renderHeader only; original rich header and general HTML helper APIs preserved.",
+  "implementationCommit": "dc3e3b2199cc8d2c6ae7f3f99cb72973da452fae",
+  "implementationTree": "96aaeb7dd59c8adcffe9292c93ed4d3399616ee6",
+  "parentCommit": "c25ad726aa20284bc4a238b7d8d73906827828d6",
+  "sourceHashes": {
+    "src/render.ts": "b34956585978830153cec51ce0b9b4126f528ef77b93e7d996e23e56e98421e8",
+    "test/browser-action-title-text.mjs": "bab9427fe76c54f9f85c12d5c865bc056fb0b7eb1704e02280feea2943b286b0"
+  },
+  "originalIntake": {
+    "observations": 4,
+    "literalTitleLosses": 2,
+    "controls": 2,
+    "receiptSHA256": "8a38ed8fc739f6b2baf8dfeccfa886a20c8b2e3edf2b19e521d0c5b3e875e6ad",
+    "countedAsQualificationCases": false
+  },
+  "qualification": {
+    "status": "PASS_BOUNDED_ACTION_TITLE_TEXT_QUALIFICATION",
+    "startedUTC": "2026-12-04T18:22:13.934515+00:00",
+    "finishedUTC": "2026-12-04T18:22:31.289670+00:00",
+    "receiptSHA256": "e48f84a411608d6d521e6bf9e9f4ae068cebb5a5dca989301fb3999e8a26e7b5",
+    "baselineReceiptSHA256": "c0043bafb3ed96b842bdd27ea09782a926476612284792516f66ddd5b1220a7f",
+    "candidateReceiptSHA256": "3282096eb4fe38764843a6d370e5e7d46aefa9ed0e74f13d88632aae5b273dc7",
+    "distinctCaseCount": 7,
+    "observationsPerLane": 9,
+    "totalObservations": 18,
+    "baseline": {
+      "passed": 3,
+      "failed": 4,
+      "exitCode": 1
+    },
+    "candidate": {
+      "passed": 7,
+      "failed": 0,
+      "exitCode": 0
+    },
+    "cases": [
+      {
+        "id": "metadata-title-markup",
+        "baseline": "FAIL",
+        "candidate": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "unknown-identifier-markup",
+        "baseline": "FAIL",
+        "candidate": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "plain-title-control",
+        "baseline": "PASS",
+        "candidate": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "empty-title-control",
+        "baseline": "PASS",
+        "candidate": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "entity-and-tag-only-titles",
+        "baseline": "FAIL",
+        "candidate": "PASS",
+        "observationsPerLane": 2
+      },
+      {
+        "id": "reload-removes-previous-title-elements",
+        "baseline": "FAIL",
+        "candidate": "PASS",
+        "observationsPerLane": 2
+      },
+      {
+        "id": "rich-header-control",
+        "baseline": "PASS",
+        "candidate": "PASS",
+        "observationsPerLane": 1
+      }
+    ],
+    "commandExitCodes": {
+      "typescript": 0,
+      "production-build": 0,
+      "shared-presentation": 0,
+      "baseline-browser": 1,
+      "candidate-browser": 0
+    },
+    "sourceMemberCounts": {
+      "baseline": 243,
+      "candidate": 244
+    },
+    "boundInputCount": 31,
+    "beforeAfterSourceAndBindingsExact": true,
+    "pageErrors": 0,
+    "cleanupErrors": 0,
+    "browserVersion": "158.0.8127.0",
+    "browserSHA256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+    "testSHA256": "bab9427fe76c54f9f85c12d5c865bc056fb0b7eb1704e02280feea2943b286b0",
+    "driverSHA256": "98272787c0b4bfce8a0b2e044a6eefa042db973e157c5e1952eb1833fffb5107",
+    "manifestSHA256": "b36c5f6f8e4b045fd8f0a8355faba82a00fbd9100434faf39d4ecbbab39b1bb3",
+    "originalBaselineSourceCommit": "c25ad726aa20284bc4a238b7d8d73906827828d6",
+    "originalCandidateSourceCommit": "c25ad726aa20284bc4a238b7d8d73906827828d6",
+    "originalCandidateDirtyOverlayRecorded": true,
+    "originalReceiptsUnmodifiedAfterPublication": true
+  },
+  "preservation": {
+    "completeAuthoredWorkflowAndMetadataJSON": true,
+    "allThreeActualActionsIncludingNothingAndDisplayedCountThree": true,
+    "actionOrderUUIDsKnownCardBodiesValuesReferencesAndIcons": true,
+    "plainEmptyAndRichControlFullHTMLAndTitleGeometryExact": true,
+    "plainAndRichControlScreenshotPairsByteExact": true,
+    "generatedPresentationAndExportReceiptByteExact": true,
+    "constructorOnceAndOriginalPublicLoadLifecycle": true
+  },
+  "independentReviews": {
+    "sourceDriverSHA256": "bccf73d27ee1ee8c34ddf29005f6c786136d7c475378a5349f5b9ed4dffd68a9",
+    "originalOutputSHA256": "fe8a2a4ef2137bf1062c91243d4c6960d8cfc30a6a20c52b2c066a4f07c8afc4",
+    "outputReviewChecks": 183,
+    "outputReviewReadFiles": 529,
+    "attribution": "Independent read-only source/driver and original-output reviews; no runtime replay. Later canonical Git and custody verification are owner operations."
+  },
+  "canonicalReadback": {
+    "receiptSHA256": "f196e0861b3f69bef4001bcc37d76dadb813abcefe94d2f4d6a88bced425fb97",
+    "leafCount": 244,
+    "fullLeafMapAndBothBodiesExact": true,
+    "parentAndBranchExact": true,
+    "all28PriorRefsUnchangedAtReadback": true,
+    "attribution": "Owner verification after the original qualification; no restamping of earlier receipts."
+  },
+  "privateOriginalCustody": {
+    "archiveSHA256": "5becd95da7d7302dbca3d10c4e702c9d27500b8368ed6f23bde3ee21ce6c099f",
+    "archiveBytes": 702012,
+    "originalRecords": 65,
+    "regularMembersIncludingInventory": 66,
+    "inventorySHA256": "efd6e5848a67372153831ffc8c4de1ba3777466b2274a079910a7301039cab81",
+    "providerReceiptSHA256": "295cacefd60742fefd7cd918c49e9a34e565fd3aef837d83ecb7201e2c55ad3e",
+    "durableSaveConfirmed": true,
+    "attribution": "Owner member-byte verification and later actual successful provider acknowledgement. The earlier local seal remains UNSAVED as originally recorded. No raw originals or private storage identifiers are published here."
+  },
+  "limits": [
+    "Seven distinct browser case identities, with nine observations per lane; the four earlier intake observations are not additional qualification cases.",
+    "Browser acceptance used the Vite development renderer. Production TypeScript/build/export passed once separately; dist was not browser-executed.",
+    "This is the isolated c25 child. The affected original title functions also matched the inspected d246 primary source, but primary combined integration was not executed here.",
+    "No replay of prior browser suites, no Cherri compiler, Apple/native, simulator, Safari, full RTL, full accessibility, performance, signing, deployment or main-branch acceptance.",
+    "Known rich-reference display and href bytes were preserved; link activation was not exercised by this title-specific comparison.",
+    "Initial private manifest path preparation and reviewer tagName case assumptions were corrected before their respective final records; they are retained separately and are not fabricated qualification attempts."
+  ]
+}
