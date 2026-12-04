@@ -1,0 +1,147 @@
+{
+  "schema": "preview-reference-names-delivery/1",
+  "status": "PASS_BOUNDED_RENDERER_QUALIFICATION",
+  "implementationCommit": "bc5e38396024e2d32cbe10e6a398106613a01c11",
+  "implementationTree": "8ce000dcfca83727b470de2d4a7ae3e2b64b986e",
+  "baseCommit": "a38fa898c4b122e312d321d8d8d573c9fe84b00b",
+  "branch": "supplementary/preview-reference-names-67096aab",
+  "productionScope": "src/value.ts renderInlineRef only",
+  "sourceSHA256": "98953ba332f3fc76e7ba93e7c8dba68a9694fa5652c2731a8a921df5fb4105d6",
+  "testSHA256": "f64ccaeb78e48456b3ad66434de151616f5361292561517e2c621a13c5b043c3",
+  "driverSHA256": "178d620a4be0cfe8ffab52367dfca2e89bbda0169d2757702fa7e3ef10bcb161",
+  "executionManifestSHA256": "f5a9cc77fa759de00d024bbb5980317a92b60d7b1416630f9bd3c0230e12d429",
+  "execution": {
+    "startedAt": "2026-12-04T12:09:38.249763+00:00",
+    "finishedAt": "2026-12-04T12:09:51.049881+00:00",
+    "receiptSHA256": "57d9c40a7f2a38e8dacb38080ffd5da9950786dc8acd188edc5540392f7fb477",
+    "browserVersion": "158.0.8127.0",
+    "browserSHA256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+    "baselineReceiptSHA256": "5b670970b7d0147522e0054c127a93f934c6345d719171accfffa26dca029095",
+    "candidateReceiptSHA256": "b5c4c8826d06fff6d51ac64b55ff2d709f3274476c364364e06d4641185b4707",
+    "commands": [
+      {
+        "name": "typescript",
+        "exitCode": 0
+      },
+      {
+        "name": "production-build",
+        "exitCode": 0
+      },
+      {
+        "name": "shared-presentation",
+        "exitCode": 0
+      },
+      {
+        "name": "baseline-browser",
+        "exitCode": 1
+      },
+      {
+        "name": "candidate-browser",
+        "exitCode": 0
+      }
+    ],
+    "sameUniqueCaseCount": 8,
+    "baselineFailed": 5,
+    "baselinePassedControls": 3,
+    "candidatePassed": 8,
+    "skipped": 0,
+    "pageErrors": [],
+    "baselineSourceInputs": 221,
+    "candidateSourceInputs": 222,
+    "sourceBytesPreserved": true,
+    "sharedPresentationByteExact": true,
+    "controlPNGBytesEqual": true,
+    "controlPNGSHA256": "a79c62970a6aa89ccf66120e31f4f74d6b38b7519829fbe692bc0ff27d971d6b",
+    "cases": [
+      {
+        "id": "reference-names/named-variables-keep-global-spellings",
+        "baseline": "FAIL",
+        "candidate": "PASS"
+      },
+      {
+        "id": "reference-names/action-outputs-keep-authored-names",
+        "baseline": "FAIL",
+        "candidate": "PASS"
+      },
+      {
+        "id": "reference-names/mixed-token-names-preserve-utf16",
+        "baseline": "FAIL",
+        "candidate": "PASS"
+      },
+      {
+        "id": "reference-names/variable-inventory-keeps-authored-names",
+        "baseline": "FAIL",
+        "candidate": "PASS"
+      },
+      {
+        "id": "reference-names/ask-label-uses-proven-type",
+        "baseline": "FAIL",
+        "candidate": "PASS"
+      },
+      {
+        "id": "reference-names/system-global-type-controls",
+        "baseline": "PASS",
+        "candidate": "PASS"
+      },
+      {
+        "id": "reference-names/authored-unicode-and-modifiers-control",
+        "baseline": "PASS",
+        "candidate": "PASS"
+      },
+      {
+        "id": "reference-names/opaque-attachments-remain-raw",
+        "baseline": "PASS",
+        "candidate": "PASS"
+      }
+    ]
+  },
+  "preservation": [
+    "cards",
+    "count",
+    "indices",
+    "IDs",
+    "lastTitle",
+    "hrefs",
+    "referenceGlyphs",
+    "raw",
+    "diagnostics",
+    "sourcePreserved",
+    "catalogPreserved"
+  ],
+  "sourceFacts": {
+    "compilerCommit": "06bc39dd245e7fafb4f641d6eb8035bec01b23cb",
+    "bindingSHA256": "dd5481a18178333033c3bcb701384225f9a8c0ee295bf3a28fb8f54852b7b519",
+    "compilerExecuted": false
+  },
+  "independentReviews": {
+    "sourceSHA256": "f4e20e0af6a8ed10f1b86e2ac3532c20daf323ef276fa609cf48bf0fbf3a5242",
+    "executionSHA256": "5f3dd3cf65b478021d58a478a319f52a7b3eda67f7a03ae5d10cfecbef545a81",
+    "reviewerRanTests": false
+  },
+  "ownerReadback": {
+    "canonicalCommitRefParentVerified": true,
+    "completeBlobEntriesMatched": 222,
+    "ownedFileContentsMatched": 2,
+    "localImplementationCommit": "b2efb20ba4eeba3eebae5e03feabafe35822a10a",
+    "localTreeMatchesCanonical": true
+  },
+  "privateEvidence": {
+    "archiveSHA256": "8ad1558a29d879369c56c3cc21d7ac05b629b3931be634bedfed630c82302648",
+    "inventorySHA256": "63a579cd336c21b8b571444f622050838c77951271077b46c73b5e0add5ff3f4",
+    "originalCount": 44,
+    "archiveMemberCount": 45,
+    "localMembershipAndHashesVerified": true,
+    "remoteCustodyVerified": true,
+    "custodyReceiptSHA256": "42ada5a869c42aa27845c556d4e39d7a0e83065f8884d78aa6f2caa437caeea2",
+    "ownerVerifiedAt": "2026-12-04T12:23:24.843723+00:00"
+  },
+  "limits": [
+    "Actual browser acceptance used the original Vite dev source renderer; production build passed separately, and dist was not browser-executed.",
+    "The variable inventory case proves DOM names only; its panel remained hidden. Opening and keyboard behavior belong to a separate change.",
+    "All four authored-name collisions are checked in the actual DOM. Saved output screenshots show the first chip and clip later rows; they do not prove all chips visible or interacted with.",
+    "The six original intake observations are separate from the eight qualification identities.",
+    "Fixtures are synthetic and source-bound to the original compiler encodings; no compiler execution or native Apple runtime acceptance.",
+    "Original qualification sourceCommit, dirty overlay, timestamps and baseline FAIL statuses remain unchanged; canonical publication is bound separately.",
+    "No native application, catalog, codec, src/main.ts, src/render.ts, deployment or primary integration gate changed."
+  ]
+}
