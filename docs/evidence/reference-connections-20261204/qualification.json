@@ -1,0 +1,147 @@
+{
+  "schema": "preview-reference-connections-qualified-component/1",
+  "status": "PASS_BOUNDED_BROWSER_COMPONENT",
+  "source": {
+    "repository": "davidpovarsky/preview-shortcut",
+    "commit": "04229f1852d189adbc86d932fa5eca09eab39ccf",
+    "tree": "61dd196822161297cd22ca64b8165eaf90fa47e3",
+    "parent": "4bef07a7d2fc61a9e7ddabc94ad3c03ea7f4265d",
+    "changedPaths": [
+      "src/render.ts",
+      "test/browser-reference-connections.mjs"
+    ],
+    "allLeafEntries": 235,
+    "sourceFiles": {
+      "src/render.ts": "33e6cd4d2d7feb7a984965a6dec54f0c8db3557f4e46f3661158a124c57674b6",
+      "test/browser-reference-connections.mjs": "624f54c68af676985dc972f66b67c32ff293f7d461395ce58320d98c08d350ee"
+    },
+    "ownerCanonicalReadbackSHA256": "da56689613aed36b9c86d8ff55588fe876487956c50c60c114b1f73fe03568f0"
+  },
+  "change": "Use the original complete attachment and token-string validators before deriving a connection to the previous action; preserve producer matching, order, raw envelopes and all card bodies.",
+  "actualQualification": {
+    "receiptSHA256": "5d9eb86f98793bed0007e97c9182b7ddc96c530093ac03bb0b4994ecdc2dbce1",
+    "startedUTC": "2026-12-04T15:43:03.605225+00:00",
+    "finishedUTC": "2026-12-04T15:43:20.956981+00:00",
+    "baselineReceiptSHA256": "54feebb0ac963aab93bf4dd85470ba06767918862b63c5515acd63377c1f2d05",
+    "candidateReceiptSHA256": "d1c6d1ff6c8292398894e424132d2a19efc3d9d20d1f302c01962bdf84ace30c",
+    "distinctCases": 10,
+    "cases": [
+      {
+        "id": "reference-connections/known-direct-control",
+        "baseline": "PASS",
+        "candidate": "PASS"
+      },
+      {
+        "id": "reference-connections/variable-attachment-control",
+        "baseline": "PASS",
+        "candidate": "PASS"
+      },
+      {
+        "id": "reference-connections/legacy-attachment-control",
+        "baseline": "PASS",
+        "candidate": "PASS"
+      },
+      {
+        "id": "reference-connections/opaque-outer-after-reload",
+        "baseline": "FAIL",
+        "candidate": "PASS"
+      },
+      {
+        "id": "reference-connections/opaque-inner-field",
+        "baseline": "FAIL",
+        "candidate": "PASS"
+      },
+      {
+        "id": "reference-connections/dictionary-envelope-output-fields",
+        "baseline": "FAIL",
+        "candidate": "PASS"
+      },
+      {
+        "id": "reference-connections/malformed-token-range",
+        "baseline": "FAIL",
+        "candidate": "PASS"
+      },
+      {
+        "id": "reference-connections/unknown-serialization-marker",
+        "baseline": "FAIL",
+        "candidate": "PASS"
+      },
+      {
+        "id": "reference-connections/known-token-utf16-control",
+        "baseline": "PASS",
+        "candidate": "PASS"
+      },
+      {
+        "id": "reference-connections/conditional-wrapper-control",
+        "baseline": "PASS",
+        "candidate": "PASS"
+      }
+    ],
+    "baselineFailed": 5,
+    "baselinePassed": 5,
+    "candidatePassed": 10,
+    "candidateFailed": 0,
+    "pageErrors": 0,
+    "actionsPerDocument": 3,
+    "allActionsIncludingNothingPreserved": true,
+    "baselineInputFiles": 234,
+    "candidateInputFiles": 235,
+    "boundInputs": 33,
+    "allSourcesAndBindingsUnchanged": true,
+    "allCardBodiesRawAndReferenceDisplayByteExactAcrossLanes": true,
+    "knownDirectControlScreenshotByteExact": true,
+    "sourceChecks": [
+      {
+        "name": "typescript",
+        "exitCode": 0
+      },
+      {
+        "name": "production-build",
+        "exitCode": 0
+      },
+      {
+        "name": "shared-presentation",
+        "exitCode": 0
+      }
+    ],
+    "browserVersion": "158.0.8127.0",
+    "browserSHA256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+    "productionBundleBrowserExecuted": false
+  },
+  "intake": {
+    "observations": 8,
+    "qualificationCases": false,
+    "receiptSHA256": "af104bca31434e4d280859ef20f3e94eb7922cf6e805dd16dee2f03a1ec14ba1",
+    "sameOriginalBase": "4bef07a7d2fc61a9e7ddabc94ad3c03ea7f4265d"
+  },
+  "review": {
+    "sourceDriverPeerSHA256": "6a4a575572f8c5239dc60b78aa66e1fa315a2edc8e229b76e088ed9d2cff76e8",
+    "independentOriginalOutputPeerSHA256": "07561c755e5bbca7c63e61101effd34825b484c3edfa5ec820eddea5856d12ae",
+    "independentFilesRead": 503,
+    "independentOriginalCommandStreams": 10,
+    "independentOuterStreams": 2,
+    "independentActualSnapshots": 22,
+    "independentPeerScope": "Complete original qualification, full admitted maps and 33 bindings, ten exact identities, independently reconstructed literal/typed/UTF16 values and 22 snapshots, 30 paired final card bodies, four image hashes and three distinct retained images. No rerun. Canonical source publication and later archival custody are owner verification, separate from this peer."
+  },
+  "privateOriginalCustody": {
+    "archiveSHA256": "f09575171109e419e40c88e6b38d2c2bdb66d9e39ef7aacba3e6f94cb9299545",
+    "archiveBytes": 1096522,
+    "memberCount": 63,
+    "originalFiles": 62,
+    "inventorySHA256": "3b930a36234e2c00ea41c81a5d150ce44f0acc519dd3e49b4d5cd662fff52314",
+    "durableSaveConfirmed": true,
+    "attribution": "Owner reopened and verified every archived member and every retained original, and received a successful private durable-save receipt. Canonical source readback and archival custody are owner verification, separate from the independent output peer.",
+    "providerReceiptSHA256": "446cd72ccca9d209fef99b22f2964cf59b5a3d9733cee82fe3e3330f2cc2fc52"
+  },
+  "limits": [
+    "The branch retains its original value renderer: an unknown serialization marker still has the same rich chip; only its unproven connector is removed.",
+    "The existing conditional-wrapper chip and absent connector remain unchanged. This is not complete nested dependency graph support.",
+    "Known direct, variable-attachment, legacy and UTF-16 token-string reference controls remain compatible. UUID matching and previous-action ordering are unchanged.",
+    "Complete source JSON and card bodies stay exact; visible raw-value preservation applies to the malformed/opaque fixtures that the existing renderer displays as raw.",
+    "Actual Chromium uses the Vite-served source renderer. TypeScript, production build and shared export passed separately; dist was not browser-executed.",
+    "No previously accepted suite replay, compiler/source-map/Go/native/Safari/screen-reader/complete RTL/combined integration/deployment claim.",
+    "Original intake8 is separate from qualification10; original baseline failures, timestamps and dirty-overlay fields remain unchanged.",
+    "Only authored summaries and reviewed source/test are public additions; raw screenshots/logs/receipts/discovery data remain private.",
+    "Combined adoption with the separate opaque-value renderer must deliberately reconcile the unknown-serialization display oracle and qualify it on the combined source. The ten-case component PASS applies to the 4bef/04229 source pairing; it is not an unchanged-test claim for a future integration. Primary composition owner is the sole integrator."
+  ]
+}
