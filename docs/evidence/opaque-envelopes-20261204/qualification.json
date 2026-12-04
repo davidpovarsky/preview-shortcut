@@ -1,0 +1,105 @@
+{
+  "schema": "preview-opaque-envelopes-public-qualification/1",
+  "status": "PASS_BOUNDED_SOURCE_RENDERER_COMPONENT",
+  "sourceParent": "327b0478bfd5ec8fde95ac7b0a197a1e4d0785b2",
+  "implementationCommit": "58e4e8d0397edc1c07224260798fabcc73a3086b",
+  "implementationTree": "c3360a7fa5ae820152afa65105e5d3c4cae0ea5d",
+  "qualifiedBeforeImplementationPublication": true,
+  "sourcePublicationAllLeafEntriesCompared": 228,
+  "productSHA256": {
+    "src/value.ts": "07be957bc4dfb3793f613edb1c5f3ef062f58c2f627d5ad4ecc16390c146ab78"
+  },
+  "testSHA256": {
+    "test/browser-opaque-envelopes.mjs": "8b4c8aaa21c73da8d67d7769ab4deb27e80280961b3e6f05415104725900d81b"
+  },
+  "driverSHA256": "07c9b31d71da498491d3451ff31745a21fe9b6c490a6d40bf4e063f4d56ccd43",
+  "originalStartedUTC": "2026-12-04T13:51:07.058963+00:00",
+  "originalFinishedUTC": "2026-12-04T13:51:23.191540+00:00",
+  "originalReceiptSHA256": "f7dd692e0f9dc70f351d10a1cfe5d39b1f8688b79affebcd79bc37b84c295101",
+  "browser": "Chromium158.0.8127.0",
+  "browserBinarySHA256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+  "runtime": "Original Vite-served source renderer; production build compiled separately and not executed",
+  "distinctCaseCount": 8,
+  "cases": [
+    {
+      "id": "opaque-envelopes/unknown-reference-wrapper",
+      "baseline": "FAIL",
+      "candidate": "PASS"
+    },
+    {
+      "id": "opaque-envelopes/mismatched-known-reference-wrapper",
+      "baseline": "FAIL",
+      "candidate": "PASS"
+    },
+    {
+      "id": "opaque-envelopes/unknown-literal-text-wrapper",
+      "baseline": "FAIL",
+      "candidate": "PASS"
+    },
+    {
+      "id": "opaque-envelopes/mismatched-known-text-wrapper",
+      "baseline": "FAIL",
+      "candidate": "PASS"
+    },
+    {
+      "id": "opaque-envelopes/unknown-nested-variable-wrapper",
+      "baseline": "FAIL",
+      "candidate": "PASS"
+    },
+    {
+      "id": "opaque-envelopes/reload-replaces-known-interpretation-with-whole-envelope",
+      "baseline": "FAIL",
+      "candidate": "PASS"
+    },
+    {
+      "id": "opaque-envelopes/known-envelope-and-untyped-compatibility-control",
+      "baseline": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "id": "opaque-envelopes/mixed-token-and-opaque-payload-control",
+      "baseline": "PASS",
+      "candidate": "PASS"
+    }
+  ],
+  "originalCommandExits": {
+    "typescript": 0,
+    "production-build": 0,
+    "shared-presentation": 0,
+    "baseline-browser": 1,
+    "candidate-browser": 0
+  },
+  "pageErrors": 0,
+  "inputCounts": {
+    "baseline": 227,
+    "candidate": 228
+  },
+  "allBeforeAfterInputMapsUnchanged": true,
+  "originalActionsPerWorkflow": 3,
+  "trueCountAndNothingPreserved": true,
+  "fullSourceDataAndUUIDsPreserved": true,
+  "catalogAndPresentationBytesPreserved": true,
+  "knownControlScreenshotSHA256": "59ae729335dcc3b8a228223138d5b9015b23f0f2246c057faa9aa78123a46a42",
+  "knownControlScreenshotsByteIdentical": true,
+  "sourceDriverPeerSHA256": "9206cfb2f5096db4f10b7a3f11ad0867208d740bfa44f4604f3c602925d23894",
+  "executionPeerSHA256": "43d8eb856deac15092e55ff85758bdfe47f987aca2b194b5032cfa7ed453e2f8",
+  "sourcePublicationReadbackSHA256": "2d94674ff504f2f6c66b8f15084e890be2f1a91238b46b8ab8d2c22bb813db64",
+  "privateOriginals": {
+    "archiveSHA256": "81990bad542ab23b8efddf75bda63261495ca7350d25ed5d7ba0e3c2378bcf4a",
+    "archiveBytes": 546106,
+    "originalMembers": 41,
+    "totalMembersIncludingInventory": 42,
+    "inventorySHA256": "fa000238e6f2d084cb7cb5f19ba1ee784de19d76fe8e4b8393ed1d6f9f07e404",
+    "allMembersByteVerified": true,
+    "durablySaved": true
+  },
+  "limits": [
+    "Opaque PNG is clipped after beginning of third row; all-row preservation is DOM/data evidence, not full visual visibility or scrolling acceptance.",
+    "No production-bundle execution, Safari, screen reader, native Apple, iPhone/iPad, integration or deployment qualification.",
+    "Previously accepted browser tests were not replayed or counted."
+  ],
+  "mainChanged": false,
+  "compilerChanged": false,
+  "workflowMutated": false,
+  "nativeAppChanged": false
+}

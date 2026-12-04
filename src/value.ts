@@ -142,7 +142,8 @@ function renderObjectValue(container: HTMLElement, value?: any) {
         }
 
         if (typeof value.Value["string"] === 'string') {
-            if (Object.keys(value.Value).length !== 1 || Object.keys(value).some(key => key !== 'Value' && key !== 'WFSerializationType')) {
+            if ((value.WFSerializationType !== undefined && value.WFSerializationType !== 'WFTextTokenString') ||
+                Object.keys(value.Value).length !== 1 || Object.keys(value).some(key => key !== 'Value' && key !== 'WFSerializationType')) {
                 renderRawValue(container, value);
                 return;
             }
@@ -159,7 +160,8 @@ function renderObjectValue(container: HTMLElement, value?: any) {
             aggrandizements = value.Value.Aggrandizements
         }
 
-        if (!isReferenceAttachment(value.Value)) {
+        if ((value.WFSerializationType !== undefined && value.WFSerializationType !== 'WFTextTokenAttachment') ||
+            !isReferenceAttachment(value.Value)) {
             renderRawValue(container, value);
             return;
         }
@@ -167,6 +169,7 @@ function renderObjectValue(container: HTMLElement, value?: any) {
         const variableValue = value.Variable?.Value;
         if (Object.keys(value).some(key => key !== 'Variable') ||
             Object.keys(value.Variable).some(key => key !== 'Value' && key !== 'WFSerializationType') ||
+            (value.Variable.WFSerializationType !== undefined && value.Variable.WFSerializationType !== 'WFTextTokenAttachment') ||
             !isReferenceAttachment(variableValue)) {
             renderRawValue(container, value);
             return;
