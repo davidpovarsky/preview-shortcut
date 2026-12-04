@@ -544,6 +544,18 @@
     border-bottom: 0.1rem solid #e6e6e6;
 }
 
+.sp-open-details,
+.sp-close-details {
+    border: 0;
+    font: inherit;
+    width: auto;
+}
+
+.sp-close-details {
+    background: transparent;
+    padding: 0;
+}
+
 .sp-open-details {
     position: absolute;
     top: 2rem;
