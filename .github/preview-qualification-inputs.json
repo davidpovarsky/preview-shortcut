@@ -2,6 +2,24 @@
   "bound": true,
   "branch": "agent/cherri-p10r15-preview-integrated-20261204",
   "browserDrivers": {
+    "test/browser-action-title-text.mjs": {
+      "bytes": 14988,
+      "caseIDs": [
+        "metadata-title-markup",
+        "unknown-identifier-markup",
+        "plain-title-control",
+        "empty-title-control",
+        "entity-and-tag-only-titles",
+        "reload-removes-previous-title-elements",
+        "rich-header-control"
+      ],
+      "gitBlob": "374f15133d119deece447dd2e29b50f06b27baf8",
+      "mode": "100644",
+      "sha256": "bab9427fe76c54f9f85c12d5c865bc056fb0b7eb1704e02280feea2943b286b0",
+      "stdoutOnly": false,
+      "successStatus": "PASS_ACTUAL_RENDERER",
+      "testHashField": "testSHA256"
+    },
     "test/browser-aggrandizement-types.mjs": {
       "bytes": 15165,
       "caseIDs": [
@@ -428,16 +446,16 @@
   "schema": "preview-combined-qualification-input/1",
   "sourceAuthority": "Actual push GITHUB_SHA joined to clean Git HEAD, complete Git objects and physical source before/after",
   "sourceComposition": {
-    "bytes": 9703,
-    "fileCount": 277,
+    "bytes": 10202,
+    "fileCount": 280,
     "parents": [
-      "d246922eba3bbc405e076e496e41ba9e2dc3748d",
-      "c25ad726aa20284bc4a238b7d8d73906827828d6"
+      "217a80314e3bd237015aa35206603377c23d1ecd",
+      "b25f4895da3f3c7e4d239c28d0b693f5d3614892"
     ],
     "repository": "davidpovarsky/preview-shortcut",
     "scope": "cherri-preview-current-source-composition/2",
-    "sha256": "62cc28d92c3e8a3d8b742ef21d084dbf56df92aaa6e9db2f8d750f9d971affbc",
-    "tree": "23e3cdbabf790efbc4fa1bf30cb69439a3bba7a1"
+    "sha256": "f985bf9d1de03129beb3fab4042190cffa442cd8d511808ff074e5e166eff7f7",
+    "tree": "1de967979b4d197793cfcc93d7f952c792739ab7"
   },
   "sourceInputs": {
     ".github/FUNDING.yml": {
@@ -487,6 +505,18 @@
       "gitBlob": "746992f178bccfdf0679b59351232f454058a259",
       "mode": "100644",
       "sha256": "ac76e651bf0d93474754f9010cbd1e06f5722bd14bef0dadf6c7e3169add9e04"
+    },
+    "docs/evidence/action-title-text-20261204/README.md": {
+      "bytes": 5364,
+      "gitBlob": "53dff1b610321151920fe5bf07914cced1f88e27",
+      "mode": "100644",
+      "sha256": "92725275772db38c5b89dcef0ea088303b97a9b0e274a44ebe7e44a102c162b2"
+    },
+    "docs/evidence/action-title-text-20261204/qualification.json": {
+      "bytes": 6730,
+      "gitBlob": "8dee3d2da81b7ed2681cbc358ff004cb45020d17",
+      "mode": "100644",
+      "sha256": "9097d34415bc6f366410523a88c359af14caa75daa54d8347362fca6f632c347"
     },
     "docs/evidence/aggrandizement-types-20261204/README.md": {
       "bytes": 5080,
@@ -1815,10 +1845,10 @@
       "sha256": "f764ac2a5f446a9c29d8cb8172a3ed35d5fd45a18f5de87728cd48781fb7fedd"
     },
     "src/render.ts": {
-      "bytes": 38089,
-      "gitBlob": "746d955d49a2dd543fc35179c12e2ce313ec151f",
+      "bytes": 38093,
+      "gitBlob": "8be6df96545d8993fbbe58610ee70a7876040a77",
       "mode": "100644",
-      "sha256": "b672239786cb29b70b56238261cddc3a80650a686b0b935b8f93fc5f18c169f4"
+      "sha256": "246c9c9db042277bbd80f75782bb83a12b3ba84d5a9f70ca9dbd8c16435482f4"
     },
     "src/shortcut-icons/LICENSE": {
       "bytes": 1258,

@@ -15,7 +15,7 @@ concurrency:
 jobs:
   qualify:
     runs-on: ubuntu-24.04
-    timeout-minutes: 75
+    timeout-minutes: 80
     steps:
       - uses: actions/checkout@v6
         with:
@@ -28,7 +28,7 @@ jobs:
           check-latest: false
 
       - name: Run every bound browser driver and the existing ordinary checks
-        timeout-minutes: 72
+        timeout-minutes: 77
         shell: bash
         run: python3 -B scripts/qualify-combined-preview.py
 
