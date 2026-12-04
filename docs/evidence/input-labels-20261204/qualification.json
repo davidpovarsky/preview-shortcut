@@ -1,0 +1,187 @@
+{
+  "schema": "preview-input-labels-public-qualification/1",
+  "date": "2026-12-04",
+  "scope": "renderInputs only: exact complete unique twenty-class Any rule and own-property table lookup preserving unknown authored input/destination strings; one new focused browser test.",
+  "implementation": {
+    "repository": "davidpovarsky/preview-shortcut",
+    "baseCommit": "5a553f413686619e0a6bc4a53c65679839e05a4c",
+    "canonicalSourceCommit": "f75255e6ffedc8069d88b467e9efa44bae99dbc9",
+    "canonicalSourceTree": "4093c5034ffc835425f7542f8244d5b61beb4413",
+    "branch": "supplementary/preview-input-labels-67096aab",
+    "files": {
+      "src/render.ts": "4d4e1b9bf646df1e20c9539878aa3321537db2b16c94ae0d66f595ffd064f728",
+      "test/browser-input-labels.mjs": "52e7dc1e7f1daf8a04ab669b22ff2d8fb52b97efda6cfbbd65528a341df10621"
+    },
+    "originalTableBlockSHA256": "bd5bd0e933c4f9d39c48b94b30c3954e4916ffed4fea7128d8f2c02e190ecb6e",
+    "allOtherRendererFunctionsAndTablesByteExact": true,
+    "ownerCanonicalReadback": {
+      "sha256": "5aa4e55c0740ad42d9132b207913b6caf42cc18deece80d1856960372103d5ce",
+      "sourceFiles": 238,
+      "changedBodies": 2,
+      "parentAndBranchRefVerified": true,
+      "attribution": "Owner verification, separate from independent original-output review."
+    }
+  },
+  "actualQualification": {
+    "status": "PASS_BOUNDED_INPUT_LABEL_QUALIFICATION",
+    "receiptSHA256": "453c4bd15dbbf1065afb6b94360a72e7c656a6ca11bda9885afeffc8496c05f0",
+    "startedUTC": "2026-12-04T16:40:43.802017+00:00",
+    "finishedUTC": "2026-12-04T16:40:56.508376+00:00",
+    "baselineReceiptSHA256": "a5a671efc398dfa3edc5a2f5e91e35694fb7dd9f60cedf3f5677162d8315d0d9",
+    "candidateReceiptSHA256": "cc2a11be7bcf79c7f1b127a467571c4e434499182681c71cecfae13e7557fd3a",
+    "uniqueCaseCount": 8,
+    "observationsPerLane": 15,
+    "totalObservations": 30,
+    "baseline": {
+      "passed": 4,
+      "failed": 4,
+      "exitCode": 1
+    },
+    "candidate": {
+      "passed": 8,
+      "failed": 0,
+      "skipped": 0,
+      "exitCode": 0
+    },
+    "cases": [
+      {
+        "id": "input-labels/known-subset-control",
+        "baseline": "PASS",
+        "candidate": "PASS",
+        "observationsPerLane": 2
+      },
+      {
+        "id": "input-labels/known-all20-control",
+        "baseline": "PASS",
+        "candidate": "PASS",
+        "observationsPerLane": 2
+      },
+      {
+        "id": "input-labels/twenty-duplicate-classes",
+        "baseline": "FAIL",
+        "candidate": "PASS",
+        "observationsPerLane": 2
+      },
+      {
+        "id": "input-labels/twenty-with-unknown-class",
+        "baseline": "FAIL",
+        "candidate": "PASS",
+        "observationsPerLane": 2
+      },
+      {
+        "id": "input-labels/unknown-authored-labels",
+        "baseline": "FAIL",
+        "candidate": "PASS",
+        "observationsPerLane": 2
+      },
+      {
+        "id": "input-labels/inherited-property-labels",
+        "baseline": "FAIL",
+        "candidate": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "input-labels/empty-arrays-control",
+        "baseline": "PASS",
+        "candidate": "PASS",
+        "observationsPerLane": 2
+      },
+      {
+        "id": "input-labels/input-disabled-control",
+        "baseline": "PASS",
+        "candidate": "PASS",
+        "observationsPerLane": 2
+      }
+    ],
+    "commands": [
+      {
+        "name": "typescript",
+        "exitCode": 0,
+        "timedOut": false
+      },
+      {
+        "name": "production-build",
+        "exitCode": 0,
+        "timedOut": false
+      },
+      {
+        "name": "shared-presentation",
+        "exitCode": 0,
+        "timedOut": false
+      },
+      {
+        "name": "baseline-browser",
+        "exitCode": 1,
+        "timedOut": false
+      },
+      {
+        "name": "candidate-browser",
+        "exitCode": 0,
+        "timedOut": false
+      }
+    ],
+    "baselineSourceFiles": 237,
+    "candidateSourceFiles": 238,
+    "boundInputs": 29,
+    "allInputsBeforeAfterExact": true,
+    "originalPresentationExportByteExact": true,
+    "allSourceJSONAndActionBodiesByteExactAcrossLanes": true,
+    "knownControlHTMLGeometryAndPNGByteExact": true,
+    "knownControlPNGSHA256": "0317a49164863124c2f7e37587131e4c97b8a41521328aaa43a6036a5f4fd790",
+    "pageErrors": {
+      "baseline": [],
+      "candidate": []
+    },
+    "runtime": "Actual Vite source renderer in Chromium 158.0.8127.0. Production bundle built separately, not the exercised browser runtime.",
+    "rawPNGsPublished": false
+  },
+  "retainedFailure01": {
+    "receiptSHA256": "cc8237a188c12f1c14597f88222376b60cd9e9d6adce19ff9dcb8b95a125b79f",
+    "status": "FAIL",
+    "typescriptExitCode": 2,
+    "diagnosticCodes": [
+      "TS7034",
+      "TS7005"
+    ],
+    "productionBuildExecuted": false,
+    "exportExecuted": false,
+    "browserCasesExecuted": 0,
+    "repair": "Only add explicit unknown[] to the new input-label array; no assertion weakening. Source preimage and original compiler output retained."
+  },
+  "preExecutionCorrections": [
+    "The new test now follows original load behavior: host preserved, inner root replaced, old root/cards detached, new root connected.",
+    "The outer admission wrapper only waits and drains. The unchanged inner driver owns command deadlines and process-group cleanup.",
+    "The new standalone test default output uses a unique OS temporary directory to avoid modifying its own source inventory. Explicit external qualification output and all case assertions remain unchanged."
+  ],
+  "review": {
+    "originalIntakeSHA256": "f2982499134f96531be0b2504d11a357ca34db920b99316a7735b8158855ba25",
+    "sourceDriverPeerSHA256": "f6a0ee543266d3a7054017121623741aeb3c54e62b1dc0427ededf81c364315f",
+    "typescriptDeltaPeerSHA256": "28d7e3aeb04812de40c0a8023b302ce1663a5630ede5ce888e65568e3358b36a",
+    "defaultOutputDeltaPeerSHA256": "2a0c7a152a2bbb3dacb41ad87a29181f727912085619a52faf68d875fdde0ab0",
+    "originalExecutionPeerSHA256": "bdc147eb238b2a4718b9cbe39e73c2e10b6005fe6cb50231f69510dae17d7dfe",
+    "attribution": "Independent source/delta and original-output readback, without reviewer test replay. Initial source review missed the later observed TypeScript inference issue and is not successful typecheck evidence. Later canonical publication and private custody are owner verification."
+  },
+  "preservation": [
+    "Complete original source JSON, preview data, authored list order, original tables/catalog and UUIDs.",
+    "All three actual fixture actions including Nothing and real count3.",
+    "Exact known-label/empty/omitted/disabled behavior and original Connection10 test file; no older suite replay."
+  ],
+  "privateOriginalCustody": {
+    "originalFiles": 87,
+    "archiveMembersIncludingInventory": 88,
+    "archiveSHA256": "9d0a6301c5339a7eb94e8a5d287b8245f9098e546487e57549001b1bc8b604dc",
+    "archiveBytes": 815086,
+    "allMembersReadBackExact": true,
+    "durableSaveConfirmed": true,
+    "providerReceiptSHA256": "5c0791d39bafc44df0c99d43eaf20b3dfc16a69d4708038a8d180f0939c3f2ed",
+    "attribution": "Owner verified member bytes and exact archive; matching storage-provider response confirms save. No private paths/provider IDs/raw artifacts published."
+  },
+  "limits": [
+    "Any means the complete original Preview twenty-class set, not every possible Apple content type.",
+    "String-valued class/destination lists; no claim of general malformed non-string validation or new Apple wire formats.",
+    "No compiler, catalog, source-editing, native SwiftUI, main-loader, layout, action-semantic or Nothing-output change.",
+    "No Apple Shortcuts runtime, Safari, full RTL/accessibility, deployment, TestFlight or combined-branch acceptance.",
+    "Eight distinct case identities; two lanes and thirty observations are not additive distinct tests.",
+    "Original attempt01 and causal baseline failures remain unchanged; no older Connection10 case replay."
+  ]
+}
