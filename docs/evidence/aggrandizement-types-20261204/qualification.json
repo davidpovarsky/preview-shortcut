@@ -1,0 +1,167 @@
+{
+  "schema": "preview-aggrandizement-types-public-qualification/v1",
+  "date": "2026-12-04",
+  "scope": "Two-line primitive-string Type guard in original token-string decoder and one focused synthetic browser regression file.",
+  "implementation": {
+    "repository": "davidpovarsky/preview-shortcut",
+    "baseCommit": "4c819dff0151dcf3067d06b64d1e1a14c528e21f",
+    "canonicalSourceCommit": "37a7b1da1f30a06fd9c1acb00288ccce0cc8c4bf",
+    "canonicalSourceTree": "24151cef343d5bfc524b4b119d100a7bac1abe64",
+    "branch": "supplementary/preview-aggrandizement-types-67096aab",
+    "files": {
+      "src/token-string.ts": "c5baeae9e72fe7432ea266eaf58dadc3b9ee87bd46192b012f7a0e2438e08aff",
+      "test/browser-aggrandizement-types.mjs": "34eb98f2140f9f8dbbff6cad4fad8d9ab3b5b83836483ea121b8626c2a92a09a"
+    },
+    "qualificationSourceIdentity": "Original base plus exactly these two authored paths; canonical source publication has the same 237-file tree content.",
+    "ownerCanonicalReadback": {
+      "sha256": "0661523212f4cdfaaf632291f86dd5ed3a7e4e71e0cc23110f89a33d50da987d",
+      "allSourceFiles": 237,
+      "exactBodies": 2,
+      "parentAndBranchRefVerified": true
+    }
+  },
+  "actualQualification": {
+    "status": "PASS_BOUNDED_AGGRANDIZEMENT_TYPES",
+    "receiptSHA256": "5f074dd2cc91aa7922a6dee56b634216d21ff947779a3b8fe8b1f57544d1511f",
+    "startedUTC": "2026-12-04T16:21:26.054218+00:00",
+    "finishedUTC": "2026-12-04T16:21:42.346663+00:00",
+    "baselineReceiptSHA256": "5f3c605c449b75a86c51245c203428b272f6e0037a6b20b80ab26d6bf8ca71b6",
+    "candidateReceiptSHA256": "f4ab7da4f16a56cfb613d3de6082d26ece26c4256b23e12f85b2f82d258b1672",
+    "uniqueCaseCount": 8,
+    "observationsPerLane": 15,
+    "totalObservations": 30,
+    "baseline": {
+      "passed": 4,
+      "failed": 4,
+      "exitCode": 1
+    },
+    "candidate": {
+      "passed": 8,
+      "failed": 0,
+      "skipped": 0,
+      "exitCode": 0
+    },
+    "caseResults": [
+      {
+        "id": "aggrandizement-types/known-coercion-direct",
+        "baseline": "PASS",
+        "candidate": "PASS",
+        "observationsPerLane": 3
+      },
+      {
+        "id": "aggrandizement-types/object-type-direct",
+        "baseline": "FAIL",
+        "candidate": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "aggrandizement-types/object-type-token",
+        "baseline": "FAIL",
+        "candidate": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "aggrandizement-types/array-type-direct",
+        "baseline": "FAIL",
+        "candidate": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "aggrandizement-types/array-type-token",
+        "baseline": "FAIL",
+        "candidate": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "aggrandizement-types/null-type-direct",
+        "baseline": "PASS",
+        "candidate": "PASS",
+        "observationsPerLane": 6
+      },
+      {
+        "id": "aggrandizement-types/unknown-type-token",
+        "baseline": "PASS",
+        "candidate": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "aggrandizement-types/known-property-token",
+        "baseline": "PASS",
+        "candidate": "PASS",
+        "observationsPerLane": 1
+      }
+    ],
+    "commands": [
+      {
+        "name": "typescript",
+        "exitCode": 0,
+        "timedOut": false
+      },
+      {
+        "name": "production-build",
+        "exitCode": 0,
+        "timedOut": false
+      },
+      {
+        "name": "shared-presentation",
+        "exitCode": 0,
+        "timedOut": false
+      },
+      {
+        "name": "baseline-browser",
+        "exitCode": 1,
+        "timedOut": false
+      },
+      {
+        "name": "candidate-browser",
+        "exitCode": 0,
+        "timedOut": false
+      }
+    ],
+    "baselineSourceFiles": 236,
+    "candidateSourceFiles": 237,
+    "boundInputs": 23,
+    "allInputsBeforeAfterExact": true,
+    "pageErrors": {
+      "baseline": [],
+      "candidate": []
+    },
+    "runtime": "Original Vite source renderer in Chromium 158.0.8127.0; production bundle built separately, not the exercised browser runtime.",
+    "knownControlPNGByteExact": true,
+    "knownControlPNGSHA256": "1f26e06e17f46b0f3af4d3e9fc43395621e8b0f7d0b6ea39e0a5b1f19d9568b3",
+    "rawPNGsPublished": false
+  },
+  "review": {
+    "originalIntakeSHA256": "0930d906fa18c40b85e3290e4b845586b93e94cd6032b5e5eae2c2d403c6e46b",
+    "independentIntakePeerSHA256": "cdf9c7225141afa9fdb82b8f0c30b79473d7ab7db9657fc7a7ec85d5932165af",
+    "sourceDriverPeerSHA256": "e69516e7d8bfc3b53e9297fffbb55a72d4af30113879d0c028564eddd798a218",
+    "originalExecutionPeerSHA256": "ecda0fed876969796400a5efc1ad87f2d26f301b4e3c81ebde3e8b628eac7027",
+    "attribution": "Independent reviewers read original source, receipts, streams, maps, observations and images without replay. Canonical source readback and archival custody are separate owner verification."
+  },
+  "retainedBoundaries": [
+    "Original intake and four causal baseline failures are unchanged. Earlier resource refusal dispatched no browser.",
+    "Source review found a competing timeout in an unexecuted outer wrapper. Corrected wrapper drains the original inner driver; product, assertions and inner driver stayed exact.",
+    "Independent readback helper initially expected oldCardsDetached=true on an empty initial preview; original observed null is correct there and true on later reloads. Its failed helper/record are retained privately; no candidate or test rerun."
+  ],
+  "preservation": [
+    "Complete source JSON and malformed wrapper/Type retained in raw fallback.",
+    "Three fixture actions including Nothing, real count, original catalog and UUIDs preserved.",
+    "Known coercion/property/dictionary fields, direct/legacy/variable wrappers and valid UTF-16 token ranges retain existing presentation."
+  ],
+  "privateOriginalCustody": {
+    "originalFiles": 60,
+    "archiveMembersIncludingInventory": 61,
+    "archiveSHA256": "bb882462af8b4aaa7266395a708241a1f9c8b9fc78a485a28eb5df98f95df12f",
+    "archiveBytes": 767286,
+    "allMembersReadBackExact": true,
+    "durableSaveConfirmed": true,
+    "attribution": "Owner verified complete original archive membership, bytes and hashes; storage provider confirmed save. No raw artifacts or private provider identifiers are published."
+  },
+  "limits": [
+    "Synthetic malformed JSON only; no claim of new Apple wire format or exhaustive malformed-value coverage.",
+    "No compiler, action semantics, catalog, source-editing or Nothing output change.",
+    "No Apple Shortcuts runtime, native SwiftUI, Safari, full RTL/accessibility, combined-branch integration, deployment or TestFlight credit.",
+    "Eight unique test cases; baseline/candidate execution and thirty observations are not additive distinct tests.",
+    "No older browser suite replay."
+  ]
+}
