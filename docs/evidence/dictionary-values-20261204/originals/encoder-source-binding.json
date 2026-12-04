@@ -1,0 +1,49 @@
+{
+  "schema": "preview-dictionary-encoder-source-binding/1",
+  "scope": "Static original encoder proof only; no compiler or Apple runtime execution in this successor. Browser fixtures are synthetic values using these observed wire shapes.",
+  "sources": [
+    {
+      "path": "shortcutgen.go",
+      "sourceCommit": "06bc39dd245e7fafb4f641d6eb8035bec01b23cb",
+      "sha256": "2540100bb03eb66d375a7937e971d8bf1abc82f37bd50216bab8724523564e2a",
+      "gitBlob": "1df1abba3a166811900131e6419b92fcb819b293",
+      "worktreeMatches": true
+    },
+    {
+      "path": "shared_codec.go",
+      "sourceCommit": "06bc39dd245e7fafb4f641d6eb8035bec01b23cb",
+      "sha256": "a616495ad4869525f3fac3fc811b2893fd8cc0bd62a42cdfb2b0a5fedc8c1bdb",
+      "gitBlob": "92df797b365d8cc6700d5da92e38852c12c311db",
+      "worktreeMatches": true
+    },
+    {
+      "path": "language_typed_literal_adapter.go",
+      "sourceCommit": "06bc39dd245e7fafb4f641d6eb8035bec01b23cb",
+      "sha256": "338e98666f9b8a5534345824b4c06625279b66e28c1b00fe21cab7388b425a80",
+      "gitBlob": "9afc84f10d457361910df522d4649e274d01ccc2",
+      "worktreeMatches": true
+    }
+  ],
+  "contracts": [
+    {
+      "path": "language_typed_literal_adapter.go",
+      "symbol": "encodeTypedLiteralParam",
+      "observed": "ValDict produces WFDictionaryFieldValue with a single Value wrapper holding WFDictionaryFieldValueItems; ValList uses makeArrayValue."
+    },
+    {
+      "path": "language_typed_literal_adapter.go",
+      "symbol": "encodeTypedLiteralItem",
+      "observed": "ReferenceFieldDictionary and ReferenceFieldList retain the reference attachment and set field kinds1 and2; they do not wrap it as children."
+    },
+    {
+      "path": "shared_codec.go",
+      "symbol": "EncodeDictionaryItemShared",
+      "observed": "Delegates to original makeDictionaryItem."
+    },
+    {
+      "path": "shortcutgen.go",
+      "symbol": "makeDictionaryItem",
+      "observed": "WFDictionaryFieldValue and WFArrayValue typed values pass through; legacy map dictionaries emit two wrappers; bool uses WFNumberSubstitutableState."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema": "preview-dictionary-values-ownership/1",
+  "observedAt": "2026-12-04T10:11:30.629Z",
+  "conversationId": "conv-67096aab4fcf4c208a0587c6f0d9327e",
+  "agentId": "agent-66531c3ee654421b83ce2b6917f6df98",
+  "heartbeatRun": "chat-848ef1880cba482ab2bf3ddc12c2a152",
+  "asanaComment": "1221162863417280",
+  "context": {
+    "id": "sxc_8GZ6GHEQ",
+    "revision": 367
+  },
+  "branch": "supplementary/preview-dictionary-values-67096aab",
+  "base": "d6b4dae19ce7ec5c9bddf2f55beab3196d5ec5d0",
+  "sourceScope": [
+    "src/render.ts",
+    "src/dictionary-value.ts",
+    "test/browser-dictionary-values.mjs"
+  ],
+  "excluded": [
+    "native code",
+    "compiler code",
+    "catalog definitions",
+    "list action",
+    "pins",
+    "primary integration",
+    "deployment"
+  ],
+  "gitHubPR": {
+    "url": "https://github.com/davidpovarsky/preview-shortcut/pull/1",
+    "head": "d6b4dae19ce7ec5c9bddf2f55beab3196d5ec5d0",
+    "base": "3c8e19cb2c331d0572394fcbd3a1b385dfaaf3a3",
+    "draft": true,
+    "merged": false
+  },
+  "primaryBoundary": "Parent authorized the independently owner-verified successor outside the frozen four-domain S gate. Primary retains adoption, pins, deployment and integration."
+}

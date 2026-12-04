@@ -1,0 +1,229 @@
+{
+  "schema": "cherri-peer-original-evidence-review/v1",
+  "reviewer": "/root/native_ui",
+  "reviewedUTC": "2026-12-04T10:28:24.500035+00:00",
+  "status": "PASS_BOUNDED_ORIGINAL_EVIDENCE_REVIEW",
+  "scope": "Read-only inspection of existing original command streams, receipts, source hashes, case results and screenshot hashes. No build/browser/compiler/native rerun.",
+  "sourceReview": {
+    "path": "/workspace/scratch/829c3c5d0c51/preview-dictionary-values-source-review.json",
+    "sha256": "6561710d52e91fead7f1d777aa33140d737249c63fb88751caf754961f491681"
+  },
+  "qualification": {
+    "path": "/workspace/scratch/829c3c5d0c51/preview-nested-value-evidence/qualification02/result.original.json",
+    "sha256": "b35a09111b67f64c725df0a06bd8f26b1059c5b5b160e47013e31eebe92bc9e1",
+    "driverSHA256": "bda92322d60984f0b4cab4b388201e7c7739634d6ed365052dcb4393aa6d5e1b",
+    "startedAt": "2026-12-04T10:25:16.347360+00:00",
+    "finishedAt": "2026-12-04T10:25:28.674475+00:00",
+    "commandExits": {
+      "typescript": 0,
+      "production-build": 0,
+      "shared-presentation": 0,
+      "baseline-browser": 1,
+      "candidate-browser": 0
+    }
+  },
+  "lanes": {
+    "baseline-browser": {
+      "resultSHA256": "b7bc4ca330dc252615a4577d13b49caef46d02cf94f413ac40cab0f02d6c03a2",
+      "status": "FAIL",
+      "exitCode": 1,
+      "sourceCommit": "d6b4dae19ce7ec5c9bddf2f55beab3196d5ec5d0",
+      "sourceTree": "db10f551575cb561b55ff55694c88ffdc8bfccd5",
+      "sourceStatus": "",
+      "inputCount": 118,
+      "testSourceSHA256": "12007b879f51d81a3083a4cd1bc5740ecf920c7dbd09dee4d3dfd2adef20ea55",
+      "browserSHA256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+      "browserVersion": "158.0.8127.0",
+      "cases": [
+        {
+          "id": "dictionary-values/canonical-single-wrapper",
+          "status": "FAIL"
+        },
+        {
+          "id": "dictionary-values/legacy-double-wrapper",
+          "status": "PASS"
+        },
+        {
+          "id": "dictionary-values/typed-dictionary-and-array-references",
+          "status": "FAIL"
+        },
+        {
+          "id": "dictionary-values/opaque-boolean-and-native-scalars",
+          "status": "FAIL"
+        },
+        {
+          "id": "dictionary-values/opaque-container-envelopes",
+          "status": "FAIL"
+        },
+        {
+          "id": "dictionary-values/malformed-row-isolation",
+          "status": "FAIL"
+        },
+        {
+          "id": "dictionary-values/unsupported-and-empty-values",
+          "status": "FAIL"
+        },
+        {
+          "id": "dictionary-values/mixed-nested-array-rich-text",
+          "status": "FAIL"
+        }
+      ]
+    },
+    "candidate-browser": {
+      "resultSHA256": "b9bef7f6828d2ea23c9a3d08c1af9789f0ce56e6a708d38430124f4788135eba",
+      "status": "PASS_ACTUAL_RENDERER",
+      "exitCode": 0,
+      "sourceCommit": "d6b4dae19ce7ec5c9bddf2f55beab3196d5ec5d0",
+      "sourceTree": "db10f551575cb561b55ff55694c88ffdc8bfccd5",
+      "sourceStatus": "M src/render.ts\n?? src/dictionary-value.ts\n?? test/browser-dictionary-values.mjs",
+      "inputCount": 120,
+      "testSourceSHA256": "12007b879f51d81a3083a4cd1bc5740ecf920c7dbd09dee4d3dfd2adef20ea55",
+      "browserSHA256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+      "browserVersion": "158.0.8127.0",
+      "cases": [
+        {
+          "id": "dictionary-values/canonical-single-wrapper",
+          "status": "PASS"
+        },
+        {
+          "id": "dictionary-values/legacy-double-wrapper",
+          "status": "PASS"
+        },
+        {
+          "id": "dictionary-values/typed-dictionary-and-array-references",
+          "status": "PASS"
+        },
+        {
+          "id": "dictionary-values/opaque-boolean-and-native-scalars",
+          "status": "PASS"
+        },
+        {
+          "id": "dictionary-values/opaque-container-envelopes",
+          "status": "PASS"
+        },
+        {
+          "id": "dictionary-values/malformed-row-isolation",
+          "status": "PASS"
+        },
+        {
+          "id": "dictionary-values/unsupported-and-empty-values",
+          "status": "PASS"
+        },
+        {
+          "id": "dictionary-values/mixed-nested-array-rich-text",
+          "status": "PASS"
+        }
+      ]
+    }
+  },
+  "streamHashes": {
+    "typescript.stdout.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "typescript.stderr.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "production-build.stdout.original.txt": "fcf7beb381ee7a1c87b23c511f071ad7649a059f056377c834af96c5443b1b38",
+    "production-build.stderr.original.txt": "7183c5772ce22dd4f13fdb16379a92dc495c2ea5ee035e7e5a3856f01ceedb48",
+    "shared-presentation.stdout.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "shared-presentation.stderr.original.txt": "156334209c6a90af41ab991ea89f28cadb9476f8287203b9de490d5759513e53",
+    "baseline-browser.stdout.original.txt": "dbb2767c0b5d8bcb8b6d215c71957e9dd6d8cb04c5e34892c8cb97356bea8cd3",
+    "baseline-browser.stderr.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "candidate-browser.stdout.original.txt": "26ea558ad2287bdd5769252eebfad96ace78ffe75612bb05aac884deabd04533",
+    "candidate-browser.stderr.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "screenshotHashes": {
+    "baseline-browser/typed-dictionary-and-array-references.png": "7c564e513aa22949d29f1bb26d566d35a0ad6a59822a802733d7db8c09af6c55",
+    "baseline-browser/mixed-nested-array-rich-text.png": "d768432f9f60d9eb682cd1ddedf01e22fbce006f00ad1ceffbfa6d960c0e93de",
+    "candidate-browser/typed-dictionary-and-array-references.png": "d9c5cf66f34cdab0daded5aa079c3dbce3b95577083148b2f3ee7c00d84ffdf9",
+    "candidate-browser/mixed-nested-array-rich-text.png": "bc2ed2373064aacf35234af3580d91e8f319d749f07c4e8e4bf80c9aced4d81f"
+  },
+  "checks": [
+    "Qualification receipt hash matches reported original",
+    "Qualification original status/exit retained",
+    "Orchestrator hash matches original receipt",
+    "Five qualification inputs match before/after",
+    "All five qualification inputs match current bytes",
+    "typescript stdout original hash",
+    "typescript stderr original hash",
+    "production-build stdout original hash",
+    "production-build stderr original hash",
+    "shared-presentation stdout original hash",
+    "shared-presentation stderr original hash",
+    "baseline-browser stdout original hash",
+    "baseline-browser stderr original hash",
+    "candidate-browser stdout original hash",
+    "candidate-browser stderr original hash",
+    "Generated presentation.json byte-identical to unchanged tracked presentation",
+    "Generated presentation-receipt.json byte-identical to unchanged tracked presentation",
+    "baseline-browser original result hash",
+    "baseline-browser full input set/membership unchanged",
+    "baseline-browser full recorded input set matches current bytes",
+    "baseline-browser exact unchanged harness hash",
+    "baseline-browser recorded browser executable hash matches file",
+    "baseline-browser eight unique case identities",
+    "baseline-browser original pageErrors empty",
+    "dictionary-values/canonical-single-wrapper baseline-browser source/catalog JSON preserved",
+    "dictionary-values/canonical-single-wrapper baseline-browser original action count/order/Nothing preserved",
+    "dictionary-values/legacy-double-wrapper baseline-browser source/catalog JSON preserved",
+    "dictionary-values/legacy-double-wrapper baseline-browser original action count/order/Nothing preserved",
+    "dictionary-values/typed-dictionary-and-array-references baseline-browser source/catalog JSON preserved",
+    "dictionary-values/typed-dictionary-and-array-references baseline-browser original action count/order/Nothing preserved",
+    "baseline-browser dictionary-values/typed-dictionary-and-array-references original screenshot hash",
+    "dictionary-values/opaque-boolean-and-native-scalars baseline-browser source/catalog JSON preserved",
+    "dictionary-values/opaque-boolean-and-native-scalars baseline-browser original action count/order/Nothing preserved",
+    "dictionary-values/opaque-container-envelopes baseline-browser source/catalog JSON preserved",
+    "dictionary-values/opaque-container-envelopes baseline-browser original action count/order/Nothing preserved",
+    "dictionary-values/malformed-row-isolation baseline-browser source/catalog JSON preserved",
+    "dictionary-values/malformed-row-isolation baseline-browser original action count/order/Nothing preserved",
+    "dictionary-values/unsupported-and-empty-values baseline-browser source/catalog JSON preserved",
+    "dictionary-values/unsupported-and-empty-values baseline-browser original action count/order/Nothing preserved",
+    "dictionary-values/mixed-nested-array-rich-text baseline-browser source/catalog JSON preserved",
+    "dictionary-values/mixed-nested-array-rich-text baseline-browser original action count/order/Nothing preserved",
+    "baseline-browser dictionary-values/mixed-nested-array-rich-text original screenshot hash",
+    "Baseline original seven FAIL and one PASS",
+    "Legacy baseline original real expansion control PASS",
+    "candidate-browser original result hash",
+    "candidate-browser full input set/membership unchanged",
+    "candidate-browser full recorded input set matches current bytes",
+    "candidate-browser exact unchanged harness hash",
+    "candidate-browser recorded browser executable hash matches file",
+    "candidate-browser eight unique case identities",
+    "Baseline/candidate exact case identity sequence",
+    "candidate-browser original pageErrors empty",
+    "dictionary-values/canonical-single-wrapper candidate-browser source/catalog JSON preserved",
+    "dictionary-values/canonical-single-wrapper candidate-browser original action count/order/Nothing preserved",
+    "dictionary-values/legacy-double-wrapper candidate-browser source/catalog JSON preserved",
+    "dictionary-values/legacy-double-wrapper candidate-browser original action count/order/Nothing preserved",
+    "dictionary-values/typed-dictionary-and-array-references candidate-browser source/catalog JSON preserved",
+    "dictionary-values/typed-dictionary-and-array-references candidate-browser original action count/order/Nothing preserved",
+    "candidate-browser dictionary-values/typed-dictionary-and-array-references original screenshot hash",
+    "dictionary-values/opaque-boolean-and-native-scalars candidate-browser source/catalog JSON preserved",
+    "dictionary-values/opaque-boolean-and-native-scalars candidate-browser original action count/order/Nothing preserved",
+    "dictionary-values/opaque-container-envelopes candidate-browser source/catalog JSON preserved",
+    "dictionary-values/opaque-container-envelopes candidate-browser original action count/order/Nothing preserved",
+    "dictionary-values/malformed-row-isolation candidate-browser source/catalog JSON preserved",
+    "dictionary-values/malformed-row-isolation candidate-browser original action count/order/Nothing preserved",
+    "dictionary-values/unsupported-and-empty-values candidate-browser source/catalog JSON preserved",
+    "dictionary-values/unsupported-and-empty-values candidate-browser original action count/order/Nothing preserved",
+    "dictionary-values/mixed-nested-array-rich-text candidate-browser source/catalog JSON preserved",
+    "dictionary-values/mixed-nested-array-rich-text candidate-browser original action count/order/Nothing preserved",
+    "candidate-browser dictionary-values/mixed-nested-array-rich-text original screenshot hash",
+    "Candidate all eight PASS without fallback diagnostic",
+    "Candidate original Framework7 expansion exposes 1/1/2 actual leaves",
+    "Prior qualification01 remains TypeScript failure before browser execution",
+    "Prior failure stdout original retained",
+    "Prior failure stderr original retained",
+    "Product delta limited to helper/renderer/new browser test"
+  ],
+  "priorFailure": {
+    "path": "/workspace/scratch/829c3c5d0c51/preview-nested-value-evidence/qualification01/result.original.json",
+    "sha256": "424ec68aba245d4358a06147e24a58e07c7fbe791cc52d15cee6f843525c389d",
+    "status": "FAIL",
+    "typecheckExit": 2,
+    "browserCasesExecuted": 0
+  },
+  "limitations": [
+    "The original candidate receipt correctly records d6b4 plus its three dirty/untracked files; it has not been restamped to a later implementation commit. All tested file bytes match current readback.",
+    "The evidence establishes actual Chromium rendering/Framework7 expansion for these eight fixtures only, not native Apple runtime, full SwiftUI parity or all possible dictionary inputs.",
+    "Source/catalog preservation assertions concern the supplied workflow JSON and web catalog. They do not establish Cherri source editing or compiler behavior.",
+    "Screenshot bytes were hash-verified; no separate visual acceptance rating is claimed.",
+    "Dependency package acquisition, canonical GitHub publication and compiler-encoder upstream provenance remain separately documented by the owner."
+  ]
+}

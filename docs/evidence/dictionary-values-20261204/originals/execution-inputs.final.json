@@ -1,0 +1,37 @@
+{
+  "schema": "preview-dictionary-values-execution-inputs/1",
+  "base": "d6b4dae19ce7ec5c9bddf2f55beab3196d5ec5d0",
+  "sourceRoot": "/workspace/scratch/829c3c5d0c51/preview-dictionary-values-67096aab",
+  "inputs": {
+    "src/render.ts": "72534aba13de208a9b2d809b068764576d80fdc49a1a685c5e28bcad4f1cc8f4",
+    "src/dictionary-value.ts": "bb817db3aa423496ca6f0cc691c7426559d853f79f823a992c420f27ff76b7a5",
+    "test/browser-dictionary-values.mjs": "12007b879f51d81a3083a4cd1bc5740ecf920c7dbd09dee4d3dfd2adef20ea55",
+    "package.json": "52d16b5310a97c8d0a5650204199e4e20885e17b91fa05d0b6918a9dd129e3b3",
+    "yarn.lock": "cfd1c26f9e7500b808832d953ab644be2692ef7f6eb74cc503bbad8e584b55ef",
+    "tsconfig.json": "79b1d4afa45c1134b9d5facc2a0014d00b0bfba2d4600af0f5ce740ff1ea24be",
+    "vite.config.ts": "d54d4be2bc6199f392d8dae2ddf12a9ea69bd473c6ef3d08e41dd2edd39d8515",
+    "presentation/presentation.json": "e5d7c9b0350feff5af8524fdd9f82f7be8e88f59cb566c62b3e885093410c1bf",
+    "presentation/presentation-receipt.json": "93a43d96fa33b6f605fca3c0501ab81aa7057814b901e860050cfd7bd658161f"
+  },
+  "browser": {
+    "path": "/tmp/chromium",
+    "version": "158.0.8127.0",
+    "sha256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af"
+  },
+  "plannedCommands": [
+    "node node_modules/typescript/bin/tsc --noEmit",
+    "node node_modules/vite/bin/vite.js build",
+    "node scripts/export-presentation.mjs OWN_OUTPUT",
+    "node test/browser-dictionary-values.mjs with PREVIEW_TEST_ROOT original and candidate"
+  ],
+  "limitations": [
+    "Synthetic source-proven wire shapes; no compiler execution.",
+    "No Apple/iOS/SwiftUI runtime claim.",
+    "No main/pin/deployment or primary gate mutation."
+  ],
+  "driver": {
+    "path": "run-qualification.py",
+    "sha256": "5013281ca6236481ea1135bf77a9cbbb7ae1a52c3d237eec0f9d75c2a89d375a"
+  },
+  "reviewCorrection": "Unknown or malformed WFKey is rejected at the whole-row boundary; type labels and empty nested containers asserted in the same8 browser cases."
+}

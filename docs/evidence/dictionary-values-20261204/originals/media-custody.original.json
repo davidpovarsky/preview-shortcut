@@ -1,0 +1,27 @@
+{
+  "schema": "preview-dictionary-private-media-custody/1",
+  "createdAt": "2026-12-04T10:32:47.661205+00:00",
+  "status": "PASS_EXACT_BYTE_READBACK",
+  "files": [
+    {
+      "path": "/mnt/development/projects/evidence/cherri-preview-dictionary-values-67096aab-20261204/baseline-browser/mixed-nested-array-rich-text.png",
+      "bytes": 75581,
+      "sha256": "d768432f9f60d9eb682cd1ddedf01e22fbce006f00ad1ceffbfa6d960c0e93de"
+    },
+    {
+      "path": "/mnt/development/projects/evidence/cherri-preview-dictionary-values-67096aab-20261204/baseline-browser/typed-dictionary-and-array-references.png",
+      "bytes": 71664,
+      "sha256": "7c564e513aa22949d29f1bb26d566d35a0ad6a59822a802733d7db8c09af6c55"
+    },
+    {
+      "path": "/mnt/development/projects/evidence/cherri-preview-dictionary-values-67096aab-20261204/candidate-browser/mixed-nested-array-rich-text.png",
+      "bytes": 48851,
+      "sha256": "bc2ed2373064aacf35234af3580d91e8f319d749f07c4e8e4bf80c9aced4d81f"
+    },
+    {
+      "path": "/mnt/development/projects/evidence/cherri-preview-dictionary-values-67096aab-20261204/candidate-browser/typed-dictionary-and-array-references.png",
+      "bytes": 29444,
+      "sha256": "d9c5cf66f34cdab0daded5aa079c3dbce3b95577083148b2f3ee7c00d84ffdf9"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "cherri-peer-source-review/v1",
+  "reviewer": "/root/native_ui",
+  "reviewedUTC": "2026-12-04T10:28:24.499436+00:00",
+  "status": "SOURCE_REVIEW_CLEAR",
+  "scope": "Read-only review of the isolated preview renderer dictionary-row successor. No compiler, native app, catalog, list action or source-edit changes. Reviewer did not execute product tests.",
+  "baseCommit": "d6b4dae19ce7ec5c9bddf2f55beab3196d5ec5d0",
+  "filesSHA256": {
+    "src/dictionary-value.ts": "bb817db3aa423496ca6f0cc691c7426559d853f79f823a992c420f27ff76b7a5",
+    "src/render.ts": "ee5342fc451732fc614820ea924396b3c9f6dee37e80166a9670ace66f5226ef",
+    "test/browser-dictionary-values.mjs": "12007b879f51d81a3083a4cd1bc5740ecf920c7dbd09dee4d3dfd2adef20ea55"
+  },
+  "findingsResolvedBeforeQualification": [
+    "Unproven WFKey no longer enters generic container rendering: malformed/opaque keys retain the complete original row using a positional label. Both cases were added to the existing isolation case.",
+    "Every browser fixture now asserts exact type labels; empty dictionary/array rows stay in the existing nesting case.",
+    "After qualification01 exposed a Text-versus-HTMLElement type mismatch, the same child-count string uses the existing div textContent property. No new suppression or weakened type gate."
+  ],
+  "checks": [
+    "Exact canonical single and existing Legacy double dictionary envelopes are recognized; extra opaque fields retain full raw row/value.",
+    "Existing five field labels are reused. Known text/reference keys and rich values use original token-string/reference rendering.",
+    "Typed Dictionary/Array references retain original UUID, property and coercion rendering; no model reconstruction or mutation.",
+    "Raw text uses textContent and preserves authored markup as literal text.",
+    "Eight distinct actual-browser cases share the same original ShortcutPreview and Framework7 expansion path across baseline and candidate.",
+    "Only three owned files differ from d6b4: renderer, helper and new browser test."
+  ],
+  "limits": [
+    "Top-level Dictionary action envelope and List action decoding are outside this change.",
+    "No Cherri compiler execution, native SwiftUI acceptance or source edit transaction is claimed.",
+    "Encoder Git-blob acquisition/binding is separately owned by the implementation agent and not an execution claim from this review."
+  ]
+}
