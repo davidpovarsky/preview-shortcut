@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "status": "PASS_BOUNDED_CONDITIONAL_ZERO_PRESENTATION",
+  "source": {
+    "parent": "a164394e624697dde378e9abc1efb77fcb5a377f",
+    "implementation": "1943052735010326a80af82e9aae92b6c9ae1172",
+    "tree": "0c890116b4c63089cee3f42087012d1706dd0c45",
+    "files": {
+      "src/actions/if-otherwise.ts": {
+        "beforeSHA256": "f2514f0b0992d532cfdb7e5276aea17a6e4b848bd6cc4d4e367e9df897ecb52a",
+        "afterSHA256": "b53a034407b8776643bcc5898e106e19b72985d3ad7372d38955b529e88b693e"
+      },
+      "test/browser-conditional-zero.mjs": {
+        "sha256": "8d0c3ec9cff79bbe517cd2fb37777ce53f214c891915439479bd11cac86c226a"
+      }
+    },
+    "exactDelta": "Admit numeric WFNumberValue === 0 alongside the original truthy guard; all remaining renderer bytes are unchanged."
+  },
+  "originalDiscovery": {
+    "record": {
+      "bytes": 438072,
+      "sha256": "4ea3f34901227a705ad550d757a83cd208d6417772a731be9cf25e842cdacd9f"
+    },
+    "observations": 6,
+    "affectedObservations": 3,
+    "missingNumericZeroRows": 10,
+    "separateFromQualification": true,
+    "notAdditionalDistinctCoverage": true
+  },
+  "qualification": {
+    "record": {
+      "bytes": 150238,
+      "sha256": "94820efb9809e2b6164b055484cc9aaff502421a4dcb004377591b94431f2b87"
+    },
+    "startedUTC": "2026-12-04T21:50:19.122434+00:00",
+    "finishedUTC": "2026-12-04T21:50:32.745580+00:00",
+    "commandExits": {
+      "typescript": 0,
+      "production-build": 0,
+      "shared-presentation": 0,
+      "baseline-browser": 1,
+      "candidate-browser": 0
+    },
+    "baselineReceipt": {
+      "bytes": 433281,
+      "sha256": "e1ad8ed9e6e17577df268fddf07d83a9d8e6df193b04fadd9db94a213f8648e5"
+    },
+    "candidateReceipt": {
+      "bytes": 435515,
+      "sha256": "d43cc5f5b9e348efd41de15a9950cda0291e2be21a5cdd5eb3adb7c11689e7e3"
+    },
+    "caseIdentities": 6,
+    "observationsPerLane": 6,
+    "cases": [
+      {
+        "id": "historical-compiler-document",
+        "baseline": "FAIL",
+        "candidate": "PASS",
+        "actions": 89,
+        "operandRows": 11
+      },
+      {
+        "id": "legacy-numeric-zero",
+        "baseline": "FAIL",
+        "candidate": "PASS",
+        "actions": 5,
+        "operandRows": 1
+      },
+      {
+        "id": "compound-numeric-zero",
+        "baseline": "FAIL",
+        "candidate": "PASS",
+        "actions": 5,
+        "operandRows": 2
+      },
+      {
+        "id": "positive-number-control",
+        "baseline": "PASS",
+        "candidate": "PASS",
+        "actions": 5,
+        "operandRows": 1
+      },
+      {
+        "id": "numeric-string-zero-control",
+        "baseline": "PASS",
+        "candidate": "PASS",
+        "actions": 5,
+        "operandRows": 1
+      },
+      {
+        "id": "missing-number-control",
+        "baseline": "PASS",
+        "candidate": "PASS",
+        "actions": 5,
+        "operandRows": 1
+      }
+    ],
+    "baselineFailures": 3,
+    "baselineControlsPassed": 3,
+    "candidatePassed": 6,
+    "pageErrors": 0,
+    "cleanupErrors": 0,
+    "skipped": 0,
+    "actionsPerLane": 114,
+    "operandRowsPerLane": 17,
+    "numericZeroRowsRestored": 10,
+    "unaffectedFullCardBodiesByteExact": 104,
+    "sourceInputs": {
+      "baseline": 252,
+      "candidate": 253,
+      "bound": 44,
+      "beforeAfterExact": true
+    },
+    "allRawDocumentsOrderUUIDCountsAndNothingPreserved": true,
+    "originalSixFixtureBytesPreserved": true,
+    "sharedPresentationExportByteExact": true,
+    "browserVersion": "158.0.8127.0",
+    "browserSHA256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+    "browserRoute": "Vite source renderer; production dist built successfully in a separate command but was not browser-executed."
+  },
+  "screenshots": {
+    "retained": 6,
+    "positiveControlPairByteExact": true,
+    "baseline": {
+      "historical-compiler-document": {
+        "bytes": 18626,
+        "sha256": "3a8c178d7a7937564e6b920369fc13462e0254ea36f0151c6ea67a410d17ae63"
+      },
+      "legacy-numeric-zero": {
+        "bytes": 19205,
+        "sha256": "cf475c8083b15daccb7c4e389c3d81c31c5231748a244d439ce6bc89d8031953"
+      },
+      "positive-number-control": {
+        "bytes": 19600,
+        "sha256": "5a80be97de795721af3368d93b971e2d84c1d7fa7c13e0f66a94b145e83e5d69"
+      }
+    },
+    "candidate": {
+      "historical-compiler-document": {
+        "bytes": 18838,
+        "sha256": "1c379fb2525c92dbe67c6af7ea84aaae2427584060ebb63966fd6f4cd6e3581f"
+      },
+      "legacy-numeric-zero": {
+        "bytes": 19296,
+        "sha256": "1c5c2868927afca2937367321a09d3980b9ad6595c5603d9536e17e3a5f5219a"
+      },
+      "positive-number-control": {
+        "bytes": 19600,
+        "sha256": "5a80be97de795721af3368d93b971e2d84c1d7fa7c13e0f66a94b145e83e5d69"
+      }
+    },
+    "scope": "Selected card images only; no claim that every card in the historical document was visible."
+  },
+  "historicalFixture": {
+    "actions": 89,
+    "initialIfCards": 12,
+    "targetedNumericRows": 11,
+    "numericZeroRows": 8,
+    "origin": "Historical compiler-produced unsigned diagnostic document from source 71225b71f5353a0f661722d154a8b670b52e76f6. It is not a native-capture success fixture.",
+    "sha256": "459e6def388104499adfd4e89b753dbdaf2d0147b53550dadeea42dfacd79ce2",
+    "wholeRawDocumentPrivate": true,
+    "historicalNativeComparisonFailuresStillUnresolved": true,
+    "newCherriCompilerCalls": 0,
+    "newNativeCalls": 0
+  },
+  "preparation": {
+    "readHelperFailureBeforeProbe": "The preparation reader initially assumed every action had WFWorkflowActionParameters and raised KeyError on the historical parameterless representation. Its original helper/output are retained; only the read helper was corrected before fixture/probe creation.",
+    "qualificationAttempts": 1,
+    "qualificationFailuresRewritten": false,
+    "recordedSourceCommitAndDirtyFieldsUnchanged": true
+  },
+  "independentReviews": {
+    "probeSource": {
+      "record": {
+        "bytes": 88312,
+        "sha256": "565ea026c75d4630649775b3ff0626bebf79ad427bbeb05c5b2a9d268762c35f"
+      },
+      "checks": 28,
+      "readFiles": 272,
+      "runtimeByReviewer": false
+    },
+    "sourceDriver": {
+      "record": {
+        "bytes": 203697,
+        "sha256": "035ee9998da34a8fd5a75813922cd5ac1e9321f98e3b80f4d4e9cc7402a1fb69"
+      },
+      "checks": 42,
+      "readBindings": 538,
+      "runtimeByReviewer": false
+    },
+    "originalOutputs": {
+      "record": {
+        "bytes": 187142,
+        "sha256": "b1e71e46dbbbb74a3611ab6d53237864645953fb07b915c4484eca40694e100c"
+      },
+      "checks": 48,
+      "readFiles": 562,
+      "commandStreams": 10,
+      "outerStreams": 2,
+      "pngHashes": 6,
+      "imagesViewed": 5,
+      "runtimeOrTestReplayByReviewer": false
+    }
+  },
+  "ownerCanonicalReadback": {
+    "record": {
+      "bytes": 1787,
+      "sha256": "3c330ae8d67c24ec83b2470f5eeaf708c184dba3cd6e4d8fb35d14ae2e4c0e51"
+    },
+    "fullLeaves": 253,
+    "exactServerBodies": 2,
+    "parentAndRefExact": true,
+    "attribution": "Owner Git publication verification, separate from independent original-output review."
+  },
+  "integrationBoundary": {
+    "currentPublicChecked": "df1f3a34df7f136f8cc3e536f2b50e9aef5307e0",
+    "affectedFileMatchesOriginalBaseline": true,
+    "readback": {
+      "bytes": 762,
+      "sha256": "db26b58835537b20bb4580f5b938a945d4640617fa325e0111d757bc48d054b8"
+    },
+    "qualifiedIsolatedParent": "a164394e624697dde378e9abc1efb77fcb5a377f",
+    "currentPrimarySuiteRerun": false,
+    "adoptionVerified": false,
+    "note": "Current primary integration and its accepted 193-case run belong to its owner. This component proves the isolated one-guard change; integration remains separate."
+  },
+  "privateOriginalCustody": {
+    "status": "PROVIDER_SAVE_CONFIRMED",
+    "archiveSHA256": "74c39217bd0b976a6f243718924032727daacc3b7fc7ee71922c413fa5cfb0f2",
+    "archiveBytes": 1344583,
+    "originalFiles": 112,
+    "archiveMembers": 113,
+    "originalBytes": 5363067,
+    "inventory": {
+      "bytes": 39822,
+      "sha256": "c0fc8824ab8e5f71ec62e4eddc6416536deebc898fd1e62e743a060881194d5a"
+    },
+    "ownerArchiveReadback": {
+      "bytes": 910,
+      "sha256": "422992c53de3918bb3a156fdb9fc8ff782f45a166dbb3c80cba9a3eed5173e8b"
+    },
+    "providerResponse": {
+      "bytes": 922,
+      "sha256": "838fa23239e9add8d000b92c7a3c6f21a14c40d1595561c515b0a871ac0d4fb6"
+    },
+    "allMembersOwnerChecked": true,
+    "providerReportedSuccess": true,
+    "attribution": "Owner verified all archive members and obtained provider success for the exact archive. The immutable earlier seal still says save-pending. Neither canonical publication nor later saving is attributed to the independent runtime-output peer."
+  },
+  "limits": [
+    "Six distinct cases use the same original fixture identities as discovery; the two phases are not additive coverage.",
+    "The historical native failures remain unresolved; this change restores an operand in the web presentation only.",
+    "No new Cherri compiler, iOS, macOS app, simulator, native runtime, VoiceOver or performance qualification.",
+    "No replay of older Preview suites or current primary integration. No catalog, value codec, grouping, count or source-document changes.",
+    "Private raw fixtures, outputs, PNGs, recipes and review bodies are excluded from Git; public test requires the exact retained fixture file supplied externally."
+  ]
+}
