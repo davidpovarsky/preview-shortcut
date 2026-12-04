@@ -23,7 +23,7 @@ const result = {schema: 'preview-input-labels-browser/1', startedUTC: new Date()
 await mkdir(out, {recursive: true});
 const require = createRequire(resolve(root, 'package.json'));
 const {createServer} = await import(pathToFileURL(require.resolve('vite')).href);
-const {chromium} = require('playwright');
+const {chromium} = require(process.env.PLAYWRIGHT_MODULE ?? 'playwright');
 const cache = await mkdtemp(resolve(tmpdir(), 'preview-input-labels-browser-'));
 const server = await createServer({root, configFile: false, cacheDir: cache, logLevel: 'error',
     resolve: {alias: {'~': resolve(root, 'src')}}, plugins: [{name: 'input-labels-host',

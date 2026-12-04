@@ -154,7 +154,7 @@
       "testHashField": "testSourceSHA256"
     },
     "test/browser-input-labels.mjs": {
-      "bytes": 15114,
+      "bytes": 15147,
       "caseIDs": [
         "input-labels/known-subset-control",
         "input-labels/known-all20-control",
@@ -165,9 +165,9 @@
         "input-labels/empty-arrays-control",
         "input-labels/input-disabled-control"
       ],
-      "gitBlob": "2b0ba2d36113b7efc24318e647db2178990a5aba",
+      "gitBlob": "64c422a9a94d430adaedd7c478244067d2403017",
       "mode": "100644",
-      "sha256": "1933db9f890ec5dda93f424d631333e489a31133594adda39c991241754a9ee6",
+      "sha256": "c7563710665756a0d6af39e5c983bf409454fa88893c3cbe6de271fd815e666e",
       "stdoutOnly": false,
       "successStatus": "PASS_ACTUAL_RENDERER",
       "testHashField": "testSHA256"
@@ -411,17 +411,15 @@
   "schema": "preview-combined-qualification-input/1",
   "sourceAuthority": "Actual push GITHUB_SHA joined to clean Git HEAD, complete Git objects and physical source before/after",
   "sourceComposition": {
-    "bytes": 9064,
+    "bytes": 9474,
     "fileCount": 272,
     "parents": [
-      "f142ce95fc7f10354e900dafc5f902f13dca009d",
-      "d5694a841b6c1267ea42f1e3bb67df56e147f9d3",
-      "f75255e6ffedc8069d88b467e9efa44bae99dbc9"
+      "61cdf878e5aac86ab7e3bbb276ca72fae54ac441"
     ],
     "repository": "davidpovarsky/preview-shortcut",
     "scope": "cherri-preview-current-source-composition/2",
-    "sha256": "47f4fdd54fa5ec7b45e97b0ac06e7250e302cc253c9ccc812f885fcbfd18e901",
-    "tree": "66891205d2971766e1393e047618e68e74ed39cf"
+    "sha256": "3420f3e1f73715a51523b3c059aabfec307e304ae826aefa77e89cd93b62b9bd",
+    "tree": "4903112a08949a43c0a069c17bf347f9fb1f7292"
   },
   "sourceInputs": {
     ".github/FUNDING.yml": {
