@@ -87,7 +87,7 @@ export interface ActionDefinition extends ActionPresentation {
 }
 
 
-export let actions: ActionDefinitions = {
+const definitions: ActionDefinitions = {
     'gettext': Text,
     'downloadurl': DownloadURL,
     'ask': AskForInput,
@@ -163,6 +163,8 @@ export let actions: ActionDefinitions = {
     'selectphoto': SelectPhoto,
     'askllm': AskLLM,
 };
+
+export let actions: ActionDefinitions = Object.assign(Object.create(null), definitions);
 
 export interface ToggleSetParameters {
     OnValue: number | object
