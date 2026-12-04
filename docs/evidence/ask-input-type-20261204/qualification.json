@@ -1,0 +1,141 @@
+{
+  "schema": "preview-ask-input-type-public-qualification/1",
+  "date": "2026-12-04",
+  "status": "PASS_BOUNDED_COMPONENT_COMPARISON",
+  "implementation": {
+    "commit": "a613b858cf2362fba3fd4c9bcc1761c8e4aee078",
+    "tree": "d586e18cbeeef7c8ddd44fe54021b05f0dfac298",
+    "parent": "c28b4738eb3d1cb39ded3695c19ec0307816ee8e",
+    "sourceSHA256": "1f8125468442924da1a883e8cda72886a2e2cb71ff772355de9fae849360e146",
+    "testSHA256": "86d0129ae5ea3759f17ee7b66bb9420dcc006e1cbd6d71303f604c242559d297",
+    "scope": "The AskForInput ItemClass lookup uses an existing own label, otherwise preserving the exact authored string. The original twenty-class table, behavior guards, renderValue, renderInputs and all other renderer bytes remain unchanged."
+  },
+  "originalDiscovery": {
+    "receiptSHA256": "6970a94a99d5ededabaf2892198a0f7e5a254154780904f012f18da2dab49d99",
+    "observations": 6,
+    "causalLosses": 4,
+    "controls": 2,
+    "notAdditionalQualificationCoverage": true,
+    "priorResourceAdmission": "NOT_RUN: disk below the unchanged floor; zero original-probe dispatches and observations on that attempt."
+  },
+  "qualification": {
+    "receiptSHA256": "7d73cd75aa1951d1cce32894e06172335cd9afc49d6ec9e7fc428bd8f939fb43",
+    "startedUTC": "2026-12-04T20:25:25.169952+00:00",
+    "finishedUTC": "2026-12-04T20:25:40.819901+00:00",
+    "distinctCases": 6,
+    "observationsPerLane": 6,
+    "cases": [
+      {
+        "id": "compiler-boolean-class",
+        "baselineStatus": "FAIL",
+        "candidateStatus": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "unknown-literal-class",
+        "baselineStatus": "FAIL",
+        "candidateStatus": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "inherited-constructor-class",
+        "baselineStatus": "FAIL",
+        "candidateStatus": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "inherited-prototype-class",
+        "baselineStatus": "FAIL",
+        "candidateStatus": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "known-text-control",
+        "baselineStatus": "PASS",
+        "candidateStatus": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "missing-class-control",
+        "baselineStatus": "PASS",
+        "candidateStatus": "PASS",
+        "observationsPerLane": 1
+      }
+    ],
+    "commandExitCodes": [
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "baselineReceiptSHA256": "be7ed578bc6852c5d1d38c7805229c8d1dbd92c8e4ed729f5023031c121cd9be",
+    "candidateReceiptSHA256": "a82173c6be79af1f6cd5fdaba3c528a6e111469de60c4ceb2b3dd8220de2a468",
+    "recordedSourceCommit": "c28b4738eb3d1cb39ded3695c19ec0307816ee8e",
+    "recordedCandidateOverlay": "M src/render.ts\n?? test/browser-ask-input-type.mjs",
+    "recordedFieldsPreserved": true,
+    "baselineInputs": 249,
+    "candidateInputs": 250,
+    "boundInputs": 32,
+    "beforeAfterAndCurrentSourcesExact": true,
+    "browserVersion": "158.0.8127.0",
+    "browserSHA256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+    "originalCommandStreams": 10,
+    "pageErrors": 0,
+    "cleanupErrors": 0,
+    "retainedPNGFiles": 6,
+    "knownTextPNGByteExact": true,
+    "knownTextPNGSHA256": "5cabcb97f1e4f55bc430b8fcdb8994b2970d586ddb7e3a34c93fd250bce3529a",
+    "twoControlsHTMLAndGeometryExact": true,
+    "allDocumentsActionsUUIDsCountNothingAndCardBodiesPreserved": true,
+    "sharedPresentationExportByteExact": true
+  },
+  "independentReviews": {
+    "sourceDriver": {
+      "sha256": "5b0ffe42cd933efbfb77eb53f1fda4fc503e52c217ed0fa1dbf5d5c2e4ae6efa",
+      "checks": 77,
+      "readBindings": 520,
+      "runtimeInvocations": 0
+    },
+    "originalOutput": {
+      "sha256": "baa67ddc8ed6e3baa25d34d07017f9a16fbfeabc1c0b83ce8808da929d00b2c0",
+      "checks": 203,
+      "filesRead": 548,
+      "PNGFilesBound": 6,
+      "PNGsViewed": 4,
+      "replays": 0
+    },
+    "canonicalReadbackAndCustody": "Owner verification, separate from independent source and original-output review."
+  },
+  "ownerPublication": {
+    "canonicalLeafBindings": 250,
+    "twoRawBodiesExact": true,
+    "parentAndRefExact": true,
+    "readbackSHA256": "209b3642e64440503bd0e4c2294a6371b2b5d4516ce44f34cc873e9056149c43",
+    "originalRunFieldsNotRestamped": true
+  },
+  "privateOriginalCustody": {
+    "archiveSHA256": "6e4eafe08e61126855502a9ebcd94e03f74a5414032d476d6ff86ead0b784acc",
+    "archiveBytes": 1243418,
+    "originalRecords": 103,
+    "regularMembersIncludingInventory": 104,
+    "allMemberBytesLocallyVerified": true,
+    "providerAcknowledgementSHA256": "02466ffac3fc47f627acaf3e52b380aa52a88d78c89fa8330105927365232661",
+    "providerStatus": "succeeded",
+    "localMetadataApplied": true,
+    "attribution": "Owner archive verification and later provider acknowledgement; the original local UNSAVED seal is preserved unchanged. Complete original logs, snapshots, images and review records remain private."
+  },
+  "retainedPreparationHistory": [
+    "The first original-probe admission stopped below the unchanged resource floor. An independently verified and already saved retirement of an owned closed checkout preceded the renewed admission.",
+    "Private recipe preparation first selected absent package-lock.json, then a project-local Playwright path. Both were corrected to the existing yarn.lock and original runtime dependency paths before qualification; product/test bytes did not change. The first tool response was context-truncated and has no separate original exit/stream artifact; no exact exit is invented.",
+    "The source reviewer corrected only a quoted-key regex in its read-only helper; original helper and tool failure are retained.",
+    "An initial heartbeat metadata-kind argument was rejected before its write and corrected separately; this was not product execution."
+  ],
+  "limits": [
+    "Six distinct case identities; the earlier six discovery observations and the baseline/candidate lanes are not additive independent coverage.",
+    "Browser acceptance used the actual Vite-served source renderer. TypeScript, production build and shared-presentation export passed separately; the built dist was not browser-executed.",
+    "The Boolean class is supported by authenticated compiler source at eea0dc214206204fd8efaa25e9a5641b4c4b0043. No Cherri compiler was run and no Apple runtime support is inferred.",
+    "ItemClass inputs covered here are strings or missing. Malformed non-string values and broader accessibility/RTL behavior are outside this focused comparison.",
+    "Existing NoInput and Header test files were byte-bound and not replayed. This isolated c28b child does not claim the primary integration suite, native, SDK, CI or deployed acceptance."
+  ]
+}

@@ -21,7 +21,7 @@ CHILD_SECONDS = 90
 CLEANUP_SECONDS = 8
 STREAM_LIMIT = 16 * 1024 * 1024
 ARTIFACT_LIMIT = 256 * 1024 * 1024
-MAX_DRIVERS = 24
+MAX_DRIVERS = 25
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / ".github/preview-ci"))
 from owned_source_process import WholeBudget, run_owned
 

@@ -984,8 +984,11 @@ export function renderShortcutOutputSurfaceBehavior(shortcut: ShortcutData): HTM
             case NoInputBehavior.AskForInput:
                 behavior = 'Ask For';
                 if (shortcut.WFWorkflowNoInputBehavior.Parameters?.ItemClass) {
-                    // @ts-ignore
-                    response = contentItemTypes[shortcut.WFWorkflowNoInputBehavior.Parameters.ItemClass]
+                    const itemClass = shortcut.WFWorkflowNoInputBehavior.Parameters.ItemClass;
+                    const labels: Record<string, string> = contentItemTypes;
+                    response = Object.prototype.hasOwnProperty.call(labels, itemClass)
+                        ? labels[itemClass]
+                        : itemClass;
                 }
                 break;
             case NoInputBehavior.GetClipboard:
