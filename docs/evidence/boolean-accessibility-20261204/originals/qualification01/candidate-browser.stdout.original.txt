@@ -1,0 +1,27 @@
+{
+  "status": "PASS_ACTUAL_RENDERER",
+  "browser": "158.0.8127.0",
+  "sourceBytesPreserved": true,
+  "cases": [
+    {
+      "id": "boolean-accessibility/dictionary-true-false",
+      "status": "PASS"
+    },
+    {
+      "id": "boolean-accessibility/list-true-false",
+      "status": "PASS"
+    },
+    {
+      "id": "boolean-accessibility/nested-values",
+      "status": "PASS"
+    },
+    {
+      "id": "boolean-accessibility/reload-replaces-state",
+      "status": "PASS"
+    },
+    {
+      "id": "boolean-accessibility/nonboolean-values-remain-text",
+      "status": "PASS"
+    }
+  ]
+}

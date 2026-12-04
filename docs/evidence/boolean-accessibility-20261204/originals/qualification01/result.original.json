@@ -1,0 +1,179 @@
+{
+  "schema": "preview-boolean-accessibility-qualification/1",
+  "startedAt": "2026-12-04T11:10:54.679126+00:00",
+  "status": "PASS_BOUNDED_RENDERER_QUALIFICATION",
+  "commands": [
+    {
+      "name": "typescript",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit"
+      ],
+      "cwd": "/workspace/scratch/829c3c5d0c51/preview-boolean-accessibility-67096aab",
+      "startedAt": "2026-12-04T11:10:54.693733+00:00",
+      "environmentOverrides": {},
+      "finishedAt": "2026-12-04T11:10:57.151191+00:00",
+      "exitCode": 0,
+      "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "production-build",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "node_modules/vite/bin/vite.js",
+        "build"
+      ],
+      "cwd": "/workspace/scratch/829c3c5d0c51/preview-boolean-accessibility-67096aab",
+      "startedAt": "2026-12-04T11:10:57.151538+00:00",
+      "environmentOverrides": {},
+      "finishedAt": "2026-12-04T11:11:01.730919+00:00",
+      "exitCode": 0,
+      "stdoutSHA256": "38590f8170748227914896233bb2961a1d7ceddc2ae3c33d30f84f9ccb3b9cdd",
+      "stderrSHA256": "1936380dc9adcf39a502759cfdbbc8dba4203a46d0074fb0dee3ad4a81328536"
+    },
+    {
+      "name": "shared-presentation",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "scripts/export-presentation.mjs",
+        "/workspace/scratch/829c3c5d0c51/preview-boolean-evidence/qualification01/presentation"
+      ],
+      "cwd": "/workspace/scratch/829c3c5d0c51/preview-boolean-accessibility-67096aab",
+      "startedAt": "2026-12-04T11:11:01.731238+00:00",
+      "environmentOverrides": {},
+      "finishedAt": "2026-12-04T11:11:01.939566+00:00",
+      "exitCode": 0,
+      "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderrSHA256": "a6635b937e1891418a1f3c5cc7359f58129d602bb8bf3a27e06e043a48330dd8"
+    },
+    {
+      "name": "baseline-browser",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "/workspace/scratch/829c3c5d0c51/preview-boolean-accessibility-67096aab/test/browser-boolean-accessibility.mjs"
+      ],
+      "cwd": "/workspace/scratch/829c3c5d0c51/preview-boolean-accessibility-67096aab",
+      "startedAt": "2026-12-04T11:11:01.939885+00:00",
+      "environmentOverrides": {
+        "PREVIEW_SOURCE": "/workspace/scratch/829c3c5d0c51/preview-boolean-baseline-67096aab",
+        "PREVIEW_EVIDENCE": "/workspace/scratch/829c3c5d0c51/preview-boolean-evidence/qualification01/baseline-browser",
+        "CHROMIUM_EXECUTABLE": "/tmp/chromium"
+      },
+      "finishedAt": "2026-12-04T11:11:04.446568+00:00",
+      "exitCode": 1,
+      "stdoutSHA256": "9af2ca7e0361d22625dcd1384645fbc43d443ceaa4bedaa244c8e6ca09de90b0",
+      "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "candidate-browser",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "/workspace/scratch/829c3c5d0c51/preview-boolean-accessibility-67096aab/test/browser-boolean-accessibility.mjs"
+      ],
+      "cwd": "/workspace/scratch/829c3c5d0c51/preview-boolean-accessibility-67096aab",
+      "startedAt": "2026-12-04T11:11:04.447788+00:00",
+      "environmentOverrides": {
+        "PREVIEW_SOURCE": "/workspace/scratch/829c3c5d0c51/preview-boolean-accessibility-67096aab",
+        "PREVIEW_EVIDENCE": "/workspace/scratch/829c3c5d0c51/preview-boolean-evidence/qualification01/candidate-browser",
+        "CHROMIUM_EXECUTABLE": "/tmp/chromium"
+      },
+      "finishedAt": "2026-12-04T11:11:07.151607+00:00",
+      "exitCode": 0,
+      "stdoutSHA256": "83d9fd7613437e4126b9e536a728152ab1d07e5b97b3e9457a56a2ca726eedc7",
+      "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "driverSHA256": "89b825cdee5da03c23e43cc60b4de01d44ed542306c252a39dc2c72facff4d15",
+  "sourceRoot": "/workspace/scratch/829c3c5d0c51/preview-boolean-accessibility-67096aab",
+  "baselineRoot": "/workspace/scratch/829c3c5d0c51/preview-boolean-baseline-67096aab",
+  "inputs": {
+    "src/value.ts": "fa026873997eb1e5a048cfb92b579c15bba9e04a32c511e845f1397e83fd4e10",
+    "test/browser-boolean-accessibility.mjs": "916be514202746a6f3a17d64eeaa766d0955b4255938b0e4dda24b90afbccb32",
+    "src/actions/list.ts": "328122841ff7393844ac8a813b851b7eb011f0602a71f470de69f3e0886b31fa",
+    "src/render.ts": "ee5342fc451732fc614820ea924396b3c9f6dee37e80166a9670ace66f5226ef",
+    "src/dictionary-value.ts": "bb817db3aa423496ca6f0cc691c7426559d853f79f823a992c420f27ff76b7a5",
+    "src/token-string.ts": "4ba615ea5f1bda20f83a26b92f593a30fb299be75619cc4696f2ee0d8d8c0a30",
+    "src/style.css": "1a47339c5aeaac779da528e43862fefdd38d0929090eb16d468f3ea83002e9e9",
+    "presentation/presentation.json": "e5d7c9b0350feff5af8524fdd9f82f7be8e88f59cb566c62b3e885093410c1bf",
+    "presentation/presentation-receipt.json": "93a43d96fa33b6f605fca3c0501ab81aa7057814b901e860050cfd7bd658161f"
+  },
+  "sharedPresentationByteExact": true,
+  "browserResults": {
+    "baseline-browser": {
+      "status": "FAIL",
+      "exitCode": 1,
+      "resultSHA256": "02867779dd5d64285e15222fdea56aed05bf49415af6c390f13a0abc58771cd0",
+      "cases": [
+        {
+          "id": "boolean-accessibility/dictionary-true-false",
+          "status": "FAIL"
+        },
+        {
+          "id": "boolean-accessibility/list-true-false",
+          "status": "FAIL"
+        },
+        {
+          "id": "boolean-accessibility/nested-values",
+          "status": "FAIL"
+        },
+        {
+          "id": "boolean-accessibility/reload-replaces-state",
+          "status": "FAIL"
+        },
+        {
+          "id": "boolean-accessibility/nonboolean-values-remain-text",
+          "status": "PASS"
+        }
+      ],
+      "sourceBytesPreserved": true,
+      "pageErrors": []
+    },
+    "candidate-browser": {
+      "status": "PASS_ACTUAL_RENDERER",
+      "exitCode": 0,
+      "resultSHA256": "92ff4a16faddb501fbc4238b816306a1aa4e78ac317b9e5e3ac56e2ed127e2bf",
+      "cases": [
+        {
+          "id": "boolean-accessibility/dictionary-true-false",
+          "status": "PASS"
+        },
+        {
+          "id": "boolean-accessibility/list-true-false",
+          "status": "PASS"
+        },
+        {
+          "id": "boolean-accessibility/nested-values",
+          "status": "PASS"
+        },
+        {
+          "id": "boolean-accessibility/reload-replaces-state",
+          "status": "PASS"
+        },
+        {
+          "id": "boolean-accessibility/nonboolean-values-remain-text",
+          "status": "PASS"
+        }
+      ],
+      "sourceBytesPreserved": true,
+      "pageErrors": []
+    }
+  },
+  "visualBytesUnchanged": true,
+  "screenshotSHA256": "9bcb9f7ac634c168d51c6075f05dd588af0b069f257e61dc00e0c523d5d50437",
+  "inputsAfter": {
+    "src/value.ts": "fa026873997eb1e5a048cfb92b579c15bba9e04a32c511e845f1397e83fd4e10",
+    "test/browser-boolean-accessibility.mjs": "916be514202746a6f3a17d64eeaa766d0955b4255938b0e4dda24b90afbccb32",
+    "src/actions/list.ts": "328122841ff7393844ac8a813b851b7eb011f0602a71f470de69f3e0886b31fa",
+    "src/render.ts": "ee5342fc451732fc614820ea924396b3c9f6dee37e80166a9670ace66f5226ef",
+    "src/dictionary-value.ts": "bb817db3aa423496ca6f0cc691c7426559d853f79f823a992c420f27ff76b7a5",
+    "src/token-string.ts": "4ba615ea5f1bda20f83a26b92f593a30fb299be75619cc4696f2ee0d8d8c0a30",
+    "src/style.css": "1a47339c5aeaac779da528e43862fefdd38d0929090eb16d468f3ea83002e9e9",
+    "presentation/presentation.json": "e5d7c9b0350feff5af8524fdd9f82f7be8e88f59cb566c62b3e885093410c1bf",
+    "presentation/presentation-receipt.json": "93a43d96fa33b6f605fca3c0501ab81aa7057814b901e860050cfd7bd658161f"
+  },
+  "sourceBytesPreserved": true,
+  "finishedAt": "2026-12-04T11:11:07.152440+00:00",
+  "exitCode": 0
+}

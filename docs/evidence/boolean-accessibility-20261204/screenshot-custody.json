@@ -1,0 +1,22 @@
+{
+  "record": {
+    "schema": "preview-boolean-private-custody/1",
+    "storedAt": "2026-12-04T11:14:09.146460+00:00",
+    "status": "EXACT_ORIGINAL_BYTES_RETAINED",
+    "sourceRunReceiptSHA256": "7605e8205093889bbcbe813336e62b392327f2bb0f0d2047874f98c603f11784",
+    "originals": [
+      {
+        "path": "baseline-browser/dictionary-true-false.png",
+        "bytes": 26726,
+        "sha256": "9bcb9f7ac634c168d51c6075f05dd588af0b069f257e61dc00e0c523d5d50437"
+      },
+      {
+        "path": "candidate-browser/dictionary-true-false.png",
+        "bytes": 26726,
+        "sha256": "9bcb9f7ac634c168d51c6075f05dd588af0b069f257e61dc00e0c523d5d50437"
+      }
+    ],
+    "publication": "No raster or archive uploaded to GitHub"
+  },
+  "custodySHA256": "e3ddca25862f7f1f6e99489422ede24e817fdca075f9709566c270ddf143da85"
+}

@@ -16,6 +16,9 @@ export function renderValue(value?: any, placeholder: string = 'Value'): HTMLEle
                 break;
             case 'boolean':
                 container.className = '';
+                // The original toggle is a static graphic: its input is hidden by CSS.
+                container.setAttribute('role', 'img');
+                container.setAttribute('aria-label', value ? 'True' : 'False');
 
                 const label = document.createElement('label');
                 label.className = 'toggle';
