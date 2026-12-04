@@ -395,8 +395,16 @@ export function renderParameters(actionData: ActionDefinition | null, parameters
     const li = document.createElement('li');
     const ul = document.createElement('ul');
     for (const entry of genericParameterEntries(parameters as Record<string, unknown>, actionData?.params)) {
+        // Parameter names and catalog labels are text, unlike the internal
+        // header markup supported by renderListItem's string overload.
+        let label: HTMLElement | string = entry.label;
+        if (entry.label) {
+            label = document.createElement('div');
+            label.className = 'item-title';
+            label.textContent = entry.label;
+        }
         // @ts-ignore
-        ul.appendChild(renderListItem(null, entry.label, renderValue(entry.value, entry.key)));
+        ul.appendChild(renderListItem(null, label, renderValue(entry.value, entry.key)));
     }
     li.appendChild(ul);
 
