@@ -226,14 +226,35 @@ function globalIcon(valueType: string) {
 
 const globals = ['DeviceDetails', 'ExtensionInput', 'CurrentDate', 'Ask', 'Clipboard'];
 
+function navigateReference(event: MouseEvent, targetID: string) {
+    // Keep modified link activations under the browser's normal control.
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const reference = event.currentTarget;
+    if (!(reference instanceof HTMLElement)) return;
+    event.preventDefault();
+    const root = reference.closest('.sp-container');
+    if (!root) return;
+
+    // UUIDs identify actions inside a workflow. Separate previews may contain
+    // the same workflow, so a document-wide fragment can select the wrong card.
+    // Compare literal IDs without interpreting source strings as CSS selectors.
+    const targets = Array.from(root.querySelectorAll<HTMLElement>('.card[id]')).filter(card =>
+        card.id === targetID && card.closest('.sp-container') === root);
+    if (targets.length !== 1) return;
+    const target = targets[0];
+    if (!target.hasAttribute('tabindex')) target.tabIndex = -1;
+    target.focus({preventScroll: true});
+    target.scrollIntoView({block: 'center', inline: 'nearest'});
+}
+
 export function renderInlineRef(aggrandizements: Aggrandizement[], varName: string, type?: string, uuid?: string, prompt?: string) {
     let char = 'f_cursive';
 
     const variable = renderElement('a', {className: 'sp-variable-value external'});
-    if (uuid) {
-        variable.setAttribute('href', `#action-${uuid}`)
-    } else if (type === 'ExtensionInput') {
-        variable.setAttribute('href', '#shortcut-input')
+    const targetID = uuid ? `action-${uuid}` : type === 'ExtensionInput' ? 'shortcut-input' : undefined;
+    if (targetID) {
+        variable.setAttribute('href', `#${targetID}`);
+        variable.addEventListener('click', event => navigateReference(event, targetID));
     }
 
     const icon = renderElement('div', {className: 'sp-action-icon sp-variable-icon'});
