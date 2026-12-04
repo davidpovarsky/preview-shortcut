@@ -1,0 +1,180 @@
+{
+  "schema": "preview-no-input-behavior-public-qualification/1",
+  "status": "PASS_BOUNDED_NO_INPUT_BEHAVIOR_QUALIFICATION",
+  "sourceCommit": "9d16f1d92415bba05d5d2799284ee349ba07068d",
+  "sourceTree": "be06e60dc31d46c86307ede2db55373a18f39b47",
+  "parentCommit": "b25f4895da3f3c7e4d239c28d0b693f5d3614892",
+  "branch": "supplementary/preview-no-input-behavior-67096aab",
+  "sourcePaths": [
+    "src/render.ts",
+    "test/browser-no-input-behavior.mjs"
+  ],
+  "sourceBindings": {
+    "src/render.ts": "cbe66c520e96ca10cd11e459540a7ce40d89c31231783616976ccad016f40bc1",
+    "test/browser-no-input-behavior.mjs": "58944d7ed8f1432013de0a5d4b5cd625196b6915c46167803fcde3c8cf024623"
+  },
+  "scope": "One behavior-object guard admits Name without requiring Parameters. Existing switch, optional response, helper, input route, tables, literal headers, catalog and action/data/count paths remain unchanged.",
+  "actualQualification": {
+    "startedUTC": "2026-12-04T19:31:01.868216+00:00",
+    "finishedUTC": "2026-12-04T19:31:15.106567+00:00",
+    "receiptSHA256": "b9b506fedc362b2df20c44b1f624980f9769fa23fb2b91585b3f854ea7a98a6e",
+    "commandExitCodes": [
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "caseIDs": [
+      "clipboard-name-only",
+      "ask-name-only",
+      "error-name-only",
+      "clipboard-empty-parameters-control",
+      "ask-known-text-control",
+      "absent-behavior-control",
+      "error-response-control"
+    ],
+    "cases": [
+      {
+        "id": "clipboard-name-only",
+        "baseline": "FAIL",
+        "candidate": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "ask-name-only",
+        "baseline": "FAIL",
+        "candidate": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "error-name-only",
+        "baseline": "FAIL",
+        "candidate": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "clipboard-empty-parameters-control",
+        "baseline": "PASS",
+        "candidate": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "ask-known-text-control",
+        "baseline": "PASS",
+        "candidate": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "absent-behavior-control",
+        "baseline": "PASS",
+        "candidate": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "error-response-control",
+        "baseline": "PASS",
+        "candidate": "PASS",
+        "observationsPerLane": 2
+      }
+    ],
+    "distinctCaseCount": 7,
+    "observationsPerLane": 8,
+    "baselineCausalFailures": 3,
+    "baselineControlsPassed": 4,
+    "candidatePassed": 7,
+    "pageErrors": 0,
+    "cleanupErrors": 0,
+    "baselineFileCount": 246,
+    "candidateFileCount": 247,
+    "boundInputCount": 41,
+    "beforeAfterExact": true,
+    "driverSHA256": "eb708026e205bde6437cbd45570495dd1b0688cbbca51de570b48028f42c4d41",
+    "manifestSHA256": "0821b2de1d9b0163dd7f5e2bd417b28cde3fd7b2fab30621f71f5e304dee2ab1",
+    "baselineReceiptSHA256": "c8ff4aec9a6936d1f91f96f3b25526b67573c89425e6f882b17e846632cceb6e",
+    "candidateReceiptSHA256": "8c0d8e137b3db755c60aceaf98f86e63e77bca89752b60e152cc4ccb0782ca81",
+    "browserSHA256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+    "browserVersion": "158.0.8127.0",
+    "actualBrowserTarget": "Original Vite-served source renderer; production distribution built separately, not browser-executed.",
+    "originalSourceCommitAndDirtyOverlayFieldsUnchanged": true
+  },
+  "preservation": {
+    "originalSixProbeFixturesExact": true,
+    "allOriginalDocumentsActionsAndCardBodiesPreservedAcrossLanes": true,
+    "actualActionCardsPerObservation": 3,
+    "UUIDsPerObservation": 3,
+    "NothingRetained": true,
+    "sharedPresentationByteExact": true,
+    "fourControlCasesHTMLGeometryExact": true,
+    "explicitClipboardControlScreenshotByteExact": true,
+    "constructorInvocationsPerLane": 1,
+    "publicLoadInvocationsPerLane": 7,
+    "hostPreservedAndInnerRootReplaced": true,
+    "literalErrorResponseAndEmptyResponseBranchPreserved": true
+  },
+  "historicalOriginalProbes": {
+    "first": {
+      "receiptSHA256": "4441310c326f464e55e8f7603fd75bb4a854db7c61358f4681ddd10c4d3e973c",
+      "status": "FAIL_ORIGINAL_INTAKE",
+      "observations": 1,
+      "cause": "Authored meta:false setup bypassed the original public input-rendering route. No product failure or six-observation credit."
+    },
+    "corrected": {
+      "receiptSHA256": "81b02ba9bd7478b1bfc5456c6f2d590bc9fa7b4c1753d9ecba4aee1325a84633",
+      "observations": 6,
+      "nameOnlyLosses": 3,
+      "controls": 3,
+      "delta": "Only meta:false to meta:true plus unique output and pin paths; same six fixtures/assertions/lifecycle."
+    }
+  },
+  "compilerSourceBinding": {
+    "commit": "eea0dc214206204fd8efaa25e9a5641b4c4b0043",
+    "paths": [
+      "parser.go",
+      "language_backend_adapter.go",
+      "metadata_matrix_test.go"
+    ],
+    "scope": "Authenticated source establishes the Name-only encodings; no compiler execution or current compiler acceptance."
+  },
+  "independentReviews": {
+    "source": {
+      "sha256": "c685a819528a7be591ca7ca8ead759da1ac3d280459792c7b5d4c797ebebaa60",
+      "checks": 587,
+      "fullReads": 519,
+      "findings": 0
+    },
+    "originalOutputs": {
+      "sha256": "8604317fad27b9d1a8f77642dc5df91ae7238c5f388c760555ef1ba445bd6bbf",
+      "checks": 265,
+      "fileReads": 540,
+      "commandStreams": 10,
+      "PNGs": 4,
+      "findings": 0,
+      "runtimeReplay": false
+    }
+  },
+  "ownerCanonicalVerification": {
+    "readbackSHA256": "cfda6adc2441a14622129f682573849bd5743c2187566ffeb623cd4f03af0d63",
+    "leafIdentitiesAndModes": 247,
+    "fullQualifiedWorkingBytesCompared": 247,
+    "changedBodiesReadBack": 2,
+    "parentAndRefExact": true,
+    "attribution": "Owner publication verification, separate from the independent peers."
+  },
+  "privateOriginalCustody": {
+    "archiveSHA256": "f51f53c58edf063c0e35065e5f60eb6ef009c1cccb9592ae6f08cec25b3ccc0c",
+    "archiveBytes": 1467633,
+    "originalRecords": 88,
+    "membersIncludingInventory": 89,
+    "allMemberBytesVerifiedByOwner": true,
+    "savedSuccessfully": true,
+    "providerReceiptSHA256": "14f99f8aa366e8d2503ddba046ea843582983b498aa0ed2c4af6201b589dc366",
+    "attribution": "Owner canonical and archival verification. Original pre-save record remains unchanged; later provider success is retained separately. Raw/private evidence is excluded from the public diff."
+  },
+  "limits": [
+    "Seven focused case identities; eight observations per lane are not eight tests. Original intake observations are not added to qualification counts.",
+    "Four PNGs cover two selected states per lane; other states are established by recorded DOM assertions, not a claim every state was visually inspected.",
+    "No older browser suite replay, current integrated-profile qualification, native, compiler, CI, deployment or release acceptance.",
+    "Only the isolated guard and new regression change. Integration remains with the existing owner and creates no new acceptance condition."
+  ]
+}

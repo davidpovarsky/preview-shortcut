@@ -226,6 +226,24 @@
       "successStatus": "PASS_ACTUAL_RENDERER",
       "testHashField": "testSHA256"
     },
+    "test/browser-no-input-behavior.mjs": {
+      "bytes": 14247,
+      "caseIDs": [
+        "clipboard-name-only",
+        "ask-name-only",
+        "error-name-only",
+        "clipboard-empty-parameters-control",
+        "ask-known-text-control",
+        "absent-behavior-control",
+        "error-response-control"
+      ],
+      "gitBlob": "d8eb88f93dd31fe4c3b95828ac9efee409f69476",
+      "mode": "100644",
+      "sha256": "55bca200fb5d2b977cb979c661829f4c40ccab8afb1ec66666653136feb69d63",
+      "stdoutOnly": false,
+      "successStatus": "PASS",
+      "testHashField": "testSHA256"
+    },
     "test/browser-opaque-envelopes.mjs": {
       "bytes": 12963,
       "caseIDs": [
@@ -446,16 +464,16 @@
   "schema": "preview-combined-qualification-input/1",
   "sourceAuthority": "Actual push GITHUB_SHA joined to clean Git HEAD, complete Git objects and physical source before/after",
   "sourceComposition": {
-    "bytes": 10202,
-    "fileCount": 280,
+    "bytes": 10745,
+    "fileCount": 283,
     "parents": [
-      "217a80314e3bd237015aa35206603377c23d1ecd",
-      "b25f4895da3f3c7e4d239c28d0b693f5d3614892"
+      "6c9daa860e68aba05e743bfc47ef4e045937c0e9",
+      "c28b4738eb3d1cb39ded3695c19ec0307816ee8e"
     ],
     "repository": "davidpovarsky/preview-shortcut",
     "scope": "cherri-preview-current-source-composition/2",
-    "sha256": "f985bf9d1de03129beb3fab4042190cffa442cd8d511808ff074e5e166eff7f7",
-    "tree": "1de967979b4d197793cfcc93d7f952c792739ab7"
+    "sha256": "bde0e9f03928588c74d954666b2cd5521b0c82af50e260cbf5d1704744724821",
+    "tree": "c077e7757d87b79ec3d02464ee08883722b3511c"
   },
   "sourceInputs": {
     ".github/FUNDING.yml": {
@@ -1178,6 +1196,18 @@
       "mode": "100644",
       "sha256": "14d8aa1d342be67017136940ebfd9f12e5b2f5bff09a93476881b35a95603f72"
     },
+    "docs/evidence/no-input-behavior-20261204/README.md": {
+      "bytes": 6159,
+      "gitBlob": "d29af8a258b91b9639b8b2ffc8f7c869d8fb623b",
+      "mode": "100644",
+      "sha256": "2ee60bd6e1d6770a8714d395d960afd7fc3c3f103fd01241159e4e0febe5e54b"
+    },
+    "docs/evidence/no-input-behavior-20261204/qualification.json": {
+      "bytes": 7105,
+      "gitBlob": "e08c57b7a12f5dd557d12e6bc05091c98e38ef80",
+      "mode": "100644",
+      "sha256": "7655339d1679748ec9fd84e35676c12f72aa8f0a76a44b5f2effe1bc5fe153db"
+    },
     "docs/evidence/opaque-envelopes-20261204/README.md": {
       "bytes": 4691,
       "gitBlob": "dbf4f3cadfa5a1162c8ec25f958b1f5553d9d463",
@@ -1845,10 +1875,10 @@
       "sha256": "f764ac2a5f446a9c29d8cb8172a3ed35d5fd45a18f5de87728cd48781fb7fedd"
     },
     "src/render.ts": {
-      "bytes": 38093,
-      "gitBlob": "8be6df96545d8993fbbe58610ee70a7876040a77",
+      "bytes": 38081,
+      "gitBlob": "2e0e91f3ef0e3ace2373bf795b1c8fdf59b79fc7",
       "mode": "100644",
-      "sha256": "246c9c9db042277bbd80f75782bb83a12b3ba84d5a9f70ca9dbd8c16435482f4"
+      "sha256": "c5c8a6093f137a3b66413a2367c7cd5034fe398585acbb37059e590e1c0cd07c"
     },
     "src/shortcut-icons/LICENSE": {
       "bytes": 1258,
