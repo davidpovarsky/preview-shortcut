@@ -1,6 +1,7 @@
 import {contentItemTypes, getActionByUUID, renderDictionary, renderInlineIcon} from "~/render";
 import type {Aggrandizement, Value} from "~/actions/dictionary";
 import {renderElement} from "~/element";
+import {isReferenceAttachment, tokenStringSegments} from "~/token-string";
 
 export function renderValue(value?: any, placeholder: string = 'Value'): HTMLElement {
     const container = document.createElement('div');
@@ -8,7 +9,7 @@ export function renderValue(value?: any, placeholder: string = 'Value'): HTMLEle
         container.className = 'sp-value';
         switch (typeof value) {
             case 'string':
-                container.innerHTML = value;
+                container.textContent = value;
                 break;
             case 'number':
                 container.innerHTML = `${value}`;
@@ -40,7 +41,7 @@ export function renderValue(value?: any, placeholder: string = 'Value'): HTMLEle
         }
     } else if (placeholder) {
         container.className = 'sp-placeholder-value';
-        container.innerHTML = placeholder;
+        container.textContent = placeholder;
     }
     return container;
 }
@@ -54,9 +55,9 @@ export function renderUnstyledValue(value?: any, placeholder: string = 'Value') 
 function getAggrandizements(aggrandizements: Aggrandizement[]): string {
     let varRef = ""
     if (aggrandizements && arguments.length) {
-        let getAs: string = ""
-        let coerce: string = ""
         for (let aggr of aggrandizements) {
+            let getAs: string = ""
+            let coerce: string = ""
             if (aggr.PropertyName) {
                 getAs = aggr.PropertyName
             }
@@ -68,15 +69,11 @@ function getAggrandizements(aggrandizements: Aggrandizement[]): string {
                     break;
                 case 'WFCoercionVariableAggrandizement':
                     // @ts-ignore
-                    coerce = contentItemTypes[aggr.CoercionItemClass]
+                    coerce = contentItemTypes[aggr.CoercionItemClass] ?? aggr.CoercionItemClass
                     break;
             }
-        }
-        if (getAs.length) {
-            varRef += ` (${getAs})`
-        }
-        if (coerce.length) {
-            varRef += ` (${coerce})`
+            if (getAs.length) varRef += ` (${getAs})`;
+            if (coerce.length) varRef += ` (${coerce})`;
         }
     }
 
@@ -95,25 +92,45 @@ function renderObjectValue(container: HTMLElement, value?: any) {
     let prompt;
     let aggrandizements: Aggrandizement[] = []
     if (value.Value) {
+        if (typeof value.Value !== 'object' || Array.isArray(value.Value) ||
+            Object.keys(value).some(key => key !== 'Value' && key !== 'WFSerializationType')) {
+            renderRawValue(container, value);
+            return;
+        }
         if (value.Value.attachmentsByRange) {
-            let str = escapeHTML(String(value.Value.string));
-            for (let v in value.Value.attachmentsByRange) {
-                let attachment = value.Value.attachmentsByRange[v];
-                let varTypeName = attachment.OutputName ?? attachment.Variable ?? attachment.VariableName ?? attachment.PropertyName;
-
-                const inlineVar = renderInlineRef(attachment.Aggrandizements, varTypeName, attachment.Type, attachment.OutputUUID);
-                str = str.replace('\uFFFC', inlineVar.outerHTML);
+            const segments = tokenStringSegments(value);
+            if (!segments) {
+                renderRawValue(container, value);
+                return;
             }
-            container.innerHTML = str;
+            for (const segment of segments) {
+                if ('text' in segment) {
+                    container.appendChild(document.createTextNode(segment.text));
+                    continue;
+                }
+                const attachment = segment.attachment;
+                const varTypeName = attachment.OutputName ?? attachment.Variable ?? attachment.VariableName ?? attachment.PropertyName;
+                container.appendChild(renderInlineRef(
+                    attachment.Aggrandizements as Aggrandizement[],
+                    String(varTypeName ?? attachment.Type),
+                    attachment.Type as string,
+                    attachment.OutputUUID as string,
+                    attachment.Prompt as string,
+                ));
+            }
             return;
         }
 
-        if (value.Value["string"]) {
-            container.innerHTML = value.Value["string"];
+        if (typeof value.Value["string"] === 'string') {
+            if (Object.keys(value.Value).length !== 1 || Object.keys(value).some(key => key !== 'Value' && key !== 'WFSerializationType')) {
+                renderRawValue(container, value);
+                return;
+            }
+            container.textContent = value.Value["string"];
             return;
         }
 
-        varName = value.Value.VariableName ?? value.Value.OutputName ?? value.Value.PropertyName;
+        varName = value.Value.VariableName ?? value.Value.Variable ?? value.Value.OutputName ?? value.Value.PropertyName;
         varType = value.Value.Type;
         varUUID = value.Value.OutputUUID ?? value.Value.UUID;
         prompt = value.Value?.Prompt;
@@ -126,19 +143,33 @@ function renderObjectValue(container: HTMLElement, value?: any) {
             container.appendChild(renderDictionary(value.Value.Value.WFDictionaryFieldValueItems))
             return;
         }
+        if (!isReferenceAttachment(value.Value)) {
+            renderRawValue(container, value);
+            return;
+        }
     } else if (value.Variable) {
-        const variableValue = value.Variable.Value;
-        varName = variableValue.VariableName ?? variableValue.OutputName ?? variableValue.PropertyName;
+        const variableValue = value.Variable?.Value;
+        if (Object.keys(value).some(key => key !== 'Variable') ||
+            Object.keys(value.Variable).some(key => key !== 'Value' && key !== 'WFSerializationType') ||
+            !isReferenceAttachment(variableValue)) {
+            renderRawValue(container, value);
+            return;
+        }
+        varName = variableValue.VariableName ?? variableValue.Variable ?? variableValue.OutputName ?? variableValue.PropertyName;
         varType = variableValue.Type;
         varUUID = variableValue.OutputUUID
         if (value.Variable.Value.Aggrandizements) {
             aggrandizements = value.Variable.Value.Aggrandizements
         }
     } else if (value.workflowName) {
-        container.innerText = value.workflowName;
+        if (Object.keys(value).length === 1 && typeof value.workflowName === 'string') {
+            container.innerText = value.workflowName;
+        } else {
+            renderRawValue(container, value);
+        }
         return;
     } else {
-        container.innerText = '[Unsupported Object]';
+        renderRawValue(container, value);
         return;
     }
 
@@ -151,9 +182,9 @@ function renderObjectValue(container: HTMLElement, value?: any) {
     );
 }
 
-function escapeHTML(unsafe: string): string {
-    return unsafe.replace(/</g, "&lt;").replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;").replace(/'/g, "&#039;")
+function renderRawValue(container: HTMLElement, value: unknown) {
+    container.classList.add('sp-raw-value');
+    container.textContent = JSON.stringify(value, null, 2);
 }
 
 function globalIcon(valueType: string) {
