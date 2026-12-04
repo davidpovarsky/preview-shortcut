@@ -463,16 +463,22 @@ export function renderInputs(shortcut: ShortcutData) {
     card.className = 'card sp-linked-action';
     card.id = 'shortcut-input'
 
-    let inputs = [];
-    if (shortcut.WFWorkflowInputContentItemClasses) {
-        if (shortcut.WFWorkflowInputContentItemClasses.length === Object.keys(contentItemTypes).length) {
+    const labelFor = (value: unknown, labels: Record<string, string>) =>
+        typeof value === 'string' && Object.prototype.hasOwnProperty.call(labels, value)
+            ? labels[value]
+            : value;
+    const inputClasses = shortcut.WFWorkflowInputContentItemClasses;
+    const knownInputClasses = Object.keys(contentItemTypes);
+    let inputs: unknown[] = [];
+    if (inputClasses) {
+        // Any means the complete original set, with no duplicates or unknowns.
+        if (inputClasses.length === knownInputClasses.length &&
+            new Set(inputClasses).size === knownInputClasses.length &&
+            knownInputClasses.every(input => inputClasses.includes(input))) {
             inputs = ['Any'];
         } else {
-            if (shortcut.WFWorkflowInputContentItemClasses) {
-                for (const input of shortcut.WFWorkflowInputContentItemClasses) {
-                    // @ts-ignore
-                    inputs.push(contentItemTypes[input]);
-                }
+            for (const input of inputClasses) {
+                inputs.push(labelFor(input, contentItemTypes));
             }
         }
     }
@@ -480,8 +486,7 @@ export function renderInputs(shortcut: ShortcutData) {
     let workflows = [];
     if (shortcut.WFWorkflowTypes) {
         for (const workflow of shortcut.WFWorkflowTypes) {
-            // @ts-ignore
-            workflows.push(workflowTypes[workflow]);
+            workflows.push(labelFor(workflow, workflowTypes));
         }
     }
 
@@ -491,9 +496,9 @@ export function renderInputs(shortcut: ShortcutData) {
             color: Colors.Blue,
             background: 'transparent',
         },
-        renderValue(inputs.length !== 0 ? inputs.filter(i => i).join(', ') : null, 'No'),
+        renderValue(inputs.length !== 0 ? inputs.join(', ') : null, 'No'),
         actionText('input from'),
-        renderValue(workflows.length !== 0 ? workflows.filter(i => i).join(', ') : null, 'Nowhere')
+        renderValue(workflows.length !== 0 ? workflows.join(', ') : null, 'Nowhere')
     );
 
     render.appendChild(renderShortcutOutputSurfaceBehavior(shortcut))

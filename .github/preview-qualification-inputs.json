@@ -2,6 +2,25 @@
   "bound": true,
   "branch": "agent/cherri-p10r15-preview-integrated-20261204",
   "browserDrivers": {
+    "test/browser-aggrandizement-types.mjs": {
+      "bytes": 15165,
+      "caseIDs": [
+        "aggrandizement-types/known-coercion-direct",
+        "aggrandizement-types/object-type-direct",
+        "aggrandizement-types/object-type-token",
+        "aggrandizement-types/array-type-direct",
+        "aggrandizement-types/array-type-token",
+        "aggrandizement-types/null-type-direct",
+        "aggrandizement-types/unknown-type-token",
+        "aggrandizement-types/known-property-token"
+      ],
+      "gitBlob": "2b99c02fdb54e3f5bb156d5e2e837c515a212f45",
+      "mode": "100644",
+      "sha256": "34eb98f2140f9f8dbbff6cad4fad8d9ab3b5b83836483ea121b8626c2a92a09a",
+      "stdoutOnly": false,
+      "successStatus": "PASS_ACTUAL_RENDERER",
+      "testHashField": "testSHA256"
+    },
     "test/browser-boolean-accessibility.mjs": {
       "bytes": 10703,
       "caseIDs": [
@@ -133,6 +152,25 @@
       "stdoutOnly": false,
       "successStatus": "PASS_ACTUAL_RENDERER",
       "testHashField": "testSourceSHA256"
+    },
+    "test/browser-input-labels.mjs": {
+      "bytes": 15114,
+      "caseIDs": [
+        "input-labels/known-subset-control",
+        "input-labels/known-all20-control",
+        "input-labels/twenty-duplicate-classes",
+        "input-labels/twenty-with-unknown-class",
+        "input-labels/unknown-authored-labels",
+        "input-labels/inherited-property-labels",
+        "input-labels/empty-arrays-control",
+        "input-labels/input-disabled-control"
+      ],
+      "gitBlob": "2b0ba2d36113b7efc24318e647db2178990a5aba",
+      "mode": "100644",
+      "sha256": "1933db9f890ec5dda93f424d631333e489a31133594adda39c991241754a9ee6",
+      "stdoutOnly": false,
+      "successStatus": "PASS_ACTUAL_RENDERER",
+      "testHashField": "testSHA256"
     },
     "test/browser-list-values.mjs": {
       "bytes": 17312,
@@ -373,15 +411,17 @@
   "schema": "preview-combined-qualification-input/1",
   "sourceAuthority": "Actual push GITHUB_SHA joined to clean Git HEAD, complete Git objects and physical source before/after",
   "sourceComposition": {
-    "bytes": 6893,
-    "fileCount": 268,
+    "bytes": 9064,
+    "fileCount": 272,
     "parents": [
-      "110f447d203e90b922b7ff91261e8cf33dc49728"
+      "f142ce95fc7f10354e900dafc5f902f13dca009d",
+      "d5694a841b6c1267ea42f1e3bb67df56e147f9d3",
+      "f75255e6ffedc8069d88b467e9efa44bae99dbc9"
     ],
     "repository": "davidpovarsky/preview-shortcut",
     "scope": "cherri-preview-current-source-composition/2",
-    "sha256": "326cfbdac1b47ab3d882166bca871b2cf1f8c6f6f92f63ae27d8b12a3c90c0f4",
-    "tree": "00969d05d38de525e5acf6012cec2aa1466d9607"
+    "sha256": "47f4fdd54fa5ec7b45e97b0ac06e7250e302cc253c9ccc812f885fcbfd18e901",
+    "tree": "66891205d2971766e1393e047618e68e74ed39cf"
   },
   "sourceInputs": {
     ".github/FUNDING.yml": {
@@ -431,6 +471,18 @@
       "gitBlob": "746992f178bccfdf0679b59351232f454058a259",
       "mode": "100644",
       "sha256": "ac76e651bf0d93474754f9010cbd1e06f5722bd14bef0dadf6c7e3169add9e04"
+    },
+    "docs/evidence/aggrandizement-types-20261204/README.md": {
+      "bytes": 5080,
+      "gitBlob": "c39d38d88a947236a5438bc60758415b97e2607a",
+      "mode": "100644",
+      "sha256": "09538c1800188c9f90db50812abe22eeef4cbb9e1993287127058e1bdfd16479"
+    },
+    "docs/evidence/aggrandizement-types-20261204/qualification.json": {
+      "bytes": 6871,
+      "gitBlob": "d8429ad2740a4fa85ee7066ab32eb6d8be8dc165",
+      "mode": "100644",
+      "sha256": "f664dcda0f4a5948320069048d28dfdc90bde9b4b4b4fb77a7127dd04edb06fb"
     },
     "docs/evidence/boolean-accessibility-20261204/README.md": {
       "bytes": 4100,
@@ -1723,10 +1775,10 @@
       "sha256": "f764ac2a5f446a9c29d8cb8172a3ed35d5fd45a18f5de87728cd48781fb7fedd"
     },
     "src/render.ts": {
-      "bytes": 37394,
-      "gitBlob": "8be21236070fb303f7e19d3ab91b127ceb56cb7c",
+      "bytes": 37715,
+      "gitBlob": "effda06e75aa90042aa7d3784466ec59ef096818",
       "mode": "100644",
-      "sha256": "26ddf091c14cb5f816e7aaa234460aecec1e2658ef2d2446b23b17aa8463855d"
+      "sha256": "5bc841c21470edd91e503b014eb942d33d22402230861bd06d94b653a5d81c15"
     },
     "src/shortcut-icons/LICENSE": {
       "bytes": 1258,
@@ -1813,10 +1865,10 @@
       "sha256": "369240801d4ff01d2dcb1264793145250c5622e05817f9263c9308f1f515a5ec"
     },
     "src/token-string.ts": {
-      "bytes": 4265,
-      "gitBlob": "9a495ae5576b809cd2f9cb1cabc321e739a79cdf",
+      "bytes": 4291,
+      "gitBlob": "b0b694b672a259383f144e2921386d1e8ef631a4",
       "mode": "100644",
-      "sha256": "e8ff8838eff4066a1ffc1bac97bd074f5f4245671f1aa78825ff19c4eca4f67c"
+      "sha256": "ea8e5ba0728aa895704f977f54cdabccff26a1f60f72a5871428090b2f735e70"
     },
     "src/value.ts": {
       "bytes": 12709,
