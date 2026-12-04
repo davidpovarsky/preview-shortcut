@@ -1,0 +1,150 @@
+{
+  "schema": "preview-variables-panel-qualification-summary/1",
+  "source": {
+    "repository": "davidpovarsky/preview-shortcut",
+    "baseCommit": "a38fa898c4b122e312d321d8d8d573c9fe84b00b",
+    "implementationCommit": "60f8e0ea23fcb5963cbe847ebb41db0430249733",
+    "implementationTree": "bcf781ae63d2c8732dc9a95e845cd62e4aad5ffd",
+    "branch": "supplementary/preview-variables-panel-67096aab",
+    "publicationReadback": {
+      "allLeafEntries": 222,
+      "sourceBodies": 3,
+      "commitParentAndRefExact": true
+    },
+    "qualifiedInputState": "Actual receipts retain base HEAD plus the three dirty/new source files. Their exact hashes match the published implementation; receipts were not restamped.",
+    "files": {
+      "src/render.ts": "f864da4b366aa03db66cb064fe958be5973c1f7ed95934b9661b83a2bf1a9494",
+      "src/style.css": "1c91d254fcbff56f35f2af47d3354a5dda9c1a50c9b5d44c4904858ab6535a25",
+      "test/browser-variables-panel.mjs": "1b880d7279d7737c80b2bff3e0fce2836aae407c8fd38f6459389573fb0a4af3"
+    }
+  },
+  "actualQualification": {
+    "status": "PASS_BOUNDED_RENDERER_QUALIFICATION",
+    "startedAt": "2026-12-04T12:22:10.622408+00:00",
+    "finishedAt": "2026-12-04T12:22:28.008367+00:00",
+    "receiptSHA256": "8ad89501aa1446d48eb85539888e7514207a981aae32e06ef26f35178a70b5c6",
+    "driverSHA256": "4571b0b654db9480633bef123503c708cb31bf6841f6fcdce5dde4939ecd99dd",
+    "browserVersion": "158.0.8127.0",
+    "browserSHA256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+    "viewport": {
+      "width": 1000,
+      "height": 800
+    },
+    "sourceInputs": {
+      "baseline": 221,
+      "candidate": 222,
+      "allBeforeAfterExact": true
+    },
+    "commandExits": {
+      "typescript": 0,
+      "production-build": 0,
+      "shared-presentation": 0,
+      "baseline-browser": 1,
+      "candidate-browser": 0
+    },
+    "sharedPresentationByteExact": true,
+    "pageErrors": 0,
+    "distinctCaseCount": 6,
+    "baseline": {
+      "pass": 1,
+      "fail": 5
+    },
+    "candidate": {
+      "pass": 6,
+      "fail": 0,
+      "skipped": 0
+    },
+    "cases": [
+      "variables-panel/first-click-and-repeated-toggle",
+      "variables-panel/keyboard-enter",
+      "variables-panel/keyboard-space",
+      "variables-panel/independent-previews",
+      "variables-panel/reload-binds-new-controls",
+      "variables-panel/disabled-and-empty-controls"
+    ],
+    "preserved": [
+      "Complete workflow data",
+      "Action count including Nothing",
+      "Action indices and UUID card IDs",
+      "Authored Hebrew and decomposed Unicode variable names",
+      "Catalog and diagnostics",
+      "Public load return behavior",
+      "Existing disabled and empty behavior"
+    ],
+    "realInput": [
+      "Pointer click without force",
+      "Native Tab focus",
+      "Native Enter and Space activation",
+      "Independent per-preview open/close",
+      "Zero host form submissions"
+    ],
+    "appearance": {
+      "initialScreenshotByteEqual": true,
+      "initialScreenshotSHA256": "b91ebf5f55ccf8eb87c3df25e4d709fd4b7c9da5151fd56ca8791b3d4b85f302",
+      "openScreenshotSHA256": "6474010179f1bdd40e6c613e9bb2368f1479f3eedd7b718f2b6ba482994e1683",
+      "triggerFrame": {
+        "x": 32,
+        "y": 32,
+        "width": 44,
+        "height": 44
+      },
+      "matchesOriginalTriggerFrame": true,
+      "headerIconNotOverlapped": true,
+      "horizontalOverflow": false
+    }
+  },
+  "retainedHistory": [
+    {
+      "stage": "intake01",
+      "receiptSHA256": "f6490da82cdc7f7af21ecdedad8a60f16a4d7dafa64f42d82fe8dbc13465e656",
+      "outcome": "SETUP_CLICK_TIMEOUT",
+      "explanation": "Unpositioned host preview roots overlapped the absolute triggers. Original receipt retained; no acceptance claimed."
+    },
+    {
+      "stage": "intake02",
+      "receiptSHA256": "7cfde74812058e8eb55adee25bc1a769002a189a2820662bc3ba9aa4fff5b43f",
+      "outcome": "ACTUAL_BASELINE_DEFECT_REPRODUCED",
+      "explanation": "Real positioned independent host roots confirmed first-click no-op, cross-instance wrong panel, and DIV controls without native keyboard semantics."
+    },
+    {
+      "stage": "qualification01",
+      "receiptSHA256": "96e21034c68c506c0d2efc9ed618c28c103072296d6ec8561020e319b10612e7",
+      "outcome": "FUNCTIONAL_PASS_WITH_VISUAL_REGRESSION_DISCOVERED_BY_IMAGE_REVIEW",
+      "explanation": "Same six functional cases passed; Framework7 button width:100% expanded the trigger over the workflow icon. Original source/test/driver/streams/images retained."
+    },
+    {
+      "stage": "qualification02",
+      "explanation": "Only width:auto plus geometry/overflow guards and an open-panel image were added. All six prior functional identities/assertions retained; original baseline still has five failures. Same cases are not counted twice."
+    }
+  ],
+  "independentReviews": {
+    "source": "dfaf01896b57ce38cb8be1edba08df3d26b2f0513d41f14a42581d559cceb745",
+    "sourceDelta": "dba6857d80043ff0ee57703849508491eb79cf02db2735ca23a0e50a23734ca4",
+    "execution": "9f17a6b9033257bcbd24630944ddc9ec6c399201624b8fec099b46f5a8ea531e",
+    "originalArtifactsRead": 35,
+    "originalCommandStreams": 20,
+    "testRerunsByReviewer": 0
+  },
+  "privateEvidence": {
+    "archiveSHA256": "7d8eb8eeff81703f397d799c120abc282b58a4e9ded228c1a93e3c03b8319a88",
+    "archiveBytes": 368037,
+    "originalFiles": 58,
+    "membersIncludingManifest": 59,
+    "manifestSHA256": "e18adb3406d70ef9c1ed34bc8288887eab5841261ad88a3c9ce97c80acb4b8ec",
+    "persisted": true,
+    "rawArchiveOrScreenshotsUploadedToGit": false
+  },
+  "scope": {
+    "runtime": "Original TypeScript renderer served by Vite in Chromium",
+    "productionBundle": "Built successfully; dist was not executed",
+    "existingElevenCaseSuite": "Not rerun; primary owner retains that separate gate",
+    "nativeSwiftUIAcceptance": false,
+    "safariAcceptance": false,
+    "voiceOverAcceptance": false,
+    "compilerChanges": false,
+    "mainAdoption": false,
+    "deployment": false,
+    "sourceFirstEditingChanges": false
+  }
+}
+
