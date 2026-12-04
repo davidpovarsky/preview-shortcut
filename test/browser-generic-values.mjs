@@ -7,6 +7,7 @@ import {createRequire} from 'node:module';
 import {tmpdir} from 'node:os';
 import {resolve} from 'node:path';
 import {fileURLToPath, pathToFileURL} from 'node:url';
+import {browserTestHost} from './helpers/browser-test-host.mjs';
 
 // Exercise the real generic action renderer. Valid wrappers follow the original
 // compiler encoders; malformed/opaque fixtures are explicitly synthetic controls.
@@ -96,7 +97,7 @@ const fixtures = [
         depths: [0, 1, 2, 3, 4, 5, 6], raw: [], values: [literal], footers: ['1 items'], expectedTableCreations: 1},
 ];
 const cacheDir = await mkdtemp(resolve(tmpdir(), 'preview-generic-values-'));
-const server = await createServer({root, cacheDir, configFile: false, logLevel: 'error', resolve: {alias: {'~': resolve(root, 'src')}},
+const server = await createServer({plugins: [browserTestHost()],root, cacheDir, configFile: false, logLevel: 'error', resolve: {alias: {'~': resolve(root, 'src')}},
     server: {host: '127.0.0.1', port: 0, fs: {allow: [root, realpathSync(resolve(root, 'node_modules')), cacheDir]}}});
 let browser;
 try {

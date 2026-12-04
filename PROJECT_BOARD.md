@@ -53,3 +53,5 @@ Older completed/superseded items that still have historical value.
 - Framework7 resolves tab links across the document, while action UUIDs belong to individual workflows. Keep dialog tab targets globally unique and resolve action references within their owning preview.
 
 - Direct reference envelopes need one shared recognition rule for values, dictionary fields and action connectors. Accept complete Legacy, WFTextTokenAttachment and WFVariableAttachment envelopes; keep unknown markers, extra fields and malformed payloads whole. Component-specific display expectations must be reconciled when opaque rendering is integrated, and verified on the actual combined source.
+
+- Browser suites for this library must install their root test document through Vite's configureServer pre-hook. There is no product index.html, and middleware appended after createServer runs after Vite's 404 fallback. Use test/helpers/browser-test-host.mjs so page navigation reaches the real Vite module origin without changing any fixture, assertion or renderer.

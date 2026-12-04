@@ -3,7 +3,7 @@
   "branch": "agent/cherri-p10r15-preview-integrated-20261204",
   "browserDrivers": {
     "test/browser-boolean-accessibility.mjs": {
-      "bytes": 10609,
+      "bytes": 10703,
       "caseIDs": [
         "boolean-accessibility/dictionary-true-false",
         "boolean-accessibility/list-true-false",
@@ -11,9 +11,9 @@
         "boolean-accessibility/reload-replaces-state",
         "boolean-accessibility/nonboolean-values-remain-text"
       ],
-      "gitBlob": "245c70168da5e18b4ccbd7151dacad99cc605ab0",
+      "gitBlob": "e1641e7b7e2493f5d2fdcec389c09865cf8e7427",
       "mode": "100644",
-      "sha256": "916be514202746a6f3a17d64eeaa766d0955b4255938b0e4dda24b90afbccb32",
+      "sha256": "be260547606d14bb3694205a552086e9930810b1e0b9bb751458817fcef90988",
       "stdoutOnly": false,
       "successStatus": "PASS_ACTUAL_RENDERER",
       "testHashField": "testSourceSHA256"
@@ -94,7 +94,7 @@
       "testHashField": "testSourceSHA256"
     },
     "test/browser-dictionary-values.mjs": {
-      "bytes": 17205,
+      "bytes": 17299,
       "caseIDs": [
         "dictionary-values/canonical-single-wrapper",
         "dictionary-values/legacy-double-wrapper",
@@ -107,15 +107,15 @@
         "dictionary-values/variable-and-legacy-reference-envelopes",
         "dictionary-values/opaque-variable-reference-envelopes"
       ],
-      "gitBlob": "03f763743b77de655fae677e37a3b7970ae8e875",
+      "gitBlob": "845223146274726bafcd327fbe5703d0f9f799c5",
       "mode": "100644",
-      "sha256": "ce5317bf5d5051538b0aba3bf4d26320b40364e60c8117c47fcc3d52a865f319",
+      "sha256": "f01b3f9d63de06df7a9668c36e229bb54f726aecb136e936353399101a251a8f",
       "stdoutOnly": false,
       "successStatus": "PASS_ACTUAL_RENDERER",
       "testHashField": "testSourceSHA256"
     },
     "test/browser-generic-values.mjs": {
-      "bytes": 17554,
+      "bytes": 17648,
       "caseIDs": [
         "generic-values/canonical-dictionary",
         "generic-values/original-legacy-dictionary-control",
@@ -127,15 +127,15 @@
         "generic-values/reference-and-text-controls",
         "generic-values/nested-containers-render-once"
       ],
-      "gitBlob": "b77ba5dc76453548df08b1b42ca6869f19a163ff",
+      "gitBlob": "e5bb5f13325a1baaf3f5499cb63f6ef3653fd207",
       "mode": "100644",
-      "sha256": "76cd8d0d58da13d72a2e640fb14fbd99780f63195098f33860f5a155de785428",
+      "sha256": "dc5dcc8319c833b3361d2dffd579de0b0ffa5eb4fc64c716d46ad44f5bf381dd",
       "stdoutOnly": false,
       "successStatus": "PASS_ACTUAL_RENDERER",
       "testHashField": "testSourceSHA256"
     },
     "test/browser-list-values.mjs": {
-      "bytes": 17218,
+      "bytes": 17312,
       "caseIDs": [
         "list-values/original-text-and-typed-reference-controls",
         "list-values/canonical-and-legacy-nested-dictionaries",
@@ -146,9 +146,9 @@
         "list-values/empty-list-count",
         "list-values/unsupported-items-container-fallback"
       ],
-      "gitBlob": "806a4381e49d53f9ae19b47a85188a1405c8d0c0",
+      "gitBlob": "0e484c3a1ef7fa4f76c15635b95dd51aac864b56",
       "mode": "100644",
-      "sha256": "0eb9b8cc9fcc4fb03e722f3bb88fe6a4919c1764f6c9d1c4015d3006017aaa18",
+      "sha256": "2f34f8fdebe7d30d3136506abd29d5808a27ef3d7d6e1ee427a92d20a4a198ba",
       "stdoutOnly": false,
       "successStatus": "PASS_ACTUAL_RENDERER",
       "testHashField": "testSourceSHA256"
@@ -205,7 +205,7 @@
       "testHashField": "testSHA256"
     },
     "test/browser-preview-regression.mjs": {
-      "bytes": 9956,
+      "bytes": 9822,
       "caseIDs": [
         "nested If/Menu/Repeat keeps all fourteen cards including Nothing and end markers",
         "an unterminated group retains the first card and complete root",
@@ -219,9 +219,9 @@
         "opaque Value payloads never become an empty or lossy variable chip",
         "rendering conditional variants does not mutate shared catalog metadata"
       ],
-      "gitBlob": "b01555d4bd0a3e8edad8a0ec9f135a376fab9378",
+      "gitBlob": "5feaef492141b6c87bee70f98f88c66b4756318d",
       "mode": "100644",
-      "sha256": "713064e9822a69a8f48ee167c0aa207d5cc6ad2efbc88783a53ae53773be61de",
+      "sha256": "abf73229aa3ba9627c38d260e8ee90cb20c705e6ba7cf2a41afb9a080eb57504",
       "stdoutOnly": true,
       "successStatus": null,
       "testHashField": null
@@ -251,7 +251,7 @@
       "testHashField": "testSHA256"
     },
     "test/browser-reference-names.mjs": {
-      "bytes": 12572,
+      "bytes": 12666,
       "caseIDs": [
         "reference-names/named-variables-keep-global-spellings",
         "reference-names/action-outputs-keep-authored-names",
@@ -262,9 +262,9 @@
         "reference-names/authored-unicode-and-modifiers-control",
         "reference-names/opaque-attachments-remain-raw"
       ],
-      "gitBlob": "24d09ca57210abcc4acdd898f97fac50072f78a9",
+      "gitBlob": "e33e41cfe18b1288cbeb2a0df20343cb9ab8d397",
       "mode": "100644",
-      "sha256": "f64ccaeb78e48456b3ad66434de151616f5361292561517e2c621a13c5b043c3",
+      "sha256": "879720f5e53cb89575647ab4932277478646f713865780e5525a7b8e309b973f",
       "stdoutOnly": false,
       "successStatus": "PASS_ACTUAL_RENDERER",
       "testHashField": "testSourceSHA256"
@@ -373,22 +373,15 @@
   "schema": "preview-combined-qualification-input/1",
   "sourceAuthority": "Actual push GITHUB_SHA joined to clean Git HEAD, complete Git objects and physical source before/after",
   "sourceComposition": {
-    "bytes": 6540,
-    "fileCount": 267,
+    "bytes": 6893,
+    "fileCount": 268,
     "parents": [
-      "742fffc0aa178946c9f5996aacb57cab33c87fd8",
-      "19d357c57f5114d6624650192956ba935fb79292",
-      "63cd7f4172db3cd839e03bf96c46e29d6924428d",
-      "4c819dff0151dcf3067d06b64d1e1a14c528e21f",
-      "46207aa2a30f4d8832b05fdb5b6764c8d2380560",
-      "3245ac30d8a312be69018522ec1ecce7d11398dc",
-      "5a553f413686619e0a6bc4a53c65679839e05a4c",
-      "4b8f6741ebbc26952cf6ca6ea6b7c5ccebd4707e"
+      "110f447d203e90b922b7ff91261e8cf33dc49728"
     ],
     "repository": "davidpovarsky/preview-shortcut",
     "scope": "cherri-preview-current-source-composition/2",
-    "sha256": "c952aa23c854fe65f04ba28bc6eb9dd0dc4081e89f0e8edc0d1418caa9bf2e58",
-    "tree": "c4eca717ce56feaa0262deb4bf5530c039e465b4"
+    "sha256": "326cfbdac1b47ab3d882166bca871b2cf1f8c6f6f92f63ae27d8b12a3c90c0f4",
+    "tree": "00969d05d38de525e5acf6012cec2aa1466d9607"
   },
   "sourceInputs": {
     ".github/FUNDING.yml": {
@@ -428,10 +421,10 @@
       "sha256": "4d5b61288a920c6265fa2b72c191320683a5712ec88385502726b0a3942e4aaa"
     },
     "PROJECT_BOARD.md": {
-      "bytes": 2241,
-      "gitBlob": "27e5b4a264ff80d6fadf8df5d2c6082b599c35de",
+      "bytes": 2609,
+      "gitBlob": "fcd6076b3ca33eb64fc83d8d1d48d58799117bd5",
       "mode": "100644",
-      "sha256": "4e032372474e1eebc3204271e4448d5d65ff395e23d634602d663151b9a16ec4"
+      "sha256": "de89c4428ea1832e17279c44f54b02c68398f9a8a003e9346ace62b656b58a9e"
     },
     "README.md": {
       "bytes": 6076,
@@ -1830,6 +1823,12 @@
       "gitBlob": "03db3932459699e39c59be61360a21895fd3429d",
       "mode": "100644",
       "sha256": "71eada34466b2233b4e8925c4b4fbd27a152620fd24753a7a60b7f1d33e4c899"
+    },
+    "test/helpers/browser-test-host.mjs": {
+      "bytes": 638,
+      "gitBlob": "0732726b1a0396d0bf41faf1e0be543b1e344e6d",
+      "mode": "100644",
+      "sha256": "0564989940e2ad54b7384e5c6098d36807ab28a59c7713d21acccbaa0d991e84"
     },
     "tsconfig.json": {
       "bytes": 602,

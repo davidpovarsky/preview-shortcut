@@ -7,6 +7,7 @@ import {createRequire} from 'node:module';
 import {tmpdir} from 'node:os';
 import {resolve} from 'node:path';
 import {fileURLToPath, pathToFileURL} from 'node:url';
+import {browserTestHost} from './helpers/browser-test-host.mjs';
 
 // Real browser accessibility tree on the original preview, using synthetic
 // compiler-shaped Boolean values. This is not a screen-reader or native test.
@@ -43,7 +44,7 @@ const fixtures = [
     {id: 'boolean-accessibility/nonboolean-values-remain-text', action: list([row(0, text('True')), row(0, text('False')), row(3, text('0')), row(0, text(''))]), states: [], textValues: ['True', 'False', '0', '']},
 ];
 const cacheDir = await mkdtemp(resolve(tmpdir(), 'preview-boolean-browser-'));
-const server = await createServer({root, cacheDir, configFile: false, logLevel: 'error', resolve: {alias: {'~': resolve(root, 'src')}}, server: {host: '127.0.0.1', port: 0, fs: {allow: [root, realpathSync(resolve(root, 'node_modules')), cacheDir]}}});
+const server = await createServer({plugins: [browserTestHost()],root, cacheDir, configFile: false, logLevel: 'error', resolve: {alias: {'~': resolve(root, 'src')}}, server: {host: '127.0.0.1', port: 0, fs: {allow: [root, realpathSync(resolve(root, 'node_modules')), cacheDir]}}});
 let browser;
 try {
     await server.listen();

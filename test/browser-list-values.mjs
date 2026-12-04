@@ -7,6 +7,7 @@ import {createRequire} from 'node:module';
 import {tmpdir} from 'node:os';
 import {resolve} from 'node:path';
 import {fileURLToPath, pathToFileURL} from 'node:url';
+import {browserTestHost} from './helpers/browser-test-host.mjs';
 
 // Real browser / original renderer. Fixtures are synthetic specimens of the
 // compiler's typed List cells, plus explicit malformed/opaque preservation cases.
@@ -84,7 +85,7 @@ const fixtures = [
 ];
 
 const cacheDir = await mkdtemp(resolve(tmpdir(), 'preview-list-browser-'));
-const server = await createServer({root, cacheDir, configFile: false, logLevel: 'error',
+const server = await createServer({plugins: [browserTestHost()],root, cacheDir, configFile: false, logLevel: 'error',
     resolve: {alias: {'~': resolve(root, 'src')}},
     server: {host: '127.0.0.1', port: 0, fs: {allow: [root, realpathSync(resolve(root, 'node_modules')), cacheDir]}},
 });

@@ -6,19 +6,15 @@ import {realpathSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {resolve} from 'node:path';
 import {createServer} from 'vite';
+import {browserTestHost} from './helpers/browser-test-host.mjs';
 
 const root = resolve(process.env.PREVIEW_TEST_ROOT ?? '.');
 const cacheDir = await mkdtemp(resolve(tmpdir(), 'preview-browser-cache-'));
 const {chromium} = await import(process.env.PLAYWRIGHT_MODULE ?? 'playwright');
-const server = await createServer({
+const server = await createServer({plugins: [browserTestHost()],
     root, cacheDir, configFile: false, logLevel: 'error',
     resolve: {alias: {'~': resolve(root, 'src')}},
     server: {host: '127.0.0.1', port: 0, fs: {allow: [root, realpathSync(resolve(root, 'node_modules')), cacheDir]}},
-});
-server.middlewares.use((req, res, next) => {
-    if (req.url !== '/') return next();
-    res.setHeader('Content-Type', 'text/html');
-    res.end('<!doctype html><html><body><div id="shortcut-preview"></div></body></html>');
 });
 await server.listen();
 const browser = await chromium.launch({headless: true, executablePath: process.env.CHROMIUM_EXECUTABLE});
