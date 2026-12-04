@@ -91,7 +91,7 @@ export const Log = {
     info(...message: string[]) {
         Log.log('info', ...message);
     },
-    error(...message: string[]) {
+    error(...message: unknown[]) {
         Log.log('err', ...message);
     },
     fail(...message: string[]) {
@@ -103,7 +103,7 @@ export const Log = {
     debug(...message: string[]) {
         Log.log('debug', ...message);
     },
-    log(type: string, ...message: string[]) {
+    log(type: string, ...message: unknown[]) {
         const prefix = '[preview-shortcut]';
         switch (type) {
             case 'info':
@@ -137,6 +137,7 @@ export class ShortcutPreview {
     meta: boolean
     variables: boolean
     framework7: Framework7
+    private loadRevision = 0;
 
     constructor(options: PreviewOptions) {
         if (dev) {
@@ -170,6 +171,8 @@ export class ShortcutPreview {
     }
 
     load(data: string | ShortcutData) {
+        // A newly opened document supersedes every outstanding URL response.
+        this.loadRevision++;
         if (data instanceof ArrayBuffer) {
             // @ts-ignore
             this.data = parse(data);
@@ -193,16 +196,25 @@ export class ShortcutPreview {
         if (url) {
             this.url = url;
         }
+        const revision = ++this.loadRevision;
         fetch(this.url).then(response => {
+            if (revision !== this.loadRevision) return;
             if (response.status !== 200) {
                 Log.fail(`Unable to load shortcut (${response.status}): ${this.url}`);
             }
 
             return response.text();
         }).then(response => {
-            this.load(response);
+            if (revision !== this.loadRevision || response === undefined) return;
+            // load() advances the revision itself. Preserve its current parse
+            // errors without letting stale request failures report as current.
+            try {
+                this.load(response);
+            } catch (error) {
+                Log.error(error);
+            }
         }).catch(error => {
-            Log.error(error);
+            if (revision === this.loadRevision) Log.error(error);
         });
     }
 

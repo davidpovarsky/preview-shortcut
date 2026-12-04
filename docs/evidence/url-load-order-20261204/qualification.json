@@ -1,0 +1,142 @@
+{
+  "schema": "preview-url-load-order-bounded-qualification/1",
+  "implementation": {
+    "repository": "davidpovarsky/preview-shortcut",
+    "baseCommit": "faf46b12b87ac9862da0435dbc1f5d1e488435ce",
+    "canonicalCommit": "c49b06aa52fbfa4145448f85cfcfc97818f03be6",
+    "tree": "e07bd9d26ff5325067ac2386412b672173b67204",
+    "sourceSHA256": "e2e1b1937098057f2e18cf4d6767c412e44d3d4b41d1acc57086f26705ac2033",
+    "testSHA256": "e156811126e42fca00871a77b4f015340896746ee117eea74218bf7bd6627cb2",
+    "canonicalReadback": {
+      "allBlobEntries": 219,
+      "sourceBodiesCompared": 2,
+      "parentAndRefMatched": true
+    }
+  },
+  "actualExecution": {
+    "startedAt": "2026-12-04T11:46:50.089607+00:00",
+    "finishedAt": "2026-12-04T11:47:05.943696+00:00",
+    "receiptSHA256": "2d8a0c6f1e68cafe21c24ccd59d8ffdcd06b840b67dd7982e50667ecd8e2d664",
+    "driverSHA256": "e5eb59e587039b0eee0aea4cc37b444905775bdedd4e42c5e0f9f91da7bd1983",
+    "executedSourceHead": "faf46b12b87ac9862da0435dbc1f5d1e488435ce",
+    "candidateWasDirtySourceOverlay": true,
+    "candidateWasNotRestampedAsLaterCanonicalCommit": true,
+    "browserVersion": "158.0.8127.0",
+    "browserSHA256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+    "sourceInputCounts": [
+      218,
+      219
+    ],
+    "allInputsPreservedBeforeAfterAndAtIndependentReview": true,
+    "realHTTPRequestsPerSide": 10,
+    "HTTPEventsPerSide": 20,
+    "commands": [
+      {
+        "name": "typescript",
+        "exitCode": 0,
+        "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "production-build",
+        "exitCode": 0,
+        "stdoutSHA256": "f6e358126a0c61a044a755b14acaa75b9ed7c11a8d765aa358d1737fc99c2f3f",
+        "stderrSHA256": "7183c5772ce22dd4f13fdb16379a92dc495c2ea5ee035e7e5a3856f01ceedb48"
+      },
+      {
+        "name": "shared-presentation",
+        "exitCode": 0,
+        "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderrSHA256": "a6635b937e1891418a1f3c5cc7359f58129d602bb8bf3a27e06e043a48330dd8"
+      },
+      {
+        "name": "baseline-browser",
+        "exitCode": 1,
+        "stdoutSHA256": "4f781ad289248623446bdc3142d8dd6ced7fb7eb97379f49c6d9307e48641cac",
+        "stderrSHA256": "47d238caa57908c0f86267b3ebc212d5f315d960d2d0726d19ee23911e447a0f"
+      },
+      {
+        "name": "candidate-browser",
+        "exitCode": 0,
+        "stdoutSHA256": "4751337fc8004da336b7da496e97e23306df4fa80288f2108f6dd1a6075bad5c",
+        "stderrSHA256": "b5576aed93033d29f7037a6e80439e9f4d3eb2d38d9afd9377726f880adce9ef"
+      }
+    ],
+    "sharedPresentationByteExact": true,
+    "cases": [
+      {
+        "id": "url-load-order/latest-url-wins",
+        "baseline": "FAIL",
+        "candidate": "PASS"
+      },
+      {
+        "id": "url-load-order/direct-load-supersedes-url",
+        "baseline": "FAIL",
+        "candidate": "PASS"
+      },
+      {
+        "id": "url-load-order/pending-response-body-is-stale",
+        "baseline": "FAIL",
+        "candidate": "PASS"
+      },
+      {
+        "id": "url-load-order/stale-http-error-is-not-current",
+        "baseline": "FAIL",
+        "candidate": "PASS"
+      },
+      {
+        "id": "url-load-order/current-http-error-still-reported",
+        "baseline": "PASS",
+        "candidate": "PASS"
+      },
+      {
+        "id": "url-load-order/current-parse-error-still-reported",
+        "baseline": "PASS",
+        "candidate": "PASS"
+      },
+      {
+        "id": "url-load-order/instances-remain-independent",
+        "baseline": "PASS",
+        "candidate": "PASS"
+      }
+    ],
+    "uniqueCases": 7,
+    "candidateSkipped": 0,
+    "pageErrors": []
+  },
+  "retainedFailures": [
+    {
+      "attempt": "01",
+      "receiptSHA256": "80b6b78f42120cab3118ac5d937ae7672a75b5d1dde2b478a00869d94939193f",
+      "result": "TypeScript TS2345 before browser execution; logger argument annotations corrected without changing logger runtime."
+    },
+    {
+      "attempt": "02",
+      "receiptSHA256": "e3ff76396d2dd3bb53008f288befbea4dd0f8334773e6f284e879857be484c37",
+      "result": "Candidate six cases passed; two-instance control failed during Framework7 setup on both sides. Existing framework7 injection API used for the second instance; all seven IDs and assertions retained."
+    }
+  ],
+  "independentReviews": {
+    "source": "1ede122bae8d9beeb73cce36f6f5495229c865daeaa0780416706afe9b0ae4ce",
+    "typingDelta": "e909c28b8f941e86b44a505f63ccb63fc624995b230487d5bb272e28843d79dd",
+    "instanceSetupDelta": "12cc09d425a7b3199b77ed9fb03ba28e1306bf051ebd7383d156ad352d80d25d",
+    "originalExecution": "d27c6dce0b7d20a52bb0841210ae30b8f47e1d50c4fc7b7efa42f03cecc2769f",
+    "reviewerRerun": false
+  },
+  "privateOriginalCustody": {
+    "archiveSHA256": "a2ffea3e422fe832004301bfb14fa20046978e7d682a11c8867f3f833b73355b",
+    "archiveBytes": 155915,
+    "memberCount": 48,
+    "readbackReceiptSHA256": "e72d070627c2532708c2add1a6a6696f6dccb29dd7de7f29788ea9971cc2d842",
+    "allMemberHashesReadBack": true,
+    "rawArchivePublished": false
+  },
+  "scopeLimits": [
+    "Chromium158 uses the original Vite development-source fetch/parser/renderer with actual local HTTP responses. Production build passed separately; built dist was not executed.",
+    "No fetch, public load method, parser or renderer is mocked. Only HTTP response ordering and payloads are controlled.",
+    "JSON data, action order/count, every Nothing action, UUIDs, diagnostics and action catalog are asserted.",
+    "Existing public method return contracts and logger runtime are unchanged; renderer, value, catalog and other product modules are byte-identical.",
+    "No compiler execution, SwiftUI/native acceptance, Apple Shortcuts runtime, prior full-suite rerun, main adoption, site deployment or TestFlight credit.",
+    "Publication is two authored source files and two bounded summaries; it is not full simulator QA public-artifact provenance acceptance."
+  ]
+}
