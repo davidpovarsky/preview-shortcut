@@ -1,0 +1,31 @@
+{
+  "status": "FAIL",
+  "browser": "158.0.8127.0",
+  "sourceBytesPreserved": true,
+  "cases": [
+    {
+      "id": "boolean-accessibility/dictionary-true-false",
+      "status": "FAIL",
+      "error": "AssertionError [ERR_ASSERTION]: Every visible Boolean must expose its actual value in the accessibility tree\n+ actual - expected\n\n  [\n+   '',\n+   ''\n-   '- img \"True\"',\n-   '- img \"False\"'\n  ]\n\n    at file:///workspace/scratch/829c3c5d0c51/preview-boolean-accessibility-67096aab/test/browser-boolean-accessibility.mjs:117:20"
+    },
+    {
+      "id": "boolean-accessibility/list-true-false",
+      "status": "FAIL",
+      "error": "AssertionError [ERR_ASSERTION]: Every visible Boolean must expose its actual value in the accessibility tree\n+ actual - expected\n\n  [\n+   '',\n+   ''\n-   '- img \"True\"',\n-   '- img \"False\"'\n  ]\n\n    at file:///workspace/scratch/829c3c5d0c51/preview-boolean-accessibility-67096aab/test/browser-boolean-accessibility.mjs:117:20"
+    },
+    {
+      "id": "boolean-accessibility/nested-values",
+      "status": "FAIL",
+      "error": "AssertionError [ERR_ASSERTION]: Every visible Boolean must expose its actual value in the accessibility tree\n+ actual - expected\n\n  [\n+   '',\n+   ''\n-   '- img \"False\"',\n-   '- img \"True\"'\n  ]\n\n    at file:///workspace/scratch/829c3c5d0c51/preview-boolean-accessibility-67096aab/test/browser-boolean-accessibility.mjs:117:20"
+    },
+    {
+      "id": "boolean-accessibility/reload-replaces-state",
+      "status": "FAIL",
+      "error": "AssertionError [ERR_ASSERTION]: Every visible Boolean must expose its actual value in the accessibility tree\n+ actual - expected\n\n  [\n+   '',\n+   ''\n-   '- img \"False\"',\n-   '- img \"True\"'\n  ]\n\n    at file:///workspace/scratch/829c3c5d0c51/preview-boolean-accessibility-67096aab/test/browser-boolean-accessibility.mjs:117:20"
+    },
+    {
+      "id": "boolean-accessibility/nonboolean-values-remain-text",
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,864 @@
+{
+  "schema": "preview-boolean-accessibility-browser/1",
+  "startedAt": "2026-12-04T11:11:04.979Z",
+  "sourceCommit": "d95be6a4dbbf9674344e61aa4e1ed1eb86a967cb",
+  "sourceTree": "ff83799731a273ca79108de6a609fcc90d55dfa7",
+  "sourceStatus": "M src/value.ts\n?? test/browser-boolean-accessibility.mjs",
+  "inputsBefore": {
+    ".github/FUNDING.yml": "79de68931c1dc9751dcb53a6c315b22e7794eda7c803cac4cc61397c2bf1a37b",
+    ".github/workflows/vite.yml": "01ac56960f96a5f38189c00fc5fbd0626048dc5a1bc1912965457db6d5e9e329",
+    ".gitignore": "6a3c13226ec28872722a208d8f3940cb3916988c224ec084a9a71c1605204ee4",
+    "LICENSE": "4d5b61288a920c6265fa2b72c191320683a5712ec88385502726b0a3942e4aaa",
+    "README.md": "ac76e651bf0d93474754f9010cbd1e06f5722bd14bef0dadf6c7e3169add9e04",
+    "docs/evidence/dictionary-values-20261204/README.md": "d6e3c9e3035d20f3c812ac200b44aac98ad691003f544257b0bcc79c7579050f",
+    "docs/evidence/dictionary-values-20261204/build-output-inventory.json": "323c25843961f40360a148a06f27e04bc26b582fdcd660787d3efed53c0a93d2",
+    "docs/evidence/dictionary-values-20261204/canonical-source-binding.json": "23802fe96acc890f98ab7de7419bdfd3a284000447eb8a066e9380dd41ea26b5",
+    "docs/evidence/dictionary-values-20261204/original-inventory.json": "7256e82da281259142c79511c7f3ebe8b701e487aeb90353a66ed89feeff1d44",
+    "docs/evidence/dictionary-values-20261204/originals/dependency-identity.json": "219ff2a6bbc577fee93fd63be8221f8040eba60f4822e902c22ce2b0f4c44a99",
+    "docs/evidence/dictionary-values-20261204/originals/encoder-source-binding.json": "4533b91c86d4f96ebe512cddf5e1959d52372695f44e3586ea5621d790d8d450",
+    "docs/evidence/dictionary-values-20261204/originals/execution-inputs.final.json": "68199ff3e7aff3228225cc7b50c1bdefd3b80c5e7e9d47fc29fe9ee1fec0cbf4",
+    "docs/evidence/dictionary-values-20261204/originals/execution-inputs.final02.json": "be030a59419cf32d6e5030a9dfe53fca51e7098ff5986ebee9ce24a041ce71e7",
+    "docs/evidence/dictionary-values-20261204/originals/intake-findings.json": "5eb33f2545fd53ab51d408d0b85269bb71cea31dbbedb35253f6641acaf70d5a",
+    "docs/evidence/dictionary-values-20261204/originals/intake-probe.mjs": "e94b4ad8391cb108dfb250a801004cac0da1a184cfc93f4baa3be878e28548f1",
+    "docs/evidence/dictionary-values-20261204/originals/intake-probe.original.json": "ab2589cdb97044aa22ffa59ace812273f66d8d2a8dab30c069d0c7b8242a7031",
+    "docs/evidence/dictionary-values-20261204/originals/intake-probe02.mjs": "265afd108c2d0857ca041f532bebbbd750ee93bbb0d5b893776484fc695fb971",
+    "docs/evidence/dictionary-values-20261204/originals/intake-probe02.original.json": "b2ea34ab1695148b4839d8aab8d1b2cfbdff8928ff848445d88ec0be7576d4bf",
+    "docs/evidence/dictionary-values-20261204/originals/media-custody.original.json": "98f3236d5f87ea044582a9ca74a23e37b90fab4cbe7235e47f13fdc676e54551",
+    "docs/evidence/dictionary-values-20261204/originals/ownership-summary.json": "8ec6a6b7d87c1f664bc1f854cafafbcd0ff7d1b8806f8e750e8e3c6e53577c7b",
+    "docs/evidence/dictionary-values-20261204/originals/qualification01/result.original.json": "424ec68aba245d4358a06147e24a58e07c7fbe791cc52d15cee6f843525c389d",
+    "docs/evidence/dictionary-values-20261204/originals/qualification01/typescript.stderr.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/evidence/dictionary-values-20261204/originals/qualification01/typescript.stdout.original.txt": "d1aefb7019a88b26d75d4c4c4ec5f913881c290184747eca031b4b41763f7180",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/baseline-browser.stderr.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/baseline-browser.stdout.original.txt": "dbb2767c0b5d8bcb8b6d215c71957e9dd6d8cb04c5e34892c8cb97356bea8cd3",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/baseline-browser/result.original.json": "b7bc4ca330dc252615a4577d13b49caef46d02cf94f413ac40cab0f02d6c03a2",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/candidate-browser.stderr.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/candidate-browser.stdout.original.txt": "26ea558ad2287bdd5769252eebfad96ace78ffe75612bb05aac884deabd04533",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/candidate-browser/result.original.json": "b9bef7f6828d2ea23c9a3d08c1af9789f0ce56e6a708d38430124f4788135eba",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/presentation/presentation-receipt.json": "93a43d96fa33b6f605fca3c0501ab81aa7057814b901e860050cfd7bd658161f",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/presentation/presentation.json": "e5d7c9b0350feff5af8524fdd9f82f7be8e88f59cb566c62b3e885093410c1bf",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/production-build.stderr.original.txt": "7183c5772ce22dd4f13fdb16379a92dc495c2ea5ee035e7e5a3856f01ceedb48",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/production-build.stdout.original.txt": "fcf7beb381ee7a1c87b23c511f071ad7649a059f056377c834af96c5443b1b38",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/result.original.json": "b35a09111b67f64c725df0a06bd8f26b1059c5b5b160e47013e31eebe92bc9e1",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/shared-presentation.stderr.original.txt": "156334209c6a90af41ab991ea89f28cadb9476f8287203b9de490d5759513e53",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/shared-presentation.stdout.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/typescript.stderr.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/typescript.stdout.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/evidence/dictionary-values-20261204/originals/run-qualification.py": "5013281ca6236481ea1135bf77a9cbbb7ae1a52c3d237eec0f9d75c2a89d375a",
+    "docs/evidence/dictionary-values-20261204/originals/run-qualification02.py": "bda92322d60984f0b4cab4b388201e7c7739634d6ed365052dcb4393aa6d5e1b",
+    "docs/evidence/dictionary-values-20261204/originals/test-identities.json": "be419b04732714b08656f3f1f380171a16f6d10f4d77c4d97621c3feffde36b0",
+    "docs/evidence/dictionary-values-20261204/originals/windows-live.original.txt": "b0285243aec7149bc6b861d1ca230344783a97d5f4bb6639984af8cc32d19813",
+    "docs/evidence/dictionary-values-20261204/publication-preflight.json": "fcac2316415367b19628f23b33a98b0a95b6eb973c300e9fe3d15f245b3da402",
+    "docs/evidence/dictionary-values-20261204/reviews/preview-dictionary-values-execution-review.json": "43b34c2125ff0799f3ea8b21131d3cfe48aa836cd771fd745b6b3a528d922b28",
+    "docs/evidence/dictionary-values-20261204/reviews/preview-dictionary-values-source-review.json": "6561710d52e91fead7f1d777aa33140d737249c63fb88751caf754961f491681",
+    "docs/evidence/list-values-20261204/README.md": "630e207048d2fe8f2c618b0a123e9db7987d13f240d87609c9db41c432e34148",
+    "docs/evidence/list-values-20261204/build-output-inventory.json": "104a56b47af9ef6847f6143c27cf5fd7b816562f7ca42e282116c1a7444ad7dc",
+    "docs/evidence/list-values-20261204/canonical-source-binding.json": "332485fa5dbe36b67bf3c01728ba04fb4e826a04f01137a36e53c06588a59611",
+    "docs/evidence/list-values-20261204/original-inventory.json": "818637d6eae61304ff08e84d6717f21b256f29eaa3fad5f9a1ba61c1d9175d8f",
+    "docs/evidence/list-values-20261204/originals/dependency-identity.json": "f0e7b8384dd302de7daabb1b432862309ad9e5996d7be289e237699989848019",
+    "docs/evidence/list-values-20261204/originals/encoder-source-binding.json": "36fdb3f135bdbcf12c348b12bf71ffce0046de6a0c3b4bbb3fb4b8190026bab5",
+    "docs/evidence/list-values-20261204/originals/execution-inputs.final.json": "7bc2cde2bd8459b8ca5a6585be074200a76ccaecd582c305a1e80aa22f77c55d",
+    "docs/evidence/list-values-20261204/originals/intake-findings.json": "d791713e9849d7037d144ef1763d86438ba267f02dab00cb277fedfcec49d061",
+    "docs/evidence/list-values-20261204/originals/intake-probe.mjs": "581fc272a0683775f216d924b3f5e35ec0218454720ff29d53b98b46ba2dd83e",
+    "docs/evidence/list-values-20261204/originals/intake-probe.original.json": "8062ac8240d281ee24f9c48f3769df9ef6c9a3d74a754e2f1b6ba08797c280f6",
+    "docs/evidence/list-values-20261204/originals/local-admission.original.json": "d945b9bee702db2bcf2719581b2bf487653075c9be469cb07989b89af6981468",
+    "docs/evidence/list-values-20261204/originals/media-custody.original.json": "f4d6e8a3238cc0ac1295f5d83438683190f2becfe0a101a64a1fdb3a6d33077d",
+    "docs/evidence/list-values-20261204/originals/ownership-summary.json": "2bda285ae4054bfe9fa09c6c1f5ff64eae914f26ed1138e5ce4e2f120d567483",
+    "docs/evidence/list-values-20261204/originals/qualification01/baseline-browser.stderr.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/evidence/list-values-20261204/originals/qualification01/baseline-browser.stdout.original.txt": "27a7be3dc483e4b50a5aea944cf4d22efdaae7d90742cbee9546f10663b80c70",
+    "docs/evidence/list-values-20261204/originals/qualification01/baseline-browser/result.original.json": "121b5dde3ab0a70c2b4a12761119d6ccf68241b668ee84b63576fb3f0ab9888c",
+    "docs/evidence/list-values-20261204/originals/qualification01/candidate-browser.stderr.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/evidence/list-values-20261204/originals/qualification01/candidate-browser.stdout.original.txt": "f0f61a3569d266d2f8248cafc6056f432fada52d4095edffe9b34e520f9c2f66",
+    "docs/evidence/list-values-20261204/originals/qualification01/candidate-browser/result.original.json": "97a47a23d95468e52a26324f6e71e7813a754571996f641c0ebc72c027146b2a",
+    "docs/evidence/list-values-20261204/originals/qualification01/presentation/presentation-receipt.json": "93a43d96fa33b6f605fca3c0501ab81aa7057814b901e860050cfd7bd658161f",
+    "docs/evidence/list-values-20261204/originals/qualification01/presentation/presentation.json": "e5d7c9b0350feff5af8524fdd9f82f7be8e88f59cb566c62b3e885093410c1bf",
+    "docs/evidence/list-values-20261204/originals/qualification01/production-build.stderr.original.txt": "7183c5772ce22dd4f13fdb16379a92dc495c2ea5ee035e7e5a3856f01ceedb48",
+    "docs/evidence/list-values-20261204/originals/qualification01/production-build.stdout.original.txt": "93e3688096e91ac3549cad3637ecf2d369e746aa20633e7fd75c3d57559ba9af",
+    "docs/evidence/list-values-20261204/originals/qualification01/result.original.json": "fcadf3e9106101e17d1bea7bfa0db7cd0f208c84a57d1edf581b6f6719660629",
+    "docs/evidence/list-values-20261204/originals/qualification01/shared-presentation.stderr.original.txt": "156334209c6a90af41ab991ea89f28cadb9476f8287203b9de490d5759513e53",
+    "docs/evidence/list-values-20261204/originals/qualification01/shared-presentation.stdout.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/evidence/list-values-20261204/originals/qualification01/typescript.stderr.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/evidence/list-values-20261204/originals/qualification01/typescript.stdout.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/evidence/list-values-20261204/originals/run-qualification.py": "a43e847ebefd84ba31d07f4b3aa629df5d9a18cef4fffeaa1fe6034a6b61d393",
+    "docs/evidence/list-values-20261204/originals/test-identities.json": "3b12345e45d6f8cdcbf874fbbcb59261d95cc1001c83dcab6e26fa24b7c4d73c",
+    "docs/evidence/list-values-20261204/publication-preflight.json": "84bc833d1c6f76ab535c159e393099c51284aa1d47d27f648ffc903a2b7c0b72",
+    "docs/evidence/list-values-20261204/reviews/preview-list-values-execution-review.json": "d0b0f5e77a8b5a5501bc2a36b4fe0d58718b7358461cb3b99aeb9ebba7990512",
+    "docs/evidence/list-values-20261204/reviews/preview-list-values-source-review.json": "9deaf5638b7b08b6de3ea265a6ea26b5f15b827c7201766df86056b384ddad18",
+    "package.json": "52d16b5310a97c8d0a5650204199e4e20885e17b91fa05d0b6918a9dd129e3b3",
+    "presentation/presentation-receipt.json": "93a43d96fa33b6f605fca3c0501ab81aa7057814b901e860050cfd7bd658161f",
+    "presentation/presentation.json": "e5d7c9b0350feff5af8524fdd9f82f7be8e88f59cb566c62b3e885093410c1bf",
+    "scripts/export-presentation.mjs": "7f242a7c3d532fbaf2a6f224902fffe6887e73f5ba423123fa4866f680071412",
+    "src/action-icons.css": "8cc2cf635aa4de55862e17b03d87dd4b5f337f2b9287e388f0d065ce7a05107d",
+    "src/action-layout.ts": "6bddf203506e1ba518ddf9f75198268b5a6e8b4735acbd74ef3068b74d163fd2",
+    "src/actions.ts": "70f66fe887399f75ecf8c4e63b2a4b2e18e599b846cb50408b47bc4c7c0723e2",
+    "src/actions/add-to-variable.ts": "ef50fba38ec728ae7f03d1e98171b7eb93221705cedc8af6598bf1c10f535740",
+    "src/actions/ask-for-input.ts": "103d8219186dd7279285f525977342b29f6765ef70dd7d114a3d2d6c17d54764",
+    "src/actions/ask-llm.ts": "9668b15a78e3a930b9b1ddad2ec76cc35198941cb7ed42b2cca9136d56eff7c8",
+    "src/actions/base64-encode.ts": "bf80abe0e695a6e7dc7fcc9295fa48fca38b9bc85867bca152d2f72ced9ecb43",
+    "src/actions/calculate-expression.ts": "f8e20a26f82f29e7b1b5686cdd2b0144059918d5a8855ddaecab75c7afae58f2",
+    "src/actions/choose-from-list.ts": "853b982fb9cf5609eae7681b0c12532050bc094fc63f255d5c5ce059457cca47",
+    "src/actions/choose-from-menu.ts": "80e43228dcb8b35301d526bafe32dd839da7c396d8e3d5f0f8b3ea6fe20269c0",
+    "src/actions/combine-text.ts": "4b679efd1d42975410b093f694c390b448f010991513530602b5b1f6b40845c2",
+    "src/actions/comment.ts": "158cd319a8b54c62d5cc46c874f213431e6a268f0fa5fa334fff1a850f78e32b",
+    "src/actions/copy-to-clipboard.ts": "0a2ce76b2605a38071b328736949434a75e62689f93f901ce319d0610012452d",
+    "src/actions/count.ts": "3aacb2132ceeb18262d0525e1840652b9100012d323948eb211cae39944874e6",
+    "src/actions/create-folder.ts": "80632497082fc36a7456990092c656b27d626856aa2caabb1d6d1cbcb655115d",
+    "src/actions/date.ts": "46c600995da2dba2971c3a78f3cf1acaaaf5c2cabdfb6567d4c10107e86ae2e7",
+    "src/actions/delete-files.ts": "f6932321649a2e50cd906bc60ef8618c3036071ffdf26809fb6fcc812a5f0fe2",
+    "src/actions/detect-language.ts": "b302e494097c85d0cc88aae9c15a387fbbc4d0b92224431140d4222e68276202",
+    "src/actions/detect-text.ts": "ce09392b61f710a06199fcbbe5f679481658bc5916e7e3ff6557611480db962d",
+    "src/actions/dictionary.ts": "f6cf6f6c96f2da0a614a4eefcd01284e0a937fb3ae83e83dc79fbc6cc21e137c",
+    "src/actions/download-url.ts": "e2e14e90a7d167489f60e73d7539e8e47a7c895f46fc2542f8a2530cd73b72cd",
+    "src/actions/email-address.ts": "8db0d427fb359435e719b6db2ce6c8604a44c1d311215bbeec6550f11f499621",
+    "src/actions/file-select.ts": "4421baf9ec5e3ca116e50dd7d93195580fe193a4a362e0617919bcf90a7a2a06",
+    "src/actions/file.ts": "bd7e3e978e6034369f82baa30179acd7803a4afb4dbd99b4566484fc2196a278",
+    "src/actions/get-battery-level.ts": "7b93c4045ee616ef4f9950c7652f2c6cdb2f715d44b718b58e3c221e21fe06c6",
+    "src/actions/get-contents-of-webpage.ts": "603dfb1029b14b1848b9b191bd7f8e3307f92149f23710c52dda18c65fabb4c8",
+    "src/actions/get-device-details.ts": "b9c9a05d10284f109b48760fcde8ff1d75ca22b938aab5e52eaeb18ec0b12af8",
+    "src/actions/get-dictionary-value.ts": "728ea9c66adc3b6f925774a980dbb162738674b5721b56fa07238121ff2b0c5a",
+    "src/actions/get-dictionary.ts": "ad1f94360151b58b9683916eeddac5240f700ff41aff4a4bd73bbdb1603532d2",
+    "src/actions/get-file-from-folder.ts": "84457a477e2dc976bfc4dbe433c1f8acedf4f4137af810c743a604d5562375ff",
+    "src/actions/get-ip-address.ts": "2ab73177539964df92c54e354762ee8e6d55178f092a20015abfdb8f7303692d",
+    "src/actions/get-item-from-list.ts": "87b740fcebb09a8d7d4c31719f402e25d7e996cd67f6eae11383305d85a28138",
+    "src/actions/get-location.ts": "dd9d94f6057c8149f4f377f55e0bd366cdf10e1d3d962ccfb0f4bf1b38fdaef3",
+    "src/actions/get-numbers.ts": "d2a3333ee1b2c39e8cce375637ac12acc3ed2ae9094dc92294c823340387d58b",
+    "src/actions/get-shortcuts.ts": "0311aa62b0a3dab3b17a4d668779a9fe4168958b0acfca1e87ae89b5eef41e4a",
+    "src/actions/get-type.ts": "325606ac8431cdc7ead1e3bd6371747e51bc7e572a693613ee3c9dc884199174",
+    "src/actions/get-variable.ts": "287a28eecae63aaed3a0c4b2dd0674c668943c298e6ba38cbcb605ed7476e519",
+    "src/actions/if-otherwise.ts": "f2514f0b0992d532cfdb7e5276aea17a6e4b848bd6cc4d4e367e9df897ecb52a",
+    "src/actions/list.ts": "328122841ff7393844ac8a813b851b7eb011f0602a71f470de69f3e0886b31fa",
+    "src/actions/math.ts": "5e914b57492b8fe23070ad4d35d0e46770c59c6dccb4bd6b100357dac2561a90",
+    "src/actions/nothing.ts": "030e62732c0865d5e17fe33b91e990b417cc5c885a95df9f23c7ca5068ca37a5",
+    "src/actions/number.ts": "299b6315234854caa6825d3a0d8db21352f29fe9860a048806653de6dfdb4232",
+    "src/actions/open-app.ts": "af72831f2fea03b8863ded1baf3f5b88966d85008cab15d3c0551f4e48878085",
+    "src/actions/open-url.ts": "410b5e5556ce552ef07148aaf8d555b23b09f1eb54b17cd1fafd625e4a6bd095",
+    "src/actions/output.ts": "4e7237106d09894af88d3c67ca3534fffc433d744006b5adf6bf2a4628af921b",
+    "src/actions/phone-number.ts": "20af4469caed46ffd82ee29763035294a6f481fd89ddbb715f7345afc8bae7bb",
+    "src/actions/quicklook.ts": "00db87d3449c0bc6ff4f87e1540b36ef4db076b99958f06d3a059174f5594845",
+    "src/actions/repeat-with-each.ts": "4f599a848cfdb64983ce5af59e63761f2104dd6acd551069cdfd074ac54cf253",
+    "src/actions/repeat.ts": "064b00693828c605d7d698c42dfb67ca03296d91db53bdc2913b152e2f825019",
+    "src/actions/replace-text.ts": "4bd5c4af721bd92c8cd473336626b3ddb4bf9a150139c85dc2be8aeeccfadc6c",
+    "src/actions/run-shortcut.ts": "155659447b65500cb1503a801db81271137449901cca5ebed6c68486a7f9b556",
+    "src/actions/save-file.ts": "9da7a79512f1864054400cafeefa3d4ffd8d1182388fe58430ce15360458ad76",
+    "src/actions/save-to-camera-roll.ts": "bfd2d70cb6558abc0833c31fc9440563a7d4b65b5bedc0a5d19522b53d844ede",
+    "src/actions/select-photo.ts": "c6ac7edca9ac3a91b6b742020a95859557bc71bd337a79b0dddab23b8b3e4e90",
+    "src/actions/set-airplane-mode.ts": "ae205a00a0f8306c49554825b057a0a07ba089ab1e8220a1b2f3e618ff162243",
+    "src/actions/set-appearance.ts": "d0715ee8533645425fc1ee380c5470e05808f513b8d97f0de466d8658ce53b9e",
+    "src/actions/set-bluetooth.ts": "784c2b59a5344bf4164d8e5cfaf7e78c05f5a5e958c883933af7ba6aa45cd69b",
+    "src/actions/set-brightness.ts": "7bdded9054bdc769ac0e601ad855e7a7422d3de5fbd586ed52500e5f19d89b59",
+    "src/actions/set-cellulardata.ts": "44232cf83d4a77d80c6160c693d7967d68773aaf85f49ab8b5bba308b4174273",
+    "src/actions/set-dictionary-value.ts": "cce9ee2ff6767bdce43140f319484f19c923f0ef623116d366780abb558cfcb9",
+    "src/actions/set-focus-mode.ts": "e41cec191d9fc1c0ef8657db308d3b82d5f836ebd1c5c9100c5e226c52371bc1",
+    "src/actions/set-lower-power-mode.ts": "f35727cdc5714fb9c1e2596a72dceb287de74fd4c2841632c78ddb5ba8680d51",
+    "src/actions/set-name.ts": "d029ab01200f3f96d100f354ac2e722e02ee172f9bcd862d54cebfd46f0aecf1",
+    "src/actions/set-variable.ts": "ccc22caca58bb259136cbd2412fb5495387f7ac97697e0dbce16b3b9a36e6349",
+    "src/actions/set-volume.ts": "6746c810f05ab9f90dbc0cfa4f2ae913d0d12643c14c3aa8969d8f4aab7e0622",
+    "src/actions/set-wifi.ts": "eceff67369717c18644d8d38adf322e50f007b91d1de699b9e1106b3350e9b6a",
+    "src/actions/show-alert.ts": "bc0c49cf6a272624edfd1be312506c423e2ae2a83efa352caf76b01d40a67532",
+    "src/actions/show-notification.ts": "7edfe613857e173ada3e6dd478d59fdae76d22b7a48ffc227710681c32bbfe47",
+    "src/actions/show-result.ts": "051cd4a2af409b2e094c3bb75c112df04ff74782f2e8ffa94e8599707ef6f0c7",
+    "src/actions/show-webpage.ts": "0a507ec31e2e7d4f86971ab3cb673bfa0499142c44149d61c5bdd9c3e3c7a573",
+    "src/actions/split-text.ts": "87822e1c82191577591256a38eb969e801a5b5d5e88d7d27819aacc5f783d560",
+    "src/actions/stop.ts": "9f9b4baf158a88a5e0904c85aad2fa0d80646f2e0f82bdbe5a44836d671ffe9e",
+    "src/actions/text.ts": "936b06aabc3aaed104b116f330d8763a4c5791829002a39a9c32369fc5901eea",
+    "src/actions/translate.ts": "b931e69b2bf6461cd31acde1446e4fa5ef41ac5ee0c4f18ebbb41dfce313a1d0",
+    "src/actions/url-encode.ts": "13e393861730b354fb2f29006c7f366d2142dc0a2f6df8f13c37641dfd58e3ad",
+    "src/actions/url.ts": "97467de7398748803c8b1803ffecc9fa7c1ef740ea05f06b1838f8bcd5fa24f6",
+    "src/actions/wait.ts": "94124021cc02a2ff63279766917d6ea387465bd26201a0248dd69b5be156400c",
+    "src/colors.ts": "4ff008fa1aa0fca4997258592259c922fc67d5eeaa119efb0c3122f6f082e4c2",
+    "src/dictionary-value.ts": "bb817db3aa423496ca6f0cc691c7426559d853f79f823a992c420f27ff76b7a5",
+    "src/element.ts": "402798016a501e4f94a2e9fd1789f434ba9352c8fea17aff9c241e8653ea8518",
+    "src/generic-card.ts": "ef5ba5c47c00e56ef1735d79a73fdfce4d7d2d07f55d56c3fb56d50c911c1a79",
+    "src/main.ts": "7188c04ea2511243b7a4450248f1b2277987cbb1f6afba3782be9526764d14fa",
+    "src/metadata.ts": "e836cc97a64a9f8c66b3ea02e92f09b04af96fc328468e51a213c16f6ce4c668",
+    "src/presentation.ts": "f764ac2a5f446a9c29d8cb8172a3ed35d5fd45a18f5de87728cd48781fb7fedd",
+    "src/render.ts": "ee5342fc451732fc614820ea924396b3c9f6dee37e80166a9670ace66f5226ef",
+    "src/shortcut-icons/LICENSE": "9dc6c8508e9be0605e86d494e3c1fcd22b1a2f3caddd98f7a21a4761cd88364d",
+    "src/shortcut-icons/README.md": "56d14a92522b559107f9ed3e5fba1731f5b8d39d7000bdfe4de68b33be589fd5",
+    "src/shortcut-icons/VENDORED.md": "f4a400e402df4470113697aa6bea9ecd09802a6396ba3ea07f1af39581b29aa2",
+    "src/shortcut-icons/demo.html": "3d0c857eb18560cd2577999d871dc4ad95d7e0fbc27fc32931259203918766ac",
+    "src/shortcut-icons/ios12-glyphs.png": "4f08a531e684f8d1e2c1a30db8a3111dcfcc9437cbf234e3a3249006a6862f2f",
+    "src/shortcut-icons/ios13-glyphs.png": "ed7ffae230c60bd42a71f439578de27e44c401751ba9bd235af788346bbf4159",
+    "src/shortcut-icons/ios14-glyphs.png": "05363d27ab272d81df371573ac5e115d3cd4cd398815377e3d6bbbb00994a9af",
+    "src/shortcut-icons/ios15-glyphs.png": "9f5469e593917d89552a8d9dba0817bbb6bf5fac47d97c97f8d538ff6f858e6b",
+    "src/shortcut-icons/ios16-glyphs.png": "e15a1ea503eb16959916a29fe70c31d3ceec39e4e3963b0a581721b2d45dd034",
+    "src/shortcut-icons/ios17-glyphs.png": "54a9b1af3727b7e61b2c599fd60f1a23e36e3e33af283a177fd2751b9d006c38",
+    "src/shortcut-icons/ios18-glyphs.png": "4d82dabc3364b79c73b26ca1e90d07276acaf5ae57b327b501082913f240d16b",
+    "src/shortcut-icons/ios26-glyphs.png": "873d001d6e52df157095d4bfb8e22dcde2dc6753303662efde60ba5e7958ee97",
+    "src/shortcut-icons/shortcut-icons.css": "b413900ff9ba023eebb75680f5a4cba4088397bb3a3ee14f86f15454a005b3ea",
+    "src/style.css": "1a47339c5aeaac779da528e43862fefdd38d0929090eb16d468f3ea83002e9e9",
+    "src/token-string.ts": "4ba615ea5f1bda20f83a26b92f593a30fb299be75619cc4696f2ee0d8d8c0a30",
+    "src/value.ts": "fa026873997eb1e5a048cfb92b579c15bba9e04a32c511e845f1397e83fd4e10",
+    "test/action-layout.test.ts": "af0b97db0b48d4892c80c1e3dfa95e61f551297ce1f6577716bece06a27d7ba8",
+    "test/browser-boolean-accessibility.mjs": "916be514202746a6f3a17d64eeaa766d0955b4255938b0e4dda24b90afbccb32",
+    "test/browser-dictionary-values.mjs": "12007b879f51d81a3083a4cd1bc5740ecf920c7dbd09dee4d3dfd2adef20ea55",
+    "test/browser-list-values.mjs": "0eb9b8cc9fcc4fb03e722f3bb88fe6a4919c1764f6c9d1c4015d3006017aaa18",
+    "test/browser-preview-regression.mjs": "713064e9822a69a8f48ee167c0aa207d5cc6ad2efbc88783a53ae53773be61de",
+    "test/generic-card.test.ts": "d1eb1dba7152771dc5d7aa8c6dcbdcaf6e0ed40d0702f126f10c40cec8bc0abc",
+    "test/metadata.test.ts": "2c91899c102ed5fb130c023bf69ce655e83b7f04b0d01299c6e42bf436188673",
+    "test/presentation.test.ts": "65637fb31cb4301ff22d31fadd701796eb612b49aa80491e58bdf74c1350c512",
+    "test/token-string.test.ts": "ca72543b97ae376046aae75c721535395ea81d7878118b9e480e490fdb1b066c",
+    "tsconfig.json": "79b1d4afa45c1134b9d5facc2a0014d00b0bfba2d4600af0f5ce740ff1ea24be",
+    "vite.config.ts": "d54d4be2bc6199f392d8dae2ddf12a9ea69bd473c6ef3d08e41dd2edd39d8515",
+    "yarn.lock": "cfd1c26f9e7500b808832d953ab644be2692ef7f6eb74cc503bbad8e584b55ef"
+  },
+  "testSourceSHA256": "916be514202746a6f3a17d64eeaa766d0955b4255938b0e4dda24b90afbccb32",
+  "browserSHA256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+  "cases": [
+    {
+      "id": "boolean-accessibility/dictionary-true-false",
+      "status": "PASS",
+      "fixture": {
+        "id": "boolean-accessibility/dictionary-true-false",
+        "action": {
+          "WFWorkflowActionIdentifier": "is.workflow.actions.dictionary",
+          "WFWorkflowActionParameters": {
+            "WFItems": {
+              "WFSerializationType": "WFDictionaryFieldValue",
+              "Value": {
+                "WFDictionaryFieldValueItems": [
+                  {
+                    "WFKey": {
+                      "WFSerializationType": "WFTextTokenString",
+                      "Value": {
+                        "string": "enabled"
+                      }
+                    },
+                    "WFItemType": 4,
+                    "WFValue": {
+                      "WFSerializationType": "WFNumberSubstitutableState",
+                      "Value": true
+                    }
+                  },
+                  {
+                    "WFKey": {
+                      "WFSerializationType": "WFTextTokenString",
+                      "Value": {
+                        "string": "disabled"
+                      }
+                    },
+                    "WFItemType": 4,
+                    "WFValue": {
+                      "WFSerializationType": "WFNumberSubstitutableState",
+                      "Value": false
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "states": [
+          true,
+          false
+        ],
+        "screenshot": true
+      },
+      "actual": {
+        "sourcePreserved": true,
+        "catalogPreserved": true,
+        "count": "3 actions",
+        "cards": 3,
+        "indices": [
+          "0",
+          "1",
+          "2"
+        ],
+        "IDs": [
+          "action-00000000-0000-4000-8000-000000000001",
+          "action-00000000-0000-4000-8000-000000000002",
+          ""
+        ],
+        "lastTitle": "Nothing",
+        "diagnostics": [],
+        "states": [
+          true,
+          false
+        ],
+        "textValues": []
+      },
+      "accessibleValues": [
+        "- img \"True\"",
+        "- img \"False\""
+      ],
+      "keyboard": [
+        {
+          "before": true,
+          "focused": false,
+          "after": true
+        },
+        {
+          "before": false,
+          "focused": false,
+          "after": false
+        }
+      ],
+      "cardAccessibility": "- list:\n  - listitem: book_fill Dictionary\n  - table:\n    - rowgroup:\n      - row \"Key Type Value\":\n        - columnheader \"Key\"\n        - columnheader \"Type\"\n        - columnheader \"Value\"\n  - text: enabled Boolean\n  - img \"True\"\n  - text: disabled Boolean\n  - img \"False\"\n  - text: 2 items",
+      "screenshot": {
+        "path": "dictionary-true-false.png",
+        "sha256": "9bcb9f7ac634c168d51c6075f05dd588af0b069f257e61dc00e0c523d5d50437"
+      }
+    },
+    {
+      "id": "boolean-accessibility/list-true-false",
+      "status": "PASS",
+      "fixture": {
+        "id": "boolean-accessibility/list-true-false",
+        "action": {
+          "WFWorkflowActionIdentifier": "is.workflow.actions.list",
+          "WFWorkflowActionParameters": {
+            "WFItems": [
+              {
+                "WFItemType": 4,
+                "WFValue": {
+                  "WFSerializationType": "WFNumberSubstitutableState",
+                  "Value": true
+                }
+              },
+              {
+                "WFItemType": 4,
+                "WFValue": {
+                  "WFSerializationType": "WFNumberSubstitutableState",
+                  "Value": false
+                }
+              }
+            ]
+          }
+        },
+        "states": [
+          true,
+          false
+        ]
+      },
+      "actual": {
+        "sourcePreserved": true,
+        "catalogPreserved": true,
+        "count": "3 actions",
+        "cards": 3,
+        "indices": [
+          "0",
+          "1",
+          "2"
+        ],
+        "IDs": [
+          "action-00000000-0000-4000-8000-000000000001",
+          "action-00000000-0000-4000-8000-000000000002",
+          ""
+        ],
+        "lastTitle": "Nothing",
+        "diagnostics": [],
+        "states": [
+          true,
+          false
+        ],
+        "textValues": [
+          "",
+          ""
+        ]
+      },
+      "accessibleValues": [
+        "- img \"True\"",
+        "- img \"False\""
+      ],
+      "keyboard": [
+        {
+          "before": true,
+          "focused": false,
+          "after": true
+        },
+        {
+          "before": false,
+          "focused": false,
+          "after": false
+        }
+      ],
+      "cardAccessibility": "- list:\n  - listitem: list_bullet List\n  - list:\n    - listitem:\n      - img \"True\"\n    - listitem:\n      - img \"False\"\n  - text: 2 items"
+    },
+    {
+      "id": "boolean-accessibility/nested-values",
+      "status": "PASS",
+      "fixture": {
+        "id": "boolean-accessibility/nested-values",
+        "action": {
+          "WFWorkflowActionIdentifier": "is.workflow.actions.list",
+          "WFWorkflowActionParameters": {
+            "WFItems": [
+              {
+                "WFItemType": 1,
+                "WFValue": {
+                  "WFSerializationType": "WFDictionaryFieldValue",
+                  "Value": {
+                    "WFDictionaryFieldValueItems": [
+                      {
+                        "WFKey": {
+                          "WFSerializationType": "WFTextTokenString",
+                          "Value": {
+                            "string": "nested"
+                          }
+                        },
+                        "WFItemType": 4,
+                        "WFValue": {
+                          "WFSerializationType": "WFNumberSubstitutableState",
+                          "Value": false
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "WFItemType": 2,
+                "WFValue": {
+                  "WFSerializationType": "WFArrayParameterState",
+                  "Value": [
+                    {
+                      "WFItemType": 4,
+                      "WFValue": {
+                        "WFSerializationType": "WFNumberSubstitutableState",
+                        "Value": true
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "states": [
+          false,
+          true
+        ],
+        "expand": true
+      },
+      "actual": {
+        "sourcePreserved": true,
+        "catalogPreserved": true,
+        "count": "3 actions",
+        "cards": 3,
+        "indices": [
+          "0",
+          "1",
+          "2"
+        ],
+        "IDs": [
+          "action-00000000-0000-4000-8000-000000000001",
+          "action-00000000-0000-4000-8000-000000000002",
+          ""
+        ],
+        "lastTitle": "Nothing",
+        "diagnostics": [],
+        "states": [
+          false,
+          true
+        ],
+        "textValues": [
+          "Item 1Dictionary1 itemsnestedBoolean",
+          "Item 2Array1 itemsItem 1Boolean"
+        ]
+      },
+      "accessibleValues": [
+        "- img \"False\"",
+        "- img \"True\""
+      ],
+      "keyboard": [
+        {
+          "before": false,
+          "focused": false,
+          "after": false
+        },
+        {
+          "before": true,
+          "focused": false,
+          "after": true
+        }
+      ],
+      "cardAccessibility": "- list:\n  - listitem: list_bullet List\n  - list:\n    - listitem:\n      - text: Item 1 Dictionary 1 items nested Boolean\n      - img \"False\"\n    - listitem:\n      - text: Item 2 Array 1 items Item 1 Boolean\n      - img \"True\"\n  - text: 2 items"
+    },
+    {
+      "id": "boolean-accessibility/reload-replaces-state",
+      "status": "PASS",
+      "fixture": {
+        "id": "boolean-accessibility/reload-replaces-state",
+        "action": {
+          "WFWorkflowActionIdentifier": "is.workflow.actions.list",
+          "WFWorkflowActionParameters": {
+            "WFItems": [
+              {
+                "WFItemType": 4,
+                "WFValue": {
+                  "WFSerializationType": "WFNumberSubstitutableState",
+                  "Value": true
+                }
+              },
+              {
+                "WFItemType": 4,
+                "WFValue": {
+                  "WFSerializationType": "WFNumberSubstitutableState",
+                  "Value": false
+                }
+              }
+            ]
+          }
+        },
+        "reload": {
+          "WFWorkflowActionIdentifier": "is.workflow.actions.list",
+          "WFWorkflowActionParameters": {
+            "WFItems": [
+              {
+                "WFItemType": 4,
+                "WFValue": {
+                  "WFSerializationType": "WFNumberSubstitutableState",
+                  "Value": false
+                }
+              },
+              {
+                "WFItemType": 4,
+                "WFValue": {
+                  "WFSerializationType": "WFNumberSubstitutableState",
+                  "Value": true
+                }
+              }
+            ]
+          }
+        },
+        "states": [
+          false,
+          true
+        ]
+      },
+      "beforeReload": [
+        true,
+        false
+      ],
+      "actual": {
+        "sourcePreserved": true,
+        "catalogPreserved": true,
+        "count": "3 actions",
+        "cards": 3,
+        "indices": [
+          "0",
+          "1",
+          "2"
+        ],
+        "IDs": [
+          "action-00000000-0000-4000-8000-000000000001",
+          "action-00000000-0000-4000-8000-000000000002",
+          ""
+        ],
+        "lastTitle": "Nothing",
+        "diagnostics": [],
+        "states": [
+          false,
+          true
+        ],
+        "textValues": [
+          "",
+          ""
+        ]
+      },
+      "accessibleValues": [
+        "- img \"False\"",
+        "- img \"True\""
+      ],
+      "keyboard": [
+        {
+          "before": false,
+          "focused": false,
+          "after": false
+        },
+        {
+          "before": true,
+          "focused": false,
+          "after": true
+        }
+      ],
+      "cardAccessibility": "- list:\n  - listitem: list_bullet List\n  - list:\n    - listitem:\n      - img \"False\"\n    - listitem:\n      - img \"True\"\n  - text: 2 items"
+    },
+    {
+      "id": "boolean-accessibility/nonboolean-values-remain-text",
+      "status": "PASS",
+      "fixture": {
+        "id": "boolean-accessibility/nonboolean-values-remain-text",
+        "action": {
+          "WFWorkflowActionIdentifier": "is.workflow.actions.list",
+          "WFWorkflowActionParameters": {
+            "WFItems": [
+              {
+                "WFItemType": 0,
+                "WFValue": {
+                  "WFSerializationType": "WFTextTokenString",
+                  "Value": {
+                    "string": "True"
+                  }
+                }
+              },
+              {
+                "WFItemType": 0,
+                "WFValue": {
+                  "WFSerializationType": "WFTextTokenString",
+                  "Value": {
+                    "string": "False"
+                  }
+                }
+              },
+              {
+                "WFItemType": 3,
+                "WFValue": {
+                  "WFSerializationType": "WFTextTokenString",
+                  "Value": {
+                    "string": "0"
+                  }
+                }
+              },
+              {
+                "WFItemType": 0,
+                "WFValue": {
+                  "WFSerializationType": "WFTextTokenString",
+                  "Value": {
+                    "string": ""
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "states": [],
+        "textValues": [
+          "True",
+          "False",
+          "0",
+          ""
+        ]
+      },
+      "actual": {
+        "sourcePreserved": true,
+        "catalogPreserved": true,
+        "count": "3 actions",
+        "cards": 3,
+        "indices": [
+          "0",
+          "1",
+          "2"
+        ],
+        "IDs": [
+          "action-00000000-0000-4000-8000-000000000001",
+          "action-00000000-0000-4000-8000-000000000002",
+          ""
+        ],
+        "lastTitle": "Nothing",
+        "diagnostics": [],
+        "states": [],
+        "textValues": [
+          "True",
+          "False",
+          "0",
+          ""
+        ]
+      },
+      "accessibleValues": [],
+      "keyboard": [],
+      "cardAccessibility": "- list:\n  - listitem: list_bullet List\n  - list:\n    - listitem: \"True\"\n    - listitem: \"False\"\n    - listitem: \"0\"\n    - listitem\n  - text: 4 items"
+    }
+  ],
+  "pageErrors": [],
+  "status": "PASS_ACTUAL_RENDERER",
+  "browserVersion": "158.0.8127.0",
+  "inputsAfter": {
+    ".github/FUNDING.yml": "79de68931c1dc9751dcb53a6c315b22e7794eda7c803cac4cc61397c2bf1a37b",
+    ".github/workflows/vite.yml": "01ac56960f96a5f38189c00fc5fbd0626048dc5a1bc1912965457db6d5e9e329",
+    ".gitignore": "6a3c13226ec28872722a208d8f3940cb3916988c224ec084a9a71c1605204ee4",
+    "LICENSE": "4d5b61288a920c6265fa2b72c191320683a5712ec88385502726b0a3942e4aaa",
+    "README.md": "ac76e651bf0d93474754f9010cbd1e06f5722bd14bef0dadf6c7e3169add9e04",
+    "docs/evidence/dictionary-values-20261204/README.md": "d6e3c9e3035d20f3c812ac200b44aac98ad691003f544257b0bcc79c7579050f",
+    "docs/evidence/dictionary-values-20261204/build-output-inventory.json": "323c25843961f40360a148a06f27e04bc26b582fdcd660787d3efed53c0a93d2",
+    "docs/evidence/dictionary-values-20261204/canonical-source-binding.json": "23802fe96acc890f98ab7de7419bdfd3a284000447eb8a066e9380dd41ea26b5",
+    "docs/evidence/dictionary-values-20261204/original-inventory.json": "7256e82da281259142c79511c7f3ebe8b701e487aeb90353a66ed89feeff1d44",
+    "docs/evidence/dictionary-values-20261204/originals/dependency-identity.json": "219ff2a6bbc577fee93fd63be8221f8040eba60f4822e902c22ce2b0f4c44a99",
+    "docs/evidence/dictionary-values-20261204/originals/encoder-source-binding.json": "4533b91c86d4f96ebe512cddf5e1959d52372695f44e3586ea5621d790d8d450",
+    "docs/evidence/dictionary-values-20261204/originals/execution-inputs.final.json": "68199ff3e7aff3228225cc7b50c1bdefd3b80c5e7e9d47fc29fe9ee1fec0cbf4",
+    "docs/evidence/dictionary-values-20261204/originals/execution-inputs.final02.json": "be030a59419cf32d6e5030a9dfe53fca51e7098ff5986ebee9ce24a041ce71e7",
+    "docs/evidence/dictionary-values-20261204/originals/intake-findings.json": "5eb33f2545fd53ab51d408d0b85269bb71cea31dbbedb35253f6641acaf70d5a",
+    "docs/evidence/dictionary-values-20261204/originals/intake-probe.mjs": "e94b4ad8391cb108dfb250a801004cac0da1a184cfc93f4baa3be878e28548f1",
+    "docs/evidence/dictionary-values-20261204/originals/intake-probe.original.json": "ab2589cdb97044aa22ffa59ace812273f66d8d2a8dab30c069d0c7b8242a7031",
+    "docs/evidence/dictionary-values-20261204/originals/intake-probe02.mjs": "265afd108c2d0857ca041f532bebbbd750ee93bbb0d5b893776484fc695fb971",
+    "docs/evidence/dictionary-values-20261204/originals/intake-probe02.original.json": "b2ea34ab1695148b4839d8aab8d1b2cfbdff8928ff848445d88ec0be7576d4bf",
+    "docs/evidence/dictionary-values-20261204/originals/media-custody.original.json": "98f3236d5f87ea044582a9ca74a23e37b90fab4cbe7235e47f13fdc676e54551",
+    "docs/evidence/dictionary-values-20261204/originals/ownership-summary.json": "8ec6a6b7d87c1f664bc1f854cafafbcd0ff7d1b8806f8e750e8e3c6e53577c7b",
+    "docs/evidence/dictionary-values-20261204/originals/qualification01/result.original.json": "424ec68aba245d4358a06147e24a58e07c7fbe791cc52d15cee6f843525c389d",
+    "docs/evidence/dictionary-values-20261204/originals/qualification01/typescript.stderr.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/evidence/dictionary-values-20261204/originals/qualification01/typescript.stdout.original.txt": "d1aefb7019a88b26d75d4c4c4ec5f913881c290184747eca031b4b41763f7180",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/baseline-browser.stderr.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/baseline-browser.stdout.original.txt": "dbb2767c0b5d8bcb8b6d215c71957e9dd6d8cb04c5e34892c8cb97356bea8cd3",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/baseline-browser/result.original.json": "b7bc4ca330dc252615a4577d13b49caef46d02cf94f413ac40cab0f02d6c03a2",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/candidate-browser.stderr.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/candidate-browser.stdout.original.txt": "26ea558ad2287bdd5769252eebfad96ace78ffe75612bb05aac884deabd04533",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/candidate-browser/result.original.json": "b9bef7f6828d2ea23c9a3d08c1af9789f0ce56e6a708d38430124f4788135eba",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/presentation/presentation-receipt.json": "93a43d96fa33b6f605fca3c0501ab81aa7057814b901e860050cfd7bd658161f",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/presentation/presentation.json": "e5d7c9b0350feff5af8524fdd9f82f7be8e88f59cb566c62b3e885093410c1bf",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/production-build.stderr.original.txt": "7183c5772ce22dd4f13fdb16379a92dc495c2ea5ee035e7e5a3856f01ceedb48",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/production-build.stdout.original.txt": "fcf7beb381ee7a1c87b23c511f071ad7649a059f056377c834af96c5443b1b38",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/result.original.json": "b35a09111b67f64c725df0a06bd8f26b1059c5b5b160e47013e31eebe92bc9e1",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/shared-presentation.stderr.original.txt": "156334209c6a90af41ab991ea89f28cadb9476f8287203b9de490d5759513e53",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/shared-presentation.stdout.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/typescript.stderr.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/evidence/dictionary-values-20261204/originals/qualification02/typescript.stdout.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/evidence/dictionary-values-20261204/originals/run-qualification.py": "5013281ca6236481ea1135bf77a9cbbb7ae1a52c3d237eec0f9d75c2a89d375a",
+    "docs/evidence/dictionary-values-20261204/originals/run-qualification02.py": "bda92322d60984f0b4cab4b388201e7c7739634d6ed365052dcb4393aa6d5e1b",
+    "docs/evidence/dictionary-values-20261204/originals/test-identities.json": "be419b04732714b08656f3f1f380171a16f6d10f4d77c4d97621c3feffde36b0",
+    "docs/evidence/dictionary-values-20261204/originals/windows-live.original.txt": "b0285243aec7149bc6b861d1ca230344783a97d5f4bb6639984af8cc32d19813",
+    "docs/evidence/dictionary-values-20261204/publication-preflight.json": "fcac2316415367b19628f23b33a98b0a95b6eb973c300e9fe3d15f245b3da402",
+    "docs/evidence/dictionary-values-20261204/reviews/preview-dictionary-values-execution-review.json": "43b34c2125ff0799f3ea8b21131d3cfe48aa836cd771fd745b6b3a528d922b28",
+    "docs/evidence/dictionary-values-20261204/reviews/preview-dictionary-values-source-review.json": "6561710d52e91fead7f1d777aa33140d737249c63fb88751caf754961f491681",
+    "docs/evidence/list-values-20261204/README.md": "630e207048d2fe8f2c618b0a123e9db7987d13f240d87609c9db41c432e34148",
+    "docs/evidence/list-values-20261204/build-output-inventory.json": "104a56b47af9ef6847f6143c27cf5fd7b816562f7ca42e282116c1a7444ad7dc",
+    "docs/evidence/list-values-20261204/canonical-source-binding.json": "332485fa5dbe36b67bf3c01728ba04fb4e826a04f01137a36e53c06588a59611",
+    "docs/evidence/list-values-20261204/original-inventory.json": "818637d6eae61304ff08e84d6717f21b256f29eaa3fad5f9a1ba61c1d9175d8f",
+    "docs/evidence/list-values-20261204/originals/dependency-identity.json": "f0e7b8384dd302de7daabb1b432862309ad9e5996d7be289e237699989848019",
+    "docs/evidence/list-values-20261204/originals/encoder-source-binding.json": "36fdb3f135bdbcf12c348b12bf71ffce0046de6a0c3b4bbb3fb4b8190026bab5",
+    "docs/evidence/list-values-20261204/originals/execution-inputs.final.json": "7bc2cde2bd8459b8ca5a6585be074200a76ccaecd582c305a1e80aa22f77c55d",
+    "docs/evidence/list-values-20261204/originals/intake-findings.json": "d791713e9849d7037d144ef1763d86438ba267f02dab00cb277fedfcec49d061",
+    "docs/evidence/list-values-20261204/originals/intake-probe.mjs": "581fc272a0683775f216d924b3f5e35ec0218454720ff29d53b98b46ba2dd83e",
+    "docs/evidence/list-values-20261204/originals/intake-probe.original.json": "8062ac8240d281ee24f9c48f3769df9ef6c9a3d74a754e2f1b6ba08797c280f6",
+    "docs/evidence/list-values-20261204/originals/local-admission.original.json": "d945b9bee702db2bcf2719581b2bf487653075c9be469cb07989b89af6981468",
+    "docs/evidence/list-values-20261204/originals/media-custody.original.json": "f4d6e8a3238cc0ac1295f5d83438683190f2becfe0a101a64a1fdb3a6d33077d",
+    "docs/evidence/list-values-20261204/originals/ownership-summary.json": "2bda285ae4054bfe9fa09c6c1f5ff64eae914f26ed1138e5ce4e2f120d567483",
+    "docs/evidence/list-values-20261204/originals/qualification01/baseline-browser.stderr.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/evidence/list-values-20261204/originals/qualification01/baseline-browser.stdout.original.txt": "27a7be3dc483e4b50a5aea944cf4d22efdaae7d90742cbee9546f10663b80c70",
+    "docs/evidence/list-values-20261204/originals/qualification01/baseline-browser/result.original.json": "121b5dde3ab0a70c2b4a12761119d6ccf68241b668ee84b63576fb3f0ab9888c",
+    "docs/evidence/list-values-20261204/originals/qualification01/candidate-browser.stderr.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/evidence/list-values-20261204/originals/qualification01/candidate-browser.stdout.original.txt": "f0f61a3569d266d2f8248cafc6056f432fada52d4095edffe9b34e520f9c2f66",
+    "docs/evidence/list-values-20261204/originals/qualification01/candidate-browser/result.original.json": "97a47a23d95468e52a26324f6e71e7813a754571996f641c0ebc72c027146b2a",
+    "docs/evidence/list-values-20261204/originals/qualification01/presentation/presentation-receipt.json": "93a43d96fa33b6f605fca3c0501ab81aa7057814b901e860050cfd7bd658161f",
+    "docs/evidence/list-values-20261204/originals/qualification01/presentation/presentation.json": "e5d7c9b0350feff5af8524fdd9f82f7be8e88f59cb566c62b3e885093410c1bf",
+    "docs/evidence/list-values-20261204/originals/qualification01/production-build.stderr.original.txt": "7183c5772ce22dd4f13fdb16379a92dc495c2ea5ee035e7e5a3856f01ceedb48",
+    "docs/evidence/list-values-20261204/originals/qualification01/production-build.stdout.original.txt": "93e3688096e91ac3549cad3637ecf2d369e746aa20633e7fd75c3d57559ba9af",
+    "docs/evidence/list-values-20261204/originals/qualification01/result.original.json": "fcadf3e9106101e17d1bea7bfa0db7cd0f208c84a57d1edf581b6f6719660629",
+    "docs/evidence/list-values-20261204/originals/qualification01/shared-presentation.stderr.original.txt": "156334209c6a90af41ab991ea89f28cadb9476f8287203b9de490d5759513e53",
+    "docs/evidence/list-values-20261204/originals/qualification01/shared-presentation.stdout.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/evidence/list-values-20261204/originals/qualification01/typescript.stderr.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/evidence/list-values-20261204/originals/qualification01/typescript.stdout.original.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/evidence/list-values-20261204/originals/run-qualification.py": "a43e847ebefd84ba31d07f4b3aa629df5d9a18cef4fffeaa1fe6034a6b61d393",
+    "docs/evidence/list-values-20261204/originals/test-identities.json": "3b12345e45d6f8cdcbf874fbbcb59261d95cc1001c83dcab6e26fa24b7c4d73c",
+    "docs/evidence/list-values-20261204/publication-preflight.json": "84bc833d1c6f76ab535c159e393099c51284aa1d47d27f648ffc903a2b7c0b72",
+    "docs/evidence/list-values-20261204/reviews/preview-list-values-execution-review.json": "d0b0f5e77a8b5a5501bc2a36b4fe0d58718b7358461cb3b99aeb9ebba7990512",
+    "docs/evidence/list-values-20261204/reviews/preview-list-values-source-review.json": "9deaf5638b7b08b6de3ea265a6ea26b5f15b827c7201766df86056b384ddad18",
+    "package.json": "52d16b5310a97c8d0a5650204199e4e20885e17b91fa05d0b6918a9dd129e3b3",
+    "presentation/presentation-receipt.json": "93a43d96fa33b6f605fca3c0501ab81aa7057814b901e860050cfd7bd658161f",
+    "presentation/presentation.json": "e5d7c9b0350feff5af8524fdd9f82f7be8e88f59cb566c62b3e885093410c1bf",
+    "scripts/export-presentation.mjs": "7f242a7c3d532fbaf2a6f224902fffe6887e73f5ba423123fa4866f680071412",
+    "src/action-icons.css": "8cc2cf635aa4de55862e17b03d87dd4b5f337f2b9287e388f0d065ce7a05107d",
+    "src/action-layout.ts": "6bddf203506e1ba518ddf9f75198268b5a6e8b4735acbd74ef3068b74d163fd2",
+    "src/actions.ts": "70f66fe887399f75ecf8c4e63b2a4b2e18e599b846cb50408b47bc4c7c0723e2",
+    "src/actions/add-to-variable.ts": "ef50fba38ec728ae7f03d1e98171b7eb93221705cedc8af6598bf1c10f535740",
+    "src/actions/ask-for-input.ts": "103d8219186dd7279285f525977342b29f6765ef70dd7d114a3d2d6c17d54764",
+    "src/actions/ask-llm.ts": "9668b15a78e3a930b9b1ddad2ec76cc35198941cb7ed42b2cca9136d56eff7c8",
+    "src/actions/base64-encode.ts": "bf80abe0e695a6e7dc7fcc9295fa48fca38b9bc85867bca152d2f72ced9ecb43",
+    "src/actions/calculate-expression.ts": "f8e20a26f82f29e7b1b5686cdd2b0144059918d5a8855ddaecab75c7afae58f2",
+    "src/actions/choose-from-list.ts": "853b982fb9cf5609eae7681b0c12532050bc094fc63f255d5c5ce059457cca47",
+    "src/actions/choose-from-menu.ts": "80e43228dcb8b35301d526bafe32dd839da7c396d8e3d5f0f8b3ea6fe20269c0",
+    "src/actions/combine-text.ts": "4b679efd1d42975410b093f694c390b448f010991513530602b5b1f6b40845c2",
+    "src/actions/comment.ts": "158cd319a8b54c62d5cc46c874f213431e6a268f0fa5fa334fff1a850f78e32b",
+    "src/actions/copy-to-clipboard.ts": "0a2ce76b2605a38071b328736949434a75e62689f93f901ce319d0610012452d",
+    "src/actions/count.ts": "3aacb2132ceeb18262d0525e1840652b9100012d323948eb211cae39944874e6",
+    "src/actions/create-folder.ts": "80632497082fc36a7456990092c656b27d626856aa2caabb1d6d1cbcb655115d",
+    "src/actions/date.ts": "46c600995da2dba2971c3a78f3cf1acaaaf5c2cabdfb6567d4c10107e86ae2e7",
+    "src/actions/delete-files.ts": "f6932321649a2e50cd906bc60ef8618c3036071ffdf26809fb6fcc812a5f0fe2",
+    "src/actions/detect-language.ts": "b302e494097c85d0cc88aae9c15a387fbbc4d0b92224431140d4222e68276202",
+    "src/actions/detect-text.ts": "ce09392b61f710a06199fcbbe5f679481658bc5916e7e3ff6557611480db962d",
+    "src/actions/dictionary.ts": "f6cf6f6c96f2da0a614a4eefcd01284e0a937fb3ae83e83dc79fbc6cc21e137c",
+    "src/actions/download-url.ts": "e2e14e90a7d167489f60e73d7539e8e47a7c895f46fc2542f8a2530cd73b72cd",
+    "src/actions/email-address.ts": "8db0d427fb359435e719b6db2ce6c8604a44c1d311215bbeec6550f11f499621",
+    "src/actions/file-select.ts": "4421baf9ec5e3ca116e50dd7d93195580fe193a4a362e0617919bcf90a7a2a06",
+    "src/actions/file.ts": "bd7e3e978e6034369f82baa30179acd7803a4afb4dbd99b4566484fc2196a278",
+    "src/actions/get-battery-level.ts": "7b93c4045ee616ef4f9950c7652f2c6cdb2f715d44b718b58e3c221e21fe06c6",
+    "src/actions/get-contents-of-webpage.ts": "603dfb1029b14b1848b9b191bd7f8e3307f92149f23710c52dda18c65fabb4c8",
+    "src/actions/get-device-details.ts": "b9c9a05d10284f109b48760fcde8ff1d75ca22b938aab5e52eaeb18ec0b12af8",
+    "src/actions/get-dictionary-value.ts": "728ea9c66adc3b6f925774a980dbb162738674b5721b56fa07238121ff2b0c5a",
+    "src/actions/get-dictionary.ts": "ad1f94360151b58b9683916eeddac5240f700ff41aff4a4bd73bbdb1603532d2",
+    "src/actions/get-file-from-folder.ts": "84457a477e2dc976bfc4dbe433c1f8acedf4f4137af810c743a604d5562375ff",
+    "src/actions/get-ip-address.ts": "2ab73177539964df92c54e354762ee8e6d55178f092a20015abfdb8f7303692d",
+    "src/actions/get-item-from-list.ts": "87b740fcebb09a8d7d4c31719f402e25d7e996cd67f6eae11383305d85a28138",
+    "src/actions/get-location.ts": "dd9d94f6057c8149f4f377f55e0bd366cdf10e1d3d962ccfb0f4bf1b38fdaef3",
+    "src/actions/get-numbers.ts": "d2a3333ee1b2c39e8cce375637ac12acc3ed2ae9094dc92294c823340387d58b",
+    "src/actions/get-shortcuts.ts": "0311aa62b0a3dab3b17a4d668779a9fe4168958b0acfca1e87ae89b5eef41e4a",
+    "src/actions/get-type.ts": "325606ac8431cdc7ead1e3bd6371747e51bc7e572a693613ee3c9dc884199174",
+    "src/actions/get-variable.ts": "287a28eecae63aaed3a0c4b2dd0674c668943c298e6ba38cbcb605ed7476e519",
+    "src/actions/if-otherwise.ts": "f2514f0b0992d532cfdb7e5276aea17a6e4b848bd6cc4d4e367e9df897ecb52a",
+    "src/actions/list.ts": "328122841ff7393844ac8a813b851b7eb011f0602a71f470de69f3e0886b31fa",
+    "src/actions/math.ts": "5e914b57492b8fe23070ad4d35d0e46770c59c6dccb4bd6b100357dac2561a90",
+    "src/actions/nothing.ts": "030e62732c0865d5e17fe33b91e990b417cc5c885a95df9f23c7ca5068ca37a5",
+    "src/actions/number.ts": "299b6315234854caa6825d3a0d8db21352f29fe9860a048806653de6dfdb4232",
+    "src/actions/open-app.ts": "af72831f2fea03b8863ded1baf3f5b88966d85008cab15d3c0551f4e48878085",
+    "src/actions/open-url.ts": "410b5e5556ce552ef07148aaf8d555b23b09f1eb54b17cd1fafd625e4a6bd095",
+    "src/actions/output.ts": "4e7237106d09894af88d3c67ca3534fffc433d744006b5adf6bf2a4628af921b",
+    "src/actions/phone-number.ts": "20af4469caed46ffd82ee29763035294a6f481fd89ddbb715f7345afc8bae7bb",
+    "src/actions/quicklook.ts": "00db87d3449c0bc6ff4f87e1540b36ef4db076b99958f06d3a059174f5594845",
+    "src/actions/repeat-with-each.ts": "4f599a848cfdb64983ce5af59e63761f2104dd6acd551069cdfd074ac54cf253",
+    "src/actions/repeat.ts": "064b00693828c605d7d698c42dfb67ca03296d91db53bdc2913b152e2f825019",
+    "src/actions/replace-text.ts": "4bd5c4af721bd92c8cd473336626b3ddb4bf9a150139c85dc2be8aeeccfadc6c",
+    "src/actions/run-shortcut.ts": "155659447b65500cb1503a801db81271137449901cca5ebed6c68486a7f9b556",
+    "src/actions/save-file.ts": "9da7a79512f1864054400cafeefa3d4ffd8d1182388fe58430ce15360458ad76",
+    "src/actions/save-to-camera-roll.ts": "bfd2d70cb6558abc0833c31fc9440563a7d4b65b5bedc0a5d19522b53d844ede",
+    "src/actions/select-photo.ts": "c6ac7edca9ac3a91b6b742020a95859557bc71bd337a79b0dddab23b8b3e4e90",
+    "src/actions/set-airplane-mode.ts": "ae205a00a0f8306c49554825b057a0a07ba089ab1e8220a1b2f3e618ff162243",
+    "src/actions/set-appearance.ts": "d0715ee8533645425fc1ee380c5470e05808f513b8d97f0de466d8658ce53b9e",
+    "src/actions/set-bluetooth.ts": "784c2b59a5344bf4164d8e5cfaf7e78c05f5a5e958c883933af7ba6aa45cd69b",
+    "src/actions/set-brightness.ts": "7bdded9054bdc769ac0e601ad855e7a7422d3de5fbd586ed52500e5f19d89b59",
+    "src/actions/set-cellulardata.ts": "44232cf83d4a77d80c6160c693d7967d68773aaf85f49ab8b5bba308b4174273",
+    "src/actions/set-dictionary-value.ts": "cce9ee2ff6767bdce43140f319484f19c923f0ef623116d366780abb558cfcb9",
+    "src/actions/set-focus-mode.ts": "e41cec191d9fc1c0ef8657db308d3b82d5f836ebd1c5c9100c5e226c52371bc1",
+    "src/actions/set-lower-power-mode.ts": "f35727cdc5714fb9c1e2596a72dceb287de74fd4c2841632c78ddb5ba8680d51",
+    "src/actions/set-name.ts": "d029ab01200f3f96d100f354ac2e722e02ee172f9bcd862d54cebfd46f0aecf1",
+    "src/actions/set-variable.ts": "ccc22caca58bb259136cbd2412fb5495387f7ac97697e0dbce16b3b9a36e6349",
+    "src/actions/set-volume.ts": "6746c810f05ab9f90dbc0cfa4f2ae913d0d12643c14c3aa8969d8f4aab7e0622",
+    "src/actions/set-wifi.ts": "eceff67369717c18644d8d38adf322e50f007b91d1de699b9e1106b3350e9b6a",
+    "src/actions/show-alert.ts": "bc0c49cf6a272624edfd1be312506c423e2ae2a83efa352caf76b01d40a67532",
+    "src/actions/show-notification.ts": "7edfe613857e173ada3e6dd478d59fdae76d22b7a48ffc227710681c32bbfe47",
+    "src/actions/show-result.ts": "051cd4a2af409b2e094c3bb75c112df04ff74782f2e8ffa94e8599707ef6f0c7",
+    "src/actions/show-webpage.ts": "0a507ec31e2e7d4f86971ab3cb673bfa0499142c44149d61c5bdd9c3e3c7a573",
+    "src/actions/split-text.ts": "87822e1c82191577591256a38eb969e801a5b5d5e88d7d27819aacc5f783d560",
+    "src/actions/stop.ts": "9f9b4baf158a88a5e0904c85aad2fa0d80646f2e0f82bdbe5a44836d671ffe9e",
+    "src/actions/text.ts": "936b06aabc3aaed104b116f330d8763a4c5791829002a39a9c32369fc5901eea",
+    "src/actions/translate.ts": "b931e69b2bf6461cd31acde1446e4fa5ef41ac5ee0c4f18ebbb41dfce313a1d0",
+    "src/actions/url-encode.ts": "13e393861730b354fb2f29006c7f366d2142dc0a2f6df8f13c37641dfd58e3ad",
+    "src/actions/url.ts": "97467de7398748803c8b1803ffecc9fa7c1ef740ea05f06b1838f8bcd5fa24f6",
+    "src/actions/wait.ts": "94124021cc02a2ff63279766917d6ea387465bd26201a0248dd69b5be156400c",
+    "src/colors.ts": "4ff008fa1aa0fca4997258592259c922fc67d5eeaa119efb0c3122f6f082e4c2",
+    "src/dictionary-value.ts": "bb817db3aa423496ca6f0cc691c7426559d853f79f823a992c420f27ff76b7a5",
+    "src/element.ts": "402798016a501e4f94a2e9fd1789f434ba9352c8fea17aff9c241e8653ea8518",
+    "src/generic-card.ts": "ef5ba5c47c00e56ef1735d79a73fdfce4d7d2d07f55d56c3fb56d50c911c1a79",
+    "src/main.ts": "7188c04ea2511243b7a4450248f1b2277987cbb1f6afba3782be9526764d14fa",
+    "src/metadata.ts": "e836cc97a64a9f8c66b3ea02e92f09b04af96fc328468e51a213c16f6ce4c668",
+    "src/presentation.ts": "f764ac2a5f446a9c29d8cb8172a3ed35d5fd45a18f5de87728cd48781fb7fedd",
+    "src/render.ts": "ee5342fc451732fc614820ea924396b3c9f6dee37e80166a9670ace66f5226ef",
+    "src/shortcut-icons/LICENSE": "9dc6c8508e9be0605e86d494e3c1fcd22b1a2f3caddd98f7a21a4761cd88364d",
+    "src/shortcut-icons/README.md": "56d14a92522b559107f9ed3e5fba1731f5b8d39d7000bdfe4de68b33be589fd5",
+    "src/shortcut-icons/VENDORED.md": "f4a400e402df4470113697aa6bea9ecd09802a6396ba3ea07f1af39581b29aa2",
+    "src/shortcut-icons/demo.html": "3d0c857eb18560cd2577999d871dc4ad95d7e0fbc27fc32931259203918766ac",
+    "src/shortcut-icons/ios12-glyphs.png": "4f08a531e684f8d1e2c1a30db8a3111dcfcc9437cbf234e3a3249006a6862f2f",
+    "src/shortcut-icons/ios13-glyphs.png": "ed7ffae230c60bd42a71f439578de27e44c401751ba9bd235af788346bbf4159",
+    "src/shortcut-icons/ios14-glyphs.png": "05363d27ab272d81df371573ac5e115d3cd4cd398815377e3d6bbbb00994a9af",
+    "src/shortcut-icons/ios15-glyphs.png": "9f5469e593917d89552a8d9dba0817bbb6bf5fac47d97c97f8d538ff6f858e6b",
+    "src/shortcut-icons/ios16-glyphs.png": "e15a1ea503eb16959916a29fe70c31d3ceec39e4e3963b0a581721b2d45dd034",
+    "src/shortcut-icons/ios17-glyphs.png": "54a9b1af3727b7e61b2c599fd60f1a23e36e3e33af283a177fd2751b9d006c38",
+    "src/shortcut-icons/ios18-glyphs.png": "4d82dabc3364b79c73b26ca1e90d07276acaf5ae57b327b501082913f240d16b",
+    "src/shortcut-icons/ios26-glyphs.png": "873d001d6e52df157095d4bfb8e22dcde2dc6753303662efde60ba5e7958ee97",
+    "src/shortcut-icons/shortcut-icons.css": "b413900ff9ba023eebb75680f5a4cba4088397bb3a3ee14f86f15454a005b3ea",
+    "src/style.css": "1a47339c5aeaac779da528e43862fefdd38d0929090eb16d468f3ea83002e9e9",
+    "src/token-string.ts": "4ba615ea5f1bda20f83a26b92f593a30fb299be75619cc4696f2ee0d8d8c0a30",
+    "src/value.ts": "fa026873997eb1e5a048cfb92b579c15bba9e04a32c511e845f1397e83fd4e10",
+    "test/action-layout.test.ts": "af0b97db0b48d4892c80c1e3dfa95e61f551297ce1f6577716bece06a27d7ba8",
+    "test/browser-boolean-accessibility.mjs": "916be514202746a6f3a17d64eeaa766d0955b4255938b0e4dda24b90afbccb32",
+    "test/browser-dictionary-values.mjs": "12007b879f51d81a3083a4cd1bc5740ecf920c7dbd09dee4d3dfd2adef20ea55",
+    "test/browser-list-values.mjs": "0eb9b8cc9fcc4fb03e722f3bb88fe6a4919c1764f6c9d1c4015d3006017aaa18",
+    "test/browser-preview-regression.mjs": "713064e9822a69a8f48ee167c0aa207d5cc6ad2efbc88783a53ae53773be61de",
+    "test/generic-card.test.ts": "d1eb1dba7152771dc5d7aa8c6dcbdcaf6e0ed40d0702f126f10c40cec8bc0abc",
+    "test/metadata.test.ts": "2c91899c102ed5fb130c023bf69ce655e83b7f04b0d01299c6e42bf436188673",
+    "test/presentation.test.ts": "65637fb31cb4301ff22d31fadd701796eb612b49aa80491e58bdf74c1350c512",
+    "test/token-string.test.ts": "ca72543b97ae376046aae75c721535395ea81d7878118b9e480e490fdb1b066c",
+    "tsconfig.json": "79b1d4afa45c1134b9d5facc2a0014d00b0bfba2d4600af0f5ce740ff1ea24be",
+    "vite.config.ts": "d54d4be2bc6199f392d8dae2ddf12a9ea69bd473c6ef3d08e41dd2edd39d8515",
+    "yarn.lock": "cfd1c26f9e7500b808832d953ab644be2692ef7f6eb74cc503bbad8e584b55ef"
+  },
+  "sourceBytesPreserved": true,
+  "finishedAt": "2026-12-04T11:11:07.110Z"
+}

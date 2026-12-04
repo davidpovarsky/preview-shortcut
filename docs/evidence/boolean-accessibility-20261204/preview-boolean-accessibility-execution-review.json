@@ -1,0 +1,142 @@
+{
+  "schema": "preview-boolean-accessibility-execution-review/1",
+  "reviewer": "/root/shared_presentation — agent-66531c3ee654421b83ce2b6917f6df98",
+  "reviewedAt": "2026-12-04T11:12:29.427149+00:00",
+  "status": "PASS_BOUNDED_ORIGINAL_EXECUTION_REVIEW",
+  "sourceReview": {
+    "path": "preview-boolean-accessibility-source-review.json",
+    "sha256": "da438f89dbd7f30b3bc9c1b18edf08d747b1eadb51b2b8a34ce808c708875076"
+  },
+  "originalQualificationReceiptSHA256": "7605e8205093889bbcbe813336e62b392327f2bb0f0d2047874f98c603f11784",
+  "originalResults": {
+    "baseline-browser": {
+      "receiptSHA256": "02867779dd5d64285e15222fdea56aed05bf49415af6c390f13a0abc58771cd0",
+      "status": "FAIL",
+      "sourceCommit": "d95be6a4dbbf9674344e61aa4e1ed1eb86a967cb",
+      "sourceTree": "ff83799731a273ca79108de6a609fcc90d55dfa7",
+      "sourceStatus": "",
+      "inputCount": 194
+    },
+    "candidate-browser": {
+      "receiptSHA256": "92ff4a16faddb501fbc4238b816306a1aa4e78ac317b9e5e3ac56e2ed127e2bf",
+      "status": "PASS_ACTUAL_RENDERER",
+      "sourceCommit": "d95be6a4dbbf9674344e61aa4e1ed1eb86a967cb",
+      "sourceTree": "ff83799731a273ca79108de6a609fcc90d55dfa7",
+      "sourceStatus": "M src/value.ts\n?? test/browser-boolean-accessibility.mjs",
+      "inputCount": 195
+    }
+  },
+  "actualTests": {
+    "identities": [
+      "boolean-accessibility/dictionary-true-false",
+      "boolean-accessibility/list-true-false",
+      "boolean-accessibility/nested-values",
+      "boolean-accessibility/reload-replaces-state",
+      "boolean-accessibility/nonboolean-values-remain-text"
+    ],
+    "baseline": {
+      "failedAtMissingAXAssertion": 4,
+      "controlPassed": 1
+    },
+    "candidate": {
+      "passed": 5,
+      "skipped": 0,
+      "pageErrors": 0
+    }
+  },
+  "checks": [
+    "All ten original command streams match their recorded SHA256; strict TypeScript, Vite production build and original shared exporter exited0.",
+    "All baseline and candidate file memberships and input bytes match original before/after maps and the current isolated worktrees.",
+    "All four baseline failures occur at the intended accessibility-value assertion, after source/catalog/count/UUID/state invariants pass; no setup or unrelated failure used as causality.",
+    "All five candidate cases pass on the same original browser executable, source harness and fixture identities; no baseline receipt was rewritten.",
+    "The complete card accessibility snapshots contain the new True/False img names for Dictionary, List and expanded Framework7 nested values.",
+    "Reload replaces true/false with false/true; non-Boolean True/False/0/empty values retain identical baseline/candidate text and card accessibility.",
+    "The hidden checkbox focus attempt never gains focus or changes checked state on either side; keyboard mutation is not claimed as the defect.",
+    "All three cards, real action count, indices, UUIDs, Nothing, source snapshots, shared catalog and empty diagnostics are preserved in every case.",
+    "Both generated presentation files remain byte-identical to both source trees; the Dictionary PNGs are byte-identical."
+  ],
+  "commandStreams": [
+    {
+      "name": "typescript.stdout.original.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "typescript.stderr.original.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "production-build.stdout.original.txt",
+      "bytes": 10186,
+      "sha256": "38590f8170748227914896233bb2961a1d7ceddc2ae3c33d30f84f9ccb3b9cdd"
+    },
+    {
+      "name": "production-build.stderr.original.txt",
+      "bytes": 395,
+      "sha256": "1936380dc9adcf39a502759cfdbbc8dba4203a46d0074fb0dee3ad4a81328536"
+    },
+    {
+      "name": "shared-presentation.stdout.original.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "shared-presentation.stderr.original.txt",
+      "bytes": 180,
+      "sha256": "a6635b937e1891418a1f3c5cc7359f58129d602bb8bf3a27e06e043a48330dd8"
+    },
+    {
+      "name": "baseline-browser.stdout.original.txt",
+      "bytes": 1998,
+      "sha256": "9af2ca7e0361d22625dcd1384645fbc43d443ceaa4bedaa244c8e6ca09de90b0"
+    },
+    {
+      "name": "baseline-browser.stderr.original.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "candidate-browser.stdout.original.txt",
+      "bytes": 586,
+      "sha256": "83d9fd7613437e4126b9e536a728152ab1d07e5b97b3e9457a56a2ca726eedc7"
+    },
+    {
+      "name": "candidate-browser.stderr.original.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "browser": {
+    "version": "158.0.8127.0",
+    "sha256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af"
+  },
+  "inputCounts": {
+    "baseline-browser": 194,
+    "candidate-browser": 195
+  },
+  "screenshot": {
+    "bytes": 26726,
+    "sha256": "9bcb9f7ac634c168d51c6075f05dd588af0b069f257e61dc00e0c523d5d50437",
+    "baselineCandidateByteEqual": true
+  },
+  "sourceHashes": {
+    "src/value.ts": "fa026873997eb1e5a048cfb92b579c15bba9e04a32c511e845f1397e83fd4e10",
+    "test/browser-boolean-accessibility.mjs": "916be514202746a6f3a17d64eeaa766d0955b4255938b0e4dda24b90afbccb32",
+    "src/actions/list.ts": "328122841ff7393844ac8a813b851b7eb011f0602a71f470de69f3e0886b31fa",
+    "src/render.ts": "ee5342fc451732fc614820ea924396b3c9f6dee37e80166a9670ace66f5226ef",
+    "src/dictionary-value.ts": "bb817db3aa423496ca6f0cc691c7426559d853f79f823a992c420f27ff76b7a5",
+    "src/token-string.ts": "4ba615ea5f1bda20f83a26b92f593a30fb299be75619cc4696f2ee0d8d8c0a30",
+    "src/style.css": "1a47339c5aeaac779da528e43862fefdd38d0929090eb16d468f3ea83002e9e9",
+    "presentation/presentation.json": "e5d7c9b0350feff5af8524fdd9f82f7be8e88f59cb566c62b3e885093410c1bf",
+    "presentation/presentation-receipt.json": "93a43d96fa33b6f605fca3c0501ab81aa7057814b901e860050cfd7bd658161f"
+  },
+  "findings": [],
+  "limitations": [
+    "Read-only evidence review; no compile, browser or native run by the reviewer.",
+    "Actual Chromium accessibility-tree execution does not claim a screen-reader session, native SwiftUI acceptance, iOS runtime or deployment.",
+    "The browser exercises original source modules through Vite; production build success is verified separately, not claimed as a deployed artifact test.",
+    "Original candidate receipt retains d95be HEAD with its dirty source/test overlay; subsequent canonical commit binding must remain separate.",
+    "Raw images stay in private custody under the owner publication policy."
+  ]
+}
