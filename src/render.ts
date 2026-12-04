@@ -9,6 +9,8 @@ import type {DictionaryItem} from "~/actions/dictionary";
 import {applyStyles, renderClass, renderElement, renderText} from "~/element";
 import {Colors} from "~/colors";
 import {actionHeaderPresentation} from "~/presentation";
+import {layoutActions} from "~/action-layout";
+import type {PresentationDiagnostic} from "~/action-layout";
 
 export let container: HTMLElement;
 export let containers: HTMLElement[] = [];
@@ -33,39 +35,54 @@ export function renderShortcut(actionData: Array<ActionData>) {
     }
 
     shortcutActions = actionData;
-
+    const root = container;
+    resetContainers();
+    lastAction = undefined;
+    const layout = layoutActions(shortcutActions, actions);
+    const diagnostics: PresentationDiagnostic[] = [];
+    const layoutWarnings = new Map<number, PresentationDiagnostic[]>();
+    for (const diagnostic of layout.diagnostics) {
+        const warnings = layoutWarnings.get(diagnostic.actionIndex) ?? [];
+        warnings.push(diagnostic);
+        layoutWarnings.set(diagnostic.actionIndex, warnings);
+    }
     actionIndex = 0;
     actionTotal = shortcutActions.length;
-    for (const action of shortcutActions) {
-        actionIndex++;
-
-        let identifier = action.WFWorkflowActionIdentifier.replace('is.workflow.actions.', '');
-        let params = action.WFWorkflowActionParameters;
-        // @ts-ignore
-        const controlFlowMode = params?.['WFControlFlowMode'];
-        if (controlFlowMode === controlFlowEnd || controlFlowMode == controlFlowItem) {
-            prevContainer();
+    for (const placement of layout.placements) {
+        const action = shortcutActions[placement.actionIndex];
+        actionIndex = placement.actionIndex + 1;
+        while (containerIndex > placement.depth) prevContainer();
+        const identifier = action.WFWorkflowActionIdentifier.replace(/^is\.workflow\.actions\./, '');
+        const warnings = [...(layoutWarnings.get(placement.actionIndex) ?? [])];
+        const card = renderAction(identifier, action, warnings);
+        diagnostics.push(...warnings);
+        card.setAttribute('data-action-index', String(placement.actionIndex));
+        for (const diagnostic of warnings) {
+            const warning = renderElement('div', {
+                className: 'sp-presentation-diagnostic',
+                innerText: diagnostic.message,
+                role: 'note',
+            });
+            card.appendChild(warning);
         }
-        if (containerIndex === 0) {
-            resetContainers();
-        }
-
-        container.appendChild(
-            renderAction(identifier, action)
-        );
-
-        if (controlFlowMode === controlFlowStart || controlFlowMode === controlFlowItem) {
+        container.appendChild(card);
+        if (placement.role === 'start' || placement.role === 'branch') {
             newContainer();
         }
     }
+    // Even an incomplete group must return the complete root to its caller.
+    container = root;
+    resetContainers();
+    root.setAttribute('data-action-count', String(layout.actionCount));
     if (dev) {
         console.groupEnd();
     }
+    return diagnostics;
 }
 
 export function resetContainers() {
-    containers = [];
-    containers.push(container);
+    containers = [container];
+    containerIndex = 0;
 }
 
 export function newContainer() {
@@ -76,10 +93,11 @@ export function newContainer() {
 }
 
 export function prevContainer() {
-    if (containers.length === 1) {
+    if (containerIndex === 0) {
         return;
     }
     container = containers[--containerIndex];
+    containers.length = containerIndex + 1;
 }
 
 export function setContainer(newContainer: HTMLElement) {
@@ -111,7 +129,7 @@ export function getActionByUUID(uuid: string): ActionDefinition | null {
     return null;
 }
 
-function renderAction(identifier: string, action: ActionData): Node {
+function renderAction(identifier: string, action: ActionData, diagnostics: PresentationDiagnostic[]): HTMLElement {
     if (dev) {
         console.group(`(${actionIndex}/${actionTotal}) Render ${action.WFWorkflowActionIdentifier}`);
     }
@@ -150,14 +168,23 @@ function renderAction(identifier: string, action: ActionData): Node {
         }
     }
     if (actionData && actionData.render) {
-        card.innerHTML = renderCardContent(actionData.render(card, action.WFWorkflowActionParameters ?? [])).outerHTML;
-
-        if (dev) {
-            console.log('Rendered by definition function.');
-            console.groupEnd();
+        try {
+            card.appendChild(renderCardContent(actionData.render(card, action.WFWorkflowActionParameters ?? {})));
+            if (dev) {
+                console.log('Rendered by definition function.');
+                console.groupEnd();
+            }
+            return card;
+        } catch {
+            // Preserve this action and its original parameters when a specialized
+            // display cannot understand them; never drop the rest of the shortcut.
+            card.replaceChildren();
+            diagnostics.push({
+                actionIndex: actionIndex - 1,
+                code: 'specialized-render-fallback',
+                message: 'This action uses its full parameter view because its specialized preview could not be displayed.',
+            });
         }
-
-        return card;
     }
     if (!actionData && action.WFWorkflowActionIdentifier && !hasExternalMetadata(action.WFWorkflowActionIdentifier)) {
         missingFormalDefinition(action.WFWorkflowActionIdentifier)
@@ -178,7 +205,7 @@ function renderAction(identifier: string, action: ActionData): Node {
     return card;
 }
 
-let lastAction: ActionData;
+let lastAction: ActionData | undefined;
 
 function renderActionConnection(card: HTMLElement, action: ActionData) {
     if (lastAction && lastAction.WFWorkflowActionParameters) {
@@ -186,12 +213,14 @@ function renderActionConnection(card: HTMLElement, action: ActionData) {
         for (const i in action.WFWorkflowActionParameters) {
             // @ts-ignore
             const paramValue = action.WFWorkflowActionParameters[i];
+            if (paramValue === null || typeof paramValue !== 'object') continue;
             if (paramValue.Value && paramValue.Value.OutputUUID) {
                 outputUUIDs.push(paramValue.Value.OutputUUID);
             }
             if (paramValue.Value && paramValue.Value.attachmentsByRange) {
                 for (const attachment in paramValue.Value.attachmentsByRange) {
-                    outputUUIDs.push(paramValue.Value.attachmentsByRange[attachment].OutputUUID);
+                    const value = paramValue.Value.attachmentsByRange[attachment];
+                    if (value && typeof value === 'object') outputUUIDs.push(value.OutputUUID);
                 }
             }
         }
