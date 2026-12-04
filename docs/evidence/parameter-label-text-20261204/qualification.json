@@ -1,0 +1,130 @@
+{
+  "schema": "preview-parameter-label-text-qualification/1",
+  "status": "PASS_BOUNDED_ACTUAL_RENDERER_COMPONENT",
+  "source": {
+    "parent": "831b0b1d60677372c645aa062a96754e7f25e30c",
+    "implementationCommit": "cbc267681362d5b73658f1eddc983522745fac07",
+    "implementationTree": "9caed924495ed69c638f88f0a8adf34b88212f02",
+    "branch": "supplementary/preview-parameter-label-text-67096aab",
+    "changedProductionScope": "src/render.ts::renderParameters",
+    "newTest": "test/browser-parameter-label-text.mjs",
+    "sourceSHA256": "5c9b05a50605062f5ec4e45885564f0a66a856b9dc58f122dfd8257f520f893e",
+    "testSHA256": "8649eface92e349aa58385651c2666a8418f77513eef11109e43c3d49a389ac6",
+    "canonicalLeavesVerified": 241,
+    "changedBodiesVerified": 2,
+    "ownerReadbackSHA256": "c44b10c6425923ee918ca54712cc44ce724cb046f090a93ae56336dabca61370",
+    "attribution": "Canonical publication/readback is owner verification, separate from the independent original-output peer."
+  },
+  "originalIntake": {
+    "sourceCommit": "63cd7f4172db3cd839e03bf96c46e29d6924428d",
+    "receiptSHA256": "9c1e5ad7481ccfe4bb7e79fd494294d330994d245e1264727c8b7c8254dff090",
+    "observations": 4,
+    "labelLosses": 2,
+    "controls": 2,
+    "sourceFilesUnchanged": 233,
+    "relation": "The original renderParameters function is byte-identical on63cd, Input831b and the observed integratedf142 source. This preliminary intake is separate from the qualification; its four identities are retained as the new suite core."
+  },
+  "execution": {
+    "startedUTC": "2026-12-04T17:37:20.756417+00:00",
+    "finishedUTC": "2026-12-04T17:37:36.160864+00:00",
+    "receiptSHA256": "f8bdc7586fe045d7911917d45c50e5d912a6bdde08af5e66bd55d325adbc937f",
+    "baselineReceiptSHA256": "f50a5bf84475fe03000d8c86ba0c85db9aeb171ac59d1115a76e36161a04c05d",
+    "candidateReceiptSHA256": "2ce29e85b2e4f3d4bfa06cfabd4178a20cce03ad3f0dd5165b94c79c5a10fbcc",
+    "driverSHA256": "16aa8f195a748219e453066ddfa70fe5ec1d6fbbe8a7c858822faf092a71d277",
+    "manifestSHA256": "844d0cc77e199cf7d9277fed6357850488d04864a2b5a3881fbe9662f035737f",
+    "caseIDs": [
+      "raw-key-markup",
+      "declared-label-markup",
+      "plain-label-control",
+      "empty-label-control",
+      "entity-and-tag-only-labels",
+      "reload-removes-previous-label-elements"
+    ],
+    "distinctCases": 6,
+    "observationsPerLane": 8,
+    "baselineStatuses": [
+      "FAIL",
+      "FAIL",
+      "PASS",
+      "PASS",
+      "FAIL",
+      "FAIL"
+    ],
+    "candidateStatuses": [
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS"
+    ],
+    "commandExitCodes": {
+      "typescript": 0,
+      "production-build": 0,
+      "shared-presentation": 0,
+      "baseline-browser": 1,
+      "candidate-browser": 0
+    },
+    "baselineSourceFiles": 240,
+    "candidateSourceFiles": 241,
+    "boundInputs": 31,
+    "allSourcesAndBindingsUnchanged": true,
+    "pageErrors": 0,
+    "cleanupErrors": 0,
+    "skippedCases": 0,
+    "rawSourceCommitAndDirtyOverlayFieldsUnchanged": true
+  },
+  "preserved": {
+    "originalShortcutJSON": true,
+    "metadataAndCatalogJSON": true,
+    "actionsPerObservation": 3,
+    "displayedActionCount": "3 actions",
+    "nothingCardPresent": true,
+    "actionIDsAndOrder": true,
+    "knownTextAndNothingCardHTML": true,
+    "parameterValueHTML": true,
+    "plainAndEmptyControlHTMLAndBounds": true,
+    "plainControlPNGByteExact": true,
+    "emptyLabelHasNoTitleNode": true,
+    "publicLoadReplacesInnerRootAndDetachesOldLabelNodes": true,
+    "generalHelperAndHeaderMarkupAPI": true
+  },
+  "sharedPresentation": {
+    "exportByteExact": true,
+    "presentationSHA256": "e5d7c9b0350feff5af8524fdd9f82f7be8e88f59cb566c62b3e885093410c1bf",
+    "receiptSHA256": "93a43d96fa33b6f605ca3c0501ab81aa7057814b901e860050cfd7bd658161f",
+    "catalogOrGeneratorChanges": false
+  },
+  "independentReviews": [
+    {
+      "scope": "Source/driver only; no execution",
+      "sha256": "f795005950adfdb3cea2c0049e50157f35c44d718464cc49aabc5f636132906a",
+      "checks": 41,
+      "fileReads": 496
+    },
+    {
+      "scope": "Original outputs/source binding/media only; no import or replay",
+      "sha256": "a7b6c7efea77f580a7131569a18a5bfcaac4cc7bcac7c90893f4cfc69807907c",
+      "checks": 203,
+      "fileReads": 520
+    }
+  ],
+  "privateOriginalCustody": {
+    "archiveSHA256": "94c83015cded3538dce4d0a6a009e8f7a58f0b66386d41b834fc04969ce9a616",
+    "archiveBytes": 668514,
+    "retainedFiles": 68,
+    "membersIncludingInventory": 69,
+    "allMemberBytesHashesCRCVerified": true,
+    "durableSaveConfirmed": true,
+    "attribution": "Archive member verification and returned provider save are owner verification, separate from independent source and original-output reviews. Raw receipts/media/internal paths/provider identifiers are excluded from public Git. Later publication and wording-review records are retained in a separate closing addendum."
+  },
+  "limits": [
+    "String parameter names and catalog labels in renderParameters only; no claim for arbitrary non-string metadata.",
+    "Browser acceptance used the actual Vite-served source renderer. Production dist built separately and was not browser-executed.",
+    "Six distinct case identities with eight observations per lane; the preliminary four-observation intake is not additional qualification credit.",
+    "No replay of prior Labels, Input, Connection or other accepted suites.",
+    "No change to provider metadata mapping, renderInputs, the general helper/header markup API, value/token decoding, main lifecycle, compiler or native source.",
+    "No combined integration, Apple runtime, SwiftUI, Safari, full RTL/accessibility, signing or deployment credit.",
+    "This is literal text presentation qualification, not a general HTML security audit."
+  ]
+}
