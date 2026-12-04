@@ -29,22 +29,26 @@ enum ParameterFilterPrefix {
     All = 1
 }
 
+const presentation = {kind: 'group', start: 'If', middle: 'Otherwise', end: 'End If'} as const;
+
 export default {
+    layout: presentation,
     icon: 'arrow_branch',
     background: Colors.Gray,
     render: (container: HTMLElement, params: IfOtherwiseParameters) => {
+        const actionData = {...actions['conditional']};
         let header: HTMLElement[] = [];
         let conditionals: HTMLElement[] = [];
 
         switch (params.WFControlFlowMode) {
             case 2:
-                actions['conditional'].title = 'End If';
+                actionData.title = presentation.end;
                 break;
             case 1:
-                actions['conditional'].title = 'Otherwise';
+                actionData.title = presentation.middle;
                 break;
             default:
-                actions['conditional'].title = 'If';
+                actionData.title = presentation.start;
 
                 if (params.WFConditions) {
                     if (params.WFConditions.Value.WFActionParameterFilterPrefix !== ParameterFilterPrefix.None) {
@@ -72,7 +76,7 @@ export default {
                 }
         }
 
-        const root = renderElement('div', {}, renderActionHeader(actions['conditional'], ...header));
+        const root = renderElement('div', {}, renderActionHeader(actionData, ...header));
         if (conditionals.length !== 0) {
             root.append(renderActionContent(
                 ...conditionals

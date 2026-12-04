@@ -46,3 +46,10 @@ Example:
 ## Archive
 
 Older completed/superseded items that still have historical value.
+
+## Integration notes
+
+- Supplementary renderer branches based on the archived main lineage do not contain the current main CI workflows or repository instructions. Preserve those main changes when combining component branches; component source qualification alone does not qualify the combined renderer.
+- Framework7 resolves tab links across the document, while action UUIDs belong to individual workflows. Keep dialog tab targets globally unique and resolve action references within their owning preview.
+
+- Direct reference envelopes need one shared recognition rule for values, dictionary fields and action connectors. Accept complete Legacy, WFTextTokenAttachment and WFVariableAttachment envelopes; keep unknown markers, extra fields and malformed payloads whole. Component-specific display expectations must be reconciled when opaque rendering is integrated, and verified on the actual combined source.

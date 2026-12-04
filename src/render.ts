@@ -1,10 +1,18 @@
-import {ActionData, dev, ShortcutData} from "~/main";
-import {ActionDefinition, actions, actionText, missingFormalDefinition} from "~/actions";
+import {dev} from "~/main";
+import type {ActionData, ShortcutData} from "~/main";
+import {actions, actionText, missingFormalDefinition} from "~/actions";
+import type {ActionDefinition} from "~/actions";
 import {hasExternalMetadata, metadataFor} from "~/metadata";
+import {genericParameterEntries, resolveCardSource} from "~/generic-card";
 import {renderInlineRef, renderUnstyledValue, renderValue} from "~/value";
-import {DictionaryItem} from "~/actions/dictionary";
+import type {DictionaryItem} from "~/actions/dictionary";
 import {applyStyles, renderClass, renderElement, renderText} from "~/element";
 import {Colors} from "~/colors";
+import {actionHeaderPresentation} from "~/presentation";
+import {layoutActions} from "~/action-layout";
+import type {PresentationDiagnostic} from "~/action-layout";
+import {dictionaryRowPresentation} from "~/dictionary-value";
+import {isReferenceEnvelope, tokenStringSegments} from "~/token-string";
 
 export let container: HTMLElement;
 export let containers: HTMLElement[] = [];
@@ -29,39 +37,54 @@ export function renderShortcut(actionData: Array<ActionData>) {
     }
 
     shortcutActions = actionData;
-
+    const root = container;
+    resetContainers();
+    lastAction = undefined;
+    const layout = layoutActions(shortcutActions, actions);
+    const diagnostics: PresentationDiagnostic[] = [];
+    const layoutWarnings = new Map<number, PresentationDiagnostic[]>();
+    for (const diagnostic of layout.diagnostics) {
+        const warnings = layoutWarnings.get(diagnostic.actionIndex) ?? [];
+        warnings.push(diagnostic);
+        layoutWarnings.set(diagnostic.actionIndex, warnings);
+    }
     actionIndex = 0;
     actionTotal = shortcutActions.length;
-    for (const action of shortcutActions) {
-        actionIndex++;
-
-        let identifier = action.WFWorkflowActionIdentifier.replace('is.workflow.actions.', '');
-        let params = action.WFWorkflowActionParameters;
-        // @ts-ignore
-        const controlFlowMode = params?.['WFControlFlowMode'];
-        if (controlFlowMode === controlFlowEnd || controlFlowMode == controlFlowItem) {
-            prevContainer();
+    for (const placement of layout.placements) {
+        const action = shortcutActions[placement.actionIndex];
+        actionIndex = placement.actionIndex + 1;
+        while (containerIndex > placement.depth) prevContainer();
+        const identifier = action.WFWorkflowActionIdentifier.replace(/^is\.workflow\.actions\./, '');
+        const warnings = [...(layoutWarnings.get(placement.actionIndex) ?? [])];
+        const card = renderAction(identifier, action, warnings);
+        diagnostics.push(...warnings);
+        card.setAttribute('data-action-index', String(placement.actionIndex));
+        for (const diagnostic of warnings) {
+            const warning = renderElement('div', {
+                className: 'sp-presentation-diagnostic',
+                innerText: diagnostic.message,
+                role: 'note',
+            });
+            card.appendChild(warning);
         }
-        if (containerIndex === 0) {
-            resetContainers();
-        }
-
-        container.appendChild(
-            renderAction(identifier, action)
-        );
-
-        if (controlFlowMode === controlFlowStart || controlFlowMode === controlFlowItem) {
+        container.appendChild(card);
+        if (placement.role === 'start' || placement.role === 'branch') {
             newContainer();
         }
     }
+    // Even an incomplete group must return the complete root to its caller.
+    container = root;
+    resetContainers();
+    root.setAttribute('data-action-count', String(layout.actionCount));
     if (dev) {
         console.groupEnd();
     }
+    return diagnostics;
 }
 
 export function resetContainers() {
-    containers = [];
-    containers.push(container);
+    containers = [container];
+    containerIndex = 0;
 }
 
 export function newContainer() {
@@ -72,10 +95,11 @@ export function newContainer() {
 }
 
 export function prevContainer() {
-    if (containers.length === 1) {
+    if (containerIndex === 0) {
         return;
     }
     container = containers[--containerIndex];
+    containers.length = containerIndex + 1;
 }
 
 export function setContainer(newContainer: HTMLElement) {
@@ -93,8 +117,7 @@ export function getActionByUUID(uuid: string): ActionDefinition | null {
     for (const action of shortcutActions) {
         const identifier = action.WFWorkflowActionIdentifier.replace('is.workflow.actions.', '')
         if (
-            // @ts-ignore
-            !action.WFWorkflowActionParameters?.hasOwnProperty("UUID") ||
+            !Object.prototype.hasOwnProperty.call(action.WFWorkflowActionParameters ?? {}, "UUID") ||
             // @ts-ignore
             action.WFWorkflowActionParameters["UUID"] !== uuid ||
             !actions[identifier]
@@ -107,7 +130,7 @@ export function getActionByUUID(uuid: string): ActionDefinition | null {
     return null;
 }
 
-function renderAction(identifier: string, action: ActionData): Node {
+function renderAction(identifier: string, action: ActionData, diagnostics: PresentationDiagnostic[]): HTMLElement {
     if (dev) {
         console.group(`(${actionIndex}/${actionTotal}) Render ${action.WFWorkflowActionIdentifier}`);
     }
@@ -124,7 +147,11 @@ function renderAction(identifier: string, action: ActionData): Node {
     renderActionConnection(card, action);
 
     let actionData = null;
-    if (actions[identifier]) {
+    const source = resolveCardSource(
+        Boolean(actions[identifier]),
+        hasExternalMetadata(action.WFWorkflowActionIdentifier) || hasExternalMetadata(identifier),
+    );
+    if (source === 'definition') {
         if (dev) {
             console.log('Found definition.');
         }
@@ -132,7 +159,7 @@ function renderAction(identifier: string, action: ActionData): Node {
         if (actionData.title) {
             identifier = actionData.title;
         }
-    } else if (hasExternalMetadata(action.WFWorkflowActionIdentifier) || hasExternalMetadata(identifier)) {
+    } else if (source === 'metadata') {
         // Host-provided metadata gives unknown actions a titled card while
         // parameters still render through the generic path.
         const metadata = metadataFor(action.WFWorkflowActionIdentifier) ?? metadataFor(identifier);
@@ -142,14 +169,23 @@ function renderAction(identifier: string, action: ActionData): Node {
         }
     }
     if (actionData && actionData.render) {
-        card.innerHTML = renderCardContent(actionData.render(card, action.WFWorkflowActionParameters ?? [])).outerHTML;
-
-        if (dev) {
-            console.log('Rendered by definition function.');
-            console.groupEnd();
+        try {
+            card.appendChild(renderCardContent(actionData.render(card, action.WFWorkflowActionParameters ?? {})));
+            if (dev) {
+                console.log('Rendered by definition function.');
+                console.groupEnd();
+            }
+            return card;
+        } catch {
+            // Preserve this action and its original parameters when a specialized
+            // display cannot understand them; never drop the rest of the shortcut.
+            card.replaceChildren();
+            diagnostics.push({
+                actionIndex: actionIndex - 1,
+                code: 'specialized-render-fallback',
+                message: 'This action uses its full parameter view because its specialized preview could not be displayed.',
+            });
         }
-
-        return card;
     }
     if (!actionData && action.WFWorkflowActionIdentifier && !hasExternalMetadata(action.WFWorkflowActionIdentifier)) {
         missingFormalDefinition(action.WFWorkflowActionIdentifier)
@@ -170,21 +206,29 @@ function renderAction(identifier: string, action: ActionData): Node {
     return card;
 }
 
-let lastAction: ActionData;
+let lastAction: ActionData | undefined;
 
 function renderActionConnection(card: HTMLElement, action: ActionData) {
     if (lastAction && lastAction.WFWorkflowActionParameters) {
-        let outputUUIDs = [];
+        const outputUUIDs: string[] = [];
         for (const i in action.WFWorkflowActionParameters) {
             // @ts-ignore
             const paramValue = action.WFWorkflowActionParameters[i];
-            if (paramValue.Value && paramValue.Value.OutputUUID) {
-                outputUUIDs.push(paramValue.Value.OutputUUID);
-            }
-            if (paramValue.Value && paramValue.Value.attachmentsByRange) {
-                for (const attachment in paramValue.Value.attachmentsByRange) {
-                    outputUUIDs.push(paramValue.Value.attachmentsByRange[attachment].OutputUUID);
+            if (paramValue === null || typeof paramValue !== 'object' || Array.isArray(paramValue)) continue;
+            // A UUID-shaped field inside opaque data does not prove a connection.
+            const segments = tokenStringSegments(paramValue);
+            if (segments !== null) {
+                for (const segment of segments) {
+                    if ('attachment' in segment && segment.attachment.Type === 'ActionOutput' &&
+                        typeof segment.attachment.OutputUUID === 'string') {
+                        outputUUIDs.push(segment.attachment.OutputUUID);
+                    }
                 }
+                continue;
+            }
+            if (isReferenceEnvelope(paramValue) && paramValue.Value.Type === 'ActionOutput' &&
+                typeof paramValue.Value.OutputUUID === 'string') {
+                outputUUIDs.push(paramValue.Value.OutputUUID);
             }
         }
         if (outputUUIDs.length !== 0) {
@@ -223,7 +267,8 @@ export function renderActionIcon(icon: string = 'gear', color?: string, backgrou
 }
 
 export function renderActionHeader(actionData: ActionDefinition, ...content: HTMLElement[]) {
-    const icon = renderActionIcon(actionData.icon ?? 'gear', actionData.color ?? 'white', actionData.background ?? 'darkgray');
+    const presentation = actionHeaderPresentation(actionData);
+    const icon = renderActionIcon(presentation.icon, presentation.color, presentation.background);
 
     const container = document.createElement('div');
 
@@ -345,19 +390,13 @@ export function renderListItem(image?: HTMLElement | string | null, title?: HTML
     return item;
 }
 
+// Implementation-only keys are centralized in generic-card.ts.
 export function renderParameters(actionData: ActionDefinition | null, parameters: ActionParameters): HTMLElement {
     const li = document.createElement('li');
     const ul = document.createElement('ul');
-    for (let key in parameters) {
-        if (key === 'CustomOutputName' || key === 'UUID') {
-            continue;
-        }
-        let value = parameters[key];
-        if (actionData && actionData.params && actionData.params[key]) {
-            // @ts-ignore
-            key = actionData.params[key];
-        }
-        ul.appendChild(renderListItem(null, key, renderValue(value, key)));
+    for (const entry of genericParameterEntries(parameters as Record<string, unknown>, actionData?.params)) {
+        // @ts-ignore
+        ul.appendChild(renderListItem(null, entry.label, renderValue(entry.value, entry.key)));
     }
     li.appendChild(ul);
 
@@ -464,17 +503,29 @@ export function renderInputs(shortcut: ShortcutData) {
     container.appendChild(card);
 }
 
-function toggleModal() {
-    const modal = document.querySelector('.sp-modal') as HTMLElement;
-    if (modal) {
-        modal.style.display = modal.style.display === 'none' ? 'flex' : 'none';
-    }
+function toggleModal(event: Event) {
+    const trigger = event.currentTarget;
+    if (!(trigger instanceof HTMLElement)) return;
+    const owner = trigger.closest('.sp-container');
+    if (!owner?.isConnected) return;
+    const modal = owner.querySelector<HTMLElement>(':scope > .sp-modal');
+    const opener = owner.querySelector<HTMLButtonElement>(':scope > .sp-open-details');
+    const closer = modal?.querySelector<HTMLButtonElement>('.sp-close-details');
+    if (!modal || !opener || !closer) return;
+    const expanded = getComputedStyle(modal).display === 'none';
+    modal.style.display = expanded ? 'flex' : 'none';
+    opener.setAttribute('aria-expanded', String(expanded));
+    (expanded ? closer : opener).focus({preventScroll: true});
 }
 
-function toggleVariables() {
-    const modal = document.querySelector('.sp-variables-container') as HTMLElement;
+function toggleVariables(event: Event) {
+    const trigger = event.currentTarget;
+    if (!(trigger instanceof HTMLElement)) return;
+    const modal = trigger.parentElement?.querySelector<HTMLElement>('.sp-variables-container');
     if (modal) {
-        modal.style.display = modal.style.display === 'none' ? 'flex' : 'none';
+        const expanded = getComputedStyle(modal).display === 'none';
+        modal.style.display = expanded ? 'flex' : 'none';
+        trigger.setAttribute('aria-expanded', String(expanded));
     }
 }
 
@@ -497,10 +548,12 @@ export function renderVariables(actionData: Array<ActionData>): void {
 
     container.prepend(
         renderElement('div', {},
-            renderElement('div', {
+            renderElement('button', {
+                    type: 'button',
                     className: 'link text-color-blue sp-show-variables',
                     onclick: toggleVariables,
                     ariaLabel: 'View Shortcut Variables',
+                    ariaExpanded: 'false',
                     title: 'Variables',
                 },
                 renderInlineIcon('f_cursive'),
@@ -510,13 +563,38 @@ export function renderVariables(actionData: Array<ActionData>): void {
 }
 
 export function renderDetails(shortcut: ShortcutData): void {
-    container.appendChild(renderClass('sp-modal',
+    // Framework7 resolves tab links in the whole document. Keep each dialog's
+    // targets unique, retaining the original IDs whenever they are available.
+    let tabSuffix = '';
+    let tabNumber = 0;
+    const hasTabID = (id: string) => document.getElementById(id) || container.querySelector('#' + id);
+    while (hasTabID('tab-details' + tabSuffix) || hasTabID('tab-setup' + tabSuffix)) {
+        tabSuffix = '-' + ++tabNumber;
+    }
+    const detailsTabID = 'tab-details' + tabSuffix;
+    const setupTabID = 'tab-setup' + tabSuffix;
+
+    container.appendChild(renderElement('div', {
+            className: 'sp-modal',
+            role: 'dialog',
+            ariaLabel: 'Shortcut Details',
+            onkeydown: (event: KeyboardEvent) => {
+                if (event.key === 'Escape' && !event.defaultPrevented) {
+                    event.preventDefault();
+                    event.stopPropagation();
+                    toggleModal(event);
+                }
+            },
+        },
         renderClass('sp-modal-content',
             renderElement('div', {style: 'margin:1rem'},
                 renderElement('div', {style: 'text-align:right'},
-                    renderElement('div', {
-                            className: 'link text-color-blue',
+                    renderElement('button', {
+                            type: 'button',
+                            className: 'link text-color-blue sp-close-details',
                             onclick: toggleModal,
+                            ariaLabel: 'Close Shortcut Details',
+                            title: 'Close Shortcut Details',
                         },
                         renderInlineIcon('xmark'),
                     ),
@@ -524,29 +602,34 @@ export function renderDetails(shortcut: ShortcutData): void {
                 renderSegmentedControl([
                     {
                         text: 'Details',
+                        target: detailsTabID,
                     },
                     {
                         text: 'Setup',
+                        target: setupTabID,
                     },
                 ]),
             ),
             renderClass('tabs',
                 renderElement('div', {
                     className: 'tab tab-active',
-                    id: 'tab-details'
+                    id: detailsTabID
                 }, ...renderDetailsTab(shortcut)),
                 renderElement('div', {
                     className: 'tab',
-                    id: 'tab-setup',
+                    id: setupTabID,
                 }, ...renderSetupTab(shortcut)),
             ),
         )
     ))
 
-    container.appendChild(renderElement('div', {
+    container.appendChild(renderElement('button', {
+            type: 'button',
             className: 'link text-color-blue sp-open-details',
             onclick: toggleModal,
             ariaLabel: 'View Shortcut Details',
+            ariaExpanded: 'false',
+            ariaHasPopup: 'dialog',
             title: 'Shortcut Details',
         },
         renderInlineIcon('info_circle'),
@@ -613,40 +696,86 @@ export function renderBlockHeader(header: string): HTMLElement {
 }
 
 function renderSetupTab(shortcut: ShortcutData): HTMLElement[] {
-    let questions: HTMLElement[] = [];
-    if (shortcut.WFWorkflowActions && shortcut.WFWorkflowImportQuestions) {
-        for (let question of shortcut.WFWorkflowImportQuestions) {
-            const shortcutAction = shortcut.WFWorkflowActions[question.ActionIndex]
-            if (shortcutAction) {
-                const identifier = shortcutAction.WFWorkflowActionIdentifier.replace('is.workflow.actions.', '');
-                const action = actions[identifier]
+    const questions: HTMLElement[] = [];
+    const source: unknown = shortcut.WFWorkflowImportQuestions;
+    const workflowActions = Array.isArray(shortcut.WFWorkflowActions) ? shortcut.WFWorkflowActions : [];
+    const rawQuestion = (value: unknown, message: string, index?: number): HTMLElement => {
+        const row = renderListItem(null, renderElement('div', {style: 'text-align: left'},
+            renderElement('div', {className: 'item-title-row'},
+                renderElement('div', {className: 'item-title'},
+                    renderElement('strong', {textContent: index === undefined ? 'Import questions' : `Import question ${index + 1}`}),
+                ),
+            ),
+            renderElement('div', {className: 'sp-presentation-diagnostic', role: 'note', textContent: message}),
+            renderScrollableContent(renderElement('pre', {
+                className: 'sp-raw-value',
+                textContent: JSON.stringify(value, null, 2) ?? String(value),
+            })),
+        ));
+        // This is the actual import-question array position, not an inferred
+        // action identity or compiler source mapping.
+        if (index !== undefined) row.setAttribute('data-import-question-index', String(index));
+        return row;
+    };
 
-                questions.push(renderListItem(
-                    renderActionIcon(action.icon ?? 'gear', action.color ?? 'white', action.background ?? Colors.Gray),
+    if (source !== undefined && !Array.isArray(source)) {
+        questions.push(rawQuestion(source, 'The original import-question data is shown because it is not a question list.'));
+    } else if (Array.isArray(source)) {
+        for (let index = 0; index < source.length; index++) {
+            const question = source[index];
+            const fields = ['ActionIndex', 'Category', 'DefaultValue', 'ParameterKey', 'Text'];
+            if (!question || typeof question !== 'object' || Array.isArray(question) ||
+                Object.keys(question).some(key => !fields.includes(key)) ||
+                !Object.prototype.hasOwnProperty.call(question, 'Text') ||
+                !Object.prototype.hasOwnProperty.call(question, 'DefaultValue') ||
+                (question.Category !== undefined && typeof question.Category !== 'string') ||
+                (question.ParameterKey !== undefined && typeof question.ParameterKey !== 'string')) {
+                questions.push(rawQuestion(question, 'The original question is shown because its fields could not be verified.', index));
+                continue;
+            }
+            const target = question.ActionIndex;
+            const shortcutAction = typeof target === 'number' && Number.isInteger(target) && target >= 0 && target < workflowActions.length
+                ? workflowActions[target] : undefined;
+            if (!shortcutAction || typeof shortcutAction.WFWorkflowActionIdentifier !== 'string') {
+                questions.push(rawQuestion(question, 'The original question is shown because its action could not be found.', index));
+                continue;
+            }
+
+            try {
+                const rawIdentifier = shortcutAction.WFWorkflowActionIdentifier;
+                const identifier = rawIdentifier.replace(/^is\.workflow\.actions\./, '');
+                const cardSource = resolveCardSource(
+                    Object.prototype.hasOwnProperty.call(actions, identifier),
+                    hasExternalMetadata(rawIdentifier) || hasExternalMetadata(identifier),
+                );
+                const action = cardSource === 'definition' ? actions[identifier] : cardSource === 'metadata'
+                    ? metadataFor(rawIdentifier) ?? metadataFor(identifier) : null;
+                const row = renderListItem(
+                    renderActionIcon(action?.icon ?? 'gear', action?.color ?? 'white', action?.background ?? Colors.Gray),
                     renderElement('div', {style: 'text-align: left'},
                         renderElement('div', {className: 'item-title-row'},
-                            renderElement('div', {
-                                className: 'item-title',
-                                innerHTML: `<strong>${action.title}</strong>`
-                            })
+                            renderElement('div', {className: 'item-title'},
+                                renderElement('strong', {textContent: action?.title ?? identifier}),
+                            ),
                         ),
                         actionText('Question:'),
-                        renderScrollableContent(
-                            renderUnstyledValue(question.Text, 'Question')
-                        ),
+                        renderScrollableContent(renderUnstyledValue(question.Text, 'Question')),
                         actionText('Default Answer:'),
-                        renderScrollableContent(
-                            renderUnstyledValue(question.DefaultValue, 'Default Value')
-                        )
-                    )
-                ))
+                        renderScrollableContent(renderUnstyledValue(question.DefaultValue, 'Default Value')),
+                    ),
+                );
+                row.setAttribute('data-import-question-index', String(index));
+                questions.push(row);
+            } catch {
+                // An unsupported rich value must not discard this question,
+                // its neighbours, or the rest of the shortcut.
+                questions.push(rawQuestion(question, 'The original question is shown because its value preview could not be displayed.', index));
             }
         }
-        if (!shortcut.WFWorkflowImportQuestions.length) {
+        if (!source.length) {
             questions.push(renderListItem(null,
-                // @ts-ignore
-                renderElement('div', {}, renderText('No import questions')),
-            ))
+                renderElement('div', {textContent: 'No import questions'}),
+            ));
         }
     }
 
@@ -667,6 +796,7 @@ export function renderScrollableContent(...content: HTMLElement[]) {
 
 interface SegmentedButton {
     text: string
+    target?: string
 }
 
 export function renderSegmentedControl(buttons: Array<SegmentedButton>) {
@@ -674,7 +804,7 @@ export function renderSegmentedControl(buttons: Array<SegmentedButton>) {
     for (const i in buttons) {
         const props = buttons[i];
         const button = renderElement('a', {
-            href: '#tab-' + props.text.toLowerCase(),
+            href: '#' + (props.target ?? 'tab-' + props.text.toLowerCase()),
             className: 'button tab-link',
             innerText: props.text
         })
@@ -692,15 +822,7 @@ export function renderSegmentedControl(buttons: Array<SegmentedButton>) {
     return segmented
 }
 
-enum ItemType {
-    Text = 0,
-    Number = 3,
-    Array = 2,
-    Dictionary = 1,
-    Boolean = 4
-}
-
-export function renderDictionary(data: Array<DictionaryItem>) {
+export function renderDictionary(data: unknown[]) {
     const table = document.createElement('table');
     const thead = document.createElement('thead');
     thead.innerHTML = '<tr><th>Key</th><th>Type</th><th>Value</th></tr>';
@@ -718,77 +840,38 @@ export function renderDictionary(data: Array<DictionaryItem>) {
     )
 }
 
-export function renderTreeItems(data: Array<DictionaryItem>) {
+export function renderTreeItems(data: unknown[]) {
     let items: HTMLElement[] = [];
     let idx = 0;
     for (let item of data) {
         idx++;
+        const row = dictionaryRowPresentation(item);
 
         let children: HTMLElement[] = [];
 
         let key = null;
-        if (item.WFKey) {
-            key = renderUnstyledValue(item.WFKey, 'Key')
+        if (row.hasKey) {
+            key = renderUnstyledValue(row.key, 'Key')
         } else {
             // @ts-ignore
             key = renderElement('div', {className: 'fade'}, renderText(`Item ${idx}`));
         }
 
-        let values = renderUnstyledValue(item.WFValue, 'Value');
-        if (item.WFValue) {
-            if (typeof item.WFValue.Value !== 'object') {
-                values = renderUnstyledValue(item.WFValue.Value, 'Value');
-            }
-        }
-
-        if (item.WFItemType === ItemType.Dictionary || item.WFItemType === ItemType.Array) {
-            let items: DictionaryItem[] = [];
-
-            if (item.WFItemType === ItemType.Dictionary) {
-                // @ts-ignore
-                items = item.WFValue.Value.Value["WFDictionaryFieldValueItems"];
-            }
-            if (item.WFItemType === ItemType.Array) {
-                // @ts-ignore
-                items = item.WFValue.Value;
-            }
-
-            // @ts-ignore
-            children.push(...renderTreeItems(items));
-            // @ts-ignore
-            values = renderElement('div', {className: 'fade'}, renderText(`${items.length} items`));
-        }
-
-        let itemType;
-        switch (item.WFItemType) {
-            case ItemType.Number:
-                itemType = 'Number';
-                break;
-            case ItemType.Dictionary:
-                itemType = 'Dictionary';
-                break;
-            case ItemType.Boolean:
-                itemType = 'Boolean';
-                break;
-            case ItemType.Array:
-                itemType = 'Array';
-                break;
-            case ItemType.Text:
-                itemType = 'Text';
-                break;
-        }
-
-
-        if (!itemType) {
-            itemType = typeof item;
-            values = renderUnstyledValue(item);
+        let values: HTMLElement;
+        if (row.children !== undefined) {
+            children.push(...renderTreeItems(row.children));
+            values = renderElement('div', {className: 'fade', textContent: `${row.children.length} items`});
+        } else {
+            values = row.raw
+                ? renderElement('div', {className: 'sp-value sp-unstyled-value sp-raw-value', textContent: JSON.stringify(row.value, null, 2) ?? String(row.value)})
+                : renderUnstyledValue(row.value, 'Value');
         }
 
         items.push(renderTreeItem([
             renderElement('div', {className: 'tree-row'},
                 key,
                 // @ts-ignore
-                renderElement('div', {}, renderText(itemType)),
+                renderElement('div', {}, renderText(row.type)),
                 values,
             ),
         ], ...children));

@@ -1,4 +1,5 @@
-import {renderActionHeader, renderOutputSurfaceBehavior, StopAndOutputParameters} from "~/render";
+import {renderActionHeader, renderOutputSurfaceBehavior} from "~/render";
+import type {StopAndOutputParameters} from "~/render";
 import {actions} from "~/actions";
 import {renderValue} from "~/value";
 

@@ -1,0 +1,198 @@
+{
+  "schema": "preview-details-tabs-qualified-summary/1",
+  "status": "PASS_BOUNDED_RENDERER_QUALIFICATION",
+  "implementationCommit": "592f33fa50b89840a279af38c808d0c79e1e2f2b",
+  "implementationTree": "ff086ad5c8c45e06fe10d7dbadd19eb908263b5b",
+  "baseCommit": "255e7025a1bdd9619a1f5b627ec0cc91b5b04932",
+  "branch": "supplementary/preview-details-tabs-67096aab",
+  "sourceFiles": [
+    {
+      "path": "src/render.ts",
+      "bytes": 33668,
+      "sha256": "2bf857d26420eb1eba6249ec778ab297a3f57c5846ba397ba178f503e901de01"
+    },
+    {
+      "path": "test/browser-details-tabs.mjs",
+      "bytes": 20385,
+      "sha256": "2dc4f5ebfb59e1a52be55d734095cce25d0f278119bc44a35ff49d92682d39b3"
+    }
+  ],
+  "behavior": [
+    "Each rendered Details dialog chooses a pair of tab IDs absent from the live document and its current render container.",
+    "Original tab-details/tab-setup names remain when free. Each original Framework7 anchor receives its actual target.",
+    "Framework7 itself still performs tab activation, events and classes; tab content, CSS, modal controls and default segmented-helper fallback are unchanged."
+  ],
+  "originalIntake": {
+    "receiptSHA256": "1a13cf88403df43402b22c2237102c2ad6a15132f7eefb704bcd0734bb110259",
+    "baseCommit": "255e7025a1bdd9619a1f5b627ec0cc91b5b04932",
+    "startedAt": "2026-12-04T13:36:25.378Z",
+    "finishedAt": "2026-12-04T13:36:28.286Z",
+    "sourceInputs": 225,
+    "sourceUnchanged": true,
+    "observation": "Real B Setup/Details clicks changed both A and B tab content while A remained closed and its segmented highlight disagreed.",
+    "acceptanceCredit": false
+  },
+  "qualification": {
+    "originalReceiptSHA256": "fc92f73bbecaad46a040baab9f06a9b917b55cb955ece87f65c685af9763265d",
+    "startedAt": "2026-12-04T13:46:38.624926+00:00",
+    "finishedAt": "2026-12-04T13:46:57.707255+00:00",
+    "driverSHA256": "e9d5ba7bf5f995777f41f2647d45d21303c754c8735d55df3dc06d6f8f57c5bf",
+    "manifestSHA256": "be935976445235dbb236402cd5c99c5595f6369e4f8dd0bfe27a918067565ff7",
+    "sameUniqueCaseIDs": [
+      "details-tabs/second-preview-pointer-leaves-closed-first-unchanged",
+      "details-tabs/alternating-dialogs-retain-independent-selection",
+      "details-tabs/native-tab-enter-routes-only-focused-preview",
+      "details-tabs/reload-links-target-current-document-only",
+      "details-tabs/existing-host-identifiers-remain-untouched",
+      "details-tabs/metadata-disabled-empty-single-preview-control"
+    ],
+    "browserSHA256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+    "browserVersion": "158.0.8127.0",
+    "framework7Version": "8.3.4",
+    "commands": [
+      {
+        "name": "typescript",
+        "exitCode": 0
+      },
+      {
+        "name": "production-build",
+        "exitCode": 0
+      },
+      {
+        "name": "shared-presentation",
+        "exitCode": 0
+      },
+      {
+        "name": "baseline-browser",
+        "exitCode": 1
+      },
+      {
+        "name": "candidate-browser",
+        "exitCode": 0
+      }
+    ],
+    "lanes": {
+      "baseline-browser": {
+        "status": "FAIL",
+        "exitCode": 1,
+        "resultSHA256": "471e6affc8f168c213ee12918feebfb979e9faa0d86eb00f04dec1127c5d9516",
+        "testSourceSHA256": "2dc4f5ebfb59e1a52be55d734095cce25d0f278119bc44a35ff49d92682d39b3",
+        "browserSHA256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+        "browserVersion": "158.0.8127.0",
+        "cases": [
+          {
+            "id": "details-tabs/second-preview-pointer-leaves-closed-first-unchanged",
+            "status": "FAIL"
+          },
+          {
+            "id": "details-tabs/alternating-dialogs-retain-independent-selection",
+            "status": "FAIL"
+          },
+          {
+            "id": "details-tabs/native-tab-enter-routes-only-focused-preview",
+            "status": "FAIL"
+          },
+          {
+            "id": "details-tabs/reload-links-target-current-document-only",
+            "status": "FAIL"
+          },
+          {
+            "id": "details-tabs/existing-host-identifiers-remain-untouched",
+            "status": "FAIL"
+          },
+          {
+            "id": "details-tabs/metadata-disabled-empty-single-preview-control",
+            "status": "PASS"
+          }
+        ],
+        "sourceBytesPreserved": true,
+        "pageErrors": []
+      },
+      "candidate-browser": {
+        "status": "PASS_ACTUAL_RENDERER",
+        "exitCode": 0,
+        "resultSHA256": "e99dfd81308dbb42ca5f6d1d96ebc830a6f56a7dd4ab05da675ed3e878c31ee8",
+        "testSourceSHA256": "2dc4f5ebfb59e1a52be55d734095cce25d0f278119bc44a35ff49d92682d39b3",
+        "browserSHA256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+        "browserVersion": "158.0.8127.0",
+        "cases": [
+          {
+            "id": "details-tabs/second-preview-pointer-leaves-closed-first-unchanged",
+            "status": "PASS"
+          },
+          {
+            "id": "details-tabs/alternating-dialogs-retain-independent-selection",
+            "status": "PASS"
+          },
+          {
+            "id": "details-tabs/native-tab-enter-routes-only-focused-preview",
+            "status": "PASS"
+          },
+          {
+            "id": "details-tabs/reload-links-target-current-document-only",
+            "status": "PASS"
+          },
+          {
+            "id": "details-tabs/existing-host-identifiers-remain-untouched",
+            "status": "PASS"
+          },
+          {
+            "id": "details-tabs/metadata-disabled-empty-single-preview-control",
+            "status": "PASS"
+          }
+        ],
+        "sourceBytesPreserved": true,
+        "pageErrors": []
+      }
+    },
+    "fullInputCounts": {
+      "baseline": 225,
+      "candidate": 226
+    },
+    "sourceBytesPreserved": true,
+    "sharedPresentationByteExact": true,
+    "initialVisualBytesUnchanged": true,
+    "initialScreenshotSHA256": "86e8db851c63dda6e63c30e11bf81684dd8fc0b671fd0d627b6cc6ade4ce7fe6",
+    "priorDetailsTestSHA256": "d12adaec503c2d73610edf06b17b4aa4dda3a2e9cc5d488989e2c0cb4b80183d",
+    "priorEightCaseBodiesUnchangedAndNotReplayed": true,
+    "modalSetupCorrection": "Before execution, two new case flows were corrected to close the viewport-fixed dialog through its real close button before opening another; prior unexecuted test/driver/manifest and peer are retained. No failed execution was erased.",
+    "visualEvidenceBoundary": "Initial screenshots are byte-identical. The selected-dialog screenshots are also identical; isolation of the hidden other preview is proved by the retained DOM snapshots and original Framework7 events, not by those images."
+  },
+  "independentReviews": {
+    "sourceDriverPreCorrectionSHA256": "59ab5cd80f8f9e8e958204b383bb6ef6540f65fed75d8b88cb93f491f9e08855",
+    "finalModalSetupDeltaSHA256": "250cc180abc29050bf944c8d5eb8c6baccdbc1b826411f5ac834dbdce4956a4c",
+    "executionSHA256": "c845826717038028d67d3a7419a01c9bae2c05bf6ac5a950ac164176eddaa044",
+    "executionReadFiles": 473,
+    "retainedDOMSnapshots": 54,
+    "originalCommandStreams": 10,
+    "originalPNGs": 4,
+    "testReplays": 0,
+    "sourceFileHashBindings": 1353
+  },
+  "ownerVerifiedPublication": {
+    "fullSourceTreeLeaves": 226,
+    "wholeSourceBodies": 2,
+    "refParentTreeAndLeafEntriesExact": true,
+    "readbackSHA256": "5795f8ef22d8c4e2efade310b8946f45c6591b299c379dba643546cfe488933e",
+    "separateFromExecutionPeer": true
+  },
+  "privateCustody": {
+    "durableSaveConfirmed": true,
+    "publicRawArtifacts": false,
+    "archiveSHA256": "3d8d56b2d81dd13f811e02aa2b4772e2add375ef37fa2c1f7a836965da4977b6",
+    "archiveBytes": 712128,
+    "originalFiles": 121,
+    "members": 122,
+    "inventorySHA256": "2bd01ab8be52085d51b60fc0a67025a2185b665786ccd45ca45e58ffc30fe695",
+    "allMemberBytesOwnerVerified": true,
+    "completePrivateSourceAndExecutionPeersIncluded": true,
+    "scope": "Owner archive/canonical verification is separate from the independent execution peer; no public raw artifacts or private storage identifiers.",
+    "ownerSaveReceiptSHA256": "f9f4e4821542dd5d58fca0e07cdc83eaabb94096c02f44931537a0df223784fa"
+  },
+  "limits": [
+    "Six focused tests use the Vite development renderer in actual Chromium158 with original Framework7; production dist was built separately and not browser-executed.",
+    "No prior eight-case or old11 suite replay, combined-integration acceptance, native/SwiftUI/iPhone/iPad/Safari/VoiceOver proof, compiler change, signing, TestFlight or deployment.",
+    "Only render.ts tab identity/href and a new browser test changed. src/main.ts, src/value.ts, token-string.ts, CSS, catalog, source data, counts, UUID and Nothing behavior remain unchanged.",
+    "Evidence original sourceCommit and dirty-overlay fields remain the actual pre-publication255e values; canonical source binding is separate."
+  ]
+}

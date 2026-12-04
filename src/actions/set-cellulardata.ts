@@ -1,5 +1,6 @@
 import {Colors} from "~/colors";
-import {actions, renderToggleSetAction, ToggleSetParameters} from "~/actions";
+import {actions, renderToggleSetAction} from "~/actions";
+import type {ToggleSetParameters} from "~/actions";
 
 export default {
     icon: 'antenna_radiowaves_left_right',

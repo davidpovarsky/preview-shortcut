@@ -1,0 +1,43 @@
+name: Qualify combined Preview source and built package
+
+on:
+  push:
+    branches:
+      - agent/cherri-p10r15-preview-integrated-20261204
+
+permissions:
+  contents: read
+
+concurrency:
+  group: preview-combined-qualification-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  qualify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22.x'
+          check-latest: false
+
+      - name: Run every bound browser driver and the existing ordinary checks
+        timeout-minutes: 72
+        shell: bash
+        run: python3 -B scripts/qualify-combined-preview.py
+
+      - name: Preserve original qualification records and built package
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: preview-combined-originals-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/preview-qualification-${{ github.run_id }}-${{ github.run_attempt }}
+          if-no-files-found: error
+          include-hidden-files: true
+          retention-days: 30

@@ -19,6 +19,7 @@ import {parse} from '@plist/plist';
 import Framework7 from 'framework7/lite/bundle';
 import {renderClass, renderElement} from "~/element";
 import {clearActionMetadata, registerActionMetadata} from "~/metadata";
+import type {PresentationDiagnostic} from "~/action-layout";
 
 export {
     clearActionMetadata,
@@ -27,6 +28,8 @@ export {
     registerActionMetadata,
 } from "~/metadata";
 export type {ExternalActionMetadata} from "~/metadata";
+export {layoutActions} from "~/action-layout";
+export type {ActionLayout, ActionPlacement, PresentationDiagnostic} from "~/action-layout";
 
 declare global {
     interface Window {
@@ -88,7 +91,7 @@ export const Log = {
     info(...message: string[]) {
         Log.log('info', ...message);
     },
-    error(...message: string[]) {
+    error(...message: unknown[]) {
         Log.log('err', ...message);
     },
     fail(...message: string[]) {
@@ -100,7 +103,7 @@ export const Log = {
     debug(...message: string[]) {
         Log.log('debug', ...message);
     },
-    log(type: string, ...message: string[]) {
+    log(type: string, ...message: unknown[]) {
         const prefix = '[preview-shortcut]';
         switch (type) {
             case 'info':
@@ -129,10 +132,12 @@ export class ShortcutPreview {
     name: string
     url: string
     data: ShortcutData = {};
+    diagnostics: PresentationDiagnostic[] = [];
     header: boolean
     meta: boolean
     variables: boolean
     framework7: Framework7
+    private loadRevision = 0;
 
     constructor(options: PreviewOptions) {
         if (dev) {
@@ -166,6 +171,8 @@ export class ShortcutPreview {
     }
 
     load(data: string | ShortcutData) {
+        // A newly opened document supersedes every outstanding URL response.
+        this.loadRevision++;
         if (data instanceof ArrayBuffer) {
             // @ts-ignore
             this.data = parse(data);
@@ -189,16 +196,25 @@ export class ShortcutPreview {
         if (url) {
             this.url = url;
         }
+        const revision = ++this.loadRevision;
         fetch(this.url).then(response => {
+            if (revision !== this.loadRevision) return;
             if (response.status !== 200) {
                 Log.fail(`Unable to load shortcut (${response.status}): ${this.url}`);
             }
 
             return response.text();
         }).then(response => {
-            this.load(response);
+            if (revision !== this.loadRevision || response === undefined) return;
+            // load() advances the revision itself. Preserve its current parse
+            // errors without letting stale request failures report as current.
+            try {
+                this.load(response);
+            } catch (error) {
+                Log.error(error);
+            }
         }).catch(error => {
-            Log.error(error);
+            if (revision === this.loadRevision) Log.error(error);
         });
     }
 
@@ -214,6 +230,7 @@ export class ShortcutPreview {
         setContainer(renderClass('sp-container ios'))
 
         resetContainers()
+        this.diagnostics = [];
 
         if (this.variables && this.data.WFWorkflowActions && this.data.WFWorkflowActions.length !== 0) {
             renderVariables(this.data.WFWorkflowActions)
@@ -254,7 +271,7 @@ export class ShortcutPreview {
         }
 
         if (this.data.WFWorkflowActions && this.data.WFWorkflowActions.length !== 0) {
-            renderShortcut(this.data.WFWorkflowActions);
+            this.diagnostics = renderShortcut(this.data.WFWorkflowActions);
         } else {
             const empty = renderElement('div', {
                 className: 'sp-actions-empty',

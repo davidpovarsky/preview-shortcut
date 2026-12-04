@@ -1,0 +1,149 @@
+{
+  "schema": "preview-coercion-labels-qualified-component/1",
+  "status": "PASS_BOUNDED_BROWSER_COMPONENT",
+  "source": {
+    "repository": "davidpovarsky/preview-shortcut",
+    "commit": "ff6bbf104e270f0b695a0bac9468f5616f37f03b",
+    "tree": "71a1238eb2a275a67d84a938fbed6026cfb7a727",
+    "parent": "22d358d3db23dbb8f6874bd7b3cedd71d77766cc",
+    "changedPaths": [
+      "src/value.ts",
+      "test/browser-coercion-labels.mjs"
+    ],
+    "leafCount": 234,
+    "files": {
+      "src/value.ts": "e43e2f277b1608a42e211276121a28e6e36f3e6b76b07650100a88e50b6d81ab",
+      "test/browser-coercion-labels.mjs": "c59bad9478ef8c323ddd3b891e0b34b02e5ca0d4de4f5e47530b95df42e2637c"
+    },
+    "ownerCanonicalReadbackSHA256": "8afa136cd08a47f1baca4fdc0e3c6cd8a1c2e92c2bf08de7ef0a06be458416b7"
+  },
+  "change": "Use an own-property content-item label lookup. Preserve each original known label and literal unknown coercion name; do not consult inherited Object members.",
+  "actualQualification": {
+    "receiptSHA256": "3d8a05d53eb192c524e83744ae769d9d92521058a095ae877c1e196c4109fa17",
+    "startedUTC": "2026-12-04T15:29:32.331940+00:00",
+    "finishedUTC": "2026-12-04T15:29:42.160422+00:00",
+    "baselineReceiptSHA256": "002ea5418c490c92a8d5c1dba9c320343d1d17f734df84e287ff516c74248810",
+    "candidateReceiptSHA256": "3ee29d704e43e1abf1c0c817b6cfd7385002885bd7369e13222c11f4b2f33ce4",
+    "distinctCases": 9,
+    "cases": [
+      {
+        "id": "coercion-labels/constructor",
+        "baseline": "FAIL",
+        "candidate": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "coercion-labels/prototype",
+        "baseline": "FAIL",
+        "candidate": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "coercion-labels/to-string",
+        "baseline": "FAIL",
+        "candidate": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "coercion-labels/value-of",
+        "baseline": "FAIL",
+        "candidate": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "coercion-labels/has-own-property",
+        "baseline": "FAIL",
+        "candidate": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "coercion-labels/known-classes-control",
+        "baseline": "PASS",
+        "candidate": "PASS",
+        "observationsPerLane": 20
+      },
+      {
+        "id": "coercion-labels/unknown-literal-control",
+        "baseline": "PASS",
+        "candidate": "PASS",
+        "observationsPerLane": 3
+      },
+      {
+        "id": "coercion-labels/token-string-modifier-chain",
+        "baseline": "FAIL",
+        "candidate": "PASS",
+        "observationsPerLane": 1
+      },
+      {
+        "id": "coercion-labels/opaque-envelope-control",
+        "baseline": "PASS",
+        "candidate": "PASS",
+        "observationsPerLane": 2
+      }
+    ],
+    "baselineFailed": 6,
+    "baselinePassed": 3,
+    "candidatePassed": 9,
+    "candidateFailed": 0,
+    "observations": 62,
+    "baselineInputFiles": 233,
+    "candidateInputFiles": 234,
+    "boundInputs": 34,
+    "allSourcesAndBindingsUnchanged": true,
+    "knownControlPNGByteIdentical": true,
+    "browserVersion": "158.0.8127.0",
+    "browserSHA256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+    "reusedSourceChecks": [
+      {
+        "name": "typescript",
+        "exitCode": 0
+      },
+      {
+        "name": "production-build",
+        "exitCode": 0
+      },
+      {
+        "name": "shared-presentation",
+        "exitCode": 0
+      }
+    ],
+    "sourceChecksReplayed": false,
+    "productionBundleBrowserExecuted": false
+  },
+  "retainedFailures": {
+    "qualification01SHA256": "ad2b7d7d9c51696fcaf379ac5cc327a220b9f8d82b6f788d06ffc19cdde66e86",
+    "qualification01Status": "FAIL",
+    "qualification01BaselineMethods": 9,
+    "qualification01Observations": 0,
+    "qualification01Candidate": "NOT_RUN",
+    "cause": "The test variable window.preview collided with the element ID through Window named access. Only five private instance-name references changed; fixtures and assertions were preserved byte-for-byte under the inverse.",
+    "oldTestSHA256": "9d974b5a621b8267db3ec1dd741a4e1a1bf3f984e4f79b92d9d234aa5180c8f5",
+    "correctedTestSHA256": "c59bad9478ef8c323ddd3b891e0b34b02e5ca0d4de4f5e47530b95df42e2637c",
+    "initialContinuationAdmission": "NOT_RUN: available capacity below the unchanged admission requirement; later fresh admission passed after owners retired only proven closed generated outputs.",
+    "noAdditivePassingCaseCount": true
+  },
+  "review": {
+    "sourcePeerSHA256": "dde9344093b18888169b21410427a4d8eb304f12710d0f2281f0c82afaaaab63",
+    "correctionPeerSHA256": "ffb8c09c3664dd3e35394ae7e224462e0dbbd2b7ac7a5ce9272755c35582c072",
+    "independentActualOutputPeerSHA256": "06b808b3ed40d2d2bb5340b4823ee4796044438b61f45f54a57c0a909b65082c",
+    "independentActualOutputReadFiles": 508,
+    "independentOriginalCommandStreamsRead": 12,
+    "independentPeerScope": "Original outputs, current accepted input maps, nine identities, 62 observations, four image hashes and three distinct saved images. No execution or canonical remote/custody attribution by this reviewer.",
+    "initialSourceReviewMiss": "The first source peer did not detect the test named-property collision; it is acknowledged in the correction peer."
+  },
+  "privateOriginalCustody": {
+    "archiveSHA256": "e505674ed4e13803bab3e8043fd689b8bb5153781c62d1a31401aa721c7eaf28",
+    "archiveBytes": 1077363,
+    "memberCount": 74,
+    "originalFiles": 73,
+    "durableSaveConfirmed": true,
+    "attribution": "Owner verified every member, byte hash and ZIP CRC, and received a successful private save receipt. Canonical source readback and archival custody are owner verification, separate from the independent output review."
+  },
+  "limits": [
+    "Actual Chromium with Vite-served original renderer and public load API; the production bundle compiled separately.",
+    "Synthetic unknown class names do not establish supported Apple content types, minimum OS versions, native coercion behavior or compiler changes.",
+    "Reference text/icon/href and UUID preservation is not reference-activation or navigation acceptance.",
+    "No native iOS, Safari, screen-reader, complete RTL, combined-branch integration or deployment acceptance.",
+    "Only these authored summaries and reviewed source/test are added publicly. Raw receipts, images, logs and archives remain outside this public change."
+  ]
+}

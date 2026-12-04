@@ -76,24 +76,18 @@ import SelectFile from "~/actions/file-select";
 import SelectPhoto from "~/actions/select-photo";
 import AskLLM from "~/actions/ask-llm";
 
+import type {ActionPresentation} from "~/presentation";
+
 interface ActionDefinitions {
     [key: string]: ActionDefinition
 }
 
-export interface ActionDefinition {
-    title?: string
-    icon?: string
-    color?: string
-    background?: string
-    params?: ActionParameterMap
+export interface ActionDefinition extends ActionPresentation {
     render?: (container: HTMLElement, params: any) => HTMLElement
 }
 
-interface ActionParameterMap {
-    [key: string]: string
-}
 
-export let actions: ActionDefinitions = {
+const definitions: ActionDefinitions = {
     'gettext': Text,
     'downloadurl': DownloadURL,
     'ask': AskForInput,
@@ -169,6 +163,8 @@ export let actions: ActionDefinitions = {
     'selectphoto': SelectPhoto,
     'askllm': AskLLM,
 };
+
+export let actions: ActionDefinitions = Object.assign(Object.create(null), definitions);
 
 export interface ToggleSetParameters {
     OnValue: number | object

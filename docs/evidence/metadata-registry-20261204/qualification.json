@@ -1,0 +1,141 @@
+{
+  "schema": "preview-metadata-registry-qualified-summary/1",
+  "status": "PASS_BOUNDED_REGISTRY_QUALIFICATION",
+  "sourceParent": "fb8224aaa2215f82edabf5f790f2044d20c5108b",
+  "sourceCommit": "e33f88f25a5656b18b2b74f3eef408236cc2468b",
+  "sourceFiles": {
+    "src/metadata.ts": "030eea973a2a36d95845fc925a6b4abde8897bba709a955c71f5da61a007acc0",
+    "test/browser-metadata-registry.mjs": "e565d6285b7223f7ae65d2be0e6fdc11f9b7c1b008b21e6125d7cc80b7d413dd"
+  },
+  "mechanism": "Null-prototype registry on initial creation and clear; entries with reserved identifiers remain ordinary explicit keys.",
+  "changedBehavior": [
+    "Unregistered constructor and __proto__ no longer appear as external metadata.",
+    "Registering an own __proto__ entry no longer exposes nested object properties as independent registered action IDs.",
+    "clearActionMetadata restores a registry with no inherited registrations."
+  ],
+  "preservedBehavior": [
+    "Identifier lowercasing and is.workflow.actions. prefix removal",
+    "Last registration replaces an existing normalized key",
+    "Explicit own reserved identifiers remain retrievable through the external metadata API",
+    "Object registration consumes own enumerable keys only",
+    "Builtin card precedence, literal source content, original action indices and UUIDs, actual action count and visible Nothing",
+    "All pre-existing source and tests outside metadata.ts remain byte-exact"
+  ],
+  "distinctCaseCount": 6,
+  "caseResults": [
+    {
+      "id": "metadata-registry/fresh-absence-of-reserved-identifiers",
+      "baseline": "FAIL",
+      "candidate": "PASS"
+    },
+    {
+      "id": "metadata-registry/tuple-proto-entry-is-not-a-prototype",
+      "baseline": "FAIL",
+      "candidate": "PASS"
+    },
+    {
+      "id": "metadata-registry/object-proto-entry-is-not-a-prototype",
+      "baseline": "FAIL",
+      "candidate": "PASS"
+    },
+    {
+      "id": "metadata-registry/clear-restores-empty-registry-and-reloads",
+      "baseline": "FAIL",
+      "candidate": "PASS"
+    },
+    {
+      "id": "metadata-registry/normalization-replacement-and-builtin-precedence",
+      "baseline": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "id": "metadata-registry/inherited-input-entries-are-not-registered",
+      "baseline": "PASS",
+      "candidate": "PASS"
+    }
+  ],
+  "baselineCounts": {
+    "pass": 2,
+    "fail": 4
+  },
+  "candidateCounts": {
+    "pass": 6,
+    "fail": 0
+  },
+  "originalReceiptSHA256": "65c4513664a4185e5257d9320c3558becc675bbffbefb7548efc11d7edbfb02f",
+  "baselineReceiptSHA256": "a2c128ba017683ee69cd1a6034c4633be8db0da38d20bc432f2eb38abdecdda2",
+  "candidateReceiptSHA256": "0aa9ab366611086e800b67425f964405cca1bdd81f1c4148d076cc0c3e999db8",
+  "commands": [
+    {
+      "name": "typescript",
+      "exitCode": 0,
+      "timedOut": false
+    },
+    {
+      "name": "production-build",
+      "exitCode": 0,
+      "timedOut": false
+    },
+    {
+      "name": "shared-presentation",
+      "exitCode": 0,
+      "timedOut": false
+    },
+    {
+      "name": "baseline-browser",
+      "exitCode": 1,
+      "timedOut": false
+    },
+    {
+      "name": "candidate-browser",
+      "exitCode": 0,
+      "timedOut": false
+    }
+  ],
+  "sourceMapCounts": {
+    "baseline": 230,
+    "candidate": 231
+  },
+  "allSourceMapsUnchanged": true,
+  "pageErrors": 0,
+  "sharedPresentationByteExact": true,
+  "normalizationControlPNGByteExact": true,
+  "normalizationControlPNG_SHA256": "9befe1c125437f5282413ae312e85f33d74a660ae062aaaf9e68ae385ed908af",
+  "browser": {
+    "engine": "Chromium",
+    "version": "158.0.8127.0",
+    "mode": "headless",
+    "input": "Actual Vite-served original source renderer with synthetic fixture data"
+  },
+  "sourcePeerSHA256": "355b852618019388b9afa7b37a59295e9a96faa750145ace947740b4cea20d8e",
+  "draftCorrection": {
+    "originalUnexecutedTestSHA256": "83a7d0c3a4be0f1f8c364e821231b39b899ff7c511f176691903e22326e46ee9",
+    "reason": "The positive control was corrected before execution to include the API actual own undefined icon/color/background fields. No product change or executed-failure removal."
+  },
+  "scopeLimits": [
+    "The separate builtin actions[constructor] lookup is outside this patch.",
+    "toString/valueOf/hasOwnProperty already normalize to absent lower-case keys and are regression controls, not newly fixed failures.",
+    "Six unique cases were compared on two revisions; this is not twelve independent cases.",
+    "The identical screenshot is one positive compatibility control, not full visual or accessibility coverage.",
+    "No Safari, screen-reader, native iOS, compiler, signing, deployment or full-suite acceptance."
+  ],
+  "privateOriginalCustody": {
+    "durableSaveConfirmed": true,
+    "archiveSHA256": "52d633e6b91f1443471507b17f75be5a6012b0ee8fb8599a11e58a388b33b46e",
+    "archiveBytes": 481058,
+    "originalFiles": 36,
+    "archiveMembersIncludingInventory": 37,
+    "ownerReadback": "Archive CRC, membership, every original byte count and SHA were checked before the successful provider save.",
+    "classification": "Raw receipts, DOM, PNG evidence and original reviews are excluded from public Git; exact Git-backed source copies and public summary drafts are excluded from this private archive."
+  },
+  "sourceTree": "b3f35b7baca7b0d805063312aa6c0f9009973ca4",
+  "sourceCanonicalReadbackSHA256": "6425217af29040bcb084450345f2aa6ac73571d695844b2e7617e63d5e53a9b3",
+  "sourceCanonicalReadback": {
+    "all231TreeLeavesExact": true,
+    "bothCompleteQualifiedBodiesExact": true,
+    "parentAndBranchRefExact": true,
+    "originalOverlayNotRestamped": true
+  },
+  "independentExecutionPeerSHA256": "8701ae2b5ec41472542d5d3f819f37ea70ae79020dd6a26a4f317199161f5e13",
+  "independentReviewScope": "Original recorded results and full source maps read without replay; source review and execution review are separate retained artifacts."
+}

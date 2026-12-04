@@ -1,6 +1,7 @@
 import {renderValue} from "~/value";
 import {renderActionHeader} from "~/render";
-import {ActionDefinition, actionText} from "~/actions";
+import {actions, actionText} from "~/actions";
+import type {ActionDefinition} from "~/actions";
 
 import {Colors} from "~/colors";
 
@@ -9,19 +10,21 @@ interface RepeatParameters {
     WFControlFlowMode: number
 }
 
+const presentation = {kind: 'group', start: 'Repeat', end: 'End Repeat'} as const;
+
 export default {
+    layout: presentation,
+    icon: 'arrow_2_squarepath',
+    background: Colors.Gray,
     render: (container: HTMLElement, params: RepeatParameters) => {
-        let actionData: ActionDefinition = {
-            icon: 'arrow_2_squarepath',
-            background: Colors.Gray,
-        };
+        const actionData: ActionDefinition = {...actions['repeat.count']};
         let header: HTMLElement[] = [];
 
         if (params['WFControlFlowMode'] === 0) {
             actionData.title = 'Repeat';
             header.push(renderValue(params['WFRepeatCount'] ?? null, 'Times'), actionText('times'));
         } else {
-            actionData.title = 'End Repeat';
+            actionData.title = presentation.end;
         }
 
         return renderActionHeader(actionData, ...header);

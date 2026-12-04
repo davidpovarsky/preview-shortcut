@@ -1,0 +1,58 @@
+{
+  "schema": "preview-boolean-accessibility-source-review/1",
+  "reviewer": "/root/shared_presentation — agent-66531c3ee654421b83ce2b6917f6df98",
+  "reviewedAt": "2026-12-04T11:10:57.763770+00:00",
+  "status": "PASS_SOURCE_REVIEW_EXECUTION_PENDING",
+  "baselineCommit": "d95be6a4dbbf9674344e61aa4e1ed1eb86a967cb",
+  "baselineTree": "ff83799731a273ca79108de6a609fcc90d55dfa7",
+  "baselineValueSHA256": "65d534ad485f957c9004eab017bcfff38a0424304d85860e46d28ee3530eeae1",
+  "candidateValueSHA256": "fa026873997eb1e5a048cfb92b579c15bba9e04a32c511e845f1397e83fd4e10",
+  "browserTestSHA256": "916be514202746a6f3a17d64eeaa766d0955b4255938b0e4dda24b90afbccb32",
+  "qualificationDriverSHA256": "89b825cdee5da03c23e43cc60b4de01d44ed542306c252a39dc2c72facff4d15",
+  "intakeReceiptSHA256": "8f2ffbb5a3a49c11fe7eea0247cd074097f791ff9f3d64f5417135e93c77f9f5",
+  "intakeFinding": {
+    "actualBrowser": "158.0.8127.0",
+    "missingBooleanAXValues": 4,
+    "sourcePreserved": true,
+    "keyboardMutationObserved": false,
+    "executionCountCredit": 0
+  },
+  "unchangedInputs": {
+    "src/actions/list.ts": "328122841ff7393844ac8a813b851b7eb011f0602a71f470de69f3e0886b31fa",
+    "src/render.ts": "ee5342fc451732fc614820ea924396b3c9f6dee37e80166a9670ace66f5226ef",
+    "src/dictionary-value.ts": "bb817db3aa423496ca6f0cc691c7426559d853f79f823a992c420f27ff76b7a5",
+    "src/token-string.ts": "4ba615ea5f1bda20f83a26b92f593a30fb299be75619cc4696f2ee0d8d8c0a30",
+    "src/style.css": "1a47339c5aeaac779da528e43862fefdd38d0929090eb16d468f3ea83002e9e9",
+    "presentation/presentation.json": "e5d7c9b0350feff5af8524fdd9f82f7be8e88f59cb566c62b3e885093410c1bf",
+    "presentation/presentation-receipt.json": "93a43d96fa33b6f605fca3c0501ab81aa7057814b901e860050cfd7bd658161f"
+  },
+  "testIdentities": [
+    "boolean-accessibility/dictionary-true-false",
+    "boolean-accessibility/list-true-false",
+    "boolean-accessibility/nested-values",
+    "boolean-accessibility/reload-replaces-state",
+    "boolean-accessibility/nonboolean-values-remain-text"
+  ],
+  "checks": [
+    "Removing the exact three added lines gives byte-identical original src/value.ts; no rewrite of renderer, codec, templates or IDs.",
+    "Only the actual JavaScript Boolean branch receives the static graphic role and exact True/False value label; strings named True/False and number zero remain their original text.",
+    "Original hidden checkbox/checked state, label, icon and CSS are preserved; no input event/delegate or new interactive behavior is introduced.",
+    "The source intake actual Chromium tree records four empty Boolean values while DOM checked values remain true/false; keyboard focus attempt did not focus or change them.",
+    "Five cases exercise actual ShortcutPreview loading and actual ariaSnapshot, including Dictionary, List, nested native renderer expansion, replacement load and non-Boolean control.",
+    "Each case retains exact source/catalog snapshots, producer/action UUIDs, three cards/indices/count, Nothing and empty diagnostics; actual checkbox states remain asserted.",
+    "The same test file runs against a clean d95be baseline and the isolated candidate. Baseline must have four FAIL plus one control PASS; candidate must have five PASS with no page errors.",
+    "Driver checks exact source/test hashes, only the permitted tracked and untracked delta, unchanged helper/render/style/metadata, and source bytes after the run.",
+    "Planned strict TypeScript, Vite build and original shared export must pass; generated metadata stays byte-identical.",
+    "The same Dictionary screenshot must be byte-identical baseline/candidate, binding visual preservation separately from the accessibility improvement."
+  ],
+  "executionReviewRequirements": [
+    "Read original four baseline assertion failures to confirm the missing accessibility value is the cause, not another earlier assertion.",
+    "Verify the original browser executable SHA/version are identical between runs and retain all original FAIL/PASS receipts and streams."
+  ],
+  "findings": [],
+  "limitations": [
+    "No compile, browser run, source edit or screenshot performed by this reviewer.",
+    "The prospective test is actual browser accessibility-tree qualification, not use of a screen reader, native SwiftUI acceptance or website deployment.",
+    "Previous Dictionary and List suites were read only as inherited source context, not rerun or counted."
+  ]
+}

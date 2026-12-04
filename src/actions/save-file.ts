@@ -1,4 +1,4 @@
-import {WFFile} from "~/actions/file";
+import type {WFFile} from "~/actions/file";
 import {renderActionHeader, renderParameters} from "~/render";
 import {actions, actionText} from "~/actions";
 import {renderValue} from "~/value";

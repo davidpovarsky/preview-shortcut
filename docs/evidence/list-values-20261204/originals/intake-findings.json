@@ -1,0 +1,23 @@
+{
+  "schema": "preview-list-values-intake-findings/1",
+  "originalProbe": "intake-probe.original.json",
+  "probeSHA256": "8062ac8240d281ee24f9c48f3769df9ef6c9a3d74a754e2f1b6ba08797c280f6",
+  "sourceCommit": "21c1595d8bc88fdd66c2224b31198d8425378f1d",
+  "sourceTree": "fd0daa3e3a756e6a57c1560e6a5cb542525d6c33",
+  "browserVersion": "158.0.8127.0",
+  "browserSHA256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+  "status": "REPRODUCED_ORIGINAL_RENDERING_GAPS",
+  "findings": {
+    "canonicalNestedContainers": "Original single Dictionary and Array wrappers appear as raw JSON instead of a nested presentation.",
+    "typedBoolean": "Original false wrapper appears as raw JSON instead of the existing Boolean presentation.",
+    "opaqueRow": "Extra OpaqueRowField disappears when List extracts only WFValue.",
+    "malformedRow": "null downgrades the whole List to generic fallback, hiding the specialized healthy sibling."
+  },
+  "workingControls": [
+    "original-text-list-control",
+    "original-typed-reference-control"
+  ],
+  "invariants": "All seven observed specimens preserve input JSON, all three real cards including Nothing and count3.",
+  "testsCounted": 0,
+  "note": "Intake observations only; no new test PASS or compiler/native-runtime claim."
+}

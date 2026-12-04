@@ -1,0 +1,197 @@
+{
+  "schema": "preview-list-qualification/1",
+  "startedAt": "2026-12-04T10:46:54.806612+00:00",
+  "status": "PASS_BOUNDED_RENDERER_QUALIFICATION",
+  "commands": [
+    {
+      "name": "typescript",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit"
+      ],
+      "cwd": "/workspace/scratch/829c3c5d0c51/preview-list-values-67096aab",
+      "startedAt": "2026-12-04T10:46:54.817588+00:00",
+      "environmentOverrides": {},
+      "finishedAt": "2026-12-04T10:46:57.244624+00:00",
+      "exitCode": 0,
+      "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "production-build",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "node_modules/vite/bin/vite.js",
+        "build"
+      ],
+      "cwd": "/workspace/scratch/829c3c5d0c51/preview-list-values-67096aab",
+      "startedAt": "2026-12-04T10:46:57.244886+00:00",
+      "environmentOverrides": {},
+      "finishedAt": "2026-12-04T10:47:01.605884+00:00",
+      "exitCode": 0,
+      "stdoutSHA256": "93e3688096e91ac3549cad3637ecf2d369e746aa20633e7fd75c3d57559ba9af",
+      "stderrSHA256": "7183c5772ce22dd4f13fdb16379a92dc495c2ea5ee035e7e5a3856f01ceedb48"
+    },
+    {
+      "name": "shared-presentation",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "scripts/export-presentation.mjs",
+        "/workspace/scratch/829c3c5d0c51/preview-list-value-evidence/qualification01/presentation"
+      ],
+      "cwd": "/workspace/scratch/829c3c5d0c51/preview-list-values-67096aab",
+      "startedAt": "2026-12-04T10:47:01.606201+00:00",
+      "environmentOverrides": {},
+      "finishedAt": "2026-12-04T10:47:01.801359+00:00",
+      "exitCode": 0,
+      "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderrSHA256": "156334209c6a90af41ab991ea89f28cadb9476f8287203b9de490d5759513e53"
+    },
+    {
+      "name": "baseline-browser",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "/workspace/scratch/829c3c5d0c51/preview-list-values-67096aab/test/browser-list-values.mjs"
+      ],
+      "cwd": "/workspace/scratch/829c3c5d0c51/preview-list-values-67096aab",
+      "startedAt": "2026-12-04T10:47:01.801714+00:00",
+      "environmentOverrides": {
+        "PREVIEW_SOURCE": "/workspace/scratch/829c3c5d0c51/preview-list-baseline-67096aab",
+        "PREVIEW_EVIDENCE": "/workspace/scratch/829c3c5d0c51/preview-list-value-evidence/qualification01/baseline-browser",
+        "CHROMIUM_EXECUTABLE": "/tmp/chromium"
+      },
+      "finishedAt": "2026-12-04T10:47:04.056561+00:00",
+      "exitCode": 1,
+      "stdoutSHA256": "27a7be3dc483e4b50a5aea944cf4d22efdaae7d90742cbee9546f10663b80c70",
+      "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "candidate-browser",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "/workspace/scratch/829c3c5d0c51/preview-list-values-67096aab/test/browser-list-values.mjs"
+      ],
+      "cwd": "/workspace/scratch/829c3c5d0c51/preview-list-values-67096aab",
+      "startedAt": "2026-12-04T10:47:04.058107+00:00",
+      "environmentOverrides": {
+        "PREVIEW_SOURCE": "/workspace/scratch/829c3c5d0c51/preview-list-values-67096aab",
+        "PREVIEW_EVIDENCE": "/workspace/scratch/829c3c5d0c51/preview-list-value-evidence/qualification01/candidate-browser",
+        "CHROMIUM_EXECUTABLE": "/tmp/chromium"
+      },
+      "finishedAt": "2026-12-04T10:47:06.770532+00:00",
+      "exitCode": 0,
+      "stdoutSHA256": "f0f61a3569d266d2f8248cafc6056f432fada52d4095edffe9b34e520f9c2f66",
+      "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "sourceRoot": "/workspace/scratch/829c3c5d0c51/preview-list-values-67096aab",
+  "baselineRoot": "/workspace/scratch/829c3c5d0c51/preview-list-baseline-67096aab",
+  "driverSHA256": "a43e847ebefd84ba31d07f4b3aa629df5d9a18cef4fffeaa1fe6034a6b61d393",
+  "inputs": {
+    "src/actions/list.ts": "328122841ff7393844ac8a813b851b7eb011f0602a71f470de69f3e0886b31fa",
+    "src/render.ts": "ee5342fc451732fc614820ea924396b3c9f6dee37e80166a9670ace66f5226ef",
+    "src/dictionary-value.ts": "bb817db3aa423496ca6f0cc691c7426559d853f79f823a992c420f27ff76b7a5",
+    "src/value.ts": "65d534ad485f957c9004eab017bcfff38a0424304d85860e46d28ee3530eeae1",
+    "src/token-string.ts": "4ba615ea5f1bda20f83a26b92f593a30fb299be75619cc4696f2ee0d8d8c0a30",
+    "test/browser-list-values.mjs": "0eb9b8cc9fcc4fb03e722f3bb88fe6a4919c1764f6c9d1c4015d3006017aaa18",
+    "presentation/presentation.json": "e5d7c9b0350feff5af8524fdd9f82f7be8e88f59cb566c62b3e885093410c1bf",
+    "presentation/presentation-receipt.json": "93a43d96fa33b6f605fca3c0501ab81aa7057814b901e860050cfd7bd658161f"
+  },
+  "sharedPresentationByteExact": true,
+  "browserResults": {
+    "baseline-browser": {
+      "status": "FAIL",
+      "exitCode": 1,
+      "resultSHA256": "121b5dde3ab0a70c2b4a12761119d6ccf68241b668ee84b63576fb3f0ab9888c",
+      "cases": [
+        {
+          "id": "list-values/original-text-and-typed-reference-controls",
+          "status": "PASS"
+        },
+        {
+          "id": "list-values/canonical-and-legacy-nested-dictionaries",
+          "status": "FAIL"
+        },
+        {
+          "id": "list-values/nested-array-rich-values",
+          "status": "FAIL"
+        },
+        {
+          "id": "list-values/booleans-zero-and-empty-text",
+          "status": "FAIL"
+        },
+        {
+          "id": "list-values/opaque-row-and-value-preservation",
+          "status": "FAIL"
+        },
+        {
+          "id": "list-values/malformed-row-isolation",
+          "status": "FAIL"
+        },
+        {
+          "id": "list-values/empty-list-count",
+          "status": "FAIL"
+        },
+        {
+          "id": "list-values/unsupported-items-container-fallback",
+          "status": "FAIL"
+        }
+      ],
+      "sourceBytesPreserved": true
+    },
+    "candidate-browser": {
+      "status": "PASS_ACTUAL_RENDERER",
+      "exitCode": 0,
+      "resultSHA256": "97a47a23d95468e52a26324f6e71e7813a754571996f641c0ebc72c027146b2a",
+      "cases": [
+        {
+          "id": "list-values/original-text-and-typed-reference-controls",
+          "status": "PASS"
+        },
+        {
+          "id": "list-values/canonical-and-legacy-nested-dictionaries",
+          "status": "PASS"
+        },
+        {
+          "id": "list-values/nested-array-rich-values",
+          "status": "PASS"
+        },
+        {
+          "id": "list-values/booleans-zero-and-empty-text",
+          "status": "PASS"
+        },
+        {
+          "id": "list-values/opaque-row-and-value-preservation",
+          "status": "PASS"
+        },
+        {
+          "id": "list-values/malformed-row-isolation",
+          "status": "PASS"
+        },
+        {
+          "id": "list-values/empty-list-count",
+          "status": "PASS"
+        },
+        {
+          "id": "list-values/unsupported-items-container-fallback",
+          "status": "PASS"
+        }
+      ],
+      "sourceBytesPreserved": true
+    }
+  },
+  "inputsAfter": {
+    "src/actions/list.ts": "328122841ff7393844ac8a813b851b7eb011f0602a71f470de69f3e0886b31fa",
+    "src/render.ts": "ee5342fc451732fc614820ea924396b3c9f6dee37e80166a9670ace66f5226ef",
+    "src/dictionary-value.ts": "bb817db3aa423496ca6f0cc691c7426559d853f79f823a992c420f27ff76b7a5",
+    "src/value.ts": "65d534ad485f957c9004eab017bcfff38a0424304d85860e46d28ee3530eeae1",
+    "src/token-string.ts": "4ba615ea5f1bda20f83a26b92f593a30fb299be75619cc4696f2ee0d8d8c0a30",
+    "test/browser-list-values.mjs": "0eb9b8cc9fcc4fb03e722f3bb88fe6a4919c1764f6c9d1c4015d3006017aaa18",
+    "presentation/presentation.json": "e5d7c9b0350feff5af8524fdd9f82f7be8e88f59cb566c62b3e885093410c1bf",
+    "presentation/presentation-receipt.json": "93a43d96fa33b6f605fca3c0501ab81aa7057814b901e860050cfd7bd658161f"
+  },
+  "sourceBytesPreserved": true,
+  "finishedAt": "2026-12-04T10:47:06.773367+00:00",
+  "exitCode": 0
+}

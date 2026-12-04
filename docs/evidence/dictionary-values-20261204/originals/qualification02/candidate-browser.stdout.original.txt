@@ -1,0 +1,39 @@
+{
+  "status": "PASS_ACTUAL_RENDERER",
+  "exitCode": 0,
+  "sourceBytesPreserved": true,
+  "cases": [
+    {
+      "id": "dictionary-values/canonical-single-wrapper",
+      "status": "PASS"
+    },
+    {
+      "id": "dictionary-values/legacy-double-wrapper",
+      "status": "PASS"
+    },
+    {
+      "id": "dictionary-values/typed-dictionary-and-array-references",
+      "status": "PASS"
+    },
+    {
+      "id": "dictionary-values/opaque-boolean-and-native-scalars",
+      "status": "PASS"
+    },
+    {
+      "id": "dictionary-values/opaque-container-envelopes",
+      "status": "PASS"
+    },
+    {
+      "id": "dictionary-values/malformed-row-isolation",
+      "status": "PASS"
+    },
+    {
+      "id": "dictionary-values/unsupported-and-empty-values",
+      "status": "PASS"
+    },
+    {
+      "id": "dictionary-values/mixed-nested-array-rich-text",
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "bounded-publication-source-check/1",
+  "scope": "Exactly two authored UTF-8 files before any remote blob/tree creation. No archives, raster, private runtime originals or raw native inputs.",
+  "originalPolicySHA256": "a1c575af90a111dd1828825fae049276650a38e5eac411e3e1b49b1662ba1043",
+  "fullSimulatorQAStageClaimed": false,
+  "entries": [
+    {
+      "path": "src/value.ts",
+      "bytes": 10856,
+      "sha256": "fa026873997eb1e5a048cfb92b579c15bba9e04a32c511e845f1397e83fd4e10",
+      "classification": "authored product source or synthetic browser test",
+      "utf8": true,
+      "magicOrCanary": false
+    },
+    {
+      "path": "test/browser-boolean-accessibility.mjs",
+      "bytes": 10609,
+      "sha256": "916be514202746a6f3a17d64eeaa766d0955b4255938b0e4dda24b90afbccb32",
+      "classification": "authored product source or synthetic browser test",
+      "utf8": true,
+      "magicOrCanary": false
+    }
+  ]
+}

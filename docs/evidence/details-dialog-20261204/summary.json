@@ -1,0 +1,154 @@
+{
+  "schema": "preview-details-dialog-delivery/1",
+  "implementationCommit": "44dd52ffc56758f0448577ea4abeead6a6df26df",
+  "implementationTree": "4d8e1ec482d4a18a5398b75f71c9d3e235eadbcb",
+  "parentCommit": "60f8e0ea23fcb5963cbe847ebb41db0430249733",
+  "changedProductionFiles": [
+    "src/render.ts",
+    "src/style.css"
+  ],
+  "newTestFile": "test/browser-details-dialog.mjs",
+  "sourceHashes": {
+    "src/render.ts": "e1d1974a9f6bed2579585fcc3fa7c9d39ee14be454012d88e8671b7d7bb274c6",
+    "src/style.css": "369240801d4ff01d2dcb1264793145250c5622e05817f9263c9308f1f515a5ec",
+    "test/browser-details-dialog.mjs": "d12adaec503c2d73610edf06b17b4aa4dda3a2e9cc5d488989e2c0cb4b80183d"
+  },
+  "behavior": [
+    "First click uses actual CSS visibility.",
+    "Open/close resolve only the owning live preview container.",
+    "Native type=button controls support Tab, Enter and Space without form submission.",
+    "Close and locally handled Escape restore focus to the owning opener.",
+    "Public load replaces old detached controls; newly loaded document opens correctly."
+  ],
+  "qualification01": {
+    "status": "FAIL",
+    "originalReceiptSHA256": "f80ab4974fc382f2c34f8f440eac9b964fad28393dbbb398afe043bc0787318e",
+    "startedAt": "2026-12-04T12:50:13.791683+00:00",
+    "finishedAt": "2026-12-04T12:50:31.143514+00:00",
+    "typescript": "PASS",
+    "productionBuild": "PASS",
+    "sharedExport": "PASS_BYTE_EXACT",
+    "baseline": {
+      "passed": 1,
+      "failed": 7,
+      "receiptSHA256": "495da8eb1d4a09750a4dfeb2fb3f1aa2c919d85372c2541fe200b0a538cc971a"
+    },
+    "candidate": {
+      "passed": 7,
+      "failed": 1,
+      "receiptSHA256": "f20a9f0bd383e2983ceb1b2004591f929e1a0c918adca858b0dc978d4188b458"
+    },
+    "failure": "Exact metadataHTML comparison detected nine empty style attributes left by the screenshot tool default caret hiding. No product change was needed; original failure is retained.",
+    "originalTestSHA256": "ce024acd02a7454e4f24401e7da2a2309c9cc33a13b52d5a7af3d58d6b290afb"
+  },
+  "qualification02": {
+    "status": "PASS_COMPOSED_BOUNDED_DETAILS_QUALIFICATION",
+    "originalReceiptSHA256": "5b885e8a1b00adc991b1cccc3418a63b9a174e9c6d93bab1c99f48a5a30b62ad",
+    "startedAt": "2026-12-04T12:57:27.246457+00:00",
+    "finishedAt": "2026-12-04T12:57:33.617619+00:00",
+    "executedCaseIDs": [
+      "details-dialog/first-pointer-open-close-reopen"
+    ],
+    "baselineStatus": "FAIL",
+    "candidateStatus": "PASS",
+    "baselineReceiptSHA256": "e9142eb4038c9d6aab436fb9564d1648b89e19b318085944291c8cc731a4393e",
+    "candidateReceiptSHA256": "412606a0efcfb241f2380f5e2065b42e3269ae52c6a0532d11acdba04e1b8cd6",
+    "correction": "Two screenshots use the public caret:initial option. Exact HTML, pixel, geometry and data assertions remain unchanged. An exact optional case selector avoids repeating seven accepted methods.",
+    "reusedPriorPassCount": 7,
+    "distinctAcceptedCandidateMethods": 8,
+    "allEightExecutedIn02": false,
+    "unchangedProductAndSevenCaseBodiesProven": true
+  },
+  "testIdentities": [
+    {
+      "id": "details-dialog/native-keyboard-enter",
+      "receiptSHA256": "f20a9f0bd383e2983ceb1b2004591f929e1a0c918adca858b0dc978d4188b458",
+      "status": "PASS"
+    },
+    {
+      "id": "details-dialog/native-keyboard-space",
+      "receiptSHA256": "f20a9f0bd383e2983ceb1b2004591f929e1a0c918adca858b0dc978d4188b458",
+      "status": "PASS"
+    },
+    {
+      "id": "details-dialog/independent-preview-ownership",
+      "receiptSHA256": "f20a9f0bd383e2983ceb1b2004591f929e1a0c918adca858b0dc978d4188b458",
+      "status": "PASS"
+    },
+    {
+      "id": "details-dialog/local-escape-and-focus-return",
+      "receiptSHA256": "f20a9f0bd383e2983ceb1b2004591f929e1a0c918adca858b0dc978d4188b458",
+      "status": "PASS"
+    },
+    {
+      "id": "details-dialog/reload-uses-new-document-controls",
+      "receiptSHA256": "f20a9f0bd383e2983ceb1b2004591f929e1a0c918adca858b0dc978d4188b458",
+      "status": "PASS"
+    },
+    {
+      "id": "details-dialog/original-setup-tabs-remain-usable",
+      "receiptSHA256": "f20a9f0bd383e2983ceb1b2004591f929e1a0c918adca858b0dc978d4188b458",
+      "status": "PASS"
+    },
+    {
+      "id": "details-dialog/metadata-disabled-and-empty-control",
+      "receiptSHA256": "f20a9f0bd383e2983ceb1b2004591f929e1a0c918adca858b0dc978d4188b458",
+      "status": "PASS"
+    },
+    {
+      "id": "details-dialog/first-pointer-open-close-reopen",
+      "receiptSHA256": "412606a0efcfb241f2380f5e2065b42e3269ae52c6a0532d11acdba04e1b8cd6",
+      "status": "PASS"
+    }
+  ],
+  "preserved": [
+    "Every source action, original UUID, opaque raw payload and actual count including Nothing.",
+    "Authored Hebrew, emoji, decomposed Unicode and literal HTML text in the fixture.",
+    "Original Details/Setup segmented control and metadata body; actual single-instance tabs remain usable.",
+    "meta:false and empty-workflow behavior.",
+    "Compiler-generated presentation export remains byte-identical.",
+    "Original failed intake and qualification statuses, sourceCommit and dirty-overlay fields."
+  ],
+  "browser": {
+    "version": "158.0.8127.0",
+    "executableSHA256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+    "runtime": "Vite development renderer with original Framework7",
+    "pageErrors": 0,
+    "initialScreenshotSHA256": "4a69f7b13f00e7745b37a22f3227ab2f58d25162128af7b327855023facc6ade",
+    "initialPixelsIdenticalAcrossBothLanesAndAttempts": true
+  },
+  "independentReviews": {
+    "sourceAndDriverSHA256": "5ec1f0202a04a77d5fa28e718c413a680117034c0d62c071ee4c5ec7d34578c4",
+    "targetedCorrectionSHA256": "66a7377d070918466f54ae1f61b8fa63ea367327908749f991a02976ce10c1ff",
+    "executionSHA256": "d189772c35eb926ac315709e28722e97c186eb4dae095fb7b023140ce1274f48"
+  },
+  "canonicalReadback": {
+    "verifiedBy": "implementation owner",
+    "commitParentAndRefExact": true,
+    "all223TreeEntriesExact": true,
+    "all3CompleteSourceContentsExact": true
+  },
+  "privateOriginalCustody": {
+    "verified": true,
+    "archiveSHA256": "c2148322b4b078bea83d8077e901051ae27e92bf52ee40febccb68ebbeb51d60",
+    "archiveBytes": 894827,
+    "inventorySHA256": "caf77ffac0be4db8068d2bd79cde831ae98dc283b0f30d2ec87ce91e7edf72b6",
+    "originalFileCount": 65,
+    "archiveMemberCount": 66,
+    "allLocalMemberBytesVerified": true,
+    "durableSaveConfirmed": true,
+    "durableProvider": "ChatGPT Library",
+    "providerReceiptSHA256": "a20302046756c354e2917a1ed451c6438914bd8bbd7d8ef1c82c3dabaa3583ea",
+    "verificationAttribution": "Local archive membership verified by implementation owner; durable provider save verified by parent coordinator. Separate from independent execution peer.",
+    "archiveScope": "Original intake, qualification01 and qualification02, source binding/publication readback, and both source reviews. Later execution review and final publication records retained separately.",
+    "incompleteRemoteTransfer": "Unassembled temporary upload retained with original errors; no remote completed target or remote durable-save claim."
+  },
+  "limits": [
+    "Eight distinct candidate methods are accepted by composition of seven original passes and one targeted successor pass, not by an all-eight successor run.",
+    "Production build passed separately; dist was not browser-executed.",
+    "No old11, compiler, native iOS, device, VoiceOver, full website, deployment or primary integration acceptance is claimed.",
+    "No catalog, value codec, src/main.ts, renderVariables, segmented helper or native source change.",
+    "Dialog keyboard/focus behavior is bounded to these controls; no new modal framework, focus trap or multi-instance tab-navigation claim.",
+    "Names/URL and other separate branches are not implicitly composed into this parent."
+  ]
+}

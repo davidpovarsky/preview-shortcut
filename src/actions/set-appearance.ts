@@ -1,5 +1,6 @@
 import {Colors} from "~/colors";
-import {actions, actionText, ToggleSetParameters} from "~/actions";
+import {actions, actionText} from "~/actions";
+import type {ToggleSetParameters} from "~/actions";
 import {capitalize, renderValue} from "~/value";
 import {renderActionHeader} from "~/render";
 

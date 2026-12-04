@@ -102,3 +102,46 @@ available on Apple Platforms, as the official icons (SF Symbols) can only be use
 
 This package includes CSS from [Framework7](https://github.com/framework7io/framework7) to make it look as close to iOS
 as possible with some custom styling added on top to make sure it also looks as close to the Shortcuts app as possible.
+
+### Renderer-neutral presentation export
+
+Run `npm run export:presentation` with Node 22.17 or newer. The exporter loads
+the web registry and projects the shared header fields and group templates to
+JSON without invoking any web render callbacks. The receipt records the file
+SHA-256 and the actual descriptor and template counts. Browser-only layouts
+and artwork remain in the web renderer. The glyph names refer to
+[Framework7 Icons](https://github.com/framework7io/framework7-icons/blob/master/LICENSE).
+
+### Group layout and presentation diagnostics
+
+The preview retains one card per original workflow action, including `Nothing`
+and all group markers. `ShortcutPreview.diagnostics` reports zero-based source
+action indices for unmatched, incomplete or malformed group markers and for a
+specialized card that needed the full parameter fallback. The rendered root's
+`data-action-count` is the original workflow action count; cards expose their
+original `data-action-index`. Loading another shortcut resets these diagnostics,
+group nesting and action connections.
+
+The exported `layoutActions(workflow, definitions)` is a DOM-free projection of
+the original sequence. Its group contracts come from the existing presentation
+definitions. It preserves malformed markers with diagnostics instead of
+repairing or removing actions. Rich text attachments use their exact UTF-16
+ranges; unsupported attachment data remains visible as the complete original
+value.
+
+### Regression verification
+
+Run `npm test` and `npm run build` for the pure layout, rich text, catalog and
+TypeScript checks. The optional real-browser gate requires an existing
+Playwright installation and Chromium:
+
+```sh
+PLAYWRIGHT_MODULE=/absolute/path/to/playwright/index.mjs \
+CHROMIUM_EXECUTABLE=/absolute/path/to/chromium \
+node test/browser-preview-regression.mjs
+```
+
+Omit either variable when Playwright can resolve its own package or browser.
+`PREVIEW_TEST_ROOT` may point to another checkout to run the same browser cases
+against a prior revision. The harness uses its own temporary Vite cache and
+does not modify the selected source checkout.

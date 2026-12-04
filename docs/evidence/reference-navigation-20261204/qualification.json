@@ -1,0 +1,84 @@
+{
+  "schema": "preview-reference-navigation-qualified-source/1",
+  "status": "PASS_BOUNDED_SOURCE_RENDERER_QUALIFICATION",
+  "canonicalBase": "f82a725d652297e27801b85bdf1780ca92d9005a",
+  "sourceImplementation": "606032f7c3ff19163defa4b4f3b9eca93e0c30b8",
+  "sourceTree": "b1751eedf292e98e91c670cbf9e5a5f8af6610e6",
+  "changedSourceSHA256": {
+    "src/value.ts": "6fb72cfb435c59b4e26611089a047e4b60cc5e3a07174270961836a4f99cfc27",
+    "test/browser-reference-navigation.mjs": "ab0b745593fba9be5c6652c3c0591f410ccf2af82bcf141403727b4110d3b0c4"
+  },
+  "actualQualification": {
+    "startedUTC": "2026-12-04T13:11:28.553000+00:00",
+    "finishedUTC": "2026-12-04T13:11:48.706672+00:00",
+    "receiptSHA256": "f0779a2aab6b55c7fbda37751085d4306bca5ee3577896bb1207228deace1a8f",
+    "commands": [
+      {
+        "name": "typescript",
+        "exitCode": 0
+      },
+      {
+        "name": "production-build",
+        "exitCode": 0
+      },
+      {
+        "name": "shared-presentation",
+        "exitCode": 0
+      },
+      {
+        "name": "baseline-browser",
+        "exitCode": 1
+      },
+      {
+        "name": "candidate-browser",
+        "exitCode": 0
+      }
+    ],
+    "baseline": {
+      "passed": 1,
+      "failed": 7,
+      "skipped": 0,
+      "completeSourceInputs": 224
+    },
+    "candidate": {
+      "passed": 8,
+      "failed": 0,
+      "skipped": 0,
+      "completeSourceInputs": 225
+    },
+    "distinctCaseIDs": [
+      "reference-navigation/token-pointer-preserves-unicode-and-modifiers",
+      "reference-navigation/independent-previews-pointer",
+      "reference-navigation/independent-previews-keyboard-enter",
+      "reference-navigation/shortcut-input-is-instance-local",
+      "reference-navigation/missing-producer-never-falls-back-to-other-preview",
+      "reference-navigation/ambiguous-producer-preserves-all-cards",
+      "reference-navigation/reload-uses-current-rendered-producer",
+      "reference-navigation/non-target-and-opaque-values-control"
+    ],
+    "browser": "Chromium 158.0.8127.0",
+    "browserSHA256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+    "zeroPageErrors": true,
+    "fullSourceMapsBeforeAfterExact": true,
+    "initialScreenshotByteExact": true
+  },
+  "independentReviews": {
+    "sourceAndDriverSHA256": "72a86926eb28fa6131ca0463c28f08f28839323c2ccc011149867a0a4e998f43",
+    "executionSHA256": "5282151650a15863eb3ba528cdd3dc43c4b11614d66111f7ca170ad18481b1e7"
+  },
+  "privateOriginalCustody": {
+    "archiveSHA256": "bee2147425dd176fe7357eb01405c58eceebca29a42c956274668a87d9c77514",
+    "archiveBytes": 438503,
+    "originalFiles": 44,
+    "members": 45,
+    "inventorySHA256": "51e1249b864682e2c761243ffca9717eea046cae47b453d8d6afcf47bef9e2b2",
+    "ownerReportedDurableSave": true,
+    "sourcePublicationLeafReadbackCount": 225
+  },
+  "limits": [
+    "Actual browser coverage uses the original Vite-served renderer; production dist was compiled separately and not executed.",
+    "Modified browser-link gestures retain their previous behavior and were not qualified.",
+    "No Safari, screen-reader, native SwiftUI, iPhone, iPad, Apple runtime, integration, main, release or deployment acceptance is claimed.",
+    "No compiler, catalog, source-workflow, outputMode or Nothing behavior changes."
+  ]
+}

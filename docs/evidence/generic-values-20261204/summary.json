@@ -1,0 +1,189 @@
+{
+  "schema": "preview-generic-values-public-summary/1",
+  "status": "PASS_BOUNDED_ACTUAL_BROWSER_QUALIFICATION",
+  "implementation": {
+    "commit": "e247ac638823870843925571dc5f9a2ac79f137d",
+    "tree": "241522d86310051763787cfed3f5ccf613ea8b11",
+    "parent": "faf46b12b87ac9862da0435dbc1f5d1e488435ce",
+    "branch": "supplementary/preview-generic-values-67096aab",
+    "sourceFiles": {
+      "src/value.ts": "5259c28f94cc83311e5222120110a3c194ae71ddde17c7848278a76a0e9bd7b8",
+      "src/render.ts": "977a284c58d8836f054dff203131e888ffc799cafb9cbbf467497f22f4c0cf76",
+      "test/browser-generic-values.mjs": "76cd8d0d58da13d72a2e640fb14fbd99780f63195098f33860f5a155de785428"
+    },
+    "canonicalTreeBlobsVerified": 219
+  },
+  "changes": [
+    "Reuse the existing typed-field decoder for explicitly serialized generic Dictionary and Array values.",
+    "Preserve the complete original envelope as raw text when its specialized representation is opaque, malformed or unsupported.",
+    "Preserve original canonical single-wrapper and Legacy double-wrapper compatibility, including original serialization markers.",
+    "Select the nested-children branch before rendering leaf values, avoiding discarded duplicate subtree rendering.",
+    "Widen only the renderDictionary parameter type to unknown[]; its runtime body is unchanged."
+  ],
+  "qualification": {
+    "startedAt": "2026-12-04T11:36:37.508056+00:00",
+    "finishedAt": "2026-12-04T11:36:51.505913+00:00",
+    "receiptSHA256": "fcac070a5f66563dc32a723318ef698af18d0a86ebf8d8aa3d8280fc53c7f696",
+    "driverSHA256": "57c3944b0a1aa75032393818f38623d0d81d7358fc763f227ca821ad7b53ee26",
+    "manifestSHA256": "89ebad3b4d88222374767a065540c9409f9bdf39d5f6222434405de922c0607d",
+    "browserSHA256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+    "browserVersion": "158.0.8127.0",
+    "commandExitCodes": {
+      "typescript": 0,
+      "production-build": 0,
+      "shared-presentation": 0,
+      "baseline-browser": 1,
+      "candidate-browser": 0
+    },
+    "originalSourceCommit": "faf46b12b87ac9862da0435dbc1f5d1e488435ce",
+    "originalSourceTree": "f9a7f214266b67bfa53c97c9ad7464ca985b9c46",
+    "originalCandidateWasDirtyOverlay": true,
+    "originalCandidateDirtyPaths": [
+      "src/render.ts",
+      "src/value.ts",
+      "test/browser-generic-values.mjs"
+    ],
+    "originalReceiptsUnmodified": true,
+    "baselineReceiptSHA256": "6a42ed4608222f46e2fcdad5663b9045ef47a5733d381de8a2dba51fa0a8f803",
+    "candidateReceiptSHA256": "67e628c2299eec8d11f5c1703bfcf9baf258ac8280b2c1bde76b41750253814f",
+    "baselineInputsBeforeAfterVerified": 218,
+    "candidateInputsBeforeAfterVerified": 219,
+    "sameNineDistinctCaseIdentities": true,
+    "skippedCases": 0,
+    "pageErrors": 0,
+    "sourceBytesPreserved": true,
+    "sharedPresentationByteExact": true,
+    "nestedAllocationControl": {
+      "baseline-browser": {
+        "createdTables": 64,
+        "DOMRows": 7,
+        "depths": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "candidate-browser": {
+        "createdTables": 1,
+        "DOMRows": 7,
+        "depths": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    "nestedExpandedLeaves": 2,
+    "legacyControlScreenshotByteExact": true,
+    "legacyControlScreenshotSHA256": "7f6a5ca3fa43c4e45dd9fde6191bf948be8dc0e1b2868ca0732f89b5564df85f",
+    "runtimeRoute": "Original source modules via Vite development server. The production build passed separately; its dist bundle was not browser-executed."
+  },
+  "tests": [
+    {
+      "id": "generic-values/canonical-dictionary",
+      "baseline": "FAIL",
+      "candidate": "PASS"
+    },
+    {
+      "id": "generic-values/original-legacy-dictionary-control",
+      "baseline": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "id": "generic-values/nested-array-rich-values",
+      "baseline": "FAIL",
+      "candidate": "PASS"
+    },
+    {
+      "id": "generic-values/opaque-wrapper-preservation",
+      "baseline": "FAIL",
+      "candidate": "PASS"
+    },
+    {
+      "id": "generic-values/malformed-container-isolation",
+      "baseline": "FAIL",
+      "candidate": "PASS"
+    },
+    {
+      "id": "generic-values/unsupported-serialization-remains-opaque",
+      "baseline": "FAIL",
+      "candidate": "PASS"
+    },
+    {
+      "id": "generic-values/empty-containers",
+      "baseline": "FAIL",
+      "candidate": "PASS"
+    },
+    {
+      "id": "generic-values/reference-and-text-controls",
+      "baseline": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "id": "generic-values/nested-containers-render-once",
+      "baseline": "FAIL",
+      "candidate": "PASS"
+    }
+  ],
+  "compilerShapeSource": {
+    "commit": "06bc39dd245e7fafb4f641d6eb8035bec01b23cb",
+    "sourceFiles": {
+      "shortcutgen.go": "2540100bb03eb66d375a7937e971d8bf1abc82f37bd50216bab8724523564e2a",
+      "language_typed_literal_adapter.go": "338e98666f9b8a5534345824b4c06625279b66e28c1b00fe21cab7388b425a80"
+    },
+    "bindingSHA256": "60e6ba5b7b29a220d24f456ef8f52c97f193d26efe8cce1ec23876c94a549fea",
+    "compilerExecuted": false,
+    "specimens": "Synthetic examples following these original encodings; opaque and malformed cases are explicit synthetic negative controls. The generic action identifier is deliberately synthetic, not an invented Apple identifier."
+  },
+  "evidence": {
+    "canonicalSourceBindingSHA256": "dfe7ade2e2be7d47b21fd8dfd4c5597df0d24f5df31c9758644bf71581ac3acd",
+    "initialIntakeSHA256": "9a141a5729ff30851340de2693ff0170ab8dae3bf445a5c6d64ef0d89aa36305",
+    "sourceBoundIntakeSHA256": "77b6728c181a989f4513eb3d4a0dd4af4ce97a230772bdf4b4b8ca19589af025",
+    "intakeCorrection": "The first intake used a synthetic legacy-shaped control without the inner serialization marker. Its receipt remains unchanged. The separate source-bound probe and all qualification Legacy specimens contain both original markers.",
+    "sourceReviewSHA256": "f539b6939c9d4b27f48596dc9a277dfb1a301672722ea9bee193ec4739f1d5bc",
+    "executionReviewSHA256": "d9afe941143ef9a320085ba5bfb34da6202eff945fd466c1b2e72e2c81903fd5",
+    "privateArchiveSHA256": "98001c2796f2002301b121940e22d64ce6c183c174714188a4185012b543cfab",
+    "privateArchiveBytes": 422680,
+    "privateArchiveMembers": 60,
+    "privateOriginalFilesVerified": 59,
+    "privateInventorySHA256": "df7e514d7ca3b0a314bd372a1548b3c23f1660b1d891fc5a5b7d175fcac1e422",
+    "privateCustodyReceiptSHA256": "0db5b7b382082c8983a3411d664252e86bfc94269229f83341ad4f023839c000",
+    "privateArchiveIncludes": [
+      "Original intake and source-bound correction",
+      "Qualification receipts and all ten original command streams",
+      "Four original PNGs",
+      "Both independent reviews verbatim",
+      "Exact source snapshots, driver, manifests and canonical binding",
+      "Unexecuted superseded drafts clearly labeled as unexecuted"
+    ],
+    "publicFiles": [
+      "README.md",
+      "summary.json"
+    ]
+  },
+  "preservation": [
+    "Exact input JSON and preview data",
+    "Shared action catalog and generated presentation bytes",
+    "All three fixture actions, actual count, indices, UUIDs and Nothing",
+    "Typed references, modifiers, producer links and Hebrew/emoji UTF-16 token content",
+    "Opaque wrapper fields and malformed rows without interpreting authored HTML",
+    "Original reference/text and Legacy visual controls"
+  ],
+  "boundaries": [
+    "Actual browser rendering on Chromium158 with the retained original Vite and Framework7 stack.",
+    "The allocation control measures actual table creation at six fixed nested levels, not compiler performance or a broad benchmark. DOMRows counts DOM membership, not visibility.",
+    "The nested Array case separately clicks original tree controls and confirms two expanded leaves are visible.",
+    "No compiler execution or semantic/source-editing changes, native build/UI/runtime validation, main.ts change, action catalog/pin change, integration or deployment.",
+    "Previously accepted Dictionary, List, Boolean and native suites were not rerun or recounted.",
+    "Primary retains adoption, final integration gates and deployment."
+  ],
+  "preservationScope": "Every candidate case. Baseline failures are retained, including the malformed-container case that aborted before card rendering."
+}

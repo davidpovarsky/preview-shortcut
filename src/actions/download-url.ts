@@ -4,7 +4,7 @@ import {renderValue} from "~/value";
 
 import {Colors} from "~/colors";
 import {renderClass, renderElement} from "~/element";
-import {Value} from "~/actions/dictionary";
+import type {Value} from "~/actions/dictionary";
 
 enum WFHTTPBodyType {
     JSON = "JSON",

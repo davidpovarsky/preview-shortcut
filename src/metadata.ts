@@ -8,16 +8,22 @@ export interface ExternalActionMetadata {
     color?: string
     background?: string
     description?: string
+    // Optional map of Shortcut plist parameter keys to human-readable
+    // parameter labels, derived from the host's shared action catalog.
+    // Present parameters of unknown actions render with these labels
+    // through the generic card instead of raw plist keys.
+    params?: { [key: string]: string }
 }
 
 interface ExternalMetadataMap {
     [identifier: string]: ExternalActionMetadata
 }
 
-let externalMetadata: ExternalMetadataMap = {};
+// Action identifiers are data, including names such as __proto__.
+let externalMetadata: ExternalMetadataMap = Object.create(null);
 
 function normalizeIdentifier(identifier: string): string {
-    return identifier.replace(/^is\.workflow\.actions\./, '').toLowerCase();
+    return identifier.toLowerCase().replace(/^is\.workflow\.actions\./, '');
 }
 
 export function registerActionMetadata(entries: ExternalMetadataMap | Array<[string, ExternalActionMetadata]>) {
@@ -33,7 +39,7 @@ export function registerActionMetadata(entries: ExternalMetadataMap | Array<[str
 }
 
 export function clearActionMetadata() {
-    externalMetadata = {};
+    externalMetadata = Object.create(null);
 }
 
 export function hasExternalMetadata(identifier: string): boolean {
@@ -50,7 +56,7 @@ export function metadataFor(identifier: string): ActionDefinitionLike | null {
         icon: metadata.icon,
         color: metadata.color,
         background: metadata.background,
-        params: {},
+        params: metadata.params ?? {},
     };
 }
 

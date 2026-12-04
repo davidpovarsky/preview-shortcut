@@ -1,0 +1,33 @@
+{
+  "nodeVersion": "v24.22.3",
+  "node": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+  "dependencyPackageFiles": [
+    {
+      "package": "vite",
+      "version": "8.0.14",
+      "packageJSONSHA256": "dc335cd2f3ec63d0fe392a99ff25431712ab12592b481f2708b86dc0363a132c",
+      "path": "/workspace/scratch/829c3c5d0c51/preview-shortcut-supplementary/node_modules/vite/package.json"
+    },
+    {
+      "package": "typescript",
+      "version": "4.9.5",
+      "packageJSONSHA256": "31f53749119232ad7d4550fed18793dd60c4863473093c29df1905fccf761c28",
+      "path": "/workspace/scratch/829c3c5d0c51/preview-shortcut-supplementary/node_modules/typescript/package.json"
+    },
+    {
+      "package": "framework7",
+      "version": "8.3.4",
+      "packageJSONSHA256": "d56b4d49786adce73692163feeea65ca82fda031583375cc0191f06eb4bac0b8",
+      "path": "/workspace/scratch/829c3c5d0c51/preview-shortcut-supplementary/node_modules/framework7/package.json"
+    },
+    {
+      "package": "@plist/plist",
+      "version": "1.0.0",
+      "packageJSONSHA256": "bc085e67905b9573a1676022dade7ef31486d5df4be07367082fe2390ca288cb",
+      "path": "/workspace/scratch/829c3c5d0c51/preview-shortcut-supplementary/node_modules/@plist/plist/package.json"
+    }
+  ],
+  "note": "Existing authorized dependency installation reused; no install or lockfile change. Both browser runs use this same installation.",
+  "verifiedAgainFor": "preview-list-values-67096aab",
+  "verification": "Package metadata bytes read again; same original dependency installation, no package install."
+}

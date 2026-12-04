@@ -1,0 +1,1 @@
+src/render.ts(768,64): error TS2345: Argument of type 'Text' is not assignable to parameter of type 'HTMLElement'.
