@@ -1,0 +1,91 @@
+{
+  "schema": "preview-builtin-registry-authored-summary/v1",
+  "source": {
+    "parent": "22d358d3db23dbb8f6874bd7b3cedd71d77766cc",
+    "commit": "5ed693bfef336b74eca609bc797c4db91c632609",
+    "tree": "196a59411b2a1afb240fbf7b597f57bb0cb0fd7e",
+    "verifiedLeaves": 234,
+    "fullParentTreeBodiesAndRefReadback": true,
+    "productSHA256": "7bda019355a1da2ccad312c34cfdde179d0373cb2c1f6158f1e841e100db33e6",
+    "finalTestSHA256": "e6934664c25d699e6b72cf2299512fcfe53a0911a57f6da3f90aaa689e5d2c30"
+  },
+  "scope": {
+    "productFiles": [
+      "src/actions.ts"
+    ],
+    "newTest": "test/browser-builtin-registry.mjs",
+    "originalOwnDefinitionsPreserved": 74,
+    "wholeOriginalDefinitionLiteralRetained": true,
+    "compilerChanges": false,
+    "syntheticUnknownIdentifiers": true
+  },
+  "qualification": {
+    "initial": {
+      "baseline": {
+        "passed": 2,
+        "failed": 6
+      },
+      "candidate": {
+        "passed": 6,
+        "failed": 2
+      },
+      "candidateFailureCause": "New harness repeated Framework7 construction before a fresh second observation",
+      "rawFailureRetained": true,
+      "sourceReviewMissRetained": true
+    },
+    "targetedContinuation": {
+      "selectedCases": 2,
+      "baseline": {
+        "passed": 0,
+        "failed": 2
+      },
+      "candidate": {
+        "passed": 2,
+        "failed": 0
+      },
+      "productUnchanged": true,
+      "allEightCaseBodiesFixturesAndAssertionsUnchanged": true
+    },
+    "composedDistinctPassedCases": 8,
+    "freshAllEightPassingRun": false,
+    "sourceChecks": {
+      "typescriptExit": 0,
+      "buildExit": 0,
+      "sharedMetadataExportExit": 0,
+      "reusedExactOriginalCommands": true,
+      "rerun": false
+    },
+    "sourceInputs": {
+      "baseline": 233,
+      "candidate": 234,
+      "extraTargetedBindings": 43,
+      "allBeforeAfterExact": true
+    },
+    "uncaughtBrowserPageErrors": 0,
+    "resourceAdmissionsNotRun": 1,
+    "resourceThresholdLowered": false,
+    "knownTextControlImageByteIdentical": true,
+    "independentExecutionPeer": "8c5d128284b45b68806fb4f84a217a1cbd5ac90cb8bd0158a0cd2560c48e115f",
+    "peerRuntimeReplay": false
+  },
+  "preserved": [
+    "Complete synthetic source JSON",
+    "Original action UUIDs and references",
+    "Actual action/card count",
+    "Nothing action",
+    "Original 74 own built-in definitions and ordering",
+    "Known Text definition precedence",
+    "Explicit external title and parameter label",
+    "Original imports and definition functions"
+  ],
+  "notQualified": [
+    "Generated distribution browser runtime",
+    "Safari",
+    "Complete Hebrew/RTL acceptance",
+    "Accessibility/VoiceOver",
+    "Native SwiftUI or Apple Shortcuts",
+    "Compiler integration",
+    "Deployment",
+    "TestFlight"
+  ]
+}
