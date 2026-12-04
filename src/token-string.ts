@@ -18,13 +18,13 @@ export function isReferenceAttachment(value: unknown): value is Record<string, u
 }
 
 function isPresentedAggrandizement(value: unknown): boolean {
-    if (!record(value)) return false;
+    if (!record(value) || typeof value.Type !== 'string') return false;
     const fields: Record<string, string> = {
         WFDictionaryValueVariableAggrandizement: 'DictionaryKey',
         WFPropertyVariableAggrandizement: 'PropertyName',
         WFCoercionVariableAggrandizement: 'CoercionItemClass',
     };
-    const field = fields[String(value.Type)];
+    const field = fields[value.Type];
     return !!field && typeof value[field] === 'string' &&
         Object.keys(value).every(key => key === 'Type' || key === field);
 }
