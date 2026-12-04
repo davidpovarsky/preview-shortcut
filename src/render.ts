@@ -504,10 +504,14 @@ function toggleModal() {
     }
 }
 
-function toggleVariables() {
-    const modal = document.querySelector('.sp-variables-container') as HTMLElement;
+function toggleVariables(event: Event) {
+    const trigger = event.currentTarget;
+    if (!(trigger instanceof HTMLElement)) return;
+    const modal = trigger.parentElement?.querySelector<HTMLElement>('.sp-variables-container');
     if (modal) {
-        modal.style.display = modal.style.display === 'none' ? 'flex' : 'none';
+        const expanded = getComputedStyle(modal).display === 'none';
+        modal.style.display = expanded ? 'flex' : 'none';
+        trigger.setAttribute('aria-expanded', String(expanded));
     }
 }
 
@@ -530,10 +534,12 @@ export function renderVariables(actionData: Array<ActionData>): void {
 
     container.prepend(
         renderElement('div', {},
-            renderElement('div', {
+            renderElement('button', {
+                    type: 'button',
                     className: 'link text-color-blue sp-show-variables',
                     onclick: toggleVariables,
                     ariaLabel: 'View Shortcut Variables',
+                    ariaExpanded: 'false',
                     title: 'Variables',
                 },
                 renderInlineIcon('f_cursive'),
