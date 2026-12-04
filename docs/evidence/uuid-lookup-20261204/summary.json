@@ -1,0 +1,167 @@
+{
+  "schema": "preview-uuid-lookup-qualified-summary/1",
+  "status": "PASS_BOUNDED_UUID_LOOKUP_QUALIFICATION",
+  "sourceParent": "0f83ce4aff21f85f30c317cfdca410609426d880",
+  "implementationCommit": "454cbb3ab12fae5f7544c69a96478ac2096c2e07",
+  "implementationTree": "531d92fbfce375a3685317e64eecd763c958937c",
+  "sourceFiles": {
+    "src/render.ts": "1f99d9a21b39f1a73b2ba43a59797602ba29928ccfbb076e4f7e91aea02e6e8f",
+    "test/browser-uuid-lookup.mjs": "84b5a1d1bf101de558bab1db5f1588b55d3f5586b3edb6667804f71b07a62301"
+  },
+  "productionScope": "Only the UUID own-property predicate in getActionByUUID; one existing ts-ignore removed. Whole-file inverse restores the original renderer.",
+  "mechanism": "Call Object.prototype.hasOwnProperty with the original parameter object, using an empty object only when the parameter object is absent/null. Do not call a user parameter as a function.",
+  "preservedBehavior": [
+    "Own UUID requirement, exact UUID equality, identifier normalization, scan order and existing action-definition selection",
+    "Original reference label, href, known producer icon and unknown producer fallback",
+    "Complete workflow and opaque parameter data, all original actions/indices/UUIDs, actual counts and Nothing",
+    "Existing public load replacement and removal of previous card DOM nodes"
+  ],
+  "distinctCaseCount": 8,
+  "caseResults": [
+    {
+      "id": "uuid-lookup/unshadowed-reference-control",
+      "baseline": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "id": "uuid-lookup/producer-string-shadow",
+      "baseline": "FAIL",
+      "candidate": "PASS"
+    },
+    {
+      "id": "uuid-lookup/producer-boolean-shadow",
+      "baseline": "FAIL",
+      "candidate": "PASS"
+    },
+    {
+      "id": "uuid-lookup/producer-null-shadow",
+      "baseline": "FAIL",
+      "candidate": "PASS"
+    },
+    {
+      "id": "uuid-lookup/unrelated-prefix-shadow",
+      "baseline": "FAIL",
+      "candidate": "PASS"
+    },
+    {
+      "id": "uuid-lookup/reload-to-shadowed-source",
+      "baseline": "FAIL",
+      "candidate": "PASS"
+    },
+    {
+      "id": "uuid-lookup/missing-parameters-control",
+      "baseline": "PASS",
+      "candidate": "PASS"
+    },
+    {
+      "id": "uuid-lookup/unknown-producer-control",
+      "baseline": "PASS",
+      "candidate": "PASS"
+    }
+  ],
+  "baselineCounts": {
+    "pass": 3,
+    "fail": 5
+  },
+  "candidateCounts": {
+    "pass": 8,
+    "fail": 0
+  },
+  "originalReceiptSHA256": "89c0ff55ab4c1da5e2f32855dd3cdc4418b0ad972984ce5ab025f62392545e01",
+  "baselineReceiptSHA256": "1156ee1efd06d155563c74c5a7cc29fa9151e6d061c1d69067c64631c6c0d88e",
+  "candidateReceiptSHA256": "b2010b4d0bf515bb10f3d81d6b7a0773c6db87285c79f303ce2caf3b64008340",
+  "driverSHA256": "16af941593f4c9b8fa2c9d5cfed2beea739f7d46b1b8ae32e7ba782f27430380",
+  "manifestSHA256": "b935553c253a765c634e5e0304591ead2c5cab78288ca352b83e81a0a7128a94",
+  "startedUTC": "2026-12-04T14:59:18.177280+00:00",
+  "finishedUTC": "2026-12-04T14:59:33.947023+00:00",
+  "commands": [
+    {
+      "name": "typescript",
+      "exitCode": 0,
+      "timedOut": false
+    },
+    {
+      "name": "production-build",
+      "exitCode": 0,
+      "timedOut": false
+    },
+    {
+      "name": "shared-presentation",
+      "exitCode": 0,
+      "timedOut": false
+    },
+    {
+      "name": "baseline-browser",
+      "exitCode": 1,
+      "timedOut": false
+    },
+    {
+      "name": "candidate-browser",
+      "exitCode": 0,
+      "timedOut": false
+    }
+  ],
+  "sourceMapCounts": {
+    "baseline": 231,
+    "candidate": 232
+  },
+  "boundInputCount": 22,
+  "allSourceMapsUnchanged": true,
+  "allBoundInputsUnchanged": true,
+  "originalStreamCount": 10,
+  "pageErrors": 0,
+  "sharedPresentationByteExact": true,
+  "controlPNGByteExact": true,
+  "controlPNGSHA256": "6d93f81a1924702b14f453c0c692a5140c795e7521deb505d0477141f452be09",
+  "unrelatedPrefixPNGSHA256": "1481dae8172dae96538c1c23a2fa3717cd0a83b57fcbe957875f3b4d5cacdd8b",
+  "browser": {
+    "engine": "Chromium",
+    "version": "158.0.8127.0",
+    "sha256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+    "route": "Actual Vite-served source renderer; production distribution built separately, not executed"
+  },
+  "originalIntake": {
+    "observations": 5,
+    "sameCleanSourceParent": true,
+    "receiptSHA256": "422ac64c4feddb083a38b52121163e818acbb25c2453e3776b4ec1e0f8863c1b",
+    "countedAsQualificationCases": false
+  },
+  "sourcePeerSHA256": "af19bb5731ee40c320c371fee3ff0e0f4b66afc58ebd78067841e765052c200c",
+  "executionPeerSHA256": "064abd00a90a5418ecc9b799b8057884bc120d81144bc058b9f4d9425e3299a5",
+  "executionPeerStatus": "PASS_BOUNDED_ORIGINAL_EXECUTION_PEER",
+  "canonicalReadback": {
+    "ownerVerificationSHA256": "df8be63a7fd5f1b069edabdd4032cb09b1f56fc5c73708244c298fa706687bbb",
+    "all232LeavesAndBothBodiesExact": true,
+    "parentAndRefExact": true,
+    "qualificationOverlayNotRestamped": true
+  },
+  "privateOriginalCustody": {
+    "durableSaveConfirmed": true,
+    "archiveSHA256": "584ec6d334b9f626e8add2c2fc9ce6d2f317558dc0a1a957e3133395808d62ad",
+    "archiveBytes": 435232,
+    "members": 49,
+    "originals": 48,
+    "inventorySHA256": "80a648d3c894fa9cf107a451c070db6e92a4ba3e32cd68def932f2a152fe4770",
+    "providerReceiptSHA256": "9ff87709f15f01c8f9cadbae00bbe64b933a0b848d3e0256135b5f1d605a305d",
+    "allMemberBytesVerified": true,
+    "attribution": "Owner verified each archive member and exact archive bytes. Coordinator supplied the successful actual provider receipt. This storage/readback is not additional runtime acceptance."
+  },
+  "limits": [
+    "Eight distinct case identities compared across two revisions, not sixteen independent cases.",
+    "Five original baseline failures and their empty-card/count mismatch are retained; source data was not mutated.",
+    "Raw parameter preservation is complete source-JSON preservation; not every opaque field is claimed visible in every existing specialized card.",
+    "Reference href and display metadata are checked; link activation/navigation is not qualified by this suite.",
+    "No old successful suite replay, new codec/source mapping/catalog, compiler, native Apple, Safari, fullRTL, screen-reader, benchmark, combined integration or deployment acceptance."
+  ],
+  "executionPeerScope": {
+    "reviewerReadFiles": 495,
+    "reviewerReadBytes": 15937678,
+    "actualSnapshots": 18,
+    "originalCommandStreams": 10,
+    "pngHashes": 3,
+    "distinctImagesViewed": 2,
+    "independentLocalInputsAndOriginalOutputs": true,
+    "noReplay": true,
+    "canonicalRemoteReadbackAttribution": "Owner verification, bound separately; not repeated by execution peer."
+  }
+}
