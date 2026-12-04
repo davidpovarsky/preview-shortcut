@@ -725,7 +725,7 @@ export function renderSegmentedControl(buttons: Array<SegmentedButton>) {
     return segmented
 }
 
-export function renderDictionary(data: Array<DictionaryItem>) {
+export function renderDictionary(data: unknown[]) {
     const table = document.createElement('table');
     const thead = document.createElement('thead');
     thead.innerHTML = '<tr><th>Key</th><th>Type</th><th>Value</th></tr>';
@@ -760,12 +760,14 @@ export function renderTreeItems(data: unknown[]) {
             key = renderElement('div', {className: 'fade'}, renderText(`Item ${idx}`));
         }
 
-        let values = row.raw
-            ? renderElement('div', {className: 'sp-value sp-unstyled-value sp-raw-value', textContent: JSON.stringify(row.value, null, 2) ?? String(row.value)})
-            : renderUnstyledValue(row.value, 'Value');
+        let values: HTMLElement;
         if (row.children !== undefined) {
             children.push(...renderTreeItems(row.children));
             values = renderElement('div', {className: 'fade', textContent: `${row.children.length} items`});
+        } else {
+            values = row.raw
+                ? renderElement('div', {className: 'sp-value sp-unstyled-value sp-raw-value', textContent: JSON.stringify(row.value, null, 2) ?? String(row.value)})
+                : renderUnstyledValue(row.value, 'Value');
         }
 
         items.push(renderTreeItem([

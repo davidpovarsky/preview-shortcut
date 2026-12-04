@@ -2,6 +2,7 @@ import {contentItemTypes, getActionByUUID, renderDictionary, renderInlineIcon} f
 import type {Aggrandizement, Value} from "~/actions/dictionary";
 import {renderElement} from "~/element";
 import {isReferenceAttachment, tokenStringSegments} from "~/token-string";
+import {dictionaryRowPresentation} from "~/dictionary-value";
 
 export function renderValue(value?: any, placeholder: string = 'Value'): HTMLElement {
     const container = document.createElement('div');
@@ -89,6 +90,22 @@ function renderObjectValue(container: HTMLElement, value?: any) {
         return;
     }
 
+    if (value.WFSerializationType === 'WFDictionaryFieldValue' ||
+        value.WFSerializationType === 'WFArrayParameterState') {
+        // Reuse the original field decoder; a nested property alone is not
+        // evidence of a dictionary. Keep opaque or malformed envelopes whole.
+        const row = dictionaryRowPresentation({
+            WFItemType: value.WFSerializationType === 'WFDictionaryFieldValue' ? 1 : 2,
+            WFValue: value,
+        });
+        if (row.children !== undefined) {
+            container.appendChild(renderDictionary(row.children));
+        } else {
+            renderRawValue(container, value);
+        }
+        return;
+    }
+
     let varName;
     let varType;
     let varUUID;
@@ -142,10 +159,6 @@ function renderObjectValue(container: HTMLElement, value?: any) {
             aggrandizements = value.Value.Aggrandizements
         }
 
-        if (value.Value.Value && value.Value.Value.WFDictionaryFieldValueItems) {
-            container.appendChild(renderDictionary(value.Value.Value.WFDictionaryFieldValueItems))
-            return;
-        }
         if (!isReferenceAttachment(value.Value)) {
             renderRawValue(container, value);
             return;
