@@ -1,0 +1,55 @@
+{
+  "schema": "preview-dictionary-intake-findings/1",
+  "originalResultSHA256": "b2ea34ab1695148b4839d8aab8d1b2cfbdff8928ff848445d88ec0be7576d4bf",
+  "sourceCommit": "d6b4dae19ce7ec5c9bddf2f55beab3196d5ec5d0",
+  "browserVersion": "158.0.8127.0",
+  "testExecutionScope": "Actual pinned renderer on public synthetic inputs, no Apple or compiler run.",
+  "findings": [
+    {
+      "case": "known-boolean-wrapper",
+      "structuredRows": 1,
+      "richReferences": 0,
+      "hasOpaqueMarker": false,
+      "diagnosticCodes": [],
+      "allActionsAndSourcePreserved": true
+    },
+    {
+      "case": "opaque-boolean-wrapper-field",
+      "structuredRows": 1,
+      "richReferences": 0,
+      "hasOpaqueMarker": false,
+      "diagnosticCodes": [],
+      "allActionsAndSourcePreserved": true
+    },
+    {
+      "case": "canonical-single-dictionary-wrapper",
+      "structuredRows": 0,
+      "richReferences": 0,
+      "hasOpaqueMarker": false,
+      "diagnosticCodes": [
+        "specialized-render-fallback"
+      ],
+      "allActionsAndSourcePreserved": true
+    },
+    {
+      "case": "legacy-double-dictionary-wrapper",
+      "structuredRows": 2,
+      "richReferences": 0,
+      "hasOpaqueMarker": false,
+      "diagnosticCodes": [],
+      "allActionsAndSourcePreserved": true
+    },
+    {
+      "case": "typed-dictionary-reference",
+      "structuredRows": 0,
+      "richReferences": 0,
+      "hasOpaqueMarker": false,
+      "diagnosticCodes": [
+        "specialized-render-fallback"
+      ],
+      "allActionsAndSourcePreserved": true
+    }
+  ],
+  "sourceBytesPreserved": true,
+  "originalSetupFailureSHA256": "ab2589cdb97044aa22ffa59ace812273f66d8d2a8dab30c069d0c7b8242a7031"
+}

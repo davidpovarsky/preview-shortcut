@@ -1,0 +1,26 @@
+{
+  "schema": "preview-dictionary-exact-identities/1",
+  "testSourceSHA256": "12007b879f51d81a3083a4cd1bc5740ecf920c7dbd09dee4d3dfd2adef20ea55",
+  "testIdentities": [
+    "dictionary-values/canonical-single-wrapper",
+    "dictionary-values/legacy-double-wrapper",
+    "dictionary-values/typed-dictionary-and-array-references",
+    "dictionary-values/opaque-boolean-and-native-scalars",
+    "dictionary-values/opaque-container-envelopes",
+    "dictionary-values/malformed-row-isolation",
+    "dictionary-values/unsupported-and-empty-values",
+    "dictionary-values/mixed-nested-array-rich-text"
+  ],
+  "unchangedLegacyControl": "dictionary-values/legacy-double-wrapper",
+  "plannedCausalFailures": [
+    "dictionary-values/canonical-single-wrapper",
+    "dictionary-values/typed-dictionary-and-array-references",
+    "dictionary-values/opaque-boolean-and-native-scalars",
+    "dictionary-values/opaque-container-envelopes",
+    "dictionary-values/malformed-row-isolation",
+    "dictionary-values/unsupported-and-empty-values",
+    "dictionary-values/mixed-nested-array-rich-text"
+  ],
+  "noSkipsImplemented": true,
+  "scope": "Actual browser module/DOM assertions and original Framework7 expansion; no Cherri compiler or Apple runtime."
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "preview-dictionary-qualification/1",
+  "startedAt": "2026-12-04T10:21:54.195158+00:00",
+  "status": "FAIL",
+  "commands": [
+    {
+      "name": "typescript",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit"
+      ],
+      "cwd": "/workspace/scratch/829c3c5d0c51/preview-dictionary-values-67096aab",
+      "startedAt": "2026-12-04T10:21:54.208081+00:00",
+      "environmentOverrides": {},
+      "finishedAt": "2026-12-04T10:21:56.572977+00:00",
+      "exitCode": 2,
+      "stdoutSHA256": "d1aefb7019a88b26d75d4c4c4ec5f913881c290184747eca031b4b41763f7180",
+      "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "sourceRoot": "/workspace/scratch/829c3c5d0c51/preview-dictionary-values-67096aab",
+  "baselineRoot": "/workspace/scratch/829c3c5d0c51/preview-shortcut-supplementary",
+  "driverSHA256": "5013281ca6236481ea1135bf77a9cbbb7ae1a52c3d237eec0f9d75c2a89d375a",
+  "inputs": {
+    "src/render.ts": "72534aba13de208a9b2d809b068764576d80fdc49a1a685c5e28bcad4f1cc8f4",
+    "src/dictionary-value.ts": "bb817db3aa423496ca6f0cc691c7426559d853f79f823a992c420f27ff76b7a5",
+    "test/browser-dictionary-values.mjs": "12007b879f51d81a3083a4cd1bc5740ecf920c7dbd09dee4d3dfd2adef20ea55",
+    "presentation/presentation.json": "e5d7c9b0350feff5af8524fdd9f82f7be8e88f59cb566c62b3e885093410c1bf",
+    "presentation/presentation-receipt.json": "93a43d96fa33b6f605fca3c0501ab81aa7057814b901e860050cfd7bd658161f"
+  },
+  "error": "AssertionError: ",
+  "inputsAfter": {
+    "src/render.ts": "72534aba13de208a9b2d809b068764576d80fdc49a1a685c5e28bcad4f1cc8f4",
+    "src/dictionary-value.ts": "bb817db3aa423496ca6f0cc691c7426559d853f79f823a992c420f27ff76b7a5",
+    "test/browser-dictionary-values.mjs": "12007b879f51d81a3083a4cd1bc5740ecf920c7dbd09dee4d3dfd2adef20ea55",
+    "presentation/presentation.json": "e5d7c9b0350feff5af8524fdd9f82f7be8e88f59cb566c62b3e885093410c1bf",
+    "presentation/presentation-receipt.json": "93a43d96fa33b6f605fca3c0501ab81aa7057814b901e860050cfd7bd658161f"
+  },
+  "sourceBytesPreserved": true,
+  "finishedAt": "2026-12-04T10:21:56.573293+00:00",
+  "exitCode": 1
+}

@@ -1,0 +1,46 @@
+{
+  "status": "FAIL",
+  "exitCode": 1,
+  "sourceBytesPreserved": true,
+  "cases": [
+    {
+      "id": "dictionary-values/canonical-single-wrapper",
+      "status": "FAIL",
+      "error": "AssertionError [ERR_ASSERTION]: a malformed row must not downgrade the whole action\n+ actual - expected\n\n+ [\n+   {\n+     actionIndex: 1,\n+     code: 'specialized-render-fallback',\n+     message: 'This action uses its full parameter view because its specialized preview could not be displayed.'\n+   }\n+ ]\n- []\n\n    at file:///workspace/scratch/829c3c5d0c51/preview-dictionary-values-67096aab/test/browser-dictionary-values.mjs:152:20"
+    },
+    {
+      "id": "dictionary-values/legacy-double-wrapper",
+      "status": "PASS"
+    },
+    {
+      "id": "dictionary-values/typed-dictionary-and-array-references",
+      "status": "FAIL",
+      "error": "AssertionError [ERR_ASSERTION]: a malformed row must not downgrade the whole action\n+ actual - expected\n\n+ [\n+   {\n+     actionIndex: 1,\n+     code: 'specialized-render-fallback',\n+     message: 'This action uses its full parameter view because its specialized preview could not be displayed.'\n+   }\n+ ]\n- []\n\n    at file:///workspace/scratch/829c3c5d0c51/preview-dictionary-values-67096aab/test/browser-dictionary-values.mjs:152:20"
+    },
+    {
+      "id": "dictionary-values/opaque-boolean-and-native-scalars",
+      "status": "FAIL",
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ []\n- [\n-   '{\\n' +\n-     '  \"WFSerializationType\": \"WFNumberSubstitutableState\",\\n' +\n-     '  \"Value\": true,\\n' +\n-     '  \"OpaqueExtra\": {\\n' +\n-     '    \"marker\": \"retain-true-שלום😀\"\\n' +\n-     '  }\\n' +\n-     '}',\n-   '{\\n' +\n-     '  \"WFSerializationType\": \"WFNumberSubstitutableState\",\\n' +\n-     '  \"Value\": false,\\n' +\n-     '  \"OpaqueExtra\": {\\n' +\n-     '    \"marker\": \"retain-false-67096aab\"\\n' +\n-     '  }\\n' +\n-     '}'\n- ]\n\n    at file:///workspace/scratch/829c3c5d0c51/preview-dictionary-values-67096aab/test/browser-dictionary-values.mjs:156:20"
+    },
+    {
+      "id": "dictionary-values/opaque-container-envelopes",
+      "status": "FAIL",
+      "error": "AssertionError [ERR_ASSERTION]: a malformed row must not downgrade the whole action\n+ actual - expected\n\n+ [\n+   {\n+     actionIndex: 1,\n+     code: 'specialized-render-fallback',\n+     message: 'This action uses its full parameter view because its specialized preview could not be displayed.'\n+   }\n+ ]\n- []\n\n    at file:///workspace/scratch/829c3c5d0c51/preview-dictionary-values-67096aab/test/browser-dictionary-values.mjs:152:20"
+    },
+    {
+      "id": "dictionary-values/malformed-row-isolation",
+      "status": "FAIL",
+      "error": "AssertionError [ERR_ASSERTION]: a malformed row must not downgrade the whole action\n+ actual - expected\n\n+ [\n+   {\n+     actionIndex: 1,\n+     code: 'specialized-render-fallback',\n+     message: 'This action uses its full parameter view because its specialized preview could not be displayed.'\n+   }\n+ ]\n- []\n\n    at file:///workspace/scratch/829c3c5d0c51/preview-dictionary-values-67096aab/test/browser-dictionary-values.mjs:152:20"
+    },
+    {
+      "id": "dictionary-values/unsupported-and-empty-values",
+      "status": "FAIL",
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    'unknown state',\n    'disguised',\n+   'leaf',\n    'empty',\n    'null'\n  ]\n\n    at file:///workspace/scratch/829c3c5d0c51/preview-dictionary-values-67096aab/test/browser-dictionary-values.mjs:153:20"
+    },
+    {
+      "id": "dictionary-values/mixed-nested-array-rich-text",
+      "status": "FAIL",
+      "error": "AssertionError [ERR_ASSERTION]: a malformed row must not downgrade the whole action\n+ actual - expected\n\n+ [\n+   {\n+     actionIndex: 1,\n+     code: 'specialized-render-fallback',\n+     message: 'This action uses its full parameter view because its specialized preview could not be displayed.'\n+   }\n+ ]\n- []\n\n    at file:///workspace/scratch/829c3c5d0c51/preview-dictionary-values-67096aab/test/browser-dictionary-values.mjs:152:20"
+    }
+  ]
+}

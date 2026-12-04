@@ -1,0 +1,191 @@
+{
+  "schema": "preview-dictionary-qualification/1",
+  "startedAt": "2026-12-04T10:25:16.347360+00:00",
+  "status": "PASS_BOUNDED_RENDERER_QUALIFICATION",
+  "commands": [
+    {
+      "name": "typescript",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit"
+      ],
+      "cwd": "/workspace/scratch/829c3c5d0c51/preview-dictionary-values-67096aab",
+      "startedAt": "2026-12-04T10:25:16.355457+00:00",
+      "environmentOverrides": {},
+      "finishedAt": "2026-12-04T10:25:18.925119+00:00",
+      "exitCode": 0,
+      "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "production-build",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "node_modules/vite/bin/vite.js",
+        "build"
+      ],
+      "cwd": "/workspace/scratch/829c3c5d0c51/preview-dictionary-values-67096aab",
+      "startedAt": "2026-12-04T10:25:18.925434+00:00",
+      "environmentOverrides": {},
+      "finishedAt": "2026-12-04T10:25:23.337456+00:00",
+      "exitCode": 0,
+      "stdoutSHA256": "fcf7beb381ee7a1c87b23c511f071ad7649a059f056377c834af96c5443b1b38",
+      "stderrSHA256": "7183c5772ce22dd4f13fdb16379a92dc495c2ea5ee035e7e5a3856f01ceedb48"
+    },
+    {
+      "name": "shared-presentation",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "scripts/export-presentation.mjs",
+        "/workspace/scratch/829c3c5d0c51/preview-nested-value-evidence/qualification02/presentation"
+      ],
+      "cwd": "/workspace/scratch/829c3c5d0c51/preview-dictionary-values-67096aab",
+      "startedAt": "2026-12-04T10:25:23.337673+00:00",
+      "environmentOverrides": {},
+      "finishedAt": "2026-12-04T10:25:23.563950+00:00",
+      "exitCode": 0,
+      "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderrSHA256": "156334209c6a90af41ab991ea89f28cadb9476f8287203b9de490d5759513e53"
+    },
+    {
+      "name": "baseline-browser",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "/workspace/scratch/829c3c5d0c51/preview-dictionary-values-67096aab/test/browser-dictionary-values.mjs"
+      ],
+      "cwd": "/workspace/scratch/829c3c5d0c51/preview-dictionary-values-67096aab",
+      "startedAt": "2026-12-04T10:25:23.564284+00:00",
+      "environmentOverrides": {
+        "PREVIEW_TEST_ROOT": "/workspace/scratch/829c3c5d0c51/preview-shortcut-supplementary",
+        "PREVIEW_TEST_OUTPUT": "/workspace/scratch/829c3c5d0c51/preview-nested-value-evidence/qualification02/baseline-browser",
+        "CHROMIUM_EXECUTABLE": "/tmp/chromium"
+      },
+      "finishedAt": "2026-12-04T10:25:26.577200+00:00",
+      "exitCode": 1,
+      "stdoutSHA256": "dbb2767c0b5d8bcb8b6d215c71957e9dd6d8cb04c5e34892c8cb97356bea8cd3",
+      "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "candidate-browser",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "/workspace/scratch/829c3c5d0c51/preview-dictionary-values-67096aab/test/browser-dictionary-values.mjs"
+      ],
+      "cwd": "/workspace/scratch/829c3c5d0c51/preview-dictionary-values-67096aab",
+      "startedAt": "2026-12-04T10:25:26.578791+00:00",
+      "environmentOverrides": {
+        "PREVIEW_TEST_ROOT": "/workspace/scratch/829c3c5d0c51/preview-dictionary-values-67096aab",
+        "PREVIEW_TEST_OUTPUT": "/workspace/scratch/829c3c5d0c51/preview-nested-value-evidence/qualification02/candidate-browser",
+        "CHROMIUM_EXECUTABLE": "/tmp/chromium"
+      },
+      "finishedAt": "2026-12-04T10:25:28.673015+00:00",
+      "exitCode": 0,
+      "stdoutSHA256": "26ea558ad2287bdd5769252eebfad96ace78ffe75612bb05aac884deabd04533",
+      "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "sourceRoot": "/workspace/scratch/829c3c5d0c51/preview-dictionary-values-67096aab",
+  "baselineRoot": "/workspace/scratch/829c3c5d0c51/preview-shortcut-supplementary",
+  "driverSHA256": "bda92322d60984f0b4cab4b388201e7c7739634d6ed365052dcb4393aa6d5e1b",
+  "inputs": {
+    "src/render.ts": "ee5342fc451732fc614820ea924396b3c9f6dee37e80166a9670ace66f5226ef",
+    "src/dictionary-value.ts": "bb817db3aa423496ca6f0cc691c7426559d853f79f823a992c420f27ff76b7a5",
+    "test/browser-dictionary-values.mjs": "12007b879f51d81a3083a4cd1bc5740ecf920c7dbd09dee4d3dfd2adef20ea55",
+    "presentation/presentation.json": "e5d7c9b0350feff5af8524fdd9f82f7be8e88f59cb566c62b3e885093410c1bf",
+    "presentation/presentation-receipt.json": "93a43d96fa33b6f605fca3c0501ab81aa7057814b901e860050cfd7bd658161f"
+  },
+  "sharedPresentationByteExact": true,
+  "browserResults": {
+    "baseline-browser": {
+      "status": "FAIL",
+      "exitCode": 1,
+      "resultSHA256": "b7bc4ca330dc252615a4577d13b49caef46d02cf94f413ac40cab0f02d6c03a2",
+      "cases": [
+        {
+          "id": "dictionary-values/canonical-single-wrapper",
+          "status": "FAIL"
+        },
+        {
+          "id": "dictionary-values/legacy-double-wrapper",
+          "status": "PASS"
+        },
+        {
+          "id": "dictionary-values/typed-dictionary-and-array-references",
+          "status": "FAIL"
+        },
+        {
+          "id": "dictionary-values/opaque-boolean-and-native-scalars",
+          "status": "FAIL"
+        },
+        {
+          "id": "dictionary-values/opaque-container-envelopes",
+          "status": "FAIL"
+        },
+        {
+          "id": "dictionary-values/malformed-row-isolation",
+          "status": "FAIL"
+        },
+        {
+          "id": "dictionary-values/unsupported-and-empty-values",
+          "status": "FAIL"
+        },
+        {
+          "id": "dictionary-values/mixed-nested-array-rich-text",
+          "status": "FAIL"
+        }
+      ],
+      "sourceBytesPreserved": true
+    },
+    "candidate-browser": {
+      "status": "PASS_ACTUAL_RENDERER",
+      "exitCode": 0,
+      "resultSHA256": "b9bef7f6828d2ea23c9a3d08c1af9789f0ce56e6a708d38430124f4788135eba",
+      "cases": [
+        {
+          "id": "dictionary-values/canonical-single-wrapper",
+          "status": "PASS"
+        },
+        {
+          "id": "dictionary-values/legacy-double-wrapper",
+          "status": "PASS"
+        },
+        {
+          "id": "dictionary-values/typed-dictionary-and-array-references",
+          "status": "PASS"
+        },
+        {
+          "id": "dictionary-values/opaque-boolean-and-native-scalars",
+          "status": "PASS"
+        },
+        {
+          "id": "dictionary-values/opaque-container-envelopes",
+          "status": "PASS"
+        },
+        {
+          "id": "dictionary-values/malformed-row-isolation",
+          "status": "PASS"
+        },
+        {
+          "id": "dictionary-values/unsupported-and-empty-values",
+          "status": "PASS"
+        },
+        {
+          "id": "dictionary-values/mixed-nested-array-rich-text",
+          "status": "PASS"
+        }
+      ],
+      "sourceBytesPreserved": true
+    }
+  },
+  "inputsAfter": {
+    "src/render.ts": "ee5342fc451732fc614820ea924396b3c9f6dee37e80166a9670ace66f5226ef",
+    "src/dictionary-value.ts": "bb817db3aa423496ca6f0cc691c7426559d853f79f823a992c420f27ff76b7a5",
+    "test/browser-dictionary-values.mjs": "12007b879f51d81a3083a4cd1bc5740ecf920c7dbd09dee4d3dfd2adef20ea55",
+    "presentation/presentation.json": "e5d7c9b0350feff5af8524fdd9f82f7be8e88f59cb566c62b3e885093410c1bf",
+    "presentation/presentation-receipt.json": "93a43d96fa33b6f605fca3c0501ab81aa7057814b901e860050cfd7bd658161f"
+  },
+  "sourceBytesPreserved": true,
+  "finishedAt": "2026-12-04T10:25:28.674475+00:00",
+  "exitCode": 0
+}
