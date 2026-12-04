@@ -1,0 +1,193 @@
+{
+  "schema": "preview-setup-questions-public-qualification/1",
+  "dateUTC": "2026-12-04",
+  "componentStatus": "QUALIFIED_SOURCE_COMPONENT_ONLY",
+  "implementationCommit": "d062bdad338ddcaa600226379f902a6589ff80ba",
+  "implementationTree": "f146af7bb55abb16dee9267a63b95dc3a8bcc583",
+  "parentCommit": "1af6ea525e9cab991a9ffec8f93980cab6ff3267",
+  "branch": "supplementary/preview-setup-questions-67096aab",
+  "productionScope": "Only renderSetupTab inside src/render.ts. Existing metadata, action catalog, value codec, tab routing and all other production functions remain unchanged.",
+  "files": {
+    "src/render.ts": {
+      "sha256": "ab6943ab9a8158dc28b22cee280ef8b066bbca81e6ed8e90e64ef2851c03b2f7"
+    },
+    "test/browser-setup-questions.mjs": {
+      "sha256": "1d0f470e34d64b1ba382e21a14bce1ae480d487759826e649f1c7fee67096543"
+    }
+  },
+  "originalIntake": {
+    "commit": "592f33fa50b89840a279af38c808d0c79e1e2f2b",
+    "rendererSHA256": "2bf857d26420eb1eba6249ec778ab297a3f57c5846ba397ba178f503e901de01",
+    "receiptSHA256": "6b423dc501a5834caa41523be00629b9b528806d8287a827fe29d1f9e2e33c0e",
+    "observations": 5,
+    "qualificationCredit": 0,
+    "finding": "Unknown action import questions, including one supplied through the existing external metadata API, threw before the header/action cards. Unresolved ActionIndex99 silently omitted its question. Known-action and metadata-disabled controls were retained."
+  },
+  "qualification": {
+    "receiptSHA256": "409796675df0e1ddd2219e9f0bfd7d9dd5a2b3e34957b7c36259f26cb8d388cf",
+    "startedAt": "2026-12-04T14:22:14.821179+00:00",
+    "finishedAt": "2026-12-04T14:22:33.598969+00:00",
+    "status": "PASS_BOUNDED_RENDERER_QUALIFICATION",
+    "exitCode": 0,
+    "actualSourceCommit": "1af6ea525e9cab991a9ffec8f93980cab6ff3267",
+    "actualSourceState": "Original baseline1af6 plus the exact dirty source/test overlay. The later publication commit does not replace original sourceCommit/sourceStatus fields.",
+    "distinctCaseCount": 9,
+    "baseline": {
+      "passed": 2,
+      "failed": 7,
+      "exitCode": 1,
+      "receiptSHA256": "73b9502a10cba6828cb5e28c36350b5ea2dddc4fdeb32b430de4bb4d3fe89478"
+    },
+    "candidate": {
+      "passed": 9,
+      "failed": 0,
+      "pageErrors": 0,
+      "exitCode": 0,
+      "receiptSHA256": "9f4a766c1bace7a5368915950a6f49b4fc199a7e95b18d1817a466f707c6d6c0"
+    },
+    "cases": [
+      {
+        "id": "setup-questions/known-question-control",
+        "baseline": "PASS",
+        "candidate": "PASS"
+      },
+      {
+        "id": "setup-questions/unknown-action-stays-visible",
+        "baseline": "FAIL",
+        "candidate": "PASS"
+      },
+      {
+        "id": "setup-questions/existing-external-metadata",
+        "baseline": "FAIL",
+        "candidate": "PASS"
+      },
+      {
+        "id": "setup-questions/unresolved-indices-remain-raw",
+        "baseline": "FAIL",
+        "candidate": "PASS"
+      },
+      {
+        "id": "setup-questions/malformed-rows-preserve-order",
+        "baseline": "FAIL",
+        "candidate": "PASS"
+      },
+      {
+        "id": "setup-questions/malformed-collection-remains-raw",
+        "baseline": "FAIL",
+        "candidate": "PASS"
+      },
+      {
+        "id": "setup-questions/rich-preview-failure-isolated",
+        "baseline": "FAIL",
+        "candidate": "PASS"
+      },
+      {
+        "id": "setup-questions/reload-preserves-current-questions",
+        "baseline": "FAIL",
+        "candidate": "PASS"
+      },
+      {
+        "id": "setup-questions/empty-absent-and-disabled-controls",
+        "baseline": "PASS",
+        "candidate": "PASS"
+      }
+    ],
+    "commands": [
+      {
+        "name": "typescript",
+        "exitCode": 0,
+        "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "production-build",
+        "exitCode": 0,
+        "stdoutSHA256": "b9f1a4639fc3ab682661203355b220659531f8aa8f25e9f6112b2262b2c36b84",
+        "stderrSHA256": "7183c5772ce22dd4f13fdb16379a92dc495c2ea5ee035e7e5a3856f01ceedb48"
+      },
+      {
+        "name": "shared-presentation",
+        "exitCode": 0,
+        "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderrSHA256": "51cc70e7456dbcb840e4ed8411d56a4e340eb1aad164b66b0b1c309359f19275"
+      },
+      {
+        "name": "baseline-browser",
+        "exitCode": 1,
+        "stdoutSHA256": "65b3fccc01dd5849c8d6fb28188d93019731fb6e4a9b994de8e5f815f7376e10",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "name": "candidate-browser",
+        "exitCode": 0,
+        "stdoutSHA256": "248decbcc70b0479bd5c20cb54bed3086b894f6dab027d525c76ecf9543b3736",
+        "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "originalStreams": 10,
+    "fullSourceInputCounts": {
+      "baseline": 228,
+      "candidate": 229
+    },
+    "allSourceInputsUnchanged": true,
+    "browser": {
+      "version": "158.0.8127.0",
+      "sha256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af"
+    },
+    "driverSHA256": "dc9972d49060275de919182ee6d8246b7ee471fbe389086b4fb16d6a217c5a93",
+    "inputManifestSHA256": "b01cd7b437a91d7d29189545e496bafdcef460f0bb47b85fb1931b0f59a3fd83",
+    "sharedPresentationByteExact": true,
+    "knownQuestionPNGByteExact": true,
+    "knownQuestionPNGSHA256": "b1128286c185afaf36d643c2e1edc2fe4846c2e6849767d54ff94dfef4fe0f5e"
+  },
+  "preservation": {
+    "sourceJSON": "Every candidate case verifies original or explicitly reloaded document JSON, UUIDs, actual card order/count, Nothing, catalog and supplied metadata.",
+    "questions": "Unknown action rows retain original question/default fields; unresolved indices, malformed rows/collections and thrown rich previews retain whole original JSON. Array index attributes are actual import-question positions, not inferred action identities or compiler source maps.",
+    "richFallback": "The first-page ActionOutput renderer lacks initialized action context and throws in the original implementation. This test accepts whole raw-row preservation and surviving neighbours; it does not accept rich-reference rendering.",
+    "opaqueFields": "Top-level unrecognized question fields and malformed collection shapes are retained as whole raw values. Existing nested value codecs are reused without expanding their contract.",
+    "display": "Actual Details/Setup clicks and reloads are exercised. The known/unknown single-question screenshots show original text and literal HTML. Multirow preservation is checked in DOM; simultaneous full visibility and scrolling are not claimed."
+  },
+  "independentReviews": {
+    "sourceDriver": {
+      "sha256": "9145573f99576556310ff721ab19754c18ac30b8ec490ded82accb30331022c3",
+      "status": "PASS_SOURCE_DRIVER_REVIEW_EXECUTION_PENDING",
+      "runtimeReplays": 0
+    },
+    "originalExecution": {
+      "sha256": "ec9fc71b21fc251512c75a08039502b78c3ade9382af24412bffe8a30b7567f3",
+      "status": "PASS_BOUNDED_ORIGINAL_EVIDENCE_READBACK",
+      "readFiles": 479,
+      "readBytes": 12507721,
+      "originalStreams": 10,
+      "pngFiles": 3,
+      "runtimeReplays": 0,
+      "attribution": "Independent reviewer read original files, full input maps and DOM observations; no tests were rerun."
+    }
+  },
+  "ownerPublicationVerification": {
+    "allLeafEntriesExact": 229,
+    "fullChangedBodiesExact": 2,
+    "parentRefTreeExact": true,
+    "readbackSHA256": "f07e439ca5ed6e27fa819703307ef37b52bfcb989c7a662ca09f76abad442124",
+    "attribution": "Later canonical source publication verified by delivery owner; distinct from execution and independent peer review."
+  },
+  "privateOriginalCustody": {
+    "archiveSHA256": "4670c6ee0d5eb2936ccb3ae80c9b46b17bd4729e38f87eb05b50e078fdb436ef",
+    "archiveBytes": 649207,
+    "originalFiles": 86,
+    "inventoryFiles": 1,
+    "totalMembers": 87,
+    "allMemberBytesExact": true,
+    "durableSaveConfirmed": true,
+    "providerReceiptSHA256": "5ba9fccd63fa124d4ed32126b92beed444af50a293e4745e4667a0ae234c1d4b",
+    "attribution": "Original member bytes verified by delivery owner; successful durable save acknowledged by provider through coordinator. No storage identifiers or raw artifacts are published."
+  },
+  "limits": [
+    "Nine unique case identities across two lanes, not eighteen distinct tests. The five-observation intake has no qualification credit.",
+    "Original Details8 and Tabs6 test files remain byte-exact and were not replayed.",
+    "Chromium158 executed the original renderer through Vite. The production distribution built successfully but was not browser-executed.",
+    "No changes to src/value.ts, token-string.ts, metadata.ts, generic-card.ts, main.ts, CSS, generated catalog, compiler or native sources.",
+    "No Safari, screen-reader, SwiftUI/iPhone/iPad, Apple runtime, combined integration, main merge or deployment acceptance.",
+    "Original baseline failures, sourceCommit/dirty-overlay fields, stderr/stdout and screenshots remain unmodified and private."
+  ]
+}
