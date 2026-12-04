@@ -12,6 +12,7 @@ import {actionHeaderPresentation} from "~/presentation";
 import {layoutActions} from "~/action-layout";
 import type {PresentationDiagnostic} from "~/action-layout";
 import {dictionaryRowPresentation} from "~/dictionary-value";
+import {isReferenceAttachment, tokenStringSegments} from "~/token-string";
 
 export let container: HTMLElement;
 export let containers: HTMLElement[] = [];
@@ -209,19 +210,29 @@ let lastAction: ActionData | undefined;
 
 function renderActionConnection(card: HTMLElement, action: ActionData) {
     if (lastAction && lastAction.WFWorkflowActionParameters) {
-        let outputUUIDs = [];
+        const outputUUIDs: string[] = [];
         for (const i in action.WFWorkflowActionParameters) {
             // @ts-ignore
             const paramValue = action.WFWorkflowActionParameters[i];
-            if (paramValue === null || typeof paramValue !== 'object') continue;
-            if (paramValue.Value && paramValue.Value.OutputUUID) {
-                outputUUIDs.push(paramValue.Value.OutputUUID);
-            }
-            if (paramValue.Value && paramValue.Value.attachmentsByRange) {
-                for (const attachment in paramValue.Value.attachmentsByRange) {
-                    const value = paramValue.Value.attachmentsByRange[attachment];
-                    if (value && typeof value === 'object') outputUUIDs.push(value.OutputUUID);
+            if (paramValue === null || typeof paramValue !== 'object' || Array.isArray(paramValue)) continue;
+            // A UUID-shaped field inside opaque data does not prove a connection.
+            const segments = tokenStringSegments(paramValue);
+            if (segments !== null) {
+                for (const segment of segments) {
+                    if ('attachment' in segment && segment.attachment.Type === 'ActionOutput' &&
+                        typeof segment.attachment.OutputUUID === 'string') {
+                        outputUUIDs.push(segment.attachment.OutputUUID);
+                    }
                 }
+                continue;
+            }
+            if (paramValue.WFSerializationType !== undefined &&
+                paramValue.WFSerializationType !== 'WFTextTokenAttachment' &&
+                paramValue.WFSerializationType !== 'WFVariableAttachment') continue;
+            if (Object.keys(paramValue).some(key => key !== 'Value' && key !== 'WFSerializationType')) continue;
+            if (isReferenceAttachment(paramValue.Value) && paramValue.Value.Type === 'ActionOutput' &&
+                typeof paramValue.Value.OutputUUID === 'string') {
+                outputUUIDs.push(paramValue.Value.OutputUUID);
             }
         }
         if (outputUUIDs.length !== 0) {
