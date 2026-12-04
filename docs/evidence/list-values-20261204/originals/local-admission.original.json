@@ -1,0 +1,14 @@
+{
+  "schema": "preview-list-local-admission/1",
+  "at": "2026-12-04T10:46:05.300549+00:00",
+  "workspace": "/workspace/scratch/829c3c5d0c51/preview-list-values-67096aab",
+  "freeBytes": 5238444032,
+  "memory": {
+    "MemTotal": "10206448 kB",
+    "MemAvailable": "6810504 kB",
+    "SwapFree": "0 kB"
+  },
+  "relevantProcesses": [],
+  "retainedBrowserSHA256": "1f698044a68e18c1ce0cce74be25413f176806f19f15a44de5bb02cd578996af",
+  "isolation": "Only new local source worktree, task-owned browser contexts/cache/output. Shared original node_modules read only. No Mac, simulator, Go or primary integration commands."
+}

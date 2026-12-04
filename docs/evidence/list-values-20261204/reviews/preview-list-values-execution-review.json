@@ -1,0 +1,332 @@
+{
+  "reviewKind": "Independent execution original readback; no rerun",
+  "reviewer": "root agent-b5a08773b3304aac922676f2300bb169",
+  "reviewedAt": "2026-12-04T10:50:50.408014+00:00",
+  "sourceReviewSHA256": "9deaf5638b7b08b6de3ea265a6ea26b5f15b827c7201766df86056b384ddad18",
+  "qualificationReceiptSHA256": "fcadf3e9106101e17d1bea7bfa0db7cd0f208c84a57d1edf581b6f6719660629",
+  "qualificationStatus": "PASS_BOUNDED_RENDERER_QUALIFICATION",
+  "commands": [
+    {
+      "name": "typescript",
+      "exitCode": 0
+    },
+    {
+      "name": "production-build",
+      "exitCode": 0
+    },
+    {
+      "name": "shared-presentation",
+      "exitCode": 0
+    },
+    {
+      "name": "baseline-browser",
+      "exitCode": 1
+    },
+    {
+      "name": "candidate-browser",
+      "exitCode": 0
+    }
+  ],
+  "streams": [
+    {
+      "path": "typescript.stdout.original.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "typescript.stderr.original.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "production-build.stdout.original.txt",
+      "sha256": "93e3688096e91ac3549cad3637ecf2d369e746aa20633e7fd75c3d57559ba9af",
+      "bytes": 10186
+    },
+    {
+      "path": "production-build.stderr.original.txt",
+      "sha256": "7183c5772ce22dd4f13fdb16379a92dc495c2ea5ee035e7e5a3856f01ceedb48",
+      "bytes": 191
+    },
+    {
+      "path": "shared-presentation.stdout.original.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "shared-presentation.stderr.original.txt",
+      "sha256": "156334209c6a90af41ab991ea89f28cadb9476f8287203b9de490d5759513e53",
+      "bytes": 180
+    },
+    {
+      "path": "baseline-browser.stdout.original.txt",
+      "sha256": "27a7be3dc483e4b50a5aea944cf4d22efdaae7d90742cbee9546f10663b80c70",
+      "bytes": 17598
+    },
+    {
+      "path": "baseline-browser.stderr.original.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "candidate-browser.stdout.original.txt",
+      "sha256": "f0f61a3569d266d2f8248cafc6056f432fada52d4095edffe9b34e520f9c2f66",
+      "bytes": 859
+    },
+    {
+      "path": "candidate-browser.stderr.original.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    }
+  ],
+  "lanes": [
+    {
+      "lane": "baseline-browser",
+      "receiptSha256": "121b5dde3ab0a70c2b4a12761119d6ccf68241b668ee84b63576fb3f0ab9888c",
+      "sourceCommit": "21c1595d8bc88fdd66c2224b31198d8425378f1d",
+      "sourceTree": "fd0daa3e3a756e6a57c1560e6a5cb542525d6c33",
+      "sourceStatus": "",
+      "inputs": 160,
+      "status": "FAIL",
+      "pageErrors": [],
+      "cases": [
+        {
+          "id": "list-values/original-text-and-typed-reference-controls",
+          "status": "PASS",
+          "error": "",
+          "expandedLeaves": null
+        },
+        {
+          "id": "list-values/canonical-and-legacy-nested-dictionaries",
+          "status": "FAIL",
+          "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:",
+          "expandedLeaves": null
+        },
+        {
+          "id": "list-values/nested-array-rich-values",
+          "status": "FAIL",
+          "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:",
+          "expandedLeaves": null
+        },
+        {
+          "id": "list-values/booleans-zero-and-empty-text",
+          "status": "FAIL",
+          "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:",
+          "expandedLeaves": null
+        },
+        {
+          "id": "list-values/opaque-row-and-value-preservation",
+          "status": "FAIL",
+          "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:",
+          "expandedLeaves": null
+        },
+        {
+          "id": "list-values/malformed-row-isolation",
+          "status": "FAIL",
+          "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:",
+          "expandedLeaves": null
+        },
+        {
+          "id": "list-values/empty-list-count",
+          "status": "FAIL",
+          "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:",
+          "expandedLeaves": null
+        },
+        {
+          "id": "list-values/unsupported-items-container-fallback",
+          "status": "FAIL",
+          "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:",
+          "expandedLeaves": null
+        }
+      ],
+      "screenshots": [
+        {
+          "path": "baseline-browser/original-text-and-typed-reference-controls.png",
+          "bytes": 25805,
+          "sha256": "963dd7f7971aeb5d209fd964ea13d36c3efeaa3e2b7ae4746016a658bfabc12e"
+        },
+        {
+          "path": "baseline-browser/nested-array-rich-values.png",
+          "bytes": 25863,
+          "sha256": "2f4a0b2823cbcb1b400f5b574c2c31d526a1ea14feeec7df04a963af286cd56c"
+        }
+      ]
+    },
+    {
+      "lane": "candidate-browser",
+      "receiptSha256": "97a47a23d95468e52a26324f6e71e7813a754571996f641c0ebc72c027146b2a",
+      "sourceCommit": "21c1595d8bc88fdd66c2224b31198d8425378f1d",
+      "sourceTree": "fd0daa3e3a756e6a57c1560e6a5cb542525d6c33",
+      "sourceStatus": "M src/actions/list.ts\n?? test/browser-list-values.mjs",
+      "inputs": 161,
+      "status": "PASS_ACTUAL_RENDERER",
+      "pageErrors": [],
+      "cases": [
+        {
+          "id": "list-values/original-text-and-typed-reference-controls",
+          "status": "PASS",
+          "error": "",
+          "expandedLeaves": null
+        },
+        {
+          "id": "list-values/canonical-and-legacy-nested-dictionaries",
+          "status": "PASS",
+          "error": "",
+          "expandedLeaves": [
+            {
+              "leaf": {
+                "x": 162,
+                "y": 457.296875,
+                "width": 789.40625,
+                "height": 23.046875,
+                "top": 457.296875,
+                "right": 951.40625,
+                "bottom": 480.34375,
+                "left": 162
+              },
+              "scrollport": {
+                "x": 73,
+                "y": 412.828125,
+                "width": 895,
+                "height": 112,
+                "top": 412.828125,
+                "right": 968,
+                "bottom": 524.828125,
+                "left": 73
+              },
+              "intersectsScrollport": true
+            },
+            {
+              "leaf": {
+                "x": 162,
+                "y": 491.296875,
+                "width": 789.40625,
+                "height": 23.046875,
+                "top": 491.296875,
+                "right": 951.40625,
+                "bottom": 514.34375,
+                "left": 162
+              },
+              "scrollport": {
+                "x": 73,
+                "y": 412.828125,
+                "width": 895,
+                "height": 112,
+                "top": 412.828125,
+                "right": 968,
+                "bottom": 524.828125,
+                "left": 73
+              },
+              "intersectsScrollport": true
+            }
+          ]
+        },
+        {
+          "id": "list-values/nested-array-rich-values",
+          "status": "PASS",
+          "error": "",
+          "expandedLeaves": [
+            {
+              "leaf": {
+                "x": 191,
+                "y": 423.296875,
+                "width": 760.40625,
+                "height": 23.046875,
+                "top": 423.296875,
+                "right": 951.40625,
+                "bottom": 446.34375,
+                "left": 191
+              },
+              "scrollport": {
+                "x": 73,
+                "y": 412.828125,
+                "width": 895,
+                "height": 112,
+                "top": 412.828125,
+                "right": 968,
+                "bottom": 524.828125,
+                "left": 73
+              },
+              "intersectsScrollport": true
+            },
+            {
+              "leaf": {
+                "x": 191,
+                "y": 491.296875,
+                "width": 760.40625,
+                "height": 23.046875,
+                "top": 491.296875,
+                "right": 951.40625,
+                "bottom": 514.34375,
+                "left": 191
+              },
+              "scrollport": {
+                "x": 73,
+                "y": 412.828125,
+                "width": 895,
+                "height": 112,
+                "top": 412.828125,
+                "right": 968,
+                "bottom": 524.828125,
+                "left": 73
+              },
+              "intersectsScrollport": true
+            }
+          ]
+        },
+        {
+          "id": "list-values/booleans-zero-and-empty-text",
+          "status": "PASS",
+          "error": "",
+          "expandedLeaves": null
+        },
+        {
+          "id": "list-values/opaque-row-and-value-preservation",
+          "status": "PASS",
+          "error": "",
+          "expandedLeaves": null
+        },
+        {
+          "id": "list-values/malformed-row-isolation",
+          "status": "PASS",
+          "error": "",
+          "expandedLeaves": null
+        },
+        {
+          "id": "list-values/empty-list-count",
+          "status": "PASS",
+          "error": "",
+          "expandedLeaves": null
+        },
+        {
+          "id": "list-values/unsupported-items-container-fallback",
+          "status": "PASS",
+          "error": "",
+          "expandedLeaves": null
+        }
+      ],
+      "screenshots": [
+        {
+          "path": "candidate-browser/original-text-and-typed-reference-controls.png",
+          "bytes": 25805,
+          "sha256": "963dd7f7971aeb5d209fd964ea13d36c3efeaa3e2b7ae4746016a658bfabc12e"
+        },
+        {
+          "path": "candidate-browser/nested-array-rich-values.png",
+          "bytes": 28100,
+          "sha256": "8b56ff86cda4aea74668d869364b443c2cba71ebea2ee384bcf82ad809ef1a5b"
+        }
+      ]
+    }
+  ],
+  "currentRecordedInputsExact": true,
+  "originalInputMembershipBeforeAfterExact": true,
+  "sharedPresentationByteExact": true,
+  "status": "PASS_ORIGINAL_EVIDENCE_READBACK",
+  "findings": [],
+  "limitations": [
+    "Recorded candidate is the original dirty working-tree overlay on21c159; publication commits do not restamp the run.",
+    "Browser evidence only; no compiler, native app, simulator, deployment or final project acceptance.",
+    "Raw PNG files are privately retained, not approved for public publication."
+  ]
+}

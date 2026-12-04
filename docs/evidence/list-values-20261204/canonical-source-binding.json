@@ -1,0 +1,21 @@
+{
+  "schema": "preview-list-canonical-source-binding/1",
+  "canonicalImplementation": "294f0306bb8cd75d2fc7a3ec0b5ee92262f638c9",
+  "canonicalTree": "a1f9323d01c1335a3f5bdaa2468fbfc016d5a492",
+  "localImplementation": "db27bd58cfe41ba335c97485334ecc5750477252",
+  "base": "21c1595d8bc88fdd66c2224b31198d8425378f1d",
+  "sourceHashes": {
+    "src/actions/list.ts": "328122841ff7393844ac8a813b851b7eb011f0602a71f470de69f3e0886b31fa",
+    "test/browser-list-values.mjs": "0eb9b8cc9fcc4fb03e722f3bb88fe6a4919c1764f6c9d1c4015d3006017aaa18",
+    "src/dictionary-value.ts": "bb817db3aa423496ca6f0cc691c7426559d853f79f823a992c420f27ff76b7a5",
+    "src/render.ts": "ee5342fc451732fc614820ea924396b3c9f6dee37e80166a9670ace66f5226ef",
+    "src/value.ts": "65d534ad485f957c9004eab017bcfff38a0424304d85860e46d28ee3530eeae1",
+    "src/token-string.ts": "4ba615ea5f1bda20f83a26b92f593a30fb299be75619cc4696f2ee0d8d8c0a30",
+    "src/actions.ts": "70f66fe887399f75ecf8c4e63b2a4b2e18e599b846cb50408b47bc4c7c0723e2",
+    "presentation/presentation.json": "e5d7c9b0350feff5af8524fdd9f82f7be8e88f59cb566c62b3e885093410c1bf",
+    "presentation/presentation-receipt.json": "93a43d96fa33b6f605fca3c0501ab81aa7057814b901e860050cfd7bd658161f"
+  },
+  "executedOriginalResult": "originals/qualification01/result.original.json",
+  "resultSHA256": "fcadf3e9106101e17d1bea7bfa0db7cd0f208c84a57d1edf581b6f6719660629",
+  "bindingNote": "Original receipts retain actual base HEAD and dirty overlay. Exact file hashes bind to the later clean implementation tree; no original sourceCommit/status was rewritten. No native or compiler execution is claimed."
+}

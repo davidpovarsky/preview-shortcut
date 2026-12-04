@@ -1,0 +1,59 @@
+{
+  "schema": "preview-list-encoder-source/1",
+  "repository": "davidpovarsky/cherri",
+  "pin": "06bc39dd245e7fafb4f641d6eb8035bec01b23cb",
+  "files": {
+    "language_emit_adapter.go": {
+      "lines": [
+        162,
+        198
+      ],
+      "contract": "List action normalizes WFArrayValue/WFArrayParameterState.Value into WFItems, retains typed cells, encodes other entries with original makeDictionaryItem.",
+      "sha256": "f42cdf1c287bd646575c5852c170f0c5aebe57885e70c9fcfa8246ffa8b48d30",
+      "canonicalSHA256": "f42cdf1c287bd646575c5852c170f0c5aebe57885e70c9fcfa8246ffa8b48d30",
+      "exactOriginal": true
+    },
+    "language_backend_adapter.go": {
+      "lines": [
+        828,
+        869
+      ],
+      "contract": "Backend adapter performs the same original List field normalization.",
+      "sha256": "70ec91455015c8490f2863b9057be38eb7e43ce5711b4f7baa7696e9ddf514cb",
+      "canonicalSHA256": "70ec91455015c8490f2863b9057be38eb7e43ce5711b4f7baa7696e9ddf514cb",
+      "exactOriginal": true
+    },
+    "shortcutgen.go": {
+      "lines": [
+        1140,
+        1275
+      ],
+      "contract": "Original field kinds and makeArrayValue: Text/Number token strings, nested dictionaries, typed array children, Boolean wrapper; empty List cell keys omitted.",
+      "sha256": "2540100bb03eb66d375a7937e971d8bf1abc82f37bd50216bab8724523564e2a",
+      "canonicalSHA256": "2540100bb03eb66d375a7937e971d8bf1abc82f37bd50216bab8724523564e2a",
+      "exactOriginal": true
+    },
+    "language_typed_literal_adapter.go": {
+      "lines": [
+        8,
+        63
+      ],
+      "contract": "Canonical single dictionary wrapper, typed array entries and compiler-owned Dictionary/List references as attachments.",
+      "sha256": "338e98666f9b8a5534345824b4c06625279b66e28c1b00fe21cab7388b425a80",
+      "canonicalSHA256": "338e98666f9b8a5534345824b4c06625279b66e28c1b00fe21cab7388b425a80",
+      "exactOriginal": true
+    },
+    "shared_codec.go": {
+      "lines": [
+        193,
+        197
+      ],
+      "contract": "EncodeDictionaryItemShared delegates the original makeDictionaryItem.",
+      "sha256": "a616495ad4869525f3fac3fc811b2893fd8cc0bd62a42cdfb2b0a5fedc8c1bdb",
+      "canonicalSHA256": "a616495ad4869525f3fac3fc811b2893fd8cc0bd62a42cdfb2b0a5fedc8c1bdb",
+      "exactOriginal": true
+    }
+  },
+  "compilerExecuted": false,
+  "fixtureBoundary": "Fixtures model shapes read from the exact original compiler source. Malformed/opaque cases are explicitly synthetic controls, not claimed emitted outputs."
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "preview-list-test-identities/1",
+  "testSourceSHA256": "0eb9b8cc9fcc4fb03e722f3bb88fe6a4919c1764f6c9d1c4015d3006017aaa18",
+  "identities": [
+    "list-values/original-text-and-typed-reference-controls",
+    "list-values/canonical-and-legacy-nested-dictionaries",
+    "list-values/nested-array-rich-values",
+    "list-values/booleans-zero-and-empty-text",
+    "list-values/opaque-row-and-value-preservation",
+    "list-values/malformed-row-isolation",
+    "list-values/empty-list-count",
+    "list-values/unsupported-items-container-fallback"
+  ],
+  "execution": "PENDING; these are declared identities, not result claims.",
+  "noDuplicateCounts": "Previous dictionary8 and shared renderer11 cases are not rerun or counted here."
+}
