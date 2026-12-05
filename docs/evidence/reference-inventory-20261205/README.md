@@ -80,8 +80,26 @@ The complete final output inventory confirms that the original build creates
 both `dist/main.mjs` and `dist/main.js`, and all declared import/main/module/type
 paths exist. An earlier handoff incorrectly inferred a missing `main.mjs` from
 the truncated end of the build log. That diagnosis is withdrawn; no source or
-configuration repair is warranted on that evidence. A separate actual packed
-package consumer check will establish its own acceptance boundary.
+configuration repair is warranted on that evidence. The separate actual packed
+package browser-consumer check below establishes its bounded acceptance.
 
 No Apple/device execution, runtime source-value evaluation, signing, TestFlight
 or project-wide acceptance is inferred from these renderer results.
+
+## Actual packed-package consumer
+
+The existing npm archive was extracted into a fresh consumer, which used the
+original bare `preview-shortcut` and `preview-shortcut/css` package exports.
+Its separate production Vite build and real Chromium execution passed three
+bounded checks: original target identity, consumer imports/build, and rendered
+CSS/Unicode/reference inventory plus Enter navigation to the exact source card.
+The document and action count stayed unchanged; there were no page errors.
+See [package-consumer.json](package-consumer.json) for the exact archive, target
+hashes, original receipt hashes and runtime boundaries.
+
+Two earlier attempts remain failures: npm timed out before acceptance; the
+subsequent offline pack produced the archive and ran the original prepare build
+despite `--ignore-scripts`, but its Vite log prefix broke the helper JSON parser.
+The continuation consumed the same preserved archive without another product
+build or packaging run. No package configuration changed. This proves the
+recorded browser ESM consumer only, not CommonJS/SSR or a published release.

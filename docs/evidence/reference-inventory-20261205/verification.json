@@ -370,10 +370,11 @@
   "boundaries": {
     "primary193Replay": false,
     "AppleRuntime": "NOT_RUN",
-    "installedPackage": "NOT_YET_QUALIFIED",
+    "installedPackage": "PASS_PACKED_BROWSER_CONSUMER_ONLY",
     "TestFlight": "NOT_RUN",
     "originalFailuresPreserved": true,
-    "rawEvidence": "PRIVATE_LOCAL_ORIGINALS"
+    "rawEvidence": "PRIVATE_LOCAL_ORIGINALS",
+    "packageReceipt": "package-consumer.json"
   },
   "packagingReportCorrection": {
     "priorMissingMainMjsClaim": "WITHDRAWN_TRUNCATED_LOG_INFERENCE",
