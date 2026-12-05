@@ -1,0 +1,125 @@
+{
+  "schema": "preview-packed-consumer-summary/1",
+  "classification": "AUTHORED_SUMMARY_NOT_RAW_EVIDENCE",
+  "implementation": "bae5b2aa4258c9c875c524d8e93a240b02135b74",
+  "sourceCommit": "41e10c978db73c7839b0c5dae0a3a69f3f1d1022",
+  "status": "PASS_PACKED_BROWSER_CONSUMER",
+  "receipts": {
+    "package-consumer01": {
+      "SHA256": "69e239a27ae5723bf1c8e90a512c5c057fd2fdf4bbc6a0d6974938e4a171ee8a",
+      "status": "FAIL_PACKED_BROWSER_CONSUMER",
+      "error": "Error: spawnSync /opt/homebrew/bin/npm ETIMEDOUT\n    at Object.spawnSync (node:internal/child_process:1120:20)\n    at spawnSync (node:child_process:902:24)\n    at execFileSync (node:child_process:945:15)\n    at file:///Users/m1/builds/cherri-next-preview-4343abda/evidence/package-consumer01/driver.mjs:25:18",
+      "cases": [],
+      "sourceUnchanged": true,
+      "distUnchanged": true
+    },
+    "package-consumer02": {
+      "SHA256": "dc3f0b5c8004683911f496cfb2f00c66d76175a0f77e0c1eed5a74d3892a59b8",
+      "status": "FAIL_PACKED_BROWSER_CONSUMER",
+      "error": "SyntaxError: Unexpected token 'v', \"vite v8.0.\"... is not valid JSON\n    at JSON.parse (<anonymous>)\n    at file:///Users/m1/builds/cherri-next-preview-4343abda/evidence/package-consumer02/driver.mjs:27:20",
+      "cases": [],
+      "sourceUnchanged": true,
+      "distUnchanged": true
+    },
+    "package-consumer03": {
+      "SHA256": "d7560239169147a21439567cb80e70de1a91a34a45b13fff694e9fce62a94de4",
+      "status": "PASS_PACKED_BROWSER_CONSUMER",
+      "error": null,
+      "cases": [
+        {
+          "id": "actual-npm-pack-original-exports-and-bytes",
+          "status": "PASS"
+        },
+        {
+          "id": "bare-package-and-css-import-production-consumer-build",
+          "status": "PASS"
+        },
+        {
+          "id": "actual-packed-renderer-css-unicode-inventory-and-keyboard-navigation",
+          "status": "PASS"
+        }
+      ],
+      "sourceUnchanged": true,
+      "distUnchanged": true
+    }
+  },
+  "packedArchive": {
+    "filename": "preview-shortcut-1.3.4.tgz",
+    "bytes": 2376499,
+    "SHA256": "8bfe9f1261d9a2e1ad116868180844c6ef284bc80dd2401fb62f5eecbd5ed933",
+    "npmIntegrity": "sha512-YeRgGKNjZ6idBWYv1H314vNg4nLW1ZkTTYV+ibAksmRnK2CmSsd0rKSM+8+iHpUBulPiqSOVblJWxDfAsCaEHg=="
+  },
+  "targets": {
+    "import": {
+      "target": "./dist/main.mjs",
+      "bytes": 1017020,
+      "SHA256": "8a58d89d2a3fae40c68c34601ca9565f32c8d0006dc22bdb032cb3e30f459100"
+    },
+    "require": {
+      "target": "./dist/main.mjs",
+      "bytes": 1017020,
+      "SHA256": "8a58d89d2a3fae40c68c34601ca9565f32c8d0006dc22bdb032cb3e30f459100"
+    },
+    "css": {
+      "target": "./dist/main.css",
+      "bytes": 2775948,
+      "SHA256": "8108bc9e340a0fd5ce7b9fab4b280c8e9f18dc0449f0d92b06c94afdda5fb973"
+    },
+    "main": {
+      "target": "./dist/main.mjs",
+      "bytes": 1017020,
+      "SHA256": "8a58d89d2a3fae40c68c34601ca9565f32c8d0006dc22bdb032cb3e30f459100"
+    },
+    "module": {
+      "target": "./dist/main.mjs",
+      "bytes": 1017020,
+      "SHA256": "8a58d89d2a3fae40c68c34601ca9565f32c8d0006dc22bdb032cb3e30f459100"
+    },
+    "typings": {
+      "target": "./dist/main.d.ts",
+      "bytes": 2580,
+      "SHA256": "54465401bee8d0c717a4be290b4a302e48a1f2417f19b6fa4651d0e4b4b7b46c"
+    }
+  },
+  "sourceInputs": {
+    "package.json": "52d16b5310a97c8d0a5650204199e4e20885e17b91fa05d0b6918a9dd129e3b3",
+    "vite.config.ts": "d54d4be2bc6199f392d8dae2ddf12a9ea69bd473c6ef3d08e41dd2edd39d8515",
+    "yarn.lock": "cfd1c26f9e7500b808832d953ab644be2692ef7f6eb74cc503bbad8e584b55ef",
+    "src/reference-index.ts": "941451bef9f4c6fc334fd817690fc26e45c6e7ce716a9a7929cbcb2d73c8b218",
+    "src/reference-panel.ts": "f28b98194b1fc7ae86e0ba59b4d5827a222cf42ed3d6683c200b870e7381e307",
+    "src/render.ts": "78372551f797ce5d578c69c61b9c62a4465088b6389485bca4f28fe886bc8c41",
+    "src/main.ts": "c1b2911db1a3412221b707d754f2454703b62d32818f73d259c1de66f679443d",
+    "src/style.css": "41f311ee180aceb647326d4f81273445f114a6c7c884db940533f8d44882f21c"
+  },
+  "browserVersion": "156.0.8078.4",
+  "browserSHA256": "c8509aee32abd6977968e9999769980b7a420dea05402d90042d9e5b41db15ef",
+  "observed": {
+    "indices": [
+      0,
+      1
+    ],
+    "count": "2 actions",
+    "dataUnchanged": true,
+    "inventoryCount": 2,
+    "names": [
+      "משתנה 😀",
+      "פלט 😀",
+      "משתנה 😀",
+      "פלט 😀"
+    ],
+    "cssRules": 740,
+    "cardDisplay": "block"
+  },
+  "navigation": {
+    "index": "0",
+    "expanded": "false",
+    "hash": ""
+  },
+  "pageErrors": [],
+  "notes": [
+    "Initial npm pack timed out at its 30-second command ceiling; zero acceptance cases ran.",
+    "Second offline npm pack returned successfully and invoked original prepare/build despite --ignore-scripts. Its exact Vite output preceded the JSON; the helper parse failed. Original logs and unchanged target hashes are retained.",
+    "Continuation consumed that same existing archive; no new npm pack or product build. Bare preview-shortcut and preview-shortcut/css imports were resolved by a separate production consumer build without source aliases.",
+    "Consumer is browser ESM on recorded Node/Vite/Chromium only; no CommonJS, SSR, registry publication, primary193, Apple or release acceptance is inferred."
+  ]
+}
