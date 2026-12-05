@@ -370,9 +370,16 @@
   "boundaries": {
     "primary193Replay": false,
     "AppleRuntime": "NOT_RUN",
-    "installedPackage": "OPEN_SEPARATE_FILENAME_CONTRACT_BLOCKER",
+    "installedPackage": "NOT_YET_QUALIFIED",
     "TestFlight": "NOT_RUN",
     "originalFailuresPreserved": true,
     "rawEvidence": "PRIVATE_LOCAL_ORIGINALS"
+  },
+  "packagingReportCorrection": {
+    "priorMissingMainMjsClaim": "WITHDRAWN_TRUNCATED_LOG_INFERENCE",
+    "mainMjsBytes": 1017020,
+    "mainJsBytes": 826431,
+    "allDeclaredTargetsExist": true,
+    "sourceConfigChanged": false
   }
 }

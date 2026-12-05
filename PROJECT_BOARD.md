@@ -60,4 +60,4 @@ Older completed/superseded items that still have historical value.
 ## Reference inventory — 2026-12-05
 
 - Implemented shared Details/Variables occurrence inventory on source bae5b2aa: nested typed references, source paths, canonical group context, explicit ambiguous producers, and scoped keyboard navigation. Existing named-variable controls preserved. Twelve distinct browser cases passed across four bounded executions; original failures retained. See docs/evidence/reference-inventory-20261205.
-- Concrete follow-up: package.json currently exports dist/main.mjs while the original Vite build emits dist/main.js. Correct the source output contract and qualify an actual installed package consumer before release; do not rename built files manually.
+- Packaging correction: the full original build output includes both dist/main.mjs and dist/main.js; all declared targets exist. The earlier missing-file diagnosis used a truncated log and is withdrawn. Qualify the actual packed-package consumer separately; no configuration repair is justified by that report.

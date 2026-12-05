@@ -76,12 +76,12 @@ preserved; their work was not reimplemented. Date/Between branches, original
 primary integration ownership, the primary 193-case gate, compiler and native
 editor are unchanged.
 
-A separate distribution blocker was observed while building: the original
-`package.json` points to `dist/main.mjs`, while the original Vite configuration
-produces `dist/main.js`. It requires a separately owned source/config correction
-and an actual package consumer check. No built artifact is manually renamed by
-this feature branch, and this component result does not assert installed-package
-or release acceptance.
+The complete final output inventory confirms that the original build creates
+both `dist/main.mjs` and `dist/main.js`, and all declared import/main/module/type
+paths exist. An earlier handoff incorrectly inferred a missing `main.mjs` from
+the truncated end of the build log. That diagnosis is withdrawn; no source or
+configuration repair is warranted on that evidence. A separate actual packed
+package consumer check will establish its own acceptance boundary.
 
 No Apple/device execution, runtime source-value evaluation, signing, TestFlight
 or project-wide acceptance is inferred from these renderer results.
