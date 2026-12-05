@@ -1,0 +1,87 @@
+# Shared reference inventory — 2026-12-05
+
+Implementation: `bae5b2aa4258c9c875c524d8e93a240b02135b74`.
+Exact parent: `df1f3a34df7f136f8cc3e536f2b50e9aef5307e0`.
+
+## Product behavior
+
+Details and Variables now share one read-only inventory of declared references
+and named-variable writes. The existing named-variable chips and disclosure
+controls remain. The inventory adds action outputs, global/dynamic references,
+Set/Add writes, Get uses, and references inside validated token strings,
+dictionary fields, lists and nested parameter objects.
+
+Each occurrence retains its original action index and escaped JSON Pointer path.
+Its type and declared coercion/property/prompt are visible. If/Menu/Repeat
+context comes from the existing canonical `layoutActions` result; invalid or
+unclosed groups retain their diagnostics. This does not infer runtime variable
+bindings, current values or output types.
+
+Output references identify a producer only when exactly one original action has
+the declared UUID. Legacy `UUID` aliases are supported; contradictory
+`UUID`/`OutputUUID` values, duplicates and missing producers remain unresolved.
+Unknown serialization envelopes and malformed token strings stay opaque and
+link back to their unchanged action cards. Repeated references at distinct
+paths remain distinct occurrences.
+
+Native buttons navigate to the exact original action occurrence within their
+own preview. They work with Enter, Space and Tab, close only their own overlay,
+and never change the document fragment. Missing UUIDs or duplicate UUIDs do not
+prevent navigation to an occurrence already identified by its source index.
+Nested previews cannot consume another preview's control state.
+
+## Actual verification
+
+| Execution | Result |
+|---|---|
+| Original integrated parent, eight source-derived cases | 7 missing-feature failures and 1 preserved legacy-control PASS |
+| Initial candidate | 8 PASS |
+| Two added wire-compatibility controls before repair | 2 FAIL |
+| UUID-alias/conflicting-identity and dynamic-property repair | 2 PASS |
+| Narrow 390px dark presentation, wrapping and real Tab navigation | 1 PASS |
+| Independent peer's nested-preview control regression before repair | 1 FAIL |
+| Scoped nested-preview control repair | 1 PASS |
+
+These are twelve distinct passing browser cases across four recorded executions,
+not one final twelve-case replay. All browser executions used the real Vite
+source renderer and Chromium. Inputs remained byte-identical within each
+execution, the original document/catalog/action counts were checked, and
+passing executions had no page errors. The final test source retains all twelve
+cases and allows an explicit case-prefix selection for bounded follow-ups.
+
+The first typecheck passed. A custom external `--outDir` build invocation failed
+the existing TypeScript plugin's output-path contract; no product configuration
+was weakened. Running the original `npm run build` subsequently passed.
+The original shared-presentation exporter exposed a real import regression in
+the new files: its loader supports the repository's `~/` aliases, not relative
+extensionless runtime imports. Changing only those imports restored the
+exporter. Both failures are preserved. The final source passed the original
+TypeScript-plus-Vite build again after the peer's scoped navigation correction.
+
+The independent source peer reviewed the inventory and its existing recognizers,
+canonical layout, integrations and browser driver. Its one blocking finding,
+nested-preview control scoping, was fixed and independently reread at exact
+panel hash `f28b98194b1fc7ae86e0ba59b4d5827a222cf42ed3d6683c200b870e7381e307`.
+No broad primary-suite or Apple test replay occurred.
+
+[verification.json](verification.json) records source pins, original receipt
+hashes, per-execution results and boundaries. Raw logs, screenshots and source
+snapshots remain private.
+
+## Integration boundaries
+
+This branch extends the tested integrated source. Existing reference-navigation,
+connections, variable-toggle, Details and opaque-value implementations are
+preserved; their work was not reimplemented. Date/Between branches, original
+primary integration ownership, the primary 193-case gate, compiler and native
+editor are unchanged.
+
+A separate distribution blocker was observed while building: the original
+`package.json` points to `dist/main.mjs`, while the original Vite configuration
+produces `dist/main.js`. It requires a separately owned source/config correction
+and an actual package consumer check. No built artifact is manually renamed by
+this feature branch, and this component result does not assert installed-package
+or release acceptance.
+
+No Apple/device execution, runtime source-value evaluation, signing, TestFlight
+or project-wide acceptance is inferred from these renderer results.

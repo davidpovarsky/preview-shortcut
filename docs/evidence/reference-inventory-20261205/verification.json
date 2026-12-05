@@ -1,0 +1,378 @@
+{
+  "schema": "preview-reference-inventory-qualification/1",
+  "classification": "AUTHORED_SUMMARY_NOT_RAW_EVIDENCE",
+  "implementation": "bae5b2aa4258c9c875c524d8e93a240b02135b74",
+  "parent": "df1f3a34df7f136f8cc3e536f2b50e9aef5307e0",
+  "executions": {
+    "baseline": {
+      "receipt": {
+        "command": [
+          "/opt/homebrew/bin/node",
+          "/Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-reference-inventory.mjs"
+        ],
+        "exit": 1,
+        "inputs": {
+          "src/render.ts": "e5fdea0769934e763de92a7fad5297bbfe3078be40ac2d940c93dd1ba26d6419",
+          "src/main.ts": "e2e1b1937098057f2e18cf4d6767c412e44d3d4b41d1acc57086f26705ac2033",
+          "src/style.css": "369240801d4ff01d2dcb1264793145250c5622e05817f9263c9308f1f515a5ec",
+          "test/browser-reference-inventory.mjs": "720fea3d9613185f5c329dbc3d11146ddffa19b2f8088f1e722cdb2d279096ab"
+        },
+        "browserSHA256": "c8509aee32abd6977968e9999769980b7a420dea05402d90042d9e5b41db15ef",
+        "sourceCommit": "df1f3a34df7f136f8cc3e536f2b50e9aef5307e0"
+      },
+      "receiptSHA256": "b33e7a4d6b13a174012a2be9d5f4087bd43d635a31714786c938af32ca328fcf",
+      "originalResultSHA256": "4fd5802ca9a4273a77ce4cfbe39a8c82d664c12e14d74bfecd724c499a654674",
+      "status": "FAIL_ACTUAL_RENDERER",
+      "sourcesUnchanged": true,
+      "pageErrorCount": 0,
+      "cases": [
+        {
+          "id": "inventory/nested-token-dictionary-uses-and-shared-panels",
+          "status": "FAIL"
+        },
+        {
+          "id": "inventory/keyboard-use-navigation-and-instance-isolation",
+          "status": "FAIL"
+        },
+        {
+          "id": "inventory/details-producer-navigation-closes-own-dialog",
+          "status": "FAIL"
+        },
+        {
+          "id": "inventory/ambiguous-missing-producers-and-all-write-occurrences",
+          "status": "FAIL"
+        },
+        {
+          "id": "inventory/opaque-and-malformed-values-do-not-invent-uses",
+          "status": "FAIL"
+        },
+        {
+          "id": "inventory/group-diagnostics-and-menu-branch-context",
+          "status": "FAIL"
+        },
+        {
+          "id": "inventory/reload-uses-current-actions-and-path-escaping",
+          "status": "FAIL"
+        },
+        {
+          "id": "inventory/legacy-variable-toggle-and-disabled-option-controls",
+          "status": "PASS"
+        }
+      ]
+    },
+    "candidate01": {
+      "receipt": {
+        "command": [
+          "/opt/homebrew/bin/node",
+          "/Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-reference-inventory.mjs"
+        ],
+        "exit": 0,
+        "inputs": {
+          "src/reference-index.ts": "b09e8ae0a1fcf2ff80633366b7ba06036ee0d2440822c5619526c122bfad01db",
+          "src/reference-panel.ts": "b60684f1467aa3350c19bc117f93d1624f9074a37fdf4e56d045c6bbf2f7ac69",
+          "src/render.ts": "78372551f797ce5d578c69c61b9c62a4465088b6389485bca4f28fe886bc8c41",
+          "src/main.ts": "c1b2911db1a3412221b707d754f2454703b62d32818f73d259c1de66f679443d",
+          "src/style.css": "41f311ee180aceb647326d4f81273445f114a6c7c884db940533f8d44882f21c",
+          "test/browser-reference-inventory.mjs": "720fea3d9613185f5c329dbc3d11146ddffa19b2f8088f1e722cdb2d279096ab"
+        },
+        "browserSHA256": "c8509aee32abd6977968e9999769980b7a420dea05402d90042d9e5b41db15ef",
+        "sourceCommit": "df1f3a34df7f136f8cc3e536f2b50e9aef5307e0"
+      },
+      "receiptSHA256": "6b9f7833f482452249e7a2ffb1814824eda1ddc6b5680749bceded0bb0e2386e",
+      "originalResultSHA256": "69bb4f82694910e571f82881307578cacb1e76ff2a4862518e54e5aa5dd37ab8",
+      "status": "PASS_ACTUAL_RENDERER",
+      "sourcesUnchanged": true,
+      "pageErrorCount": 0,
+      "cases": [
+        {
+          "id": "inventory/nested-token-dictionary-uses-and-shared-panels",
+          "status": "PASS"
+        },
+        {
+          "id": "inventory/keyboard-use-navigation-and-instance-isolation",
+          "status": "PASS"
+        },
+        {
+          "id": "inventory/details-producer-navigation-closes-own-dialog",
+          "status": "PASS"
+        },
+        {
+          "id": "inventory/ambiguous-missing-producers-and-all-write-occurrences",
+          "status": "PASS"
+        },
+        {
+          "id": "inventory/opaque-and-malformed-values-do-not-invent-uses",
+          "status": "PASS"
+        },
+        {
+          "id": "inventory/group-diagnostics-and-menu-branch-context",
+          "status": "PASS"
+        },
+        {
+          "id": "inventory/reload-uses-current-actions-and-path-escaping",
+          "status": "PASS"
+        },
+        {
+          "id": "inventory/legacy-variable-toggle-and-disabled-option-controls",
+          "status": "PASS"
+        }
+      ]
+    },
+    "delta-baseline": {
+      "receipt": {
+        "command": [
+          "/opt/homebrew/bin/node",
+          "/Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-reference-inventory.mjs"
+        ],
+        "exit": 1,
+        "inputs": {
+          "src/reference-index.ts": "b09e8ae0a1fcf2ff80633366b7ba06036ee0d2440822c5619526c122bfad01db",
+          "src/reference-panel.ts": "b60684f1467aa3350c19bc117f93d1624f9074a37fdf4e56d045c6bbf2f7ac69",
+          "src/render.ts": "78372551f797ce5d578c69c61b9c62a4465088b6389485bca4f28fe886bc8c41",
+          "src/main.ts": "c1b2911db1a3412221b707d754f2454703b62d32818f73d259c1de66f679443d",
+          "src/style.css": "41f311ee180aceb647326d4f81273445f114a6c7c884db940533f8d44882f21c",
+          "test/browser-reference-inventory.mjs": "f368bf51f7e9cc4504053870effc994f6dc55fd4c3ce9214c9a79e42415ff3dd"
+        },
+        "browserSHA256": "c8509aee32abd6977968e9999769980b7a420dea05402d90042d9e5b41db15ef",
+        "sourceCommit": "df1f3a34df7f136f8cc3e536f2b50e9aef5307e0"
+      },
+      "receiptSHA256": "6817163e453b13b822bd2579e6fbb7eb3b30822a72115ced9b8d3c42382ecb0b",
+      "originalResultSHA256": "d26e4fcc5a339fd08f1067030f88ae76eb18fb33be0afb390d94970d5a119e55",
+      "status": "FAIL_ACTUAL_RENDERER",
+      "sourcesUnchanged": true,
+      "pageErrorCount": 0,
+      "cases": [
+        {
+          "id": "inventory/delta-legacy-uuid-alias-and-conflicting-identities",
+          "status": "FAIL"
+        },
+        {
+          "id": "inventory/delta-dynamic-properties-and-prompts-remain-visible",
+          "status": "FAIL"
+        }
+      ]
+    },
+    "delta-candidate": {
+      "receipt": {
+        "command": [
+          "/opt/homebrew/bin/node",
+          "/Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-reference-inventory.mjs"
+        ],
+        "exit": 0,
+        "inputs": {
+          "src/reference-index.ts": "f14fb80665532f08b47bc57a658b9c6817021899db0aba6dba8a1c9fab02baec",
+          "src/reference-panel.ts": "7123fdabf26ad9b4e7e9016e4291502a98f1846eed66b0e2dc7f4ef9fe8edcb7",
+          "src/render.ts": "78372551f797ce5d578c69c61b9c62a4465088b6389485bca4f28fe886bc8c41",
+          "src/main.ts": "c1b2911db1a3412221b707d754f2454703b62d32818f73d259c1de66f679443d",
+          "src/style.css": "41f311ee180aceb647326d4f81273445f114a6c7c884db940533f8d44882f21c",
+          "test/browser-reference-inventory.mjs": "f368bf51f7e9cc4504053870effc994f6dc55fd4c3ce9214c9a79e42415ff3dd"
+        },
+        "browserSHA256": "c8509aee32abd6977968e9999769980b7a420dea05402d90042d9e5b41db15ef",
+        "sourceCommit": "df1f3a34df7f136f8cc3e536f2b50e9aef5307e0"
+      },
+      "receiptSHA256": "5d8d3eae738c34807e6d5f619e1de587bc6b764a136c5036089345b7312caf28",
+      "originalResultSHA256": "116197751727bfe9d272493f63e4c7388845c8092fae4a0e3e8c99aeb728503d",
+      "status": "PASS_ACTUAL_RENDERER",
+      "sourcesUnchanged": true,
+      "pageErrorCount": 0,
+      "cases": [
+        {
+          "id": "inventory/delta-legacy-uuid-alias-and-conflicting-identities",
+          "status": "PASS"
+        },
+        {
+          "id": "inventory/delta-dynamic-properties-and-prompts-remain-visible",
+          "status": "PASS"
+        }
+      ]
+    },
+    "presentation": {
+      "receipt": {
+        "command": [
+          "/opt/homebrew/bin/node",
+          "/Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-reference-inventory.mjs"
+        ],
+        "exit": 0,
+        "inputs": {
+          "src/reference-index.ts": "f14fb80665532f08b47bc57a658b9c6817021899db0aba6dba8a1c9fab02baec",
+          "src/reference-panel.ts": "7123fdabf26ad9b4e7e9016e4291502a98f1846eed66b0e2dc7f4ef9fe8edcb7",
+          "src/render.ts": "78372551f797ce5d578c69c61b9c62a4465088b6389485bca4f28fe886bc8c41",
+          "src/main.ts": "c1b2911db1a3412221b707d754f2454703b62d32818f73d259c1de66f679443d",
+          "src/style.css": "41f311ee180aceb647326d4f81273445f114a6c7c884db940533f8d44882f21c",
+          "test/browser-reference-inventory.mjs": "0d4f3371c2b7464f3c07eaea10cbac44ecc18adfe49dbfd43e24d63018f9c052"
+        },
+        "browserSHA256": "c8509aee32abd6977968e9999769980b7a420dea05402d90042d9e5b41db15ef",
+        "sourceCommit": "df1f3a34df7f136f8cc3e536f2b50e9aef5307e0"
+      },
+      "receiptSHA256": "2be775ac9ca7d5558b2013ea7ade62cc2d212c806bdc4df6dd0322faeec718a3",
+      "originalResultSHA256": "488472f434ebef11e60c36e8773f91ecec0ec9bde28b53768f6386c4bb80c9c4",
+      "status": "PASS_ACTUAL_RENDERER",
+      "sourcesUnchanged": true,
+      "pageErrorCount": 0,
+      "cases": [
+        {
+          "id": "inventory/presentation-narrow-rtl-keyboard-tab",
+          "status": "PASS"
+        }
+      ]
+    },
+    "peer-baseline": {
+      "receipt": {
+        "command": [
+          "/opt/homebrew/bin/node",
+          "/Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-reference-inventory.mjs"
+        ],
+        "exit": 1,
+        "inputs": {
+          "src/reference-index.ts": "941451bef9f4c6fc334fd817690fc26e45c6e7ce716a9a7929cbcb2d73c8b218",
+          "src/reference-panel.ts": "7429f915b10c8fbc5ff35869855e1cd5b1343fff5ea77bfd9709f0a216c1f267",
+          "src/render.ts": "78372551f797ce5d578c69c61b9c62a4465088b6389485bca4f28fe886bc8c41",
+          "src/main.ts": "c1b2911db1a3412221b707d754f2454703b62d32818f73d259c1de66f679443d",
+          "src/style.css": "41f311ee180aceb647326d4f81273445f114a6c7c884db940533f8d44882f21c",
+          "test/browser-reference-inventory.mjs": "89517c2ab53acf5e3f3c3dfc9f7e77a6f74af8b63c37de78a51083a0766c6508"
+        },
+        "browserSHA256": "c8509aee32abd6977968e9999769980b7a420dea05402d90042d9e5b41db15ef",
+        "sourceCommit": "df1f3a34df7f136f8cc3e536f2b50e9aef5307e0"
+      },
+      "receiptSHA256": "d5cbd42f78fb743896f2d772eaaddedd70fb1757e3fa3f4c159b19c3eac20c56",
+      "originalResultSHA256": "fbe8e6ba9a801a60a63967563eb64c2df54f2381a5560a4db56bed08c20f7d81",
+      "status": "FAIL_ACTUAL_RENDERER",
+      "sourcesUnchanged": true,
+      "pageErrorCount": 0,
+      "cases": [
+        {
+          "id": "inventory/peer-nested-preview-controls-remain-instance-local",
+          "status": "FAIL"
+        }
+      ]
+    },
+    "peer-candidate": {
+      "receipt": {
+        "command": [
+          "/opt/homebrew/bin/node",
+          "/Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-reference-inventory.mjs"
+        ],
+        "exit": 0,
+        "inputs": {
+          "src/reference-index.ts": "941451bef9f4c6fc334fd817690fc26e45c6e7ce716a9a7929cbcb2d73c8b218",
+          "src/reference-panel.ts": "f28b98194b1fc7ae86e0ba59b4d5827a222cf42ed3d6683c200b870e7381e307",
+          "src/render.ts": "78372551f797ce5d578c69c61b9c62a4465088b6389485bca4f28fe886bc8c41",
+          "src/main.ts": "c1b2911db1a3412221b707d754f2454703b62d32818f73d259c1de66f679443d",
+          "src/style.css": "41f311ee180aceb647326d4f81273445f114a6c7c884db940533f8d44882f21c",
+          "test/browser-reference-inventory.mjs": "89517c2ab53acf5e3f3c3dfc9f7e77a6f74af8b63c37de78a51083a0766c6508"
+        },
+        "browserSHA256": "c8509aee32abd6977968e9999769980b7a420dea05402d90042d9e5b41db15ef",
+        "sourceCommit": "df1f3a34df7f136f8cc3e536f2b50e9aef5307e0"
+      },
+      "receiptSHA256": "600e698731153a5d5a53b0b88a7e4f8c6ebd22f94f87ab7494a4f333da96fdc4",
+      "originalResultSHA256": "2f9670126a0b2cb878c43912a992bca005fdb33d51617addf6b4cc00311cc33c",
+      "status": "PASS_ACTUAL_RENDERER",
+      "sourcesUnchanged": true,
+      "pageErrorCount": 0,
+      "cases": [
+        {
+          "id": "inventory/peer-nested-preview-controls-remain-instance-local",
+          "status": "PASS"
+        }
+      ]
+    }
+  },
+  "builds": {
+    "build01": [
+      {
+        "name": "typescript",
+        "command": [
+          "/opt/homebrew/bin/node",
+          "node_modules/typescript/bin/tsc",
+          "--noEmit"
+        ],
+        "exit": 0
+      },
+      {
+        "name": "build",
+        "command": [
+          "/opt/homebrew/bin/node",
+          "node_modules/vite/bin/vite.js",
+          "build",
+          "--outDir",
+          "/Users/m1/builds/cherri-next-preview-4343abda/evidence/build01/dist"
+        ],
+        "exit": 1
+      },
+      {
+        "name": "presentation",
+        "command": [
+          "/opt/homebrew/bin/node",
+          "scripts/export-presentation.mjs",
+          "/Users/m1/builds/cherri-next-preview-4343abda/evidence/build01/presentation"
+        ],
+        "exit": 1
+      }
+    ],
+    "build02": {
+      "results": [
+        {
+          "name": "build",
+          "command": [
+            "/opt/homebrew/bin/npm",
+            "run",
+            "build"
+          ],
+          "exit": 0
+        },
+        {
+          "name": "presentation",
+          "command": [
+            "/opt/homebrew/bin/node",
+            "scripts/export-presentation.mjs",
+            "/Users/m1/builds/cherri-next-preview-4343abda/evidence/build02/presentation"
+          ],
+          "exit": 0
+        }
+      ],
+      "inputs": {
+        "src/reference-index.ts": "941451bef9f4c6fc334fd817690fc26e45c6e7ce716a9a7929cbcb2d73c8b218",
+        "src/reference-panel.ts": "7429f915b10c8fbc5ff35869855e1cd5b1343fff5ea77bfd9709f0a216c1f267",
+        "src/render.ts": "78372551f797ce5d578c69c61b9c62a4465088b6389485bca4f28fe886bc8c41",
+        "src/main.ts": "c1b2911db1a3412221b707d754f2454703b62d32818f73d259c1de66f679443d",
+        "src/style.css": "41f311ee180aceb647326d4f81273445f114a6c7c884db940533f8d44882f21c",
+        "test/browser-reference-inventory.mjs": "0d4f3371c2b7464f3c07eaea10cbac44ecc18adfe49dbfd43e24d63018f9c052"
+      },
+      "inputsUnchanged": true
+    },
+    "build-final": {
+      "command": [
+        "/opt/homebrew/bin/npm",
+        "run",
+        "build"
+      ],
+      "exit": 0,
+      "inputs": {
+        "src/reference-index.ts": "941451bef9f4c6fc334fd817690fc26e45c6e7ce716a9a7929cbcb2d73c8b218",
+        "src/reference-panel.ts": "f28b98194b1fc7ae86e0ba59b4d5827a222cf42ed3d6683c200b870e7381e307",
+        "src/render.ts": "78372551f797ce5d578c69c61b9c62a4465088b6389485bca4f28fe886bc8c41",
+        "src/main.ts": "c1b2911db1a3412221b707d754f2454703b62d32818f73d259c1de66f679443d",
+        "src/style.css": "41f311ee180aceb647326d4f81273445f114a6c7c884db940533f8d44882f21c",
+        "test/browser-reference-inventory.mjs": "89517c2ab53acf5e3f3c3dfc9f7e77a6f74af8b63c37de78a51083a0766c6508"
+      },
+      "inputsUnchanged": true
+    }
+  },
+  "sourcePeer": {
+    "role": "catalog agent in parent conversation",
+    "status": "ACCEPTED",
+    "finding": "Nested preview control and overlay ownership",
+    "resolution": "Same-nearest-preview owner filtering; retained actual failing/passing focused receipts; final panel reread exacthash",
+    "panelSHA256": "f28b98194b1fc7ae86e0ba59b4d5827a222cf42ed3d6683c200b870e7381e307",
+    "testReplay": false,
+    "reviewerTask": "/root/action_catalog"
+  },
+  "boundaries": {
+    "primary193Replay": false,
+    "AppleRuntime": "NOT_RUN",
+    "installedPackage": "OPEN_SEPARATE_FILENAME_CONTRACT_BLOCKER",
+    "TestFlight": "NOT_RUN",
+    "originalFailuresPreserved": true,
+    "rawEvidence": "PRIVATE_LOCAL_ORIGINALS"
+  }
+}
