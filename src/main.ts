@@ -6,6 +6,7 @@ import './style.css';
 import {
     container,
     renderDetails,
+    createReferenceInventory,
     renderInputs,
     renderShortcut,
     renderVariables,
@@ -232,11 +233,12 @@ export class ShortcutPreview {
         resetContainers()
         this.diagnostics = [];
 
+        const references = this.variables || this.meta ? createReferenceInventory(this.data.WFWorkflowActions ?? []) : undefined;
         if (this.variables && this.data.WFWorkflowActions && this.data.WFWorkflowActions.length !== 0) {
-            renderVariables(this.data.WFWorkflowActions)
+            renderVariables(this.data.WFWorkflowActions, references)
         }
         if (this.meta) {
-            renderDetails(this.data)
+            renderDetails(this.data, references)
         }
 
         if (this.header) {
