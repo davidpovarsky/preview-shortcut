@@ -15,7 +15,9 @@ import {
     WFWorkflowNoInputBehavior
 } from "~/render";
 
-import {parse} from '@plist/plist';
+import {decodeShortcutInput} from "~/shortcut-input";
+import type {ShortcutInput} from "~/shortcut-input";
+export type {ShortcutInput} from "~/shortcut-input";
 
 import Framework7 from 'framework7/lite/bundle';
 import {renderClass, renderElement} from "~/element";
@@ -50,7 +52,7 @@ export interface PreviewOptions {
     selector: string
     name: string
     url: string
-    data: object
+    data: ShortcutInput
     header: boolean
     meta: boolean
     variables: boolean
@@ -130,8 +132,8 @@ export const Log = {
 
 export class ShortcutPreview {
     selector: string
-    name: string
-    url: string
+    name: string | null
+    url: string | null
     data: ShortcutData = {};
     diagnostics: PresentationDiagnostic[] = [];
     header: boolean
@@ -140,7 +142,7 @@ export class ShortcutPreview {
     framework7: Framework7
     private loadRevision = 0;
 
-    constructor(options: PreviewOptions) {
+    constructor(options: Partial<PreviewOptions>) {
         if (dev) {
             Log.debug('Running in development mode.');
         }
@@ -148,7 +150,6 @@ export class ShortcutPreview {
         this.selector = options.selector ?? '#shortcut-preview';
         this.name = options.name ?? null;
         this.url = options.url ?? null;
-        this.data = options.data ?? null;
         this.header = options.header ?? true;
         this.meta = options.meta ?? true;
         this.variables = options.variables ?? false;
@@ -160,8 +161,8 @@ export class ShortcutPreview {
             Log.debug('Inherited Framework7 instance.');
         }
 
-        if (this.data) {
-            this.preview();
+        if (options.data !== undefined && options.data !== null) {
+            this.load(options.data);
             return;
         }
         if (this.url) {
@@ -171,40 +172,44 @@ export class ShortcutPreview {
         Log.fail('Missing `data` or `url` option.');
     }
 
-    load(data: string | ShortcutData) {
-        // A newly opened document supersedes every outstanding URL response.
+    load(data: ShortcutInput): void {
+        // A newly opened document supersedes outstanding URL and file reads,
+        // including when the new input is invalid. Decode before replacement.
         this.loadRevision++;
-        if (data instanceof ArrayBuffer) {
-            // @ts-ignore
-            this.data = parse(data);
-            this.preview();
-            return;
-        } else if (typeof data === 'object') {
-            this.data = data;
-            this.preview();
-            return;
-        }
-        try {
-            this.data = JSON.parse(String(data));
-        } catch (e) {
-            // @ts-ignore
-            this.data = parse(data);
-        }
+        const document = decodeShortcutInput(data);
+        this.data = document;
         this.preview();
     }
 
-    loadURL(url?: string) {
+    /** True if applied, false if superseded; current read/decode errors reject. */
+    async loadFile(file: Blob): Promise<boolean> {
+        const revision = ++this.loadRevision;
+        let bytes: ArrayBuffer;
+        try {
+            bytes = await file.arrayBuffer();
+        } catch (error) {
+            if (revision !== this.loadRevision) return false;
+            throw error;
+        }
+        if (revision !== this.loadRevision) return false;
+        // Keep decode errors outside the read catch: load() advances revision,
+        // so a current parser failure must not be mistaken for a stale read.
+        this.load(bytes);
+        return true;
+    }
+
+    loadURL(url?: string): void {
         if (url) {
             this.url = url;
         }
         const revision = ++this.loadRevision;
-        fetch(this.url).then(response => {
+        fetch(String(this.url)).then(response => {
             if (revision !== this.loadRevision) return;
             if (response.status !== 200) {
                 Log.fail(`Unable to load shortcut (${response.status}): ${this.url}`);
             }
 
-            return response.text();
+            return response.arrayBuffer();
         }).then(response => {
             if (revision !== this.loadRevision || response === undefined) return;
             // load() advances the revision itself. Preserve its current parse
