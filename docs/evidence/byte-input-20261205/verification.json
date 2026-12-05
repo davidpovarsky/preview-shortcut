@@ -1,0 +1,170 @@
+{
+  "schema": "preview-byte-input-delivery/1",
+  "conversationID": "conv-4343abda95674a4aa2f067e7634dc8af",
+  "agentID": "agent-b677d952fe974b5cb14c8fc5bee2dfc7",
+  "asanaTask": "1221196266309636",
+  "baseCommit": "01629c79f125dddd8e452b53b01b36e0d0a19ae5",
+  "sourceCommit": "4936cb211337802c6e84aa105779a38dd1f4725b",
+  "files": {
+    "src/main.ts": "57d63619e92423ec116bce8085dffe20113fca7c58c6188828427166e11d5a34",
+    "src/shortcut-input.ts": "03997f0c3fa1aacc4599ae1bdc5862e7c25b35e0f6818a218067f86fa74af4d6",
+    "test/browser-byte-input.mjs": "8a7b97912e001857e65059f0a79c5357959925f11c4ef1db20d94f651370f272",
+    "test/fixtures/byte-input.binary.plist": "80f7fda20c2fb1b58680f6660fcd9da7c2498b06779f7af985b644284addc7ab",
+    "test/fixtures/byte-input.xml.plist": "63589f3e9d708b0622fd47ee84112696cbbde09c8bb7996e1648f3515663aea4",
+    "README.md": "2b91cc80cdbe6ccf9a77d2c6fb18d2d0718322903347458a069cb95af1e69b2d"
+  },
+  "originalReceipts": {
+    "byte-baseline/execution.original.json": "9399ef9dd3a1351fdc0d296ead974bc5b830b0abf7a6d6b7514068db4ff39e2f",
+    "byte-baseline/browser/result.original.json": "d9f1dac433848c7ae3c99fc05b2358b6557c79976c01d1465fde0742452f7590",
+    "byte-candidate01/execution.original.json": "6e6b368248775d6c0ff028453b02e9343cce6d847464288ade372be7a51af927",
+    "byte-candidate01/browser/result.original.json": "de20f6619d7a8d62eb23fdea304f7633453625fd65e0699a6c9eb4f4d12af04b",
+    "byte-url-controls/execution.original.json": "5134bb8852673f595a4eac3e23344bbe4f4e18e18ec4252ec2671bd57d112792",
+    "byte-url-controls/browser/result.original.json": "78a0f5b69c24d4d375d3bda301e34140923a5fe6ef1399265bf422443280dee0",
+    "byte-url-focused/execution.original.json": "2ed0416cb3e2cc929427011a62f1adc985840ee4e5dc7f2a521adb6ba4e900d4",
+    "byte-url-focused-driver-manifest.json": "acc0714c173f4e50afd668750a1fe069c7b1310725c1b973e23d74a221502113",
+    "byte-dependency-interruption.original.json": "00549cfa598c74e013ecfb44881e4178d109cd8f7443cb0a80cdd99ee1de20ec",
+    "byte-dependency-recovery/execution.original.json": "849bd26e320cc46690625c6b1fbbb69aeba5c85b764cfddf1a0207bdf46701dd",
+    "byte-url-focused-recovered/execution.original.json": "2ba22d8a7a78f5dc39ae178aa1cad2a7d433d8d42f6d875c3e4d286f05e0cc35",
+    "byte-url-focused-recovered/browser/result.original.json": "e7b0933920010dd2e18cb2e463e6dbfb51da46b188ee093e44ada302e4e40284",
+    "byte-build-final/execution.original.json": "c0c0fdbad3bdde2b57527d240a9ba6ace5040812a7f311664d58b9b001fad35a",
+    "byte-main-type-delta.original.json": "aa22c5826ae1482a03feb9d3d726c58a4acf04960c31ae5726b59bd6e2b9e0b2",
+    "byte-build-candidate02/execution.original.json": "15075f71e651978234b758392e9ff8d74f4cd9ac2e6fc8e1237fedc2f3d14644",
+    "byte-build-candidate02/consumer/result.original.json": "b8244f9c8bd83debb75d73d6b7163b775a3e8ba15e14c9b6a85cc82005caaadd",
+    "byte-input-fixtures.original.json": "5d4fbbbb39e0a3404a0a838c860952392c2840061fd416a162ef83ecda69b297",
+    "byte-built-package-receipt.json": "9d6b30274356d6903fc511dc440b444522ccfb5de6ac278b9397606a63ba8c3b"
+  },
+  "originalParserSHA256": "abe9acaf49e09a6519719031693ab7f44f7bac9164ca2062b388c1c1f530ea75",
+  "independentReview": {
+    "status": "ACCEPTED_SCOPED_COMPONENT",
+    "reviewer": "ROOT independent real agent",
+    "originalReceipt": "root-byte-input-independent-review.json",
+    "sha256": "a26b6d7336455c14f5a496f834f44489d9082ac1234d7755771f009a85b5444f",
+    "method": "Read-only source, exact inverse three-line delta and original execution receipts; no reruns"
+  },
+  "limits": [
+    "No primary193 replay",
+    "No Apple runtime/AX acceptance",
+    "No encrypted/signed-container decoder",
+    "No CommonJS/SSR gate",
+    "No registry/TestFlight publication",
+    "Original integration acceptance remains open"
+  ],
+  "executionScopes": {
+    "baseline": {
+      "passed": 2,
+      "failed": 10
+    },
+    "candidate01Browser": {
+      "passed": 12,
+      "failed": 0
+    },
+    "originalURLRun": {
+      "passed": 6,
+      "failed": 1,
+      "failure": "5-second response wait timeout"
+    },
+    "focusedBeforeRecovery": {
+      "executedCases": 0,
+      "setup": "MODULE_NOT_FOUND vite"
+    },
+    "focusedAfterRecovery": {
+      "passed": 1,
+      "failed": 0
+    },
+    "candidate01Build": {
+      "exit": 2,
+      "diagnostics": 2,
+      "laterCommandsExecuted": false
+    },
+    "candidate02Build": [
+      {
+        "name": "build",
+        "command": [
+          "/opt/homebrew/bin/npm",
+          "run",
+          "build"
+        ],
+        "exit": 0
+      },
+      {
+        "name": "shared-presentation",
+        "command": [
+          "/opt/homebrew/bin/node",
+          "scripts/export-presentation.mjs",
+          "/Users/m1/builds/cherri-next-preview-4343abda/evidence/byte-build-candidate02/presentation"
+        ],
+        "exit": 0
+      },
+      {
+        "name": "export-types",
+        "command": [
+          "/opt/homebrew/bin/node",
+          "/Users/m1/builds/cherri-next-preview-4343abda/source/node_modules/typescript/lib/tsc.js",
+          "--noEmit",
+          "--strict",
+          "--skipLibCheck",
+          "--target",
+          "ESNext",
+          "--module",
+          "ESNext",
+          "--moduleResolution",
+          "Node",
+          "--lib",
+          "DOM,ESNext",
+          "/Users/m1/builds/cherri-next-preview-4343abda/evidence/byte-build-candidate02/type-consumer.ts"
+        ],
+        "exit": 0
+      },
+      {
+        "name": "export-consumer",
+        "command": [
+          "/opt/homebrew/bin/node",
+          "/Users/m1/builds/cherri-next-preview-4343abda/evidence/byte-export-consumer02.mjs"
+        ],
+        "exit": 0
+      }
+    ],
+    "candidate02ExportBrowser": {
+      "passed": 4,
+      "failed": 0
+    }
+  },
+  "exportTargets": {
+    "manifest": {
+      "path": "package.json",
+      "sha256": "52d16b5310a97c8d0a5650204199e4e20885e17b91fa05d0b6918a9dd129e3b3"
+    },
+    "entry": {
+      "path": "./dist/main.mjs",
+      "sha256": "a7ca6121b3ff7374acf50a4ff7fcb3164c3325e02d2c1c9aba07eec973244bd8"
+    },
+    "css": {
+      "path": "./dist/main.css",
+      "sha256": "7e348558fa4aed44867b282cfb3d1a18381f9205783f9d497f02fa8e81bb17bc"
+    },
+    "types": {
+      "path": "./dist/main.d.ts",
+      "sha256": "410f6728bae4c9ceee5055dd12963f8cd5d726895da8ae403b9311a5ef4723d2"
+    },
+    "inputTypes": {
+      "path": "dist/shortcut-input.d.ts",
+      "sha256": "34150065d4fea7fb200229852689eb6795bc5695ea110a6ce62fa32c61847c0f"
+    }
+  },
+  "builtArchive": {
+    "sha256": "e73a19a8a0b6387dfa4663d29b57ce8cedf6cbd7247e576f36fc487de3989391",
+    "size": 2381467,
+    "fileCount": 95,
+    "allMembersByteMatched": true,
+    "scope": "Original manifest and complete generated dist only; no dependency cache, registry upload or publication."
+  },
+  "privateEvidenceBundle": {
+    "filename": "preview-byte-input-evidence-4936cb2.tar.gz",
+    "size": 2547895,
+    "sha256": "aa9b7ecc26134de8a7535ac073e2f2be1d4a803ba8547f47cb58ee817882f620",
+    "members": 101,
+    "allMembersByteMatched": true,
+    "includes": "All byte-input lanes, original failed attempts, exact source snapshots, fixture validation, recovery, original built package and independent root review; no dependency caches",
+    "remoteArchiveVerified": false
+  }
+}
