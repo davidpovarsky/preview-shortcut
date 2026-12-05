@@ -61,3 +61,7 @@ Older completed/superseded items that still have historical value.
 
 - Implemented shared Details/Variables occurrence inventory on source bae5b2aa: nested typed references, source paths, canonical group context, explicit ambiguous producers, and scoped keyboard navigation. Existing named-variable controls preserved. Twelve distinct browser cases passed across four bounded executions; original failures retained. See docs/evidence/reference-inventory-20261205.
 - Packaging correction: the full original build output includes both dist/main.mjs and dist/main.js; all declared targets exist. The earlier missing-file diagnosis used a truncated log and is withdrawn. Qualify the actual packed-package consumer separately; no configuration repair is justified by that report.
+
+## Action and group navigation — 2026-12-05
+
+- Implemented searchable Details outline with every original action index, canonical group/branch/end context, safe folding and explicit structural diagnostics. Search retains enclosing diagnostic rows and restores collapse choices. Scoped keyboard navigation reuses the existing helper. See docs/evidence/action-outline-20261205 for bounded actual DOM/build evidence and preserved failures; primary integration remains open.
