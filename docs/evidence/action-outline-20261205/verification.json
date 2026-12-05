@@ -1,0 +1,307 @@
+{
+  "schema": "preview-action-outline-qualification/1",
+  "classification": "AUTHORED_SUMMARY_NOT_RAW_EVIDENCE",
+  "implementation": "edb5082cb6a422d0823ae9750283be18bcc25ab5",
+  "parent": "8557064232ecdce0b4223eab7b4d64f17662f937",
+  "finalSource": {
+    "src/action-outline.ts": "a51aad40875ad5b4f873460a5b57f8e04c49ad4232b28cc18d2618e78ffa64bc",
+    "src/render.ts": "e8e4e3503718bd0d8f39f4e2c6ff6df1d600fb1e7a6c34baa0303cd8851bc7f4",
+    "src/reference-panel.ts": "0f9260e59267e4cfe38f5b758662b244ce02f08280463e76c38c6d9f8625e457",
+    "src/style.css": "ef1108f71c3d0040e9bc0e1d8c311a4f8c92be05a4c76ce8899b7148a3e677c2",
+    "test/browser-action-outline.mjs": "4863ce672a0f76bec904852a72ece7abdc8f94b69edf02d11b8c43bda9c12241"
+  },
+  "executions": {
+    "outline-baseline": {
+      "processExit": 1,
+      "processReceiptSHA256": "6f73e0b1a6c5e61f8df4943020246493ccda8e4799cea1e465e714e3623708ba",
+      "originalResultSHA256": "a1d7726d17126b9588a9c704b04d4111927d3b55bc46ff637b7ffc529af31d03",
+      "status": "FAIL_ACTUAL_RENDERER",
+      "inputs": {
+        "src/action-outline.ts": null,
+        "src/render.ts": "78372551f797ce5d578c69c61b9c62a4465088b6389485bca4f28fe886bc8c41",
+        "src/reference-panel.ts": "f28b98194b1fc7ae86e0ba59b4d5827a222cf42ed3d6683c200b870e7381e307",
+        "src/style.css": "41f311ee180aceb647326d4f81273445f114a6c7c884db940533f8d44882f21c",
+        "test/browser-action-outline.mjs": "a8dca116619d0c90c2614cb5aab6bc04f01f044d11833a750bf7494f48494138"
+      },
+      "inputsUnchanged": true,
+      "pageErrors": [],
+      "cases": [
+        {
+          "id": "outline/all-original-actions-canonical-groups-and-safe-labels",
+          "status": "FAIL",
+          "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n0 !== 1\n\n    at file:///Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-action-outline.mjs:74:16\n    at async file:///Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-action-outline.mjs:189:13"
+        },
+        {
+          "id": "outline/collapse-is-bounded-and-retains-nested-state",
+          "status": "FAIL",
+          "error": "locator.click: Timeout 1800ms exceeded.\nCall log:\n  - waiting for locator('#preview-a > .sp-container > .sp-modal .sp-action-outline').locator('[data-outline-toggle=\"4\"]')\n\n    at /Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-action-outline.mjs:88:25\n    at async file:///Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-action-outline.mjs:189:13"
+        },
+        {
+          "id": "outline/search-reveals-exact-match-with-structural-context",
+          "status": "FAIL",
+          "error": "locator.click: Timeout 1800ms exceeded.\nCall log:\n  - waiting for locator('#preview-a > .sp-container > .sp-modal .sp-action-outline').locator('[data-outline-toggle=\"0\"]')\n\n    at /Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-action-outline.mjs:98:66\n    at async file:///Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-action-outline.mjs:189:13"
+        },
+        {
+          "id": "outline/keyboard-navigation-uses-index-and-own-preview",
+          "status": "FAIL",
+          "error": "locator.click: Timeout 1800ms exceeded.\nCall log:\n  - waiting for locator('#preview-b > .sp-container > .sp-open-details')\n    - locator resolved to <button type=\"button\" aria-expanded=\"false\" aria-haspopup=\"dialog\" title=\"Shortcut Details\" aria-label=\"View Shortcut Details\" class=\"link text-color-blue sp-open-details\">…</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div role=\"dialog\" class=\"sp-modal\" aria-label=\"Shortcut Details\">…</div> from <div id=\"preview-a\" class=\"sp-preview\">…</div> subtree intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div role=\"dialog\" class=\"sp-modal\" aria-label=\"Shortcut Details\">…</div> from <div id=\"preview-a\" class=\"sp-preview\">…</div> subtree intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div role=\"dialog\" class=\"sp-modal\" aria-label=\"Shortcut Details\">…</div> from <div id=\"preview-a\" class=\"sp-preview\">…</div> subtree intercepts pointer events\n    - retrying click action\n      - waiting 500ms\n\n    at open (/Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-action-outline.mjs:61:107)\n    at /Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-action-outline.mjs:112:100\n    at async file:///Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-action-outline.mjs:189:13"
+        },
+        {
+          "id": "outline/malformed-markers-stay-visible-and-cannot-collapse",
+          "status": "FAIL",
+          "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n0 !== 4\n\n    at file:///Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-action-outline.mjs:131:60\n    at async file:///Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-action-outline.mjs:189:13"
+        },
+        {
+          "id": "outline/reload-discards-stale-navigation-and-search",
+          "status": "FAIL",
+          "error": "locator.fill: Timeout 1800ms exceeded.\nCall log:\n  - waiting for locator('#preview-a > .sp-container > .sp-modal .sp-action-outline').getByRole('searchbox')\n\n    at page.setViewportSize.width (/Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-action-outline.mjs:141:52)\n    at async file:///Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-action-outline.mjs:189:13"
+        },
+        {
+          "id": "outline/narrow-rtl-deep-context-and-real-tab-access",
+          "status": "FAIL",
+          "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n0 !== 37\n\n    at file:///Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-action-outline.mjs:157:16\n    at async file:///Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-action-outline.mjs:189:13"
+        },
+        {
+          "id": "outline/details-disabled-and-existing-reference-controls-preserved",
+          "status": "PASS"
+        }
+      ]
+    },
+    "outline-baseline-keyboard": {
+      "processExit": 1,
+      "processReceiptSHA256": "546e83081f27873f2b6dc0a0567be9c621cb48a1f31f54f309b3b23beabacfc0",
+      "originalResultSHA256": "2444db8fbfd52b6e204bbb7a713222adb8967195550403fb7fa96e99bd6701d6",
+      "status": "FAIL_ACTUAL_RENDERER",
+      "inputs": {
+        "src/action-outline.ts": null,
+        "src/render.ts": "78372551f797ce5d578c69c61b9c62a4465088b6389485bca4f28fe886bc8c41",
+        "src/reference-panel.ts": "f28b98194b1fc7ae86e0ba59b4d5827a222cf42ed3d6683c200b870e7381e307",
+        "src/style.css": "41f311ee180aceb647326d4f81273445f114a6c7c884db940533f8d44882f21c",
+        "test/browser-action-outline.mjs": "5a86813aa25fa4d8f0ed8197ef6abc24cb1c35c611ac2531238cb913f8c788cb"
+      },
+      "inputsUnchanged": true,
+      "pageErrors": [],
+      "cases": [
+        {
+          "id": "outline/keyboard-navigation-uses-index-and-own-preview",
+          "status": "FAIL",
+          "error": "locator.focus: Timeout 1800ms exceeded.\nCall log:\n  - waiting for locator('#preview-b > .sp-container > .sp-modal .sp-action-outline').locator('[data-outline-source=\"5\"]')\n\n    at /Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-action-outline.mjs:114:22\n    at async file:///Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-action-outline.mjs:189:13"
+        }
+      ]
+    },
+    "outline-candidate01": {
+      "processExit": 1,
+      "processReceiptSHA256": "6df06f63859ceb0ae7e4159ffa54930bab3adc1e80f2ee8c0ad20c96c8195af6",
+      "originalResultSHA256": "26186023f4b8c3be97494b0d5ab6709618f4ed7d93105634d8dedbbedbeb7b06",
+      "status": "FAIL_ACTUAL_RENDERER",
+      "inputs": {
+        "src/action-outline.ts": "362fa0b890054671f329facb0ae13554f5e754b893cc104e0a3a0f000a2bffa2",
+        "src/render.ts": "e8e4e3503718bd0d8f39f4e2c6ff6df1d600fb1e7a6c34baa0303cd8851bc7f4",
+        "src/reference-panel.ts": "0f9260e59267e4cfe38f5b758662b244ce02f08280463e76c38c6d9f8625e457",
+        "src/style.css": "ef1108f71c3d0040e9bc0e1d8c311a4f8c92be05a4c76ce8899b7148a3e677c2",
+        "test/browser-action-outline.mjs": "5a86813aa25fa4d8f0ed8197ef6abc24cb1c35c611ac2531238cb913f8c788cb"
+      },
+      "inputsUnchanged": true,
+      "pageErrors": [],
+      "cases": [
+        {
+          "id": "outline/all-original-actions-canonical-groups-and-safe-labels",
+          "status": "PASS"
+        },
+        {
+          "id": "outline/collapse-is-bounded-and-retains-nested-state",
+          "status": "PASS"
+        },
+        {
+          "id": "outline/search-reveals-exact-match-with-structural-context",
+          "status": "PASS"
+        },
+        {
+          "id": "outline/keyboard-navigation-uses-index-and-own-preview",
+          "status": "PASS"
+        },
+        {
+          "id": "outline/malformed-markers-stay-visible-and-cannot-collapse",
+          "status": "PASS"
+        },
+        {
+          "id": "outline/reload-discards-stale-navigation-and-search",
+          "status": "FAIL",
+          "error": "locator.inputValue: Timeout 1800ms exceeded.\nCall log:\n  - waiting for locator('#preview-a > .sp-container > .sp-modal .sp-action-outline').getByRole('searchbox')\n\n    at page.setViewportSize.width (/Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-action-outline.mjs:145:107)\n    at async file:///Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-action-outline.mjs:189:13"
+        },
+        {
+          "id": "outline/narrow-rtl-deep-context-and-real-tab-access",
+          "status": "PASS"
+        },
+        {
+          "id": "outline/details-disabled-and-existing-reference-controls-preserved",
+          "status": "PASS"
+        }
+      ]
+    },
+    "outline-delta-baseline": {
+      "processExit": 1,
+      "processReceiptSHA256": "1f6a8e581ecfe786d8079b1944b075f1b2fd6ac757308bc88418d8917bf5d2c3",
+      "originalResultSHA256": "004b297405c0cc747d1ab1c074513ff82c5462a49560c181dfeef0e1a05888c4",
+      "status": "FAIL_ACTUAL_RENDERER",
+      "inputs": {
+        "src/action-outline.ts": "362fa0b890054671f329facb0ae13554f5e754b893cc104e0a3a0f000a2bffa2",
+        "src/render.ts": "e8e4e3503718bd0d8f39f4e2c6ff6df1d600fb1e7a6c34baa0303cd8851bc7f4",
+        "src/reference-panel.ts": "0f9260e59267e4cfe38f5b758662b244ce02f08280463e76c38c6d9f8625e457",
+        "src/style.css": "ef1108f71c3d0040e9bc0e1d8c311a4f8c92be05a4c76ce8899b7148a3e677c2",
+        "test/browser-action-outline.mjs": "0ed709b359e6d1398220903d38fe663d0c865c910fd516e5203ba933a4c32cb7"
+      },
+      "inputsUnchanged": true,
+      "pageErrors": [],
+      "cases": [
+        {
+          "id": "outline/reload-discards-stale-navigation-and-search",
+          "status": "PASS"
+        },
+        {
+          "id": "outline/delta-diagnostics-remain-context-inside-a-matched-group",
+          "status": "FAIL",
+          "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    0,\n-   1,\n    2,\n    3\n  ]\n\n    at file:///Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-action-outline.mjs:177:16\n    at async file:///Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-action-outline.mjs:205:13"
+        }
+      ]
+    },
+    "outline-delta-candidate": {
+      "processExit": 0,
+      "processReceiptSHA256": "2d90a7f828e5a1fa63ef17b7f49b5e1385b700cd77149440f3e38ba352128880",
+      "originalResultSHA256": "5321b3ab4b3d10416515930f96251f87e54a035bb4ac9692f7e0619003567f82",
+      "status": "PASS_ACTUAL_RENDERER",
+      "inputs": {
+        "src/action-outline.ts": "f176761957434cc7c0591a604cc57f41f8df817e10e691db9b45f937943f37b1",
+        "src/render.ts": "e8e4e3503718bd0d8f39f4e2c6ff6df1d600fb1e7a6c34baa0303cd8851bc7f4",
+        "src/reference-panel.ts": "0f9260e59267e4cfe38f5b758662b244ce02f08280463e76c38c6d9f8625e457",
+        "src/style.css": "ef1108f71c3d0040e9bc0e1d8c311a4f8c92be05a4c76ce8899b7148a3e677c2",
+        "test/browser-action-outline.mjs": "f46d82829a4767ba7f84f4c197442d8229a1750a1972587b344c23b3c21f8ba5"
+      },
+      "inputsUnchanged": true,
+      "pageErrors": [],
+      "cases": [
+        {
+          "id": "outline/search-reveals-exact-match-with-structural-context",
+          "status": "PASS"
+        },
+        {
+          "id": "outline/malformed-markers-stay-visible-and-cannot-collapse",
+          "status": "PASS"
+        },
+        {
+          "id": "outline/delta-diagnostics-remain-context-inside-a-matched-group",
+          "status": "PASS"
+        }
+      ]
+    },
+    "outline-bidi-baseline": {
+      "processExit": 1,
+      "processReceiptSHA256": "0abcd620d68ea164a501285c35476b91e28ce3cba4efb928a689568c51b0a1a0",
+      "originalResultSHA256": "5ae58bc84b429db437e89f011cf5c71352d2b3b2f99f16ba5e1d42e17930f9f4",
+      "status": "FAIL_ACTUAL_RENDERER",
+      "inputs": {
+        "src/action-outline.ts": "f176761957434cc7c0591a604cc57f41f8df817e10e691db9b45f937943f37b1",
+        "src/render.ts": "e8e4e3503718bd0d8f39f4e2c6ff6df1d600fb1e7a6c34baa0303cd8851bc7f4",
+        "src/reference-panel.ts": "0f9260e59267e4cfe38f5b758662b244ce02f08280463e76c38c6d9f8625e457",
+        "src/style.css": "ef1108f71c3d0040e9bc0e1d8c311a4f8c92be05a4c76ce8899b7148a3e677c2",
+        "test/browser-action-outline.mjs": "4863ce672a0f76bec904852a72ece7abdc8f94b69edf02d11b8c43bda9c12241"
+      },
+      "inputsUnchanged": true,
+      "pageErrors": [],
+      "cases": [
+        {
+          "id": "outline/presentation-bidi-isolation-for-status-and-warnings",
+          "status": "FAIL",
+          "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n+   help: 'rtl',\n-   help: 'ltr',\n    output: 'rtl',\n+   status: 'rtl',\n+   warning: 'rtl'\n-   status: 'ltr',\n-   warning: 'ltr'\n  }\n\n    at file:///Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-action-outline.mjs:181:16\n    at async file:///Users/m1/builds/cherri-next-preview-4343abda/source/test/browser-action-outline.mjs:223:13"
+        }
+      ]
+    },
+    "outline-bidi-candidate": {
+      "processExit": 0,
+      "processReceiptSHA256": "121c8e4a8a86d7baae8612e1be29f398286c58a33e59aca1f4f3b744f65004bb",
+      "originalResultSHA256": "4454388fb2b07abc01d82bfe8cb8fa008a15719336d40f0b6cbae48bb8af943f",
+      "status": "PASS_ACTUAL_RENDERER",
+      "inputs": {
+        "src/action-outline.ts": "a51aad40875ad5b4f873460a5b57f8e04c49ad4232b28cc18d2618e78ffa64bc",
+        "src/render.ts": "e8e4e3503718bd0d8f39f4e2c6ff6df1d600fb1e7a6c34baa0303cd8851bc7f4",
+        "src/reference-panel.ts": "0f9260e59267e4cfe38f5b758662b244ce02f08280463e76c38c6d9f8625e457",
+        "src/style.css": "ef1108f71c3d0040e9bc0e1d8c311a4f8c92be05a4c76ce8899b7148a3e677c2",
+        "test/browser-action-outline.mjs": "4863ce672a0f76bec904852a72ece7abdc8f94b69edf02d11b8c43bda9c12241"
+      },
+      "inputsUnchanged": true,
+      "pageErrors": [],
+      "cases": [
+        {
+          "id": "outline/presentation-bidi-isolation-for-status-and-warnings",
+          "status": "PASS"
+        }
+      ]
+    }
+  },
+  "finalBuild": {
+    "startedUTC": "2026-12-05T22:15:45Z",
+    "inputs": {
+      "src/action-outline.ts": "a51aad40875ad5b4f873460a5b57f8e04c49ad4232b28cc18d2618e78ffa64bc",
+      "src/render.ts": "e8e4e3503718bd0d8f39f4e2c6ff6df1d600fb1e7a6c34baa0303cd8851bc7f4",
+      "src/reference-panel.ts": "0f9260e59267e4cfe38f5b758662b244ce02f08280463e76c38c6d9f8625e457",
+      "src/style.css": "ef1108f71c3d0040e9bc0e1d8c311a4f8c92be05a4c76ce8899b7148a3e677c2",
+      "test/browser-action-outline.mjs": "4863ce672a0f76bec904852a72ece7abdc8f94b69edf02d11b8c43bda9c12241"
+    },
+    "commands": [
+      {
+        "name": "build",
+        "command": [
+          "/opt/homebrew/bin/npm",
+          "run",
+          "build"
+        ],
+        "exit": 0
+      },
+      {
+        "name": "shared-presentation",
+        "command": [
+          "/opt/homebrew/bin/node",
+          "scripts/export-presentation.mjs",
+          "/Users/m1/builds/cherri-next-preview-4343abda/evidence/outline-build-final/presentation"
+        ],
+        "exit": 0
+      }
+    ],
+    "inputsAfter": {
+      "src/action-outline.ts": "a51aad40875ad5b4f873460a5b57f8e04c49ad4232b28cc18d2618e78ffa64bc",
+      "src/render.ts": "e8e4e3503718bd0d8f39f4e2c6ff6df1d600fb1e7a6c34baa0303cd8851bc7f4",
+      "src/reference-panel.ts": "0f9260e59267e4cfe38f5b758662b244ce02f08280463e76c38c6d9f8625e457",
+      "src/style.css": "ef1108f71c3d0040e9bc0e1d8c311a4f8c92be05a4c76ce8899b7148a3e677c2",
+      "test/browser-action-outline.mjs": "4863ce672a0f76bec904852a72ece7abdc8f94b69edf02d11b8c43bda9c12241"
+    },
+    "inputsUnchanged": true,
+    "finishedUTC": "2026-12-05T22:15:49Z"
+  },
+  "finalBuildReceiptSHA256": "8739faa5f3779b8819a545af265f6f5cf3b6423bcc42b8c6e06578232255720c",
+  "sourcePeer": {
+    "reviewer": "/root",
+    "candidate02": "ACCEPTED",
+    "candidate02OutlineSHA256": "f176761957434cc7c0591a604cc57f41f8df817e10e691db9b45f937943f37b1",
+    "finalThreeDirectionAttributes": "ACCEPTED",
+    "testsReplayedByPeer": false,
+    "finalOutlineSHA256": "a51aad40875ad5b4f873460a5b57f8e04c49ad4232b28cc18d2618e78ffa64bc"
+  },
+  "boundaries": {
+    "primary193Replay": false,
+    "AppleRuntime": "NOT_RUN",
+    "TestFlight": "NOT_RUN",
+    "fullFinalTenCaseReplay": false,
+    "originalFailuresPreserved": true,
+    "rawEvidence": "PRIVATE_LOCAL_ORIGINALS",
+    "previousPackedArtifactNotRelabeled": true
+  },
+  "privateClosedBundle": {
+    "bundle": "/Users/m1/builds/cherri-next-preview-4343abda/preview-outline-and-package-evidence-edb5082.tar.gz",
+    "bytes": 7268624,
+    "SHA256": "2e1bc9d69b2e70a6a12291bbcd1576d5b67bff68caab5285ea3da84300f7fd3e",
+    "fileMembers": 201,
+    "allMemberReadbackMatched": true,
+    "remoteEncryptedArchive": "NOT_VERIFIED",
+    "source": "edb5082cb6a422d0823ae9750283be18bcc25ab5"
+  }
+}
