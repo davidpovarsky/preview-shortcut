@@ -1,0 +1,372 @@
+{
+  "schema": "preview-action-parameters-verification/1",
+  "createdUTC": "2026-12-05T23:40:36Z",
+  "conversationId": "conv-4343abda95674a4aa2f067e7634dc8af",
+  "agentId": "agent-b677d952fe974b5cb14c8fc5bee2dfc7",
+  "asanaTask": "1221196184307356",
+  "base": "127f51166220798180ee5ac451421519ad150ee6",
+  "sourceCommit": "4ffc042218969dc87d5f91617ff957e62684f17e",
+  "branch": "next/preview-action-parameters-4343abda",
+  "sourceFiles": {
+    "src/action-parameters.ts": "f158847e06310300d496d1cb3101189f112ade9a6c23e02b3a335a1330ea5816",
+    "src/action-outline.ts": "66cf89b0cb579307dd6acaba05b2497a284a2edf57b398119621eda6edf13fd3",
+    "src/render.ts": "dbd2404abd0dd4a4dc79589cc31732a873a7fa84d1d22760a3350f403409bc7e",
+    "src/style.css": "0e2c196c43432c9a570bc1b57a18bd783604d339c54380ea617d122f25cc0f35",
+    "test/browser-action-parameters.mjs": "4fec345ee8aebf2bf220e153bb559ff73a42605daaa36c62720584d6a7d194c9",
+    "README.md": "b1a2770c8689b80cc118bd5f4e2c484a67b57c8542221b3497046eb3e829d95a"
+  },
+  "scope": "ACCEPTED_SCOPED_COMPONENT; isolated Draft for integration, no complete-product/primary-193/Apple-runtime credit",
+  "testAccounting": "16 distinct PASS identities across initial13 and final3 delta runs; not one combined final16 run. Separate compiled original-export consumer4 PASS.",
+  "runs": [
+    {
+      "receipt": "parameters-baseline/browser/result.original.json",
+      "sha256": "9d7bffc50e308ee83b31a84bca1cea2e714618325a933a4b9ad19282486f9f7a",
+      "status": "FAIL_ACTUAL_RENDERER",
+      "cases": [
+        {
+          "id": "parameters/all-authored-specialized-fields-and-falsey-values",
+          "status": "FAIL"
+        },
+        {
+          "id": "parameters/nested-collections-use-exact-escaped-paths",
+          "status": "FAIL"
+        },
+        {
+          "id": "parameters/opaque-envelopes-preserve-fields-without-reference-inference",
+          "status": "FAIL"
+        },
+        {
+          "id": "parameters/dynamic-references-reuse-original-inventory-and-navigation",
+          "status": "FAIL"
+        },
+        {
+          "id": "parameters/ambiguous-producers-and-foreign-action-references-stay-distinct",
+          "status": "FAIL"
+        },
+        {
+          "id": "parameters/selection-expansion-and-filter-state-survive-details-reopen",
+          "status": "FAIL"
+        },
+        {
+          "id": "parameters/multiple-previews-and-index-navigation-are-scoped",
+          "status": "FAIL"
+        },
+        {
+          "id": "parameters/missing-null-and-malformed-parameter-containers-remain-explicit",
+          "status": "FAIL"
+        },
+        {
+          "id": "parameters/large-collections-page-and-stop-at-an-honest-budget",
+          "status": "FAIL"
+        },
+        {
+          "id": "parameters/deep-cyclic-and-repeated-in-memory-values-do-not-fabricate-data",
+          "status": "FAIL"
+        },
+        {
+          "id": "parameters/native-date-binary-view-range-and-long-text-types",
+          "status": "FAIL"
+        },
+        {
+          "id": "parameters/metadata-keys-rtl-and-keyboard-on-390px",
+          "status": "FAIL"
+        },
+        {
+          "id": "control/original-cards-data-and-details-disabled-preserved",
+          "status": "FAIL"
+        }
+      ],
+      "pageErrors": [],
+      "inputsUnchanged": true,
+      "targetsUnchanged": null,
+      "note": "Original first baseline: 13 FAIL records, including cold opener timeout and wrong control selector. Eleven explicit missing-feature failures; do not treat all thirteen as product failures."
+    },
+    {
+      "receipt": "parameters-baseline02/browser/result.original.json",
+      "sha256": "b9e42ecc1a48a90f1c3673d20ca4fcca7f738aae8631cb28b4b42062eed0b8b8",
+      "status": "FAIL_ACTUAL_RENDERER",
+      "cases": [
+        {
+          "id": "parameters/all-authored-specialized-fields-and-falsey-values",
+          "status": "FAIL"
+        },
+        {
+          "id": "control/original-cards-data-and-details-disabled-preserved",
+          "status": "PASS"
+        }
+      ],
+      "pageErrors": [],
+      "inputsUnchanged": true,
+      "targetsUnchanged": null,
+      "note": "Focused readiness-corrected baseline: feature FAIL. Interim control PASS used zero direct children and is not credited as nested Variables presence proof."
+    },
+    {
+      "receipt": "parameters-baseline03/browser/result.original.json",
+      "sha256": "59675c4b56ad889afad74dae5aef8e4e72f46ba655d6d5bba9adcbd59be20ea8",
+      "status": "PASS_ACTUAL_RENDERER",
+      "cases": [
+        {
+          "id": "control/original-cards-data-and-details-disabled-preserved",
+          "status": "PASS"
+        }
+      ],
+      "pageErrors": [],
+      "inputsUnchanged": true,
+      "targetsUnchanged": null,
+      "note": "Corrected descendant control selector with unchanged intended count: one original control PASS."
+    },
+    {
+      "receipt": "parameters-candidate01/browser/result.original.json",
+      "sha256": "08651a0c785e155ffe626f38b14a732961b79e39cdd65f7266e77094f0d4be41",
+      "status": "PASS_ACTUAL_RENDERER",
+      "cases": [
+        {
+          "id": "parameters/all-authored-specialized-fields-and-falsey-values",
+          "status": "PASS"
+        },
+        {
+          "id": "parameters/nested-collections-use-exact-escaped-paths",
+          "status": "PASS"
+        },
+        {
+          "id": "parameters/opaque-envelopes-preserve-fields-without-reference-inference",
+          "status": "PASS"
+        },
+        {
+          "id": "parameters/dynamic-references-reuse-original-inventory-and-navigation",
+          "status": "PASS"
+        },
+        {
+          "id": "parameters/ambiguous-producers-and-foreign-action-references-stay-distinct",
+          "status": "PASS"
+        },
+        {
+          "id": "parameters/selection-expansion-and-filter-state-survive-details-reopen",
+          "status": "PASS"
+        },
+        {
+          "id": "parameters/multiple-previews-and-index-navigation-are-scoped",
+          "status": "PASS"
+        },
+        {
+          "id": "parameters/missing-null-and-malformed-parameter-containers-remain-explicit",
+          "status": "PASS"
+        },
+        {
+          "id": "parameters/large-collections-page-and-stop-at-an-honest-budget",
+          "status": "PASS"
+        },
+        {
+          "id": "parameters/deep-cyclic-and-repeated-in-memory-values-do-not-fabricate-data",
+          "status": "PASS"
+        },
+        {
+          "id": "parameters/native-date-binary-view-range-and-long-text-types",
+          "status": "PASS"
+        },
+        {
+          "id": "parameters/metadata-keys-rtl-and-keyboard-on-390px",
+          "status": "PASS"
+        },
+        {
+          "id": "control/original-cards-data-and-details-disabled-preserved",
+          "status": "PASS"
+        }
+      ],
+      "pageErrors": [],
+      "inputsUnchanged": true,
+      "targetsUnchanged": null,
+      "note": "Initial candidate: thirteen PASS at helper 4047dbb3; eight inputs unchanged."
+    },
+    {
+      "receipt": "parameters-text-boundary-baseline/browser/result.original.json",
+      "sha256": "2de33e0fcbe21192f2009a887f4c5ffaff4da1554722011bbd81d6973feeda1c",
+      "status": "FAIL_ACTUAL_RENDERER",
+      "cases": [
+        {
+          "id": "parameters/delta-text-cap-keeps-surrogate-boundary-and-disables-control",
+          "status": "FAIL"
+        }
+      ],
+      "pageErrors": [],
+      "inputsUnchanged": true,
+      "targetsUnchanged": null,
+      "note": "New focused negative: one FAIL; safe prefix stopped at 65535 units but Show more remained enabled."
+    },
+    {
+      "receipt": "parameters-candidate02-delta/browser/result.original.json",
+      "sha256": "74a17ddb1c0fb9b860b53bfce279494858a28b77559f3cdb94710083d8b0f71b",
+      "status": "PASS_ACTUAL_RENDERER",
+      "cases": [
+        {
+          "id": "parameters/delta-group-context-and-malformed-markers-remain-visible",
+          "status": "PASS"
+        },
+        {
+          "id": "parameters/delta-nested-preview-back-navigation-stays-in-own-dialog",
+          "status": "PASS"
+        },
+        {
+          "id": "parameters/delta-text-cap-keeps-surrogate-boundary-and-disables-control",
+          "status": "PASS"
+        }
+      ],
+      "pageErrors": [],
+      "inputsUnchanged": true,
+      "targetsUnchanged": null,
+      "note": "Final one-line safeTextEnd cap correction: three delta PASS at helper f158847e; eight inputs unchanged."
+    },
+    {
+      "receipt": "parameters-build-final/consumer/result.original.json",
+      "sha256": "4bdc8132689315d682f7a276e4d40758e99e393b2dd46c47caa891a1b772e4be",
+      "status": "FAIL",
+      "cases": [],
+      "pageErrors": [],
+      "inputsUnchanged": null,
+      "targetsUnchanged": true,
+      "note": "First compiled consumer: failed before any case because two unpositioned hosts overlapped their existing absolute Details controls. Original failure retained."
+    },
+    {
+      "receipt": "parameters-export-consumer02/result.original.json",
+      "sha256": "fb4968968b45e2df3ddc3f0c9354caddc92d9cafccaf40b4d6a7b7241a096b0a",
+      "status": "PASS_ORIGINAL_EXPORT_CONSUMER",
+      "cases": [
+        {
+          "id": "compiled-parameters/declared-export-all-fields-and-literal-metadata",
+          "status": "PASS"
+        },
+        {
+          "id": "compiled-parameters/ambiguous-identity-and-original-index-navigation",
+          "status": "PASS"
+        },
+        {
+          "id": "compiled-parameters/selection-and-expansion-preserved-on-reopen",
+          "status": "PASS"
+        },
+        {
+          "id": "compiled-parameters/bounded-unicode-text-termination",
+          "status": "PASS"
+        }
+      ],
+      "pageErrors": [],
+      "inputsUnchanged": null,
+      "targetsUnchanged": true,
+      "note": "Private host correction only: positioned hosts copied from the public harness, close one viewport dialog before opening the next. Four PASS on unchanged original build/export targets; no force-click, timeout change or rebuild."
+    }
+  ],
+  "otherReceipts": {
+    "parameters-build-final/execution.original.json": {
+      "bytes": 4326,
+      "sha256": "5829f516164988ad5cfc913014845679f9b32e579bb49d6317b609bf00166c4d"
+    },
+    "parameters-export-consumer02-controller/execution.original.json": {
+      "bytes": 3916,
+      "sha256": "9c1fc42bee46148595179c921e101285d5e06e755fd60ea6a20ca3a5d94798a3"
+    },
+    "parameters-export-consumer02-correction.original.json": {
+      "bytes": 3264,
+      "sha256": "bdd94da042ebd3ab3d190b46730ece94bcf6b8cd9976249d06345a4ae98876ba"
+    },
+    "parameters-build-admission-timeout.original.json": {
+      "bytes": 284,
+      "sha256": "22da08dba3451ce62c6610d3cfe73af058d6d372fddf504177ef8c91b9a4c154"
+    },
+    "parameters-build-admission02.original.json": {
+      "bytes": 343,
+      "sha256": "e934d571511d72e97f7cfa7a30f787e969ae91147a235fb0db3f4a7778a12419"
+    },
+    "peer-parameters-independent-review.json": {
+      "bytes": 6309,
+      "sha256": "e84ec3cd1755ba75df061e54b63c92ed333ac1749bbc7655180abe96a78e3ddd"
+    }
+  },
+  "build": {
+    "originalBuildExit": 0,
+    "originalSharedPresentationExportExit": 0,
+    "frozenInputsUnchanged": 18,
+    "compiledConsumerFinalCases": 4,
+    "compiledConsumerFinalPageErrors": 0,
+    "declaredExportTargetsUnchanged": 6,
+    "targets": {
+      "manifest": {
+        "path": "package.json",
+        "sha256": "52d16b5310a97c8d0a5650204199e4e20885e17b91fa05d0b6918a9dd129e3b3"
+      },
+      "entry": {
+        "path": "./dist/main.mjs",
+        "sha256": "2c60b9e11dcddaef1d203b5b3d0a6659fba7bb1e56d28059acb9254338a05d44"
+      },
+      "css": {
+        "path": "./dist/main.css",
+        "sha256": "e03366c848e60993c1891323194cdd68b415c1b8812a3e4442fe313224b3362e"
+      },
+      "types": {
+        "path": "./dist/main.d.ts",
+        "sha256": "f24ba933794c89386e0985d1fc27bec2a5c96d56a0e887298d1b074cfd33cd8e"
+      },
+      "parameterTypes": {
+        "path": "dist/action-parameters.d.ts",
+        "sha256": "14f2f33a7f695fd921bb0d38f6ed5c3f395b6b40e6178a08440cb6696fec8f28"
+      },
+      "outlineTypes": {
+        "path": "dist/action-outline.d.ts",
+        "sha256": "f1032f81fccec226a986cc4a753e2566b4f793555cd3bf9d1dde6622d984b798"
+      }
+    }
+  },
+  "peer": {
+    "verdict": "ACCEPTED_SCOPED_COMPONENT",
+    "agent": "agent-a9f57415d0614d078c6ad21ad9602c36",
+    "testsReplayedByPeer": false,
+    "receiptSHA256": "e84ec3cd1755ba75df061e54b63c92ed333ac1749bbc7655180abe96a78e3ddd"
+  },
+  "package": {
+    "timestampUTC": "2026-12-05T23:39:05Z",
+    "sourceCommit": "4ffc042218969dc87d5f91617ff957e62684f17e",
+    "path": "parameters-built-package.tar.gz",
+    "bytes": 2389128,
+    "sha256": "e8f92f3d9d96c14766f7bb11993df030535aa612f1671dfb2e2d648747c7e385",
+    "memberCount": 97,
+    "readbackAllMembersMatched": true
+  },
+  "privateBundle": {
+    "timestampUTC": "2026-12-05T23:39:18Z",
+    "sourceCommit": "4ffc042218969dc87d5f91617ff957e62684f17e",
+    "bytes": 2754467,
+    "sha256": "2a96af04342e0a25578a6cdc58c99c66aa718bce68bac043e79e60dd6a9442fe",
+    "mode": "0o600",
+    "members": 129,
+    "readbackAllMembersMatched": true,
+    "manifestSHA256": "dcff44b7ee8c05a0b53b6c7bb7a80387023d3c48ef82539726f991693105d9c3"
+  },
+  "limits": {
+    "fieldPage": 100,
+    "fieldsPerAction": 2000,
+    "depth": 32,
+    "textPageUTF16": 4096,
+    "textLimitUTF16": 65536,
+    "textBoundary": "may stop one unit earlier to avoid splitting a surrogate pair",
+    "binaryPageBytes": 64,
+    "binaryLimitBytes": 4096
+  },
+  "unchangedContracts": [
+    "Original parameter object identity and fields",
+    "Existing parser, action renderer and Date operand bytes",
+    "Canonical reference/group metadata and original indices",
+    "Primary integration, primary193, native/SDK owners and Apple runtime evidence scope"
+  ],
+  "screenshots": {
+    "parameters-rtl.png": {
+      "sha256": "4404c020ef75dccd8958d5b72be9dff0ea55a013f7e84d09131fbe1e4a88bc15",
+      "bytes": 50207,
+      "geometry": "actual browser DOM: width358/client358/scroll358 at390px viewport",
+      "manualImageReview": false
+    }
+  },
+  "unclaimed": [
+    "Full primary regression/193 acceptance suite",
+    "Apple Shortcuts observation, signing or TestFlight",
+    "Complete source reconstruction or runtime parameter values",
+    "Remote archive upload: private Mac2 delivery file retained"
+  ]
+}
