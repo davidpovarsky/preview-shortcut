@@ -119,6 +119,61 @@ renderer and its presentation diagnostics handle those values. Raw JSON and
 plist payloads are supported. Signed/encrypted Shortcut containers are not
 decoded.
 
+### Mounted previews, cancellation and cleanup
+
+A preview is bound to the **actual Element selected at construction**. The
+container must exist and be connected. Different selectors that resolve to the
+same Element share one current owner: constructing a valid new preview
+supersedes the previous instance. A previous owner never becomes active again
+when the newer one is destroyed.
+
+Replacing a DOM node with another node that has the same ID does not redirect
+an older pending load to the replacement. Create a new instance for a new
+container; changing a selector string does not retarget an existing instance.
+
+```typescript
+// Ignore pending URL/File results while retaining this document and view.
+preview.cancelLoad();
+
+// The instance remains usable after cancellation.
+preview.load(nextDocument);
+
+// Dispose this mounted preview. Repeated calls are harmless.
+preview.destroy();
+
+// A remount gets a fresh instance and ownership.
+const remounted = new ShortcutPreview({
+    selector: '#shortcut-preview',
+    data: nextDocument,
+});
+```
+
+`cancelLoad(): void` is reusable. It invalidates pending reads without clearing
+the current data or DOM. The network/file operation may still finish; its result
+cannot be applied and its stale error is not reported. A pending `loadFile()`
+resolves to false when canceled.
+
+`destroy(): void` is terminal and idempotent. It invalidates pending work and,
+only while the instance still owns its target, removes the top-level nodes
+rendered by that instance. Host-added children and replacement content are
+preserved. It does not clear a newer owner's view or erase the retained
+`data` object. Calling `cancelLoad()` after teardown is harmless.
+
+An explicit `load()`, `loadURL()` or `preview()` on a superseded/destroyed
+instance throws a clear lifecycle error; a new `loadFile()` call rejects.
+Already pending work is ignored, and an already pending File load resolves to
+false. Active instances retain their existing parsing/error behavior.
+
+Constructor input is decoded and checked before taking ownership, so an
+invalid new constructor does not revoke the valid existing preview. URL
+constructors take ownership before the response arrives, retaining the
+existing display until their own document renders.
+
+The actual existing Framework7 application instance is reused when available,
+including for default mounts and remounts. An explicitly supplied application
+is retained as supplied. Preview cancellation/teardown never destroys or
+resets the shared application, its styles or its global resources.
+
 [Learn more on the project wiki.](https://github.com/electrikmilk/preview-shortcut/wiki)
 
 ### Inputs, No Input
