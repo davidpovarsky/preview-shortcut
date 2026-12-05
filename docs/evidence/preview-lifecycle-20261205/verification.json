@@ -1,0 +1,121 @@
+{
+  "schema": "preview-lifecycle-component-verification/1",
+  "conversationID": "conv-4343abda95674a4aa2f067e7634dc8af",
+  "agentID": "agent-b677d952fe974b5cb14c8fc5bee2dfc7",
+  "asanaTask": "1221196212557114",
+  "branch": "next/preview-lifecycle-4343abda",
+  "baseCommit": "4788a0a680e91cefeca83792b5ad6a79af652647",
+  "sourceCommit": "b3d2ed41b640509335131da0c781ef68e19a7545",
+  "sourceHashes": {
+    "src/main.ts": "2f14793b485afba81d30dcc70b739c3c5531c9a7e38217733f70bb45d5e61ee1",
+    "src/preview-lifecycle.ts": "c7a7b07f2a9b65d49756462febdf77588801934551ab3104b43800d11aeb77ab",
+    "src/shortcut-input.ts": "03997f0c3fa1aacc4599ae1bdc5862e7c25b35e0f6818a218067f86fa74af4d6",
+    "src/render.ts": "e8e4e3503718bd0d8f39f4e2c6ff6df1d600fb1e7a6c34baa0303cd8851bc7f4",
+    "test/browser-preview-lifecycle.mjs": "add08fc6e543220cf8e7679c01db4f3280f801cf37b093e19228f322f38a58b5",
+    "README.md": "71a0a3eaf03cee14dcb1b9fa2ddb24f592490e9ec94c2d661c26c6f4da539b89",
+    "package.json": "52d16b5310a97c8d0a5650204199e4e20885e17b91fa05d0b6918a9dd129e3b3",
+    "yarn.lock": "cfd1c26f9e7500b808832d953ab644be2692ef7f6eb74cc503bbad8e584b55ef"
+  },
+  "decision": "ACCEPTED_SCOPED_COMPONENT",
+  "executions": {
+    "originalBaseline": {
+      "cases": 13,
+      "pass": 1,
+      "fail": 12,
+      "pageErrors": 0,
+      "receipt": "lifecycle-baseline/browser/result.original.json"
+    },
+    "candidateSource": {
+      "cases": 13,
+      "pass": 13,
+      "fail": 0,
+      "pageErrors": 0,
+      "pinnedInputs": 7,
+      "unchanged": true,
+      "receipt": "lifecycle-candidate01/browser/result.original.json"
+    },
+    "originalBuild": {
+      "buildExit": 0,
+      "presentationExportExit": 0,
+      "declarationConsumerExit": 0,
+      "compiledConsumerExit": 0,
+      "pinnedInputs": 7,
+      "unchanged": true,
+      "receipt": "lifecycle-build-final/execution.original.json"
+    },
+    "compiledExportConsumer": {
+      "cases": 4,
+      "pass": 4,
+      "fail": 0,
+      "pageErrors": 0,
+      "exportTargets": 5,
+      "unchanged": true,
+      "receipt": "lifecycle-build-final/consumer/result.original.json"
+    }
+  },
+  "receipts": {
+    "lifecycle-baseline/browser/result.original.json": {
+      "path": "evidence/lifecycle-baseline/browser/result.original.json",
+      "bytes": 12482,
+      "sha256": "6aeccdd0c84df10b4428a35865e242092405cfb837ec67c0cce9cb825632eed8"
+    },
+    "lifecycle-candidate01/browser/result.original.json": {
+      "path": "evidence/lifecycle-candidate01/browser/result.original.json",
+      "bytes": 10055,
+      "sha256": "55f853e3f59be47fb2a55ef8b08b5ee375f6149d83cf368b1c6aaa2918d0d475"
+    },
+    "lifecycle-build-final/execution.original.json": {
+      "path": "evidence/lifecycle-build-final/execution.original.json",
+      "bytes": 2813,
+      "sha256": "04c140c7035432c242c643df5cff761ecb848f8e61db040c98f8d1a31e909883"
+    },
+    "lifecycle-build-final/consumer/result.original.json": {
+      "path": "evidence/lifecycle-build-final/consumer/result.original.json",
+      "bytes": 2807,
+      "sha256": "eb7b47325bd67c0a5eed589fe25e4dbcc159e0f9d04de51677235b30a77eb5bd"
+    },
+    "lifecycle-original-render-body.original.json": {
+      "path": "evidence/lifecycle-original-render-body.original.json",
+      "bytes": 365,
+      "sha256": "8e617c3bb84f97def6cdb2e71633c41f76109bd933d1d8de1916f9fe33d0355f"
+    },
+    "root-independent-lifecycle-source-review.json": {
+      "path": "evidence/root-independent-lifecycle-source-review.json",
+      "bytes": 4161,
+      "sha256": "efe117a3f07b9c9b3ed9d566e1a5ca2817d756cf0042149f26b2f8946864d5da"
+    },
+    "root-independent-lifecycle-build-addendum.json": {
+      "path": "evidence/root-independent-lifecycle-build-addendum.json",
+      "bytes": 7159,
+      "sha256": "cf0cce63d2ee360447389ea54c6932040fb60f62a1932abd77524b394c0645f8"
+    }
+  },
+  "builtPackage": {
+    "path": "evidence/lifecycle-built-package.tar.gz",
+    "bytes": 2382728,
+    "sha256": "0c3b21f3540bb57b3e8e79b1af75892b9d2b84dcd9516a07cb2c39bbd452d735",
+    "members": 96,
+    "readbackAllMembersMatch": true,
+    "mode": "0o600"
+  },
+  "closedPrivateEvidenceBundle": {
+    "path": "preview-lifecycle-evidence-b3d2ed4.tar.gz",
+    "bytes": 2492505,
+    "sha256": "87f21f7fcb237606eeb98c6bee0831d6c0db3f7f90d4e9b7da8f3157b61eb421",
+    "members": 55,
+    "readbackAllMembersMatch": true,
+    "mode": "0o600"
+  },
+  "peerReview": {
+    "sourceReceipt": "root-independent-lifecycle-source-review.json",
+    "separateBaselineBuildAddendum": "root-independent-lifecycle-build-addendum.json",
+    "reviewerRanNoTests": true
+  },
+  "limits": [
+    "The 13 source cases and 4 compiled-consumer cases are separate bounded executions, not a full product gate.",
+    "Original primary 193-case gate and Date/Between ownership were not replayed or modified.",
+    "No Apple Shortcuts, AX, native app, full CI, npm publication, signing or TestFlight acceptance is claimed.",
+    "cancelLoad logically invalidates completion; it does not guarantee transport or File I/O abort.",
+    "Evidence archive is retained on the authorized Mac2 workspace; remote encrypted archival was not verified."
+  ]
+}
