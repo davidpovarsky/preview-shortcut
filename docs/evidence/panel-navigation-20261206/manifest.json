@@ -1,0 +1,36 @@
+{
+  "schema": "preview-panel-public-delivery/1",
+  "sourceCommit": "a394ab9c2a38043b19299c4642cdc44f2fd01b5e",
+  "peerAttached": true,
+  "prepeerManifestOriginalSHA256": "cce9a5bfe5e187a4fa5a10fc75f7eb47fa231a5cb682706c1852c677fe3601c9",
+  "files": {
+    "docs/evidence/panel-navigation-20261206/acceptance.json": {
+      "bytes": 1228,
+      "sha256": "c8e1189260ab2e1cb8e4c63801461993ad04b2025ee0e778cef75dbd5a44f1ab"
+    },
+    "docs/evidence/panel-navigation-20261206/independent-review-audit.json": {
+      "bytes": 20619,
+      "sha256": "2a7d6f89c7c21a24e144458b217343914e3554429615139e9385c1c731e35be8"
+    },
+    "docs/evidence/panel-navigation-20261206/independent-review.json": {
+      "bytes": 14427,
+      "sha256": "c2c28f428af8c8eba0f34966ba29a3aa8c69529d48f497af3eb6e56b588c1408"
+    },
+    "docs/evidence/panel-navigation-20261206/original-file-map.json": {
+      "bytes": 19346,
+      "sha256": "b5ebd6c74fe9240f120141fb4fc462b9ac27ee4622fb794b62a9d1a4b9a00a65"
+    },
+    "docs/evidence/panel-navigation-20261206/originals.tar.gz": {
+      "bytes": 3167107,
+      "sha256": "da3579186b49c95800ec8fe0259dba1c597615b113f3f290d1b5dd2f41daa943"
+    },
+    "docs/evidence/panel-navigation-20261206/qualification.json": {
+      "bytes": 6517,
+      "sha256": "78cb09a365e23f4723bf08be09c42b9958960336cc744060672f37a8f5462699"
+    },
+    "docs/evidence/panel-navigation-20261206/source-manifest.json": {
+      "bytes": 4098,
+      "sha256": "af941a18e682e799461849de5dce0bff5ad47fd164547e9e36b975979f2bf3a3"
+    }
+  }
+}

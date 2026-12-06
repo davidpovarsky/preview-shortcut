@@ -955,3 +955,30 @@
     outline: 2px solid var(--f7-theme-color, #007aff);
     outline-offset: 2px;
 }
+
+/* Panels are anchored to their actual preview, including embedded previews. */
+.sp-preview .sp-container.sp-panel-anchor {
+    position: relative;
+    padding-block-start: 5rem;
+}
+.sp-panel-anchor > .sp-modal.sp-panel-raised { z-index: 21; }
+.sp-panel-anchor > div > .sp-variables-container.sp-panel-raised { z-index: 11; }
+.sp-variables-container > .sp-panel-controls {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+}
+.sp-panel-controls > .sp-close-variables {
+    border: 0;
+    background: transparent;
+    font: inherit;
+    width: auto;
+    padding: 0.25rem;
+}
+.sp-panel-anchor .sp-close-variables:focus-visible,
+.sp-panel-anchor .sp-close-details:focus-visible,
+.sp-panel-anchor .sp-open-details:focus-visible,
+.sp-panel-anchor .sp-show-variables:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}

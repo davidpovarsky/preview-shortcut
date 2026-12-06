@@ -1,0 +1,160 @@
+{
+  "schema": "preview-panel-qualification/1",
+  "createdUTC": "2026-12-06T06:13:17.332139+00:00",
+  "sourceCommit": "a394ab9c2a38043b19299c4642cdc44f2fd01b5e",
+  "baseCommit": "80c1881d56a2f403e0b585d0b5131c86bc022c6a",
+  "scope": "READ_ONLY_PREVIEW_PANEL_COMPONENT",
+  "peerStatus": "PENDING_INDEPENDENT_REVIEW",
+  "sourceCases": {
+    "baseline": {
+      "pass": 1,
+      "fail": 2,
+      "rawSHA256": "c860fb376a52e89d51cf42233cbfd1064fab9557becf81e9a45f5c11061b90c3"
+    },
+    "candidate": {
+      "pass": 14,
+      "fail": 0,
+      "uniqueIdentities": [
+        "pointer/nested-hebrew-summary-and-exact-source",
+        "close/variables-escape-restores-own-opener",
+        "control/details-close-keeps-other-owner-state",
+        "pointer/nested-openers-have-own-anchor-and-controls",
+        "touch/nested-variables-source-and-close",
+        "close/pointer-close-preserves-expanded-read-only-state",
+        "keyboard/space-tab-escape-returns-own-opener",
+        "keyboard/cancelled-escape-and-nearest-nested-owner",
+        "navigation/details-retains-exact-instance-and-index",
+        "navigation/ambiguous-original-index-does-not-close-panel",
+        "lifecycle/re-render-replaces-panel-controls-without-stale-ownership",
+        "ownership/reparented-close-control-cannot-close-another-instance",
+        "details/nested-pointer-tabs-and-scoped-escape",
+        "control/disabled-panels-and-host-form-preserve-data"
+      ],
+      "rawSHA256": "44d62535b495b35a136a30445b974dc6ba58d57f31c5999d3dacfc13c61cc3bf"
+    },
+    "originalThreeBodiesUnchanged": true,
+    "exactOriginalTestPrefixBytes": 9302,
+    "exactOriginalTestPrefixSHA256": "74cd244d85576deb8348600f433b1280d4cae7184d76335ee2560c6c410753b2"
+  },
+  "shipping": {
+    "originalBuildAndExportExitCodes": [
+      0,
+      0
+    ],
+    "buildThroughOriginalNpmPrepareExactlyOnce": true,
+    "parentOriginalFailureSHA256": "2b1b7a80e21430a4e31273e27aaaa5ece6f0eec1ec6c2b307abe9be1f89704d6",
+    "failure": "HTTP adapter attempted error headers after success headers; no old final consumer result. Source and assertions unchanged.",
+    "continuationReceiptSHA256": "6f6f1852ab8eac39d6fbb2ef424e1bdc1e71bdcd18b3148c0d2e430e7ccce5f6",
+    "pass": 4,
+    "identities": [
+      "pointer/nested-hebrew-summary-and-exact-source",
+      "close/variables-escape-restores-own-opener",
+      "touch/nested-variables-source-and-close",
+      "navigation/details-retains-exact-instance-and-index"
+    ],
+    "rawSHA256": "a39c0b2dd0909c11f4c669536e852fcb29fa41be0a17ed904eb0be011cf9ab1e",
+    "countsNotAddedTo14SourceIdentities": true,
+    "packageTargets": {
+      "package.json": "52d16b5310a97c8d0a5650204199e4e20885e17b91fa05d0b6918a9dd129e3b3",
+      "dist/main.mjs": "1c29105050ddbc8e9d1bee168c5a874a809a9d2597435bab17c9fc772a85e89d",
+      "dist/main.css": "771c5bf3d7c08026e96c86ff24ba3af94cdc20c4d630687a0dd3fa81f3b0384a",
+      "dist/main.d.ts": "f24ba933794c89386e0985d1fc27bec2a5c96d56a0e887298d1b074cfd33cd8e",
+      "dist/main.js": "25d9334a484d094493892ccdecc7b8acedc18b5db8232a5543f7316afdeb0955",
+      "dist/.vite/manifest.json": "557b1e6f1e457e095a3bfd1a4ae0ca66f85e1d7dd26bd7a83aa39e9c522fbe1c"
+    },
+    "packageTargetsUnchanged": true,
+    "actualTarballSHA256": "d178a5ad9f97e65f5c4bc2024779ba152e7b9bea56403e8225709fd42477ba92",
+    "actualTarballBytes": 2401686,
+    "actualTarMemberCount": 102
+  },
+  "pageErrors": [],
+  "sourceInputsStable": true,
+  "protectedOriginals": {
+    "src/actions/if-otherwise.ts": {
+      "bytes": 4906,
+      "sha256": "f2514f0b0992d532cfdb7e5276aea17a6e4b848bd6cc4d4e367e9df897ecb52a",
+      "currentEqual": true
+    },
+    "src/action-layout.ts": {
+      "bytes": 3333,
+      "sha256": "6bddf203506e1ba518ddf9f75198268b5a6e8b4735acbd74ef3068b74d163fd2",
+      "currentEqual": true
+    },
+    "src/reference-index.ts": {
+      "bytes": 11207,
+      "sha256": "941451bef9f4c6fc334fd817690fc26e45c6e7ce716a9a7929cbcb2d73c8b218",
+      "currentEqual": true
+    },
+    "src/variable-flow.ts": {
+      "bytes": 13071,
+      "sha256": "9f460a580f67e9154785755396648b8a4308ab70c0f3d85abc5db2011192f181",
+      "currentEqual": true
+    },
+    "src/variable-flow-panel.ts": {
+      "bytes": 8415,
+      "sha256": "11884fbad0a2a4acf9db3913c1522ecb363c79a6240f9dab22d521d14b2a7134",
+      "currentEqual": true
+    },
+    "src/action-parameters.ts": {
+      "bytes": 17506,
+      "sha256": "f158847e06310300d496d1cb3101189f112ade9a6c23e02b3a335a1330ea5816",
+      "currentEqual": true
+    },
+    "src/action-outline.ts": {
+      "bytes": 13660,
+      "sha256": "66cf89b0cb579307dd6acaba05b2497a284a2edf57b398119621eda6edf13fd3",
+      "currentEqual": true
+    },
+    "src/value.ts": {
+      "bytes": 12709,
+      "sha256": "71eada34466b2233b4e8925c4b4fbd27a152620fd24753a7a60b7f1d33e4c899",
+      "currentEqual": true
+    },
+    "src/main.ts": {
+      "bytes": 10653,
+      "sha256": "2f14793b485afba81d30dcc70b739c3c5531c9a7e38217733f70bb45d5e61ee1",
+      "currentEqual": true
+    },
+    "src/shortcut-input.ts": {
+      "bytes": 3256,
+      "sha256": "03997f0c3fa1aacc4599ae1bdc5862e7c25b35e0f6818a218067f86fa74af4d6",
+      "currentEqual": true
+    },
+    "src/element.ts": {
+      "bytes": 1052,
+      "sha256": "402798016a501e4f94a2e9fd1789f434ba9352c8fea17aff9c241e8653ea8518",
+      "currentEqual": true
+    },
+    "package.json": {
+      "bytes": 1749,
+      "sha256": "52d16b5310a97c8d0a5650204199e4e20885e17b91fa05d0b6918a9dd129e3b3",
+      "currentEqual": true
+    },
+    "yarn.lock": {
+      "bytes": 44917,
+      "sha256": "cfd1c26f9e7500b808832d953ab644be2692ef7f6eb74cc503bbad8e584b55ef",
+      "currentEqual": true
+    },
+    "tsconfig.json": {
+      "bytes": 602,
+      "sha256": "79b1d4afa45c1134b9d5facc2a0014d00b0bfba2d4600af0f5ce740ff1ea24be",
+      "currentEqual": true
+    }
+  },
+  "nativeOrProviderOrOriginal193Execution": false,
+  "originals": {
+    "sha256": "da3579186b49c95800ec8fe0259dba1c597615b113f3f290d1b5dd2f41daa943",
+    "bytes": 3167107,
+    "memberCount": 61
+  },
+  "limits": [
+    "Component source/browser/package scope only. Original primary integration and product gates remain open.",
+    "Panels remain nonmodal and may intentionally cover other content; separate instances keep their open state.",
+    "No Apple runtime, Shortcuts AX, compiler source mapping or release acceptance claim."
+  ],
+  "owner": {
+    "task": "1221198231685191",
+    "agent": "agent-b677d952fe974b5cb14c8fc5bee2dfc7",
+    "conversation": "conv-4343abda95674a4aa2f067e7634dc8af"
+  }
+}

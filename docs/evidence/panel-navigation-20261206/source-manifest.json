@@ -1,0 +1,110 @@
+{
+  "schema": "preview-panel-frozen-source/1",
+  "atUTC": "2026-12-06T06:11:40.061478+00:00",
+  "base": "80c1881d56a2f403e0b585d0b5131c86bc022c6a",
+  "sourceCommit": "a394ab9c2a38043b19299c4642cdc44f2fd01b5e",
+  "files": {
+    "src/panel-navigation.ts": {
+      "bytes": 5054,
+      "sha256": "14acd67bbc5917b79731a9658a5dfb57a706a888b92f85dbda8656cc47ec12e8"
+    },
+    "src/render.ts": {
+      "bytes": 39535,
+      "sha256": "8041b5b2121898ab119246d697b6f86e46070e6b44d0b29f99bd1f219302f173"
+    },
+    "src/reference-panel.ts": {
+      "bytes": 7012,
+      "sha256": "89aa5492910a8cc13fea87c0ff8f4c463364b45db97f187ae1cfb9a2e2909919"
+    },
+    "src/style.css": {
+      "bytes": 23601,
+      "sha256": "8b572b630351773a350afd6e9b0c584982dacae17f4c36dc4cf7a8fa909397cc"
+    },
+    "test/browser-panel-navigation.mjs": {
+      "bytes": 21498,
+      "sha256": "c39290d0afca1a9acc161667c4c39d5cff1b7305102cec298855056a3ce9af10"
+    },
+    "docs/panel-navigation-20261206.md": {
+      "bytes": 8135,
+      "sha256": "4b784b75fe21d0e2b2f2bf6bcd22944e01768cd0bcb9a7d3eec03146330d66e7"
+    }
+  },
+  "protectedOriginals": {
+    "src/actions/if-otherwise.ts": {
+      "bytes": 4906,
+      "sha256": "f2514f0b0992d532cfdb7e5276aea17a6e4b848bd6cc4d4e367e9df897ecb52a",
+      "currentEqual": true
+    },
+    "src/action-layout.ts": {
+      "bytes": 3333,
+      "sha256": "6bddf203506e1ba518ddf9f75198268b5a6e8b4735acbd74ef3068b74d163fd2",
+      "currentEqual": true
+    },
+    "src/reference-index.ts": {
+      "bytes": 11207,
+      "sha256": "941451bef9f4c6fc334fd817690fc26e45c6e7ce716a9a7929cbcb2d73c8b218",
+      "currentEqual": true
+    },
+    "src/variable-flow.ts": {
+      "bytes": 13071,
+      "sha256": "9f460a580f67e9154785755396648b8a4308ab70c0f3d85abc5db2011192f181",
+      "currentEqual": true
+    },
+    "src/variable-flow-panel.ts": {
+      "bytes": 8415,
+      "sha256": "11884fbad0a2a4acf9db3913c1522ecb363c79a6240f9dab22d521d14b2a7134",
+      "currentEqual": true
+    },
+    "src/action-parameters.ts": {
+      "bytes": 17506,
+      "sha256": "f158847e06310300d496d1cb3101189f112ade9a6c23e02b3a335a1330ea5816",
+      "currentEqual": true
+    },
+    "src/action-outline.ts": {
+      "bytes": 13660,
+      "sha256": "66cf89b0cb579307dd6acaba05b2497a284a2edf57b398119621eda6edf13fd3",
+      "currentEqual": true
+    },
+    "src/value.ts": {
+      "bytes": 12709,
+      "sha256": "71eada34466b2233b4e8925c4b4fbd27a152620fd24753a7a60b7f1d33e4c899",
+      "currentEqual": true
+    },
+    "src/main.ts": {
+      "bytes": 10653,
+      "sha256": "2f14793b485afba81d30dcc70b739c3c5531c9a7e38217733f70bb45d5e61ee1",
+      "currentEqual": true
+    },
+    "src/shortcut-input.ts": {
+      "bytes": 3256,
+      "sha256": "03997f0c3fa1aacc4599ae1bdc5862e7c25b35e0f6818a218067f86fa74af4d6",
+      "currentEqual": true
+    },
+    "src/element.ts": {
+      "bytes": 1052,
+      "sha256": "402798016a501e4f94a2e9fd1789f434ba9352c8fea17aff9c241e8653ea8518",
+      "currentEqual": true
+    },
+    "package.json": {
+      "bytes": 1749,
+      "sha256": "52d16b5310a97c8d0a5650204199e4e20885e17b91fa05d0b6918a9dd129e3b3",
+      "currentEqual": true
+    },
+    "yarn.lock": {
+      "bytes": 44917,
+      "sha256": "cfd1c26f9e7500b808832d953ab644be2692ef7f6eb74cc503bbad8e584b55ef",
+      "currentEqual": true
+    },
+    "tsconfig.json": {
+      "bytes": 602,
+      "sha256": "79b1d4afa45c1134b9d5facc2a0014d00b0bfba2d4600af0f5ce740ff1ea24be",
+      "currentEqual": true
+    }
+  },
+  "sharedPatchSHA256": "3137d3da60adc6406e53a736713c4f71827f40be0a233f19e8bd40a80915efca",
+  "archiveSHA256": "2dc60c14e4dfef2335f1a72dcf011bfe1959eaea2d2dbe7c01777f4a80e6ab48",
+  "originalByteInverseProof": "../source-repair01/receipt.json",
+  "gitObjectReadbackExact": true,
+  "gitStatus": "",
+  "commitOutput": "[next/preview-panel-navigation-4343abda a394ab9] Fix nested Preview panel pointer and focus ownership\n 6 files changed, 480 insertions(+), 44 deletions(-)\n create mode 100644 docs/panel-navigation-20261206.md\n create mode 100644 src/panel-navigation.ts\n create mode 100644 test/browser-panel-navigation.mjs\n"
+}
