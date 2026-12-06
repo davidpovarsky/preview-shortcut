@@ -78,3 +78,8 @@ Older completed/superseded items that still have historical value.
 ## 2026-12-06 UTC — Authored empty values in actual catalog consumers
 
 An explicit empty title in the retained Shortcuts7 workflow was shown as the missing-value placeholder `title` by the card, while the original Parameters explorer displays `""`. The isolated value renderer now marks explicit raw and known token-string emptiness consistently, with the accessible label Empty text. Undefined/null placeholders and opaque envelopes retain their original behavior. The original Shortcuts, Freeform and Preview.app workflows are reused byte-for-byte for bounded consumer checks; native enum/runtime gates remain separate. Candidate qualification is in progress.
+
+
+## 2026-12-06 — explicit empty text qualified
+
+Source e75798ab preserves authored empty text in action cards. Original package 641445b2 passed the five new browser controls on the retained Shortcuts, Freeform and Preview graphs; the actual baseline defect and the initial test-host correction remain recorded. See docs/evidence/empty-text-catalog-20261206. Site consumer adoption is tracked separately; Apple native enum/runtime gates remain open.
