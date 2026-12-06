@@ -83,3 +83,7 @@ An explicit empty title in the retained Shortcuts7 workflow was shown as the mis
 ## 2026-12-06 — explicit empty text qualified
 
 Source e75798ab preserves authored empty text in action cards. Original package 641445b2 passed the five new browser controls on the retained Shortcuts, Freeform and Preview graphs; the actual baseline defect and the initial test-host correction remain recorded. See docs/evidence/empty-text-catalog-20261206. Site consumer adoption is tracked separately; Apple native enum/runtime gates remain open.
+
+## 2026-12-06 UTC — Canonical catalog consumption in shared cards
+
+The current compiler exports 674 callable/construct records for 558 normalized identifiers. The new shared adapter projects that original version-2 data into the existing card/Details/reference metadata path. Seventy-nine identifiers have aliases, so conflicting titles and labels are omitted explicitly instead of selecting an arbitrary alias. The original identifier remains visible when no common title exists. No icon, Apple identity or native runtime result is inferred. Source and new focused controls are isolated; qualification and site adoption are pending under task1221204689952169. Original three-family workflow bytes remain unchanged.

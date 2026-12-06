@@ -307,3 +307,42 @@ Omit either variable when Playwright can resolve its own package or browser.
 `PREVIEW_TEST_ROOT` may point to another checkout to run the same browser cases
 against a prior revision. The harness uses its own temporary Vite cache and
 does not modify the selected source checkout.
+
+## Canonical Cherri action metadata
+
+Pass the original version-2 catalog returned by Cherri's `--actions-json`
+or `actionCatalog` API to `registerActionCatalog` before mounting a preview:
+
+```typescript
+import {registerActionCatalog, ShortcutPreview} from 'preview-shortcut';
+
+const catalog = await (await fetch('/assets/cherri-actions.json')).json();
+const projection = registerActionCatalog(catalog);
+const preview = new ShortcutPreview({selector: '#preview', data: shortcutBytes});
+```
+
+This uses the existing metadata-aware generic cards, action navigator, parameter
+explorer and reference inventory. Specialized action renderers retain their
+original precedence. The adapter does not infer icons, colors, new Apple
+identifiers or runtime results.
+
+Catalog aliases can share a Shortcut action identifier while describing
+different operations. A title is used only when every alias agrees; a stored
+parameter label is used only when its declared names agree. Conflicting fields
+are reported in `projection.conflicts`, and the original identifier or
+parameter key remains visible. An absent title never produces a blank generic
+card header. Keyless language arguments do not become plist fields.
+
+The complete catalog is validated before registration. A malformed catalog
+cannot partially replace previously registered metadata. `actionMetadataFromCatalog`
+performs the same projection without changing the existing registry.
+Registering a complete catalog replaces its previous projection, so removed or
+conflicted entries cannot retain stale titles. Explicit host metadata registered
+with `registerActionMetadata` keeps precedence; `clearActionMetadata` clears
+both sources. This remains an explicit, host-wide registry. The caller is
+responsible for selecting the current compiler catalog.
+
+The retained full674 catalog and three original workflow fixtures support new
+focused consumer controls in `test/catalog-metadata.test.ts` and
+`test/browser-catalog-metadata.mjs`. These are presentation checks; they do not
+establish Apple device, App Intent enum or Inspector AX acceptance.
