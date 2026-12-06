@@ -1,0 +1,330 @@
+{
+  "actualQualification": {
+    "all19CurrentPinsMatch": true,
+    "baseline": {
+      "counts": {
+        "FAIL": 2,
+        "INCOMPLETE": 0,
+        "PASS": 1
+      },
+      "identities": [
+        "pointer/nested-hebrew-summary-and-exact-source",
+        "close/variables-escape-restores-own-opener",
+        "control/details-close-keeps-other-owner-state"
+      ],
+      "inputCount": 18,
+      "inputsExact": true,
+      "pageErrors": [],
+      "sha256": "c860fb376a52e89d51cf42233cbfd1064fab9557becf81e9a45f5c11061b90c3",
+      "status": "FAIL_ACTUAL_RENDERER"
+    },
+    "candidate": {
+      "counts": {
+        "FAIL": 0,
+        "INCOMPLETE": 0,
+        "PASS": 14
+      },
+      "identities": [
+        "pointer/nested-hebrew-summary-and-exact-source",
+        "close/variables-escape-restores-own-opener",
+        "control/details-close-keeps-other-owner-state",
+        "pointer/nested-openers-have-own-anchor-and-controls",
+        "touch/nested-variables-source-and-close",
+        "close/pointer-close-preserves-expanded-read-only-state",
+        "keyboard/space-tab-escape-returns-own-opener",
+        "keyboard/cancelled-escape-and-nearest-nested-owner",
+        "navigation/details-retains-exact-instance-and-index",
+        "navigation/ambiguous-original-index-does-not-close-panel",
+        "lifecycle/re-render-replaces-panel-controls-without-stale-ownership",
+        "ownership/reparented-close-control-cannot-close-another-instance",
+        "details/nested-pointer-tabs-and-scoped-escape",
+        "control/disabled-panels-and-host-form-preserve-data"
+      ],
+      "inputCount": 18,
+      "inputsExact": true,
+      "pageErrors": [],
+      "sha256": "44d62535b495b35a136a30445b974dc6ba58d57f31c5999d3dacfc13c61cc3bf",
+      "status": "PASS_ACTUAL_RENDERER"
+    },
+    "errors": "All final browser pageErrors arrays empty; original two baseline failures retained.",
+    "extraOuterProducerInput": "tsconfig.json",
+    "not18Distinct": true,
+    "outerProducerInputCount": 19,
+    "pointerEvidence": "390px RTL/Hebrew/Unicode inner summary normal click now reaches original inner action1; preserved outer independent keyboard navigation; inner scroll/client326/326.",
+    "rawBrowserHashInputCount": 18,
+    "shipping": {
+      "counts": {
+        "FAIL": 0,
+        "INCOMPLETE": 0,
+        "PASS": 4
+      },
+      "identities": [
+        "pointer/nested-hebrew-summary-and-exact-source",
+        "close/variables-escape-restores-own-opener",
+        "touch/nested-variables-source-and-close",
+        "navigation/details-retains-exact-instance-and-index"
+      ],
+      "inputCount": 18,
+      "inputsExact": true,
+      "pageErrors": [],
+      "sha256": "a39c0b2dd0909c11f4c669536e852fcb29fa41be0a17ed904eb0be011cf9ab1e",
+      "status": "PASS_ACTUAL_RENDERER"
+    },
+    "shippingReusesFourOfTheseIdentities": true,
+    "touchEvidence": "Actual browser touch selected original inner write action0 and close control.",
+    "uniqueSourceCaseCount": 14
+  },
+  "base": "80c1881d56a2f403e0b585d0b5131c86bc022c6a",
+  "blockers": [],
+  "createdUTC": "2026-12-06T06:20:10.788242+00:00",
+  "custody": {
+    "auditBytes": 20619,
+    "auditPath": "/Users/m1/builds/cherri-next-action-review-4343abda/preview-panel-navigation/retained-evidence-audit.json",
+    "auditSHA256": "2a7d6f89c7c21a24e144458b217343914e3554429615139e9385c1c731e35be8",
+    "originalArchiveSHA256": "da3579186b49c95800ec8fe0259dba1c597615b113f3f290d1b5dd2f41daa943",
+    "originalMembersMatched": 61,
+    "sourceArchive": {
+      "members": [
+        "src/panel-navigation.ts",
+        "src/render.ts",
+        "src/reference-panel.ts",
+        "src/style.css",
+        "test/browser-panel-navigation.mjs",
+        "docs/panel-navigation-20261206.md"
+      ],
+      "sha256": "2dc60c14e4dfef2335f1a72dcf011bfe1959eaea2d2dbe7c01777f4a80e6ab48"
+    }
+  },
+  "decision": "ACCEPT_SCOPED_PREVIEW_PANEL_SOURCE_AND_RETAINED_BROWSER_PACKAGE_QUALIFICATION",
+  "limits": [
+    "Read-only source and retained browser/package output acceptance; reviewer did not execute product or tests.",
+    "No Apple runtime/AX/Shortcuts/provider/compiler/source-map/signing/release or project-wide gate acceptance.",
+    "Original primary 193-case integration and Date ownership remain reserved.",
+    "No source mutation or extra run is requested by this review."
+  ],
+  "originalThreeBodies": {
+    "exact": true,
+    "prefixBytes": 9302,
+    "sha256": "74cd244d85576deb8348600f433b1280d4cae7184d76335ee2560c6c410753b2"
+  },
+  "ownerTask": "1221198231685191",
+  "package": {
+    "bytes": 2401686,
+    "declaredExports": {
+      "exports": {
+        ".": {
+          "import": "./dist/main.mjs",
+          "require": "./dist/main.mjs"
+        },
+        "./css": "./dist/main.css"
+      },
+      "main": "./dist/main.mjs",
+      "module": "./dist/main.mjs",
+      "scripts": {
+        "build": "tsc && vite build",
+        "build:watch": "tsc && vite build --watch",
+        "dev": "vite",
+        "export:presentation": "node scripts/export-presentation.mjs",
+        "prepare": "npm run build",
+        "test": "node --experimental-strip-types --test \"test/**/*.test.ts\""
+      }
+    },
+    "members": 102,
+    "sha256": "d178a5ad9f97e65f5c4bc2024779ba152e7b9bea56403e8225709fd42477ba92",
+    "targets": {
+      "dist/.vite/manifest.json": {
+        "bytes": 184,
+        "sha256": "557b1e6f1e457e095a3bfd1a4ae0ca66f85e1d7dd26bd7a83aa39e9c522fbe1c"
+      },
+      "dist/main.css": {
+        "bytes": 2785214,
+        "sha256": "771c5bf3d7c08026e96c86ff24ba3af94cdc20c4d630687a0dd3fa81f3b0384a"
+      },
+      "dist/main.d.ts": {
+        "bytes": 3094,
+        "sha256": "f24ba933794c89386e0985d1fc27bec2a5c96d56a0e887298d1b074cfd33cd8e"
+      },
+      "dist/main.js": {
+        "bytes": 856531,
+        "sha256": "25d9334a484d094493892ccdecc7b8acedc18b5db8232a5543f7316afdeb0955"
+      },
+      "dist/main.mjs": {
+        "bytes": 1053946,
+        "sha256": "1c29105050ddbc8e9d1bee168c5a874a809a9d2597435bab17c9fc772a85e89d"
+      },
+      "package.json": {
+        "bytes": 1749,
+        "sha256": "52d16b5310a97c8d0a5650204199e4e20885e17b91fa05d0b6918a9dd129e3b3"
+      }
+    }
+  },
+  "packageSourceBinding": {
+    "all14CaseBodiesByteExactBetweenSourceAndPackConsumer": true,
+    "allSixActualTargetsMatchedTar": true,
+    "continuationReceiptSHA256": "6f6f1852ab8eac39d6fbb2ef424e1bdc1e71bdcd18b3148c0d2e430e7ccce5f6",
+    "failedFirstConsumerExit": 1,
+    "failureReceiptSHA256": "2b1b7a80e21430a4e31273e27aaaa5ece6f0eec1ec6c2b307abe9be1f89704d6",
+    "firstConsumerError": "ERR_HTTP_HEADERS_SENT at original HTTP adapter catch after success headers",
+    "originalNpmPrepareBuildExit": 0,
+    "originalPresentationExportExit": 0,
+    "priorFailedHTTPRequestIdentity": "Not reconstructed; final favicon404 is separate observed request.",
+    "same102MemberTarReused": true,
+    "transportInverseOriginalSHA256": "2d546a4a47446702fb4abb411ee820d424a27d18fcb4b0cf8ed0ed6b485f1ecd",
+    "transportOnlyPatchSHA256": "17317e6b75498195f6404f2341a91837d063b869b1e9ffe2fd53008e505b4d68"
+  },
+  "preservedSource": {
+    "package.json": {
+      "baseExact": true,
+      "sha256": "52d16b5310a97c8d0a5650204199e4e20885e17b91fa05d0b6918a9dd129e3b3"
+    },
+    "src/action-layout.ts": {
+      "baseExact": true,
+      "sha256": "6bddf203506e1ba518ddf9f75198268b5a6e8b4735acbd74ef3068b74d163fd2"
+    },
+    "src/action-outline.ts": {
+      "baseExact": true,
+      "sha256": "66cf89b0cb579307dd6acaba05b2497a284a2edf57b398119621eda6edf13fd3"
+    },
+    "src/action-parameters.ts": {
+      "baseExact": true,
+      "sha256": "f158847e06310300d496d1cb3101189f112ade9a6c23e02b3a335a1330ea5816"
+    },
+    "src/actions/if-otherwise.ts": {
+      "baseExact": true,
+      "sha256": "f2514f0b0992d532cfdb7e5276aea17a6e4b848bd6cc4d4e367e9df897ecb52a"
+    },
+    "src/element.ts": {
+      "baseExact": true,
+      "sha256": "402798016a501e4f94a2e9fd1789f434ba9352c8fea17aff9c241e8653ea8518"
+    },
+    "src/main.ts": {
+      "baseExact": true,
+      "sha256": "2f14793b485afba81d30dcc70b739c3c5531c9a7e38217733f70bb45d5e61ee1"
+    },
+    "src/reference-index.ts": {
+      "baseExact": true,
+      "sha256": "941451bef9f4c6fc334fd817690fc26e45c6e7ce716a9a7929cbcb2d73c8b218"
+    },
+    "src/shortcut-input.ts": {
+      "baseExact": true,
+      "sha256": "03997f0c3fa1aacc4599ae1bdc5862e7c25b35e0f6818a218067f86fa74af4d6"
+    },
+    "src/value.ts": {
+      "baseExact": true,
+      "sha256": "71eada34466b2233b4e8925c4b4fbd27a152620fd24753a7a60b7f1d33e4c899"
+    },
+    "src/variable-flow-panel.ts": {
+      "baseExact": true,
+      "sha256": "11884fbad0a2a4acf9db3913c1522ecb363c79a6240f9dab22d521d14b2a7134"
+    },
+    "src/variable-flow.ts": {
+      "baseExact": true,
+      "sha256": "9f460a580f67e9154785755396648b8a4308ab70c0f3d85abc5db2011192f181"
+    },
+    "tsconfig.json": {
+      "baseExact": true,
+      "sha256": "79b1d4afa45c1134b9d5facc2a0014d00b0bfba2d4600af0f5ce740ff1ea24be"
+    },
+    "yarn.lock": {
+      "baseExact": true,
+      "sha256": "cfd1c26f9e7500b808832d953ab644be2692ef7f6eb74cc503bbad8e584b55ef"
+    }
+  },
+  "qualification": {
+    "path": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/source/docs/evidence/panel-navigation-20261206/qualification.json",
+    "sha256": "78cb09a365e23f4723bf08be09c42b9958960336cc744060672f37a8f5462699"
+  },
+  "readScope": [
+    "Complete new panel-navigation.ts helper, complete browser test and component documentation",
+    "All three existing-file patches and full panel construction/navigation context; original main.ts/element.ts lifecycle used by the hooks",
+    "Independent reverse replacement of render.ts/reference-panel.ts/CSS recovers the exact base bytes",
+    "Original raw baseline/candidate/packed-consumer observations and execution receipts, package failure stderr, actual npm prepare/export streams",
+    "Original packaged-consumer entry/import/stylesheet route, unchanged complete case block and transport-only inverse",
+    "Actual archived bytes and Git objects, source/producer manifests; no execution replay"
+  ],
+  "reviewer": {
+    "agent": "agent-a9f57415d0614d078c6ad21ad9602c36",
+    "authoredCandidate": false,
+    "conversation": "conv-4343abda95674a4aa2f067e7634dc8af",
+    "productTestsOrBuildsOrBrowserOrNativeExecutions": 0,
+    "writes": "only own reviewer namespace"
+  },
+  "schema": "cherri-independent-component-source-review/1",
+  "sharedInverse": {
+    "src/reference-panel.ts": {
+      "fullByteEquality": true,
+      "recoveredBaseSHA256": "0f9260e59267e4cfe38f5b758662b244ce02f08280463e76c38c6d9f8625e457"
+    },
+    "src/render.ts": {
+      "fullByteEquality": true,
+      "recoveredBaseSHA256": "f6626b41486ac5d850a19babcf89000ff148d3c82b9aa53d0e40169a4d79a72a"
+    },
+    "src/style.css": {
+      "fullByteEquality": true,
+      "recoveredBaseSHA256": "9e11a3f0522be781886e49b73caceb30cde702ad94b1b9a4d9ae75413a6be1e5"
+    }
+  },
+  "sourceCommit": "a394ab9c2a38043b19299c4642cdc44f2fd01b5e",
+  "sourceFindings": [
+    {
+      "assessment": "Weak identity maps bind exact owner/panel/opener/closer and kind. connected checks all four live nodes, nearest root and closest panel plus map identity; event.currentTarget must be the bound opener/closer. Reparented foreign controls cannot change another instance.",
+      "topic": "Bound ownership"
+    },
+    {
+      "assessment": "Panel-local Escape respects defaultPrevented and nearest panel/root, consumes only its own open panel event, and restores its own opener. Ordinary close/open uses actual buttons with type=button, unique aria-controls, aria-expanded and aria-hidden. Nonmodal semantics are explicit.",
+      "topic": "Keyboard and focus"
+    },
+    {
+      "assessment": "Original CSS panel origin inherited an outer positioning context. New root position:relative and reserved top control space anchor each instance; active panel-kind raising changes presentation without closing other owners. Source/browser driver uses normal click/tap and actual keyboard; no force or JavaScript activation substitutes for pointer acceptance.",
+      "topic": "Actual pointer/touch"
+    },
+    {
+      "assessment": "Original nearest-root exact action-index search and uniqueness requirement remain byte-preserved before close delegation; ambiguous index returns without closing. Close does not restore opener focus during navigation, so original target card focus and scroll remain.",
+      "topic": "Exact source navigation"
+    },
+    {
+      "assessment": "Original preview lifecycle creates a fresh root for rerender, so weak bindings and detached event closures do not own a later instance. Data parser, variable analysis, stored names, exact indices and value rendering remain byte-identical; test cases assert identity and full JSON preservation.",
+      "topic": "Lifecycle and data"
+    },
+    {
+      "assessment": "Three inverse proofs match complete original render/reference/CSS files; no unrelated parser, Date renderer, package lock or original primary gate change. Panels remain nonmodal overlays and may cover underlying content, as documented.",
+      "topic": "Styles and scope"
+    }
+  ],
+  "sourceManifest": {
+    "path": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/source/docs/evidence/panel-navigation-20261206/source-manifest.json",
+    "sha256": "af941a18e682e799461849de5dce0bff5ad47fd164547e9e36b975979f2bf3a3"
+  },
+  "sourcePins": {
+    "docs/panel-navigation-20261206.md": {
+      "bytes": 8135,
+      "gitExact": true,
+      "sha256": "4b784b75fe21d0e2b2f2bf6bcd22944e01768cd0bcb9a7d3eec03146330d66e7"
+    },
+    "src/panel-navigation.ts": {
+      "bytes": 5054,
+      "gitExact": true,
+      "sha256": "14acd67bbc5917b79731a9658a5dfb57a706a888b92f85dbda8656cc47ec12e8"
+    },
+    "src/reference-panel.ts": {
+      "bytes": 7012,
+      "gitExact": true,
+      "sha256": "89aa5492910a8cc13fea87c0ff8f4c463364b45db97f187ae1cfb9a2e2909919"
+    },
+    "src/render.ts": {
+      "bytes": 39535,
+      "gitExact": true,
+      "sha256": "8041b5b2121898ab119246d697b6f86e46070e6b44d0b29f99bd1f219302f173"
+    },
+    "src/style.css": {
+      "bytes": 23601,
+      "gitExact": true,
+      "sha256": "8b572b630351773a350afd6e9b0c584982dacae17f4c36dc4cf7a8fa909397cc"
+    },
+    "test/browser-panel-navigation.mjs": {
+      "bytes": 21498,
+      "gitExact": true,
+      "sha256": "c39290d0afca1a9acc161667c4c39d5cff1b7305102cec298855056a3ce9af10"
+    }
+  }
+}

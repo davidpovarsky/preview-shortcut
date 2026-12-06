@@ -1,0 +1,22 @@
+{
+  "schema": "preview-panel-reviewed-acceptance/1",
+  "createdUTC": "2026-12-06T06:21:51.576135+00:00",
+  "sourceCommit": "a394ab9c2a38043b19299c4642cdc44f2fd01b5e",
+  "qualificationOriginalSHA256": "78cb09a365e23f4723bf08be09c42b9958960336cc744060672f37a8f5462699",
+  "originalQualificationUnchanged": true,
+  "originalPeerPendingStatusIsHistorical": true,
+  "independentReviewSHA256": "c2c28f428af8c8eba0f34966ba29a3aa8c69529d48f497af3eb6e56b588c1408",
+  "independentAuditSHA256": "2a7d6f89c7c21a24e144458b217343914e3554429615139e9385c1c731e35be8",
+  "decision": "ACCEPT_SCOPED_PREVIEW_PANEL_SOURCE_AND_RETAINED_BROWSER_PACKAGE_QUALIFICATION",
+  "sourceUniqueAcceptedCases": 14,
+  "packedConsumerRepeatedCases": 4,
+  "not18DistinctCases": true,
+  "originalFailuresPreserved": true,
+  "sourceUnchangedAfterQualification": true,
+  "limits": [
+    "Read-only source and retained browser/package output acceptance; reviewer did not execute product or tests.",
+    "No Apple runtime/AX/Shortcuts/provider/compiler/source-map/signing/release or project-wide gate acceptance.",
+    "Original primary 193-case integration and Date ownership remain reserved.",
+    "No source mutation or extra run is requested by this review."
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "schema": "preview-panel-originals/1",
+  "count": 61,
+  "archiveSHA256": "da3579186b49c95800ec8fe0259dba1c597615b113f3f290d1b5dd2f41daa943",
+  "archiveBytes": 3167107,
+  "members": [
+    {
+      "path": "baseline-producer01.original.py",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/baseline-producer01.original.py",
+      "bytes": 7887,
+      "sha256": "3c4d2bd9737ec6faece41c64e0dd97b61dc3b9dd771374110bb46d9fbb0cbdf1"
+    },
+    {
+      "path": "baseline01/browser/failure-0.png",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/baseline01/browser/failure-0.png",
+      "bytes": 84742,
+      "sha256": "49a298cf022ab8ef4b97fc79270f87836dc0f495390a6f29896199d23196c6d6"
+    },
+    {
+      "path": "baseline01/browser/failure-1.png",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/baseline01/browser/failure-1.png",
+      "bytes": 126577,
+      "sha256": "b2af747f024cdde36cab5951b2590fd16d55c02635a7a6400eb1641d76c6d137"
+    },
+    {
+      "path": "baseline01/browser/nested-before-pointer.png",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/baseline01/browser/nested-before-pointer.png",
+      "bytes": 84742,
+      "sha256": "49a298cf022ab8ef4b97fc79270f87836dc0f495390a6f29896199d23196c6d6"
+    },
+    {
+      "path": "baseline01/browser/result.original.json",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/baseline01/browser/result.original.json",
+      "bytes": 20639,
+      "sha256": "c860fb376a52e89d51cf42233cbfd1064fab9557becf81e9a45f5c11061b90c3"
+    },
+    {
+      "path": "baseline01/receipt.json",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/baseline01/receipt.json",
+      "bytes": 3854,
+      "sha256": "7829fd91eeff401b0a250fe1d971989d32b60d7a9b0acea08f390c324faff8bd"
+    },
+    {
+      "path": "baseline01/source-after.original.json",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/baseline01/source-after.original.json",
+      "bytes": 1668,
+      "sha256": "8768fd605584f3518cbf53bc58e77768f6243f036308ea56ac6f7858069da620"
+    },
+    {
+      "path": "baseline01/source-before.original.json",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/baseline01/source-before.original.json",
+      "bytes": 1668,
+      "sha256": "8768fd605584f3518cbf53bc58e77768f6243f036308ea56ac6f7858069da620"
+    },
+    {
+      "path": "baseline01/stderr.original.log",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/baseline01/stderr.original.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "baseline01/stdout.original.log",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/baseline01/stdout.original.log",
+      "bytes": 424,
+      "sha256": "9e05890233f9e3fb830e81b87db1e646376281fbffb0ea3f545771f44539ff27"
+    },
+    {
+      "path": "baseline01/test.original.mjs",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/baseline01/test.original.mjs",
+      "bytes": 12154,
+      "sha256": "d8b62315b55f80f0a36e953f6c9e9284b38af940fdb39f9a52d7df18551fae4e"
+    },
+    {
+      "path": "build-package-producer01.original.py",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/build-package-producer01.original.py",
+      "bytes": 13950,
+      "sha256": "cba1d69bd8507388892150dcd468868b4481101093ad4e3cf7f0a39afa08b888"
+    },
+    {
+      "path": "buildpackage01/execution-source.tar.gz",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/buildpackage01/execution-source.tar.gz",
+      "bytes": 66694,
+      "sha256": "3ab1847589a1639c21fa95e877f2962d77aaa9fa1b45eaa73e3dd3ffb41b4f15"
+    },
+    {
+      "path": "buildpackage01/npm-pack.stderr.original.log",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/buildpackage01/npm-pack.stderr.original.log",
+      "bytes": 503,
+      "sha256": "4d2998b0b93d38c7246ec8485cff0c4e7ae0780cec8cb68f02a57fce6fbb37aa"
+    },
+    {
+      "path": "buildpackage01/npm-pack.stdout.original.log",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/buildpackage01/npm-pack.stdout.original.log",
+      "bytes": 22335,
+      "sha256": "596b156b6bacc408c8a83bda2f54ac37905a9506605b8a33ae37deaf1b8a4fde"
+    },
+    {
+      "path": "buildpackage01/package-members.original.json",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/buildpackage01/package-members.original.json",
+      "bytes": 16234,
+      "sha256": "8e82de818c8530eac1fc441c72a0c9fd63127b85e98bc040f75ad5ef4db68d09"
+    },
+    {
+      "path": "buildpackage01/packed-consumer.stderr.original.log",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/buildpackage01/packed-consumer.stderr.original.log",
+      "bytes": 579,
+      "sha256": "08bb6faf782c871335a47e86112a361857e6b0ca4923693b65f8619be771abaa"
+    },
+    {
+      "path": "buildpackage01/packed-consumer.stdout.original.log",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/buildpackage01/packed-consumer.stdout.original.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "buildpackage01/presentation/presentation-receipt.json",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/buildpackage01/presentation/presentation-receipt.json",
+      "bytes": 155,
+      "sha256": "93a43d96fa33b6f605fca3c0501ab81aa7057814b901e860050cfd7bd658161f"
+    },
+    {
+      "path": "buildpackage01/presentation/presentation.json",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/buildpackage01/presentation/presentation.json",
+      "bytes": 10813,
+      "sha256": "e5d7c9b0350feff5af8524fdd9f82f7be8e88f59cb566c62b3e885093410c1bf"
+    },
+    {
+      "path": "buildpackage01/presentation-export.stderr.original.log",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/buildpackage01/presentation-export.stderr.original.log",
+      "bytes": 183,
+      "sha256": "fb96fa776bb7fa25c7f26d92d398004f8ddce3e99d194a94da37324797154278"
+    },
+    {
+      "path": "buildpackage01/presentation-export.stdout.original.log",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/buildpackage01/presentation-export.stdout.original.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "buildpackage01/preview-shortcut-1.3.4.tgz",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/buildpackage01/preview-shortcut-1.3.4.tgz",
+      "bytes": 2401686,
+      "sha256": "d178a5ad9f97e65f5c4bc2024779ba152e7b9bea56403e8225709fd42477ba92"
+    },
+    {
+      "path": "buildpackage01/receipt.json",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/buildpackage01/receipt.json",
+      "bytes": 23245,
+      "sha256": "2b1b7a80e21430a4e31273e27aaaa5ece6f0eec1ec6c2b307abe9be1f89704d6"
+    },
+    {
+      "path": "buildpackage01/source-before.original.json",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/buildpackage01/source-before.original.json",
+      "bytes": 1765,
+      "sha256": "63ba9fde44d4f86fec015b2d9dbd920eec8f1bae8400d73ca1c4d289cfcb3bf0"
+    },
+    {
+      "path": "candidate-producer01.original.py",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/candidate-producer01.original.py",
+      "bytes": 8326,
+      "sha256": "b4757915250c269f5aaa6a54f2b9787b188dc9dcea22c6b894e84ea7905761bf"
+    },
+    {
+      "path": "candidate-producer02-budget-delta.patch",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/candidate-producer02-budget-delta.patch",
+      "bytes": 2304,
+      "sha256": "020d679ed8c1535c9a9c181ed69357a27b9ccb1966d8eed2c3ed8cc54b07cafc"
+    },
+    {
+      "path": "candidate-producer02.original.py",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/candidate-producer02.original.py",
+      "bytes": 8931,
+      "sha256": "6cc8080517d10d9caa2ab9c2cdc9ccbb00d04725c4cff6461822b77e036c5ce3"
+    },
+    {
+      "path": "candidate01/browser/nested-before-pointer.png",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/candidate01/browser/nested-before-pointer.png",
+      "bytes": 82621,
+      "sha256": "21d74794cdafc2cd4843ca6665f6f17e1ec9cef7322b6759e298f4a00ddd944a"
+    },
+    {
+      "path": "candidate01/browser/result.original.json",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/candidate01/browser/result.original.json",
+      "bytes": 18892,
+      "sha256": "44d62535b495b35a136a30445b974dc6ba58d57f31c5999d3dacfc13c61cc3bf"
+    },
+    {
+      "path": "candidate01/execution-source.tar.gz",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/candidate01/execution-source.tar.gz",
+      "bytes": 66694,
+      "sha256": "5d5eb84928fc4e5ede02e66063bd767a11dae7f3975d1733ac490d4544fe2077"
+    },
+    {
+      "path": "candidate01/receipt.json",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/candidate01/receipt.json",
+      "bytes": 3993,
+      "sha256": "356e78ce525f8f82b434cf9e3a5beee74d10f9d44c7745f697ff39e428f7c0de"
+    },
+    {
+      "path": "candidate01/source-after.original.json",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/candidate01/source-after.original.json",
+      "bytes": 1765,
+      "sha256": "63ba9fde44d4f86fec015b2d9dbd920eec8f1bae8400d73ca1c4d289cfcb3bf0"
+    },
+    {
+      "path": "candidate01/source-before.original.json",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/candidate01/source-before.original.json",
+      "bytes": 1765,
+      "sha256": "63ba9fde44d4f86fec015b2d9dbd920eec8f1bae8400d73ca1c4d289cfcb3bf0"
+    },
+    {
+      "path": "candidate01/stderr.original.log",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/candidate01/stderr.original.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "candidate01/stdout.original.log",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/candidate01/stdout.original.log",
+      "bytes": 1152,
+      "sha256": "3d0e5023dea1b183e3ef8768630bf294471bb7b494f75c447c1ee8c1ba94d492"
+    },
+    {
+      "path": "frozen-source01/manifest.json",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/frozen-source01/manifest.json",
+      "bytes": 4098,
+      "sha256": "af941a18e682e799461849de5dce0bff5ad47fd164547e9e36b975979f2bf3a3"
+    },
+    {
+      "path": "frozen-source01/shared-hooks.patch",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/frozen-source01/shared-hooks.patch",
+      "bytes": 7850,
+      "sha256": "3137d3da60adc6406e53a736713c4f71827f40be0a233f19e8bd40a80915efca"
+    },
+    {
+      "path": "frozen-source01/source.tar.gz",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/frozen-source01/source.tar.gz",
+      "bytes": 25877,
+      "sha256": "2dc60c14e4dfef2335f1a72dcf011bfe1959eaea2d2dbe7c01777f4a80e6ab48"
+    },
+    {
+      "path": "packed-consumer01.original.mjs",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/packed-consumer01.original.mjs",
+      "bytes": 22634,
+      "sha256": "606f1bd1f9420afa6f3b95b04747713933d20f52959c60b14f41a5f0c247c1e1"
+    },
+    {
+      "path": "packed-consumer02-failure-diagnosis.original.json",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/packed-consumer02-failure-diagnosis.original.json",
+      "bytes": 910,
+      "sha256": "11d82b81b29b309e9fa9edf372a8f328fe449c4c654df21e6765013115e850d4"
+    },
+    {
+      "path": "packed-consumer02.original.mjs",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/packed-consumer02.original.mjs",
+      "bytes": 22811,
+      "sha256": "2d546a4a47446702fb4abb411ee820d424a27d18fcb4b0cf8ed0ed6b485f1ecd"
+    },
+    {
+      "path": "packed-consumer03-transport-only.patch",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/packed-consumer03-transport-only.patch",
+      "bytes": 1486,
+      "sha256": "17317e6b75498195f6404f2341a91837d063b869b1e9ffe2fd53008e505b4d68"
+    },
+    {
+      "path": "packed-consumer03.original.mjs",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/packed-consumer03.original.mjs",
+      "bytes": 23001,
+      "sha256": "c3ace6da10fc721b9fab82323833777237e8a4c62622a0e7066ab5f2fe936161"
+    },
+    {
+      "path": "packed-continuation-producer02.original.py",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/packed-continuation-producer02.original.py",
+      "bytes": 11243,
+      "sha256": "e15f2010d609b2b26c72a3e611a473034ab95ff7d2f293352891ee733a2f2645"
+    },
+    {
+      "path": "packed-continuation02/consumer/nested-before-pointer.png",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/packed-continuation02/consumer/nested-before-pointer.png",
+      "bytes": 82621,
+      "sha256": "21d74794cdafc2cd4843ca6665f6f17e1ec9cef7322b6759e298f4a00ddd944a"
+    },
+    {
+      "path": "packed-continuation02/consumer/result.original.json",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/packed-continuation02/consumer/result.original.json",
+      "bytes": 15647,
+      "sha256": "a39c0b2dd0909c11f4c669536e852fcb29fa41be0a17ed904eb0be011cf9ab1e"
+    },
+    {
+      "path": "packed-continuation02/execution-source.tar.gz",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/packed-continuation02/execution-source.tar.gz",
+      "bytes": 66694,
+      "sha256": "81ddb582fc6569dfb388f040574a666302c6c7fbf6931a08134f4e979ae36024"
+    },
+    {
+      "path": "packed-continuation02/receipt.json",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/packed-continuation02/receipt.json",
+      "bytes": 5741,
+      "sha256": "6f6f1852ab8eac39d6fbb2ef424e1bdc1e71bdcd18b3148c0d2e430e7ccce5f6"
+    },
+    {
+      "path": "packed-continuation02/source-after.original.json",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/packed-continuation02/source-after.original.json",
+      "bytes": 1765,
+      "sha256": "63ba9fde44d4f86fec015b2d9dbd920eec8f1bae8400d73ca1c4d289cfcb3bf0"
+    },
+    {
+      "path": "packed-continuation02/source-before.original.json",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/packed-continuation02/source-before.original.json",
+      "bytes": 1765,
+      "sha256": "63ba9fde44d4f86fec015b2d9dbd920eec8f1bae8400d73ca1c4d289cfcb3bf0"
+    },
+    {
+      "path": "packed-continuation02/stderr.original.log",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/packed-continuation02/stderr.original.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "packed-continuation02/stdout.original.log",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/packed-continuation02/stdout.original.log",
+      "bytes": 365,
+      "sha256": "d8196825144bde16a1c678f7d2889ce41224934189b1ba231998cfc1d99713d8"
+    },
+    {
+      "path": "readme-before-shipping.original.md",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/readme-before-shipping.original.md",
+      "bytes": 6674,
+      "sha256": "b4ae288c994b6cec5df0ac32e52eadac3b805bd2392fbee97f87d57effdcb68f"
+    },
+    {
+      "path": "source-admission01.original.json",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/source-admission01.original.json",
+      "bytes": 4425,
+      "sha256": "e72b7161f69e205fce38299e85124a3514a562ad72e51051f872b45f23cce150"
+    },
+    {
+      "path": "source-repair01/inverse-proof01-failure.original.json",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/source-repair01/inverse-proof01-failure.original.json",
+      "bytes": 657,
+      "sha256": "f6548f34bc63c9a3f6eab0c491f89d692a4639c08dcd46fbb57635e55af8db24"
+    },
+    {
+      "path": "source-repair01/receipt.json",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/source-repair01/receipt.json",
+      "bytes": 1509,
+      "sha256": "7d1cb2dcaa11133b82b9fbb8f4b8d3354f3fe2d6d00924c02811568b0ff491f2"
+    },
+    {
+      "path": "source-repair01/replacement-contract.original.json",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/source-repair01/replacement-contract.original.json",
+      "bytes": 11380,
+      "sha256": "609163964d9a88a629dc10921566b510a483fae0bafce0d7657057b40696a5a7"
+    },
+    {
+      "path": "source-repair01/source.patch",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/source-repair01/source.patch",
+      "bytes": 7850,
+      "sha256": "3137d3da60adc6406e53a736713c4f71827f40be0a233f19e8bd40a80915efca"
+    },
+    {
+      "path": "source-repair01/test-expansion.original.json",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/source-repair01/test-expansion.original.json",
+      "bytes": 280,
+      "sha256": "1cc1acafa5bc775b94cd2d6f3dd15318a222da18aa7b8a4a4e998bbabe50656a"
+    },
+    {
+      "path": "test-authoring01-failure.original.json",
+      "originalPath": "/Users/m1/builds/cherri-next-preview-panel-navigation-4343abda/evidence/test-authoring01-failure.original.json",
+      "bytes": 13858,
+      "sha256": "abc37baafba68ebfcb1ff07df5fb00b692a3504f9b80ec1f5a7f24a6d398879c"
+    }
+  ],
+  "allArchiveMembersComparedToRetainedOriginalBytes": true,
+  "excluded": "Owned npm cache and duplicate extracted package; actual npm tarball, all observed phase streams, outputs, controllers and source snapshots are preserved."
+}
