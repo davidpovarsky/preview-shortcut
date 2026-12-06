@@ -65,3 +65,9 @@ Older completed/superseded items that still have historical value.
 ## Action and group navigation — 2026-12-05
 
 - Implemented searchable Details outline with every original action index, canonical group/branch/end context, safe folding and explicit structural diagnostics. Search retains enclosing diagnostic rows and restores collapse choices. Scoped keyboard navigation reuses the existing helper. See docs/evidence/action-outline-20261205 for bounded actual DOM/build evidence and preserved failures; primary integration remains open.
+
+
+## 2026-12-06 — Current V2 carrier consumer gap
+
+- Actual original compiler a3b2e5a6 output revealed two shared renderer gaps: an unnamed ActionOutput displayed undefined, and the explicit Type=Variable conditional input wrapper was rendered raw. Keep the exact original source/output fixture; fix only value.ts label fallback and strict known wrapper recognition.
+- Preserve authored labels and all unknown/mismatched wrapper data. Original If/Date implementation, source maps, catalog, reference-index and panel behavior remain unchanged. The new packed-browser causal checks and site consumption qualify this delta; original compiler/native execution and older broad component cohorts are separate evidence.
