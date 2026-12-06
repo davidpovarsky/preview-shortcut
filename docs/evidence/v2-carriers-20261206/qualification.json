@@ -1,0 +1,72 @@
+{
+  "acceptedBaseCommit": "b2158292c0c073d74beb91a00797ab023aff7b1c",
+  "baseline": {
+    "failedCases": [
+      "original-v2/unnamed-output-has-label-and-exact-navigation",
+      "original-v2/conditional-discriminator-keeps-named-reference"
+    ],
+    "originalReceiptSHA256": "47948209599a3bd7a8ee08ddfd0ce4704082ecbcc2a3ed1751ff8b1f41e1d244"
+  },
+  "browserVersion": "159.0.8154.6",
+  "currentSiteConsumerReceiptSHA256": "8aa2360647576e756f81c0012abd140bae80802930ea1529cfc1a40945e6587f",
+  "diagnosticReceiptSHA256": "d464eccd1cd98a0169085f2647b0d614a3fb276bd5dc4863c1d8096aeb6fea2b",
+  "nativeRuntimeInvocations": 0,
+  "olderComponentCohortsReplayed": false,
+  "originalCompilerFixture": {
+    "actionCount": 11,
+    "compilerBinarySHA256": "93bc675cb80bddc59a8142b0f287a9333e05789386b4ee51b502f15d68af5a75",
+    "compilerCommit": "a3b2e5a63a688ad7792deab59c32795f87f25dab",
+    "dialect": "v2",
+    "name": "Hello in two languages",
+    "nativeRuntimeInvocations": 0,
+    "schema": "cherri-site-preview-sample/1",
+    "shortcutSHA256": "46da30bf92cd2b9dc58993bc6be3ee5cf4048e1c074ce2c4d69c29d04c44f522",
+    "signed": false,
+    "sourceSHA256": "d3092a875db43f1fda0459b30fa0eab51f6b53444473f0490756b830a4a92daf"
+  },
+  "originalCompilerInvocationsForRenderer": 0,
+  "package": {
+    "bytes": 2391018,
+    "mainCSS": "771c5bf3d7c08026e96c86ff24ba3af94cdc20c4d630687a0dd3fa81f3b0384a",
+    "mainMJS": "f28ea3b3e10a6b5c416966bfa0d53e9720a991ce9892625485632519065e3b8b",
+    "memberCount": 102,
+    "sha256": "b0f7e64ff76d646dcae2a2dc3a5b1d74cf077762fb883de2566504fe793e2df3"
+  },
+  "peerReview": "pending independent source/evidence review",
+  "productionChanged": [
+    "src/value.ts",
+    "src/render.ts"
+  ],
+  "retainedFailedNavigationReceiptSHA256": "7909305a60d56b7d783d77fd24870f952b465940ca6caa4ac97faac3d727849c",
+  "schema": "preview-v2-carriers-qualification/1",
+  "selectedCaseEvidence": [
+    {
+      "case": "original-v2/conditional-discriminator-keeps-named-reference",
+      "originalReceiptSHA256": "7909305a60d56b7d783d77fd24870f952b465940ca6caa4ac97faac3d727849c",
+      "sourceCommit": "52e7802cf86e150f57a5619bc7cbfe4945350bcd",
+      "status": "PASS"
+    },
+    {
+      "case": "control/authored-output-name-and-missing-source-label",
+      "originalReceiptSHA256": "7909305a60d56b7d783d77fd24870f952b465940ca6caa4ac97faac3d727849c",
+      "sourceCommit": "52e7802cf86e150f57a5619bc7cbfe4945350bcd",
+      "status": "PASS"
+    },
+    {
+      "case": "control/unknown-wrapper-fields-stay-raw-and-legacy-wrapper-remains",
+      "originalReceiptSHA256": "7909305a60d56b7d783d77fd24870f952b465940ca6caa4ac97faac3d727849c",
+      "sourceCommit": "52e7802cf86e150f57a5619bc7cbfe4945350bcd",
+      "status": "PASS"
+    },
+    {
+      "case": "original-v2/unnamed-output-has-label-and-exact-navigation",
+      "originalReceiptSHA256": "a26788d5401c455a6f945ffc25d7221255c0d05e655f52ac80906b31a30c5b17",
+      "sourceCommit": "b88415de42ef1490138e460fd24dc8c77d1caf8a",
+      "status": "PASS"
+    }
+  ],
+  "sourceCommit": "b88415de42ef1490138e460fd24dc8c77d1caf8a",
+  "testSHA256": "30bc637e0fc6e939d5a1cfd296650fa828c1660783536697739eba987b924e40",
+  "unchangedOriginalFiles": 365,
+  "valueSourceCommit": "52e7802cf86e150f57a5619bc7cbfe4945350bcd"
+}
