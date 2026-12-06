@@ -6,11 +6,11 @@ import {dictionaryRowPresentation} from "~/dictionary-value";
 
 export function renderValue(value?: any, placeholder: string = 'Value'): HTMLElement {
     const container = document.createElement('div');
-    if (value || typeof value === 'boolean' || value === 0) {
+    if (value || typeof value === 'boolean' || value === 0 || value === '') {
         container.className = 'sp-value';
         switch (typeof value) {
             case 'string':
-                container.textContent = value;
+                renderLiteralText(container, value);
                 break;
             case 'number':
                 container.innerHTML = `${value}`;
@@ -54,6 +54,19 @@ export function renderUnstyledValue(value?: any, placeholder: string = 'Value') 
     const renderedValue = renderValue(value, placeholder);
     renderedValue.classList.add('sp-value', 'sp-unstyled-value');
     return renderedValue;
+}
+
+// Match the original Parameters explorer's quoted-empty presentation.
+// The named static marker is distinct from a missing-value placeholder.
+function renderLiteralText(container: HTMLElement, value: string) {
+    if (value === '') {
+        container.classList.add('sp-empty-value');
+        container.setAttribute('role', 'img');
+        container.setAttribute('aria-label', 'Empty text');
+        container.textContent = '""';
+    } else {
+        container.textContent = value;
+    }
 }
 
 function getAggrandizements(aggrandizements: Aggrandizement[]): string {
@@ -129,6 +142,10 @@ function renderObjectValue(container: HTMLElement, value?: any) {
                 renderRawValue(container, value);
                 return;
             }
+            if (segments.length === 1 && 'text' in segments[0] && segments[0].text === '') {
+                renderLiteralText(container, '');
+                return;
+            }
             for (const segment of segments) {
                 if ('text' in segment) {
                     container.appendChild(document.createTextNode(segment.text));
@@ -153,7 +170,7 @@ function renderObjectValue(container: HTMLElement, value?: any) {
                 renderRawValue(container, value);
                 return;
             }
-            container.textContent = value.Value["string"];
+            renderLiteralText(container, value.Value["string"]);
             return;
         }
 
