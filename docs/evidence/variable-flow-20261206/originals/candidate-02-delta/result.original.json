@@ -1,0 +1,17 @@
+{
+  "schema": "preview-variable-flow-candidate-controller/1",
+  "startedUTC": "2026-12-06T00:57:21.769480+00:00",
+  "finishedUTC": "2026-12-06T00:57:26.005188+00:00",
+  "commands": [
+    {
+      "name": "browser",
+      "command": [
+        "/opt/homebrew/bin/node",
+        "/Users/m1/builds/cherri-next-preview-variable-flow-4343abda/source/test/browser-variable-flow.mjs"
+      ],
+      "exitCode": 0,
+      "stdoutSHA256": "4efc0e7b9588005fe2e74f876ff32e41cd7caba5640023f487af17170a055873",
+      "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

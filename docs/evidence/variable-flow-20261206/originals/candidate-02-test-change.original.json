@@ -1,0 +1,14 @@
+{
+  "schema": "preview-variable-flow-focused-continuation/1",
+  "oldTestSHA256": "cd3cea962f9ac98db3fd0ca3fddb0fac8e8d6778f3dcc253bd1efc16bce9c3a6",
+  "newTestSHA256": "c4b051519b5ce5531bbc8c20fbbc830ac2a55f51c8553f7a89f07238141f4ca8",
+  "productionChanged": false,
+  "changes": [
+    "Use actual native summary focus+Enter in the nested RTL keyboard scenario; preserve all original assertions and pointer-intercept receipt.",
+    "Add candidate/write-budget/variable-cap cases for explicit fail-closed analysis limits."
+  ],
+  "selected": [
+    "flow/hebrew-rtl-narrow-safe-labels-and-nested-root-navigation",
+    "flow/delta-candidate-budget-and-variable-bounds-refuse-partial-results"
+  ]
+}

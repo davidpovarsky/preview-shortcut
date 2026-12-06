@@ -1,0 +1,50 @@
+{
+  "schema": "preview-variable-flow-browser/1",
+  "startedUTC": "2026-12-06T00:51:19.887Z",
+  "sourceCommit": "19de4b4c8af8e9a337f42ca05a096f5178c9c930",
+  "testSHA256": "6ebedbedf9a06ca4a0d1b89b4bf86cbce1ccef2a9ef808023406c7b47fd8f075",
+  "inputsBefore": {
+    "src/variable-flow.ts": null,
+    "src/variable-flow-panel.ts": null,
+    "src/render.ts": "dbd2404abd0dd4a4dc79589cc31732a873a7fa84d1d22760a3350f403409bc7e",
+    "src/style.css": "0e2c196c43432c9a570bc1b57a18bd783604d339c54380ea617d122f25cc0f35",
+    "src/actions/if-otherwise.ts": "f2514f0b0992d532cfdb7e5276aea17a6e4b848bd6cc4d4e367e9df897ecb52a",
+    "src/action-layout.ts": "6bddf203506e1ba518ddf9f75198268b5a6e8b4735acbd74ef3068b74d163fd2",
+    "src/reference-index.ts": "941451bef9f4c6fc334fd817690fc26e45c6e7ce716a9a7929cbcb2d73c8b218",
+    "src/reference-panel.ts": "0f9260e59267e4cfe38f5b758662b244ce02f08280463e76c38c6d9f8625e457",
+    "src/main.ts": "2f14793b485afba81d30dcc70b739c3c5531c9a7e38217733f70bb45d5e61ee1",
+    "src/shortcut-input.ts": "03997f0c3fa1aacc4599ae1bdc5862e7c25b35e0f6818a218067f86fa74af4d6",
+    "test/browser-variable-flow.mjs": "6ebedbedf9a06ca4a0d1b89b4bf86cbce1ccef2a9ef808023406c7b47fd8f075"
+  },
+  "cases": [
+    {
+      "id": "flow/sequential-last-write-and-input-before-same-action-write",
+      "status": "FAIL",
+      "originalInventory": 1,
+      "actualCards": 6,
+      "error": "AssertionError [ERR_ASSERTION]: Variables must expose the missing per-use write-flow explorer\n\n0 !== 1\n\n    at file:///Users/m1/builds/cherri-next-preview-variable-flow-4343abda/source/test/browser-variable-flow.mjs:99:12\n    at async file:///Users/m1/builds/cherri-next-preview-variable-flow-4343abda/source/test/browser-variable-flow.mjs:240:4"
+    }
+  ],
+  "pageErrors": [],
+  "status": "FAIL_ACTUAL_RENDERER",
+  "browserVersion": "156.0.8078.4",
+  "dependencyWarmup": {
+    "completedUTC": "2026-12-06T00:51:23.209Z",
+    "url": "http://127.0.0.1:5173/__variable_flow"
+  },
+  "inputsAfter": {
+    "src/variable-flow.ts": null,
+    "src/variable-flow-panel.ts": null,
+    "src/render.ts": "dbd2404abd0dd4a4dc79589cc31732a873a7fa84d1d22760a3350f403409bc7e",
+    "src/style.css": "0e2c196c43432c9a570bc1b57a18bd783604d339c54380ea617d122f25cc0f35",
+    "src/actions/if-otherwise.ts": "f2514f0b0992d532cfdb7e5276aea17a6e4b848bd6cc4d4e367e9df897ecb52a",
+    "src/action-layout.ts": "6bddf203506e1ba518ddf9f75198268b5a6e8b4735acbd74ef3068b74d163fd2",
+    "src/reference-index.ts": "941451bef9f4c6fc334fd817690fc26e45c6e7ce716a9a7929cbcb2d73c8b218",
+    "src/reference-panel.ts": "0f9260e59267e4cfe38f5b758662b244ce02f08280463e76c38c6d9f8625e457",
+    "src/main.ts": "2f14793b485afba81d30dcc70b739c3c5531c9a7e38217733f70bb45d5e61ee1",
+    "src/shortcut-input.ts": "03997f0c3fa1aacc4599ae1bdc5862e7c25b35e0f6818a218067f86fa74af4d6",
+    "test/browser-variable-flow.mjs": "6ebedbedf9a06ca4a0d1b89b4bf86cbce1ccef2a9ef808023406c7b47fd8f075"
+  },
+  "inputsUnchanged": true,
+  "finishedUTC": "2026-12-06T00:51:23.644Z"
+}

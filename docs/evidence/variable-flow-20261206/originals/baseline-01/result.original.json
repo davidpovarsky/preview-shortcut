@@ -1,0 +1,13 @@
+{
+  "schema": "preview-variable-flow-baseline-controller/1",
+  "startedUTC": "2026-12-06T00:51:19.588573+00:00",
+  "finishedUTC": "2026-12-06T00:51:23.654127+00:00",
+  "command": [
+    "/opt/homebrew/bin/node",
+    "/Users/m1/builds/cherri-next-preview-variable-flow-4343abda/source/test/browser-variable-flow.mjs"
+  ],
+  "exitCode": 1,
+  "stdoutSHA256": "f3f1680a2fb40fcd1227fc48521380e4ccef8b2599fb8be845af0e08626b8012",
+  "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "browserReceipt": "/Users/m1/builds/cherri-next-preview-variable-flow-4343abda/evidence/baseline-01/browser/result.original.json"
+}
