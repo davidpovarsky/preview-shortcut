@@ -1,0 +1,117 @@
+{
+  "acceptedBase": "7e9046fdb589e9fd2a53dbfda4c96b5cdb1e9287",
+  "browser": {
+    "browserVersion": "159.0.8154.6",
+    "cases": [
+      {
+        "name": "original-shortcuts/canonical-cards-and-source-preservation",
+        "status": "PASS"
+      },
+      {
+        "name": "original-freeform/canonical-details-and-producer-navigation",
+        "status": "PASS"
+      },
+      {
+        "name": "original-preview/canonical-details-and-exact-decimal",
+        "status": "PASS"
+      },
+      {
+        "name": "synthetic/canonical-renamed-fields-and-unknown-parameter",
+        "status": "PASS"
+      },
+      {
+        "name": "synthetic/alias-conflicts-and-specialized-precedence",
+        "status": "PASS"
+      },
+      {
+        "name": "synthetic/literal-rtl-metadata-and-atomic-refusal",
+        "status": "PASS"
+      }
+    ],
+    "elapsedSeconds": 13.803029476082884,
+    "originalActions": 40,
+    "originalProducerEdges": 33,
+    "pageErrors": 0,
+    "processSHA256": "b50e97e38e72461c0df960238fa886c8318c9fd2cb0e66c2c3d379843b459e7b",
+    "resultSHA256": "a31e83e53b4387bc5129431ca71748bccd064d6d77e6998e419fbff84d06a5a1",
+    "rtlScreenshotSHA256": "721f339dc08750b4ce14f9e9169a9c82e3f24ced86d7e05d45a21c1ab720180e",
+    "status": "PASS",
+    "unchangedInputPins": 389
+  },
+  "catalog": {
+    "actions": 674,
+    "compilerIntegration": "4939c84014eb165ad7a47847ea970c74a604e0bd",
+    "conflictingFieldsOmitted": 86,
+    "currentCompilerInvocations": 0,
+    "normalizedIdentifiers": 558,
+    "projectedIdentifiers": 551,
+    "sha256": "40bae346ab7046010dd13c1974e5950304a2ac6d5245e1d5bb3c2f1d5b28bc14"
+  },
+  "causalBaseline": {
+    "actualRawShortcutIdentifiers": 7,
+    "oldBundleSHA256": "8767171ddcb68d5f750745d0c9884870267493cbe8b64273d65f60fcf6d10ac8",
+    "pageErrors": [],
+    "processSHA256": "6083e127f2f73fb2da8f189b77afb3749f5c08d1d51e20ee1a508febf27307ea",
+    "resultSHA256": "1dfa2af7ed8ee25d5a460ba61b51f1e554202a9606592359c999308dacaa0fb2",
+    "status": "EXPECTED_SEMANTIC_FAILURE"
+  },
+  "implementationCommit": "6e346d0ed72a9fe5539745eb75a6b0bb788c0745",
+  "package": {
+    "artifactReceiptSHA256": "8dc7cefeb8460607613c5899a3c8053f0d24723e5cfb85a800924d9bbe47d68e",
+    "bundleSHA256": "2bf1cca0321d865be74a898e6a923d4bd1d7930d9398b4b181e07d8102184593",
+    "bytes": 2394524,
+    "changedVersusAccepted": [
+      "README.md",
+      "dist/main.d.ts",
+      "dist/main.js",
+      "dist/main.mjs",
+      "dist/metadata.d.ts"
+    ],
+    "cssUnchanged": true,
+    "files": 102,
+    "metadataUnchanged": true,
+    "processReceiptSHA256": "e71b0fd59e006c4b5748a66d123ec9299e88dbcf4a3c5f28f2e19b28d1bc2788",
+    "sha256": "2ce6e8b89596cf1f4869f3a8daae9d367f65feba0939083086da6f0a1bec3198",
+    "status": "BUILD_AND_PACK_PASS"
+  },
+  "portable": {
+    "affectedOriginalRegistryMethods": 4,
+    "elapsedSeconds": 0.6192296829540282,
+    "newMethods": 8,
+    "receiptSHA256": "4b8f72a880de7701e595b1e632f230fee398cc31fa1004a4000fae1751f6ae45",
+    "skipped": 0,
+    "status": "PASS",
+    "stdoutSHA256": "ac023cec68e60c16bc9a212b595d57ec3a59290a0d6dde0ce8f93e5a5fab096b",
+    "total": 12
+  },
+  "remaining": [
+    "Host adoption uses the canonical catalog with the accepted package; source/library acceptance alone is not application completion.",
+    "AppIntentDescriptor remains fully visible in generic cards and in Details; its compact presentation is a separate observed gap.",
+    "Native App Intent enum and Inspector AX gates are not qualified by this static browser evidence."
+  ],
+  "schema": "preview-canonical-catalog-qualification/1",
+  "scope": {
+    "compilerInvocations": 0,
+    "iconsAndColorsInferred": false,
+    "nativeEnumGatesStillOpen": 47,
+    "nativeRuntimeInvocations": 0,
+    "observedAppleAX": false,
+    "siteAdoption": "PENDING_ROOT_CONSUMER_INTEGRATION",
+    "unknownFieldsPreserved": true
+  },
+  "source": {
+    "changedProduction": [
+      "src/metadata.ts",
+      "src/main.ts",
+      "src/render.ts"
+    ],
+    "pins": {
+      "src/main.ts": "9d8433639ed2fda8b6fc9bbad16c55d5d18db2fa7101b0dd83d6273de35e7526",
+      "src/metadata.ts": "ce66595b0af3ebee581e047f5ad96266169f53da8e19ae003b8dfd19fc635651",
+      "src/render.ts": "1490381d424319321049fdf44b1b10df15355dd482b7c26d060504a733e41b62",
+      "test/browser-catalog-metadata.mjs": "81cac04f5cdd0e603f5a24166c36c02d63525e4729390699b40f01c86d8b17ff",
+      "test/catalog-metadata.test.ts": "06f620b338484e71336892a95144bf0ac3cb874abe876b4850f051f9d3631353"
+    },
+    "unchangedPriorTestFiles": 49
+  }
+}

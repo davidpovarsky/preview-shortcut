@@ -83,3 +83,9 @@ An explicit empty title in the retained Shortcuts7 workflow was shown as the mis
 ## 2026-12-06 — explicit empty text qualified
 
 Source e75798ab preserves authored empty text in action cards. Original package 641445b2 passed the five new browser controls on the retained Shortcuts, Freeform and Preview graphs; the actual baseline defect and the initial test-host correction remain recorded. See docs/evidence/empty-text-catalog-20261206. Site consumer adoption is tracked separately; Apple native enum/runtime gates remain open.
+
+## 2026-12-06 UTC — Canonical catalog consumption in shared cards
+
+The current compiler exports 674 callable/construct records for 558 normalized identifiers. The new shared adapter projects that original version-2 data into the existing card/Details/reference metadata path. Seventy-nine identifiers have aliases, so conflicting titles and labels are omitted explicitly instead of selecting an arbitrary alias. The original identifier remains visible when no common title exists. No icon, Apple identity or native runtime result is inferred. Source and new focused controls are isolated; qualification and site adoption are pending under task1221204689952169. Original three-family workflow bytes remain unchanged.
+
+Source6e346d0 is qualified by twelve focused portable methods and six actual browser consumers (40 original actions/33 producer edges, zero page errors). Original package2ce6e8b8 and receipt a31e83e5 are retained; the previous package's seven raw Shortcuts titles remain a causal failure receipt. Details and original graph preservation pass. See docs/evidence/canonical-catalog-20261206. Root-owned host adoption remains pending. The retained RTL screenshot confirms a separate compact-card gap: full AppIntentDescriptor values dominate the generic cards; retain opaque/mismatched data if addressing it later.

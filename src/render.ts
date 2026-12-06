@@ -171,7 +171,7 @@ function renderAction(identifier: string, action: ActionData, diagnostics: Prese
         // parameters still render through the generic path.
         const metadata = metadataFor(action.WFWorkflowActionIdentifier) ?? metadataFor(identifier);
         if (metadata) {
-            actionData = metadata as ActionDefinition;
+            actionData = {...metadata, title: metadata.title ?? identifier} as ActionDefinition;
             identifier = metadata.title ?? identifier;
         }
     }
