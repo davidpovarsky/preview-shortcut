@@ -1,0 +1,232 @@
+{
+  "baseline": {
+    "authoredValue": "",
+    "case": "original-shortcuts/empty-title-is-an-authored-value",
+    "expectedText": "\"\"",
+    "observedClass": "sp-placeholder-value",
+    "observedText": "title",
+    "processSHA256": "004b586acfd2fea6ab6d839b582c4b61a59c4497183614b0ef9bbb4b5527c96b",
+    "resultSHA256": "809eb0b7062846f3193f76c65ef14823c982514cd11eed237512209246ab8fde",
+    "status": "FAIL"
+  },
+  "browserControlSHA256": "849ebc60c8d88f0e0d5efb19bd7bcd4b8053bb4b35cbcc64b99b72381698dd75",
+  "buildProcessSHA256": "7eae54e85e5e300a32a6b220565f501818fb3325fa5fb95fea7da02647af2781",
+  "bundleSHA256": "8767171ddcb68d5f750745d0c9884870267493cbe8b64273d65f60fcf6d10ac8",
+  "candidate": {
+    "cases": [
+      {
+        "completedUTC": "2026-12-06T22:43:08.204Z",
+        "name": "original-shortcuts/empty-title-is-an-authored-value",
+        "references": {
+          "clickedSourceIndex": 1,
+          "edges": 6,
+          "focusedProducerIndex": 0
+        },
+        "sourceValue": "",
+        "startedUTC": "2026-12-06T22:43:07.254Z",
+        "status": "PASS",
+        "title": {
+          "className": "sp-value sp-empty-value",
+          "htmlElements": 0,
+          "label": "Empty text",
+          "placeholders": 0,
+          "raw": null,
+          "role": "img",
+          "text": "\"\""
+        }
+      },
+      {
+        "completedUTC": "2026-12-06T22:43:08.837Z",
+        "empty": [
+          {
+            "className": "sp-value sp-empty-value",
+            "htmlElements": 0,
+            "key": "EmptyRaw",
+            "label": "Empty text",
+            "placeholders": 0,
+            "raw": null,
+            "role": "img",
+            "text": "\"\""
+          },
+          {
+            "className": "sp-value sp-empty-value",
+            "htmlElements": 0,
+            "key": "EmptyToken",
+            "label": "Empty text",
+            "placeholders": 0,
+            "raw": null,
+            "role": "img",
+            "text": "\"\""
+          },
+          {
+            "className": "sp-value sp-empty-value",
+            "htmlElements": 0,
+            "key": "EmptyAttachments",
+            "label": "Empty text",
+            "placeholders": 0,
+            "raw": null,
+            "role": "img",
+            "text": "\"\""
+          }
+        ],
+        "name": "synthetic/empty-text-forms-and-absent-values-remain-distinct",
+        "startedUTC": "2026-12-06T22:43:08.219Z",
+        "status": "PASS"
+      },
+      {
+        "completedUTC": "2026-12-06T22:43:09.407Z",
+        "name": "synthetic/unknown-empty-envelopes-retain-all-fields",
+        "opaque": [
+          {
+            "key": "Future",
+            "rawSHA256": "8913857e4290a8d49694bddfee992287a03f4027c47d9ef98243b88b373c8b58"
+          },
+          {
+            "key": "Extended",
+            "rawSHA256": "b6074eda3690bf6b97f08758ff7424d6d976c4ee909f751bd79dcfd7b8e05d45"
+          },
+          {
+            "key": "ExtendedPayload",
+            "rawSHA256": "d7bccdfe3b9444979a0cf49b7d75e292d8be77f21583f1eb994985622ec78802"
+          },
+          {
+            "key": "MalformedAttachments",
+            "rawSHA256": "6fcb2a2bd8437041bb39ac9b968c7596e4bb4398546ab68f5d8cfa7f1168838f"
+          }
+        ],
+        "startedUTC": "2026-12-06T22:43:08.847Z",
+        "status": "PASS"
+      },
+      {
+        "completedUTC": "2026-12-06T22:43:10.204Z",
+        "emptyMedia": {
+          "className": "sp-value sp-raw-value",
+          "htmlElements": 0,
+          "label": null,
+          "placeholders": 0,
+          "raw": "[]",
+          "role": null,
+          "text": "[]"
+        },
+        "name": "original-freeform/shape-arrays-text-and-producer-links",
+        "references": {
+          "clickedSourceIndex": 2,
+          "edges": 12,
+          "focusedProducerIndex": 1
+        },
+        "shape": {
+          "className": "sp-value sp-raw-value",
+          "htmlElements": 0,
+          "label": null,
+          "placeholders": 0,
+          "raw": "{\n  \"identifier\": \"triangle\",\n  \"value\": \"triangle\"\n}",
+          "role": null,
+          "text": "{\n  \"identifier\": \"triangle\",\n  \"value\": \"triangle\"\n}"
+        },
+        "startedUTC": "2026-12-06T22:43:09.418Z",
+        "status": "PASS",
+        "text": {
+          "className": "sp-value",
+          "htmlElements": 0,
+          "label": null,
+          "placeholders": 0,
+          "raw": null,
+          "role": null,
+          "text": "טקסט <&> 🙂"
+        }
+      },
+      {
+        "clockwise": {
+          "className": "",
+          "htmlElements": 0,
+          "label": "False",
+          "placeholders": 0,
+          "raw": null,
+          "role": "img",
+          "text": ""
+        },
+        "completedUTC": "2026-12-06T22:43:11.129Z",
+        "height": {
+          "className": "sp-value",
+          "htmlElements": 0,
+          "label": null,
+          "placeholders": 0,
+          "raw": null,
+          "role": null,
+          "text": "480"
+        },
+        "name": "original-preview/decimal-false-pages-and-producer-links",
+        "overwrite": {
+          "className": "",
+          "htmlElements": 0,
+          "label": "False",
+          "placeholders": 0,
+          "raw": null,
+          "role": "img",
+          "text": ""
+        },
+        "pages": {
+          "className": "sp-value sp-raw-value",
+          "htmlElements": 0,
+          "label": null,
+          "placeholders": 0,
+          "raw": "[\n  \"1\",\n  \"3\"\n]",
+          "role": null,
+          "text": "[\n  \"1\",\n  \"3\"\n]"
+        },
+        "references": {
+          "clickedSourceIndex": 3,
+          "edges": 15,
+          "focusedProducerIndex": 2
+        },
+        "startedUTC": "2026-12-06T22:43:10.214Z",
+        "status": "PASS",
+        "width": {
+          "className": "sp-value",
+          "htmlElements": 0,
+          "label": null,
+          "placeholders": 0,
+          "raw": null,
+          "role": null,
+          "text": "640.5"
+        }
+      }
+    ],
+    "elapsedSeconds": 4.901255039963871,
+    "inputCount": 383,
+    "inputsUnchanged": true,
+    "pageErrors": [],
+    "processSHA256": "834eb314217c551d3f60fc76af6a48bb2f2160eb00516e34e894fa5114996372",
+    "resultSHA256": "25844441657afe217f37b47a9fa700021295d5109f1dd3c05b98ca679e32a050",
+    "status": "PASS"
+  },
+  "compilerInvocations": 0,
+  "fixtureManifestSHA256": "4f40afb37acb9310149dcfe42f46fb51835e0a7185207274731af4d4f8c5fc2f",
+  "nativeRuntimeInvocations": 0,
+  "package": {
+    "changedVersusAcceptedPackage": [
+      "dist/main.js",
+      "dist/main.mjs"
+    ],
+    "originalCSSUnchanged": true,
+    "packageBytes": 2391733,
+    "packageMetadataUnchanged": true,
+    "packageSHA256": "641445b2e28234965ff49ea02d02ab54b335899298690ab5836b4e5ac476350e",
+    "previousPackageSHA256": "b0f7e64ff76d646dcae2a2dc3a5b1d74cf077762fb883de2566504fe793e2df3"
+  },
+  "packageFileCount": 102,
+  "preservedHarnessFailure": {
+    "reason": "Test-owned window property collided with the fixture element id before product assertions; only that property name was corrected before baseline02.",
+    "resultSHA256": "8d6bebcf048a6e5209fefd37537aa6c0afe29e249915e9f4b201faba583cb5ab"
+  },
+  "previousSharedCommit": "b9e13793999165253e39be7f918b5d4dadf0eb75",
+  "productionSourceSHA256": "0cf45da2210ff8a189355a1bb2f4ab6a5d1383174c40f068d097db913319f11d",
+  "schema": "preview-empty-text-catalog-qualification/1",
+  "scope": "Packaged browser rendering; original Apple native execution and enum gates remain open",
+  "sourceCommit": "e75798ab4b1a40593b95e1c39a3b5bd8cac4bd19",
+  "unchangedNativeEnumGatesOpen": {
+    "Freeform": 19,
+    "Preview": 12,
+    "Shortcuts": 16
+  }
+}

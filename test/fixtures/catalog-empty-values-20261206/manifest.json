@@ -1,0 +1,918 @@
+{
+  "schema": "preview-retained-apple-catalog-fixtures/1",
+  "scope": "original accepted compiler outputs; native runtime and enum gates remain separate",
+  "compilerInvocationsInThisDelivery": 0,
+  "cases": {
+    "shortcuts": {
+      "shortcutSHA256": "84831bc62c41080b440e16615884cdacf65dd2451ef76568d79a510c83cab52a",
+      "shortcutBytes": 8075,
+      "actions": [
+        {
+          "WFWorkflowActionIdentifier": "com.apple.shortcuts.RenameShortcutAction",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "RenameShortcutAction",
+              "BundleIdentifier": "com.apple.shortcuts",
+              "Name": "Shortcuts",
+              "TeamIdentifier": "0000000000"
+            },
+            "CustomOutputName": "shortcut",
+            "UUID": "4facf092-75ab-43c7-8d4f-ffc547786368",
+            "name": "Cherri — קיצור <&> 🙂",
+            "shortcut": {
+              "Value": {
+                "Type": "ExtensionInput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            }
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.shortcuts.AddShortcutToHomeScreenAction",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "AddShortcutToHomeScreenAction",
+              "BundleIdentifier": "com.apple.shortcuts",
+              "Name": "Shortcuts",
+              "TeamIdentifier": "0000000000"
+            },
+            "UUID": "4c84f367-e40b-4d15-8fb2-bb4607dd2d84",
+            "image": {
+              "Value": {
+                "Type": "ExtensionInput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            },
+            "shortcut": {
+              "Value": {
+                "OutputName": "shortcut",
+                "OutputUUID": "4facf092-75ab-43c7-8d4f-ffc547786368",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            },
+            "title": ""
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.shortcuts.ChangeShortcutIconAction",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "ChangeShortcutIconAction",
+              "BundleIdentifier": "com.apple.shortcuts",
+              "Name": "Shortcuts",
+              "TeamIdentifier": "0000000000"
+            },
+            "UUID": "434385e8-abf9-4ed8-8fae-1b3d7e872da8",
+            "shortcut": {
+              "Value": {
+                "OutputName": "shortcut",
+                "OutputUUID": "4facf092-75ab-43c7-8d4f-ffc547786368",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            }
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.shortcuts.GetShortcutAttributesAction",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "GetShortcutAttributesAction",
+              "BundleIdentifier": "com.apple.shortcuts",
+              "Name": "Shortcuts",
+              "TeamIdentifier": "0000000000"
+            },
+            "CustomOutputName": "enabled",
+            "UUID": "50d49d9a-e3ac-492c-ab6c-a56fd504d38b",
+            "attribute": "showInShareSheet",
+            "shortcut": {
+              "Value": {
+                "OutputName": "shortcut",
+                "OutputUUID": "4facf092-75ab-43c7-8d4f-ffc547786368",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            }
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.shortcuts.SetShortcutAttributesAction",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "SetShortcutAttributesAction",
+              "BundleIdentifier": "com.apple.shortcuts",
+              "Name": "Shortcuts",
+              "TeamIdentifier": "0000000000"
+            },
+            "UUID": "a6461c9a-8d11-4ee8-8dee-21b724afdd23",
+            "attribute": "showInShareSheet",
+            "operation": "turn",
+            "shortcut": {
+              "Value": {
+                "OutputName": "shortcut",
+                "OutputUUID": "4facf092-75ab-43c7-8d4f-ffc547786368",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            },
+            "state": {
+              "Value": {
+                "OutputName": "enabled",
+                "OutputUUID": "50d49d9a-e3ac-492c-ab6c-a56fd504d38b",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            }
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.shortcuts.MoveShortcutToFolderAction",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "MoveShortcutToFolderAction",
+              "BundleIdentifier": "com.apple.shortcuts",
+              "Name": "Shortcuts",
+              "TeamIdentifier": "0000000000"
+            },
+            "UUID": "cd595776-e0db-4137-a387-4923678ec68a",
+            "folder": {
+              "Value": {
+                "Type": "ExtensionInput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            },
+            "shortcuts": {
+              "Value": {
+                "OutputName": "shortcut",
+                "OutputUUID": "4facf092-75ab-43c7-8d4f-ffc547786368",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            }
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.shortcuts.OpenNavigationDestinationAction",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "OpenNavigationDestinationAction",
+              "BundleIdentifier": "com.apple.shortcuts",
+              "Name": "Shortcuts",
+              "TeamIdentifier": "0000000000"
+            },
+            "UUID": "ff97e065-5a28-48dc-96e4-b0352b0c7c32",
+            "target": {
+              "Value": {
+                "Type": "ExtensionInput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            }
+          }
+        }
+      ],
+      "actionCount": 7,
+      "nativeEnumGatesOpen": 16,
+      "acceptedDeliveryCommit": "34bb470ff0a34155cfe40e51f879d7914252d71e",
+      "originalCLIReceiptSHA256": "7626ac1e319b802f6b34c29ae34e58cafac62dea445f136c0e89f7b09afaa344",
+      "originalCLISourcePinsSHA256": "ddddadc302af8737eabad04e1183841bb47acc70cc25700078105addffc4182e"
+    },
+    "freeform": {
+      "shortcutSHA256": "7a64b205bb3d69260a4f880477331be420d64a33dd9e7e374b000983afd5a51c",
+      "shortcutBytes": 15187,
+      "actions": [
+        {
+          "WFWorkflowActionIdentifier": "com.apple.freeform.CRLCreateBoardIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "CRLCreateBoardIntent",
+              "BundleIdentifier": "com.apple.freeform",
+              "Name": "Freeform",
+              "TeamIdentifier": "0000000000"
+            },
+            "CustomOutputName": "board",
+            "UUID": "238003f3-6eb8-4c1e-bc27-6ad171409e3a",
+            "title": "Cherri — לוח בדיקה"
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.freeform.CRLUpdateBoardIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "CRLUpdateBoardIntent",
+              "BundleIdentifier": "com.apple.freeform",
+              "Name": "Freeform",
+              "TeamIdentifier": "0000000000"
+            },
+            "CustomOutputName": "updated",
+            "UUID": "ececabf6-6d50-4108-806a-81cb6667b6b2",
+            "target": {
+              "Value": {
+                "OutputName": "board",
+                "OutputUUID": "238003f3-6eb8-4c1e-bc27-6ad171409e3a",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            },
+            "title": "Cherri — כותרת מעודכנת"
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.freeform.CRLAddTextToBoardIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "CRLAddTextToBoardIntent",
+              "BundleIdentifier": "com.apple.freeform",
+              "Name": "Freeform",
+              "TeamIdentifier": "0000000000"
+            },
+            "CustomOutputName": "annotated",
+            "UUID": "c400fbe8-0e07-4c2d-8c14-6d20b347a6ec",
+            "board": {
+              "Value": {
+                "OutputName": "updated",
+                "OutputUUID": "ececabf6-6d50-4108-806a-81cb6667b6b2",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            },
+            "string": "טקסט <&> 🙂"
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.freeform.CRLAddStickyNoteToBoardIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "CRLAddStickyNoteToBoardIntent",
+              "BundleIdentifier": "com.apple.freeform",
+              "Name": "Freeform",
+              "TeamIdentifier": "0000000000"
+            },
+            "CustomOutputName": "sticky",
+            "UUID": "822f5113-a216-4a6d-9b73-0cb2342bf6af",
+            "board": {
+              "Value": {
+                "OutputName": "annotated",
+                "OutputUUID": "c400fbe8-0e07-4c2d-8c14-6d20b347a6ec",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            },
+            "string": "פתק"
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.freeform.CRLAddItemToBoardIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "CRLAddItemToBoardIntent",
+              "BundleIdentifier": "com.apple.freeform",
+              "Name": "Freeform",
+              "TeamIdentifier": "0000000000"
+            },
+            "CustomOutputName": "item",
+            "UUID": "4858aebe-11d1-4b0e-97e5-b139a4c53664",
+            "itemType": "textBox",
+            "mediaItems": [],
+            "target": {
+              "Value": {
+                "OutputName": "sticky",
+                "OutputUUID": "822f5113-a216-4a6d-9b73-0cb2342bf6af",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            },
+            "text": "פריט",
+            "url": "https://example.invalid/item"
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.freeform.CRLInsertShapeToBoardIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "CRLInsertShapeToBoardIntent",
+              "BundleIdentifier": "com.apple.freeform",
+              "Name": "Freeform",
+              "TeamIdentifier": "0000000000"
+            },
+            "CustomOutputName": "shape",
+            "UUID": "63b257b9-5f5f-4f95-a736-896577782356",
+            "board": {
+              "Value": {
+                "OutputName": "item",
+                "OutputUUID": "4858aebe-11d1-4b0e-97e5-b139a4c53664",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            },
+            "shapes": {
+              "identifier": "triangle",
+              "value": "triangle"
+            },
+            "string": "צורה"
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.freeform.CRLInsertURLToBoardIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "CRLInsertURLToBoardIntent",
+              "BundleIdentifier": "com.apple.freeform",
+              "Name": "Freeform",
+              "TeamIdentifier": "0000000000"
+            },
+            "CustomOutputName": "linked",
+            "UUID": "574e1b4a-5004-42e3-9c58-8ec03f4ce8e9",
+            "board": {
+              "Value": {
+                "OutputName": "shape",
+                "OutputUUID": "63b257b9-5f5f-4f95-a736-896577782356",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            },
+            "url": "https://example.invalid/board?q=%D7%90"
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.freeform.CRLInsertFilesToBoardIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "CRLInsertFilesToBoardIntent",
+              "BundleIdentifier": "com.apple.freeform",
+              "Name": "Freeform",
+              "TeamIdentifier": "0000000000"
+            },
+            "CustomOutputName": "files",
+            "UUID": "ee890cce-1d50-4038-8f60-f26e4de17389",
+            "board": {
+              "Value": {
+                "OutputName": "linked",
+                "OutputUUID": "574e1b4a-5004-42e3-9c58-8ec03f4ce8e9",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            },
+            "files": {
+              "Value": {
+                "Type": "ExtensionInput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            }
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.freeform.CRLInsertPhotosToBoardIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "CRLInsertPhotosToBoardIntent",
+              "BundleIdentifier": "com.apple.freeform",
+              "Name": "Freeform",
+              "TeamIdentifier": "0000000000"
+            },
+            "CustomOutputName": "photos",
+            "UUID": "9b744cb9-abb1-4f6f-a47b-4f8aa402fb1a",
+            "board": {
+              "Value": {
+                "OutputName": "files",
+                "OutputUUID": "ee890cce-1d50-4038-8f60-f26e4de17389",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            },
+            "images": {
+              "Value": {
+                "Type": "ExtensionInput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            }
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.freeform.CRLChangeBoardCanvasGridIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "CRLChangeBoardCanvasGridIntent",
+              "BundleIdentifier": "com.apple.freeform",
+              "Name": "Freeform",
+              "TeamIdentifier": "0000000000"
+            },
+            "CustomOutputName": "grid",
+            "UUID": "bf9ccfb2-2f09-4c25-95d7-0c5e71bda4db",
+            "entity": {
+              "Value": {
+                "OutputName": "photos",
+                "OutputUUID": "9b744cb9-abb1-4f6f-a47b-4f8aa402fb1a",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            },
+            "operation": "show"
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.freeform.CRLChangeBoardObjectConnectorsIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "CRLChangeBoardObjectConnectorsIntent",
+              "BundleIdentifier": "com.apple.freeform",
+              "Name": "Freeform",
+              "TeamIdentifier": "0000000000"
+            },
+            "CustomOutputName": "connectors",
+            "UUID": "ac3fbfd4-aef8-43dc-9378-56d5fb629803",
+            "entity": {
+              "Value": {
+                "OutputName": "grid",
+                "OutputUUID": "bf9ccfb2-2f09-4c25-95d7-0c5e71bda4db",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            },
+            "operation": "hide"
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.freeform.CRLFavoriteBoardIntent_v2",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "CRLFavoriteBoardIntent_v2",
+              "BundleIdentifier": "com.apple.freeform",
+              "Name": "Freeform",
+              "TeamIdentifier": "0000000000"
+            },
+            "UUID": "fcc63c9b-c1b9-4440-bd39-b8d35345279e",
+            "entity": {
+              "Value": {
+                "OutputName": "connectors",
+                "OutputUUID": "ac3fbfd4-aef8-43dc-9378-56d5fb629803",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            },
+            "operation": "favorite"
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.freeform.CRLOpenBoardIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "CRLOpenBoardIntent",
+              "BundleIdentifier": "com.apple.freeform",
+              "Name": "Freeform",
+              "TeamIdentifier": "0000000000"
+            },
+            "UUID": "adb84b25-bbce-4f87-bb83-d4be11a32fe4",
+            "target": {
+              "Value": {
+                "OutputName": "connectors",
+                "OutputUUID": "ac3fbfd4-aef8-43dc-9378-56d5fb629803",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            }
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.freeform.CRLDeleteBoardIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "CRLDeleteBoardIntent",
+              "BundleIdentifier": "com.apple.freeform",
+              "Name": "Freeform",
+              "TeamIdentifier": "0000000000"
+            },
+            "UUID": "f9d20cea-947b-4eaa-8d6d-de2204332f14",
+            "entities": {
+              "Value": {
+                "Type": "ExtensionInput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            }
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.freeform.CRLiOSCreateBoardIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "CRLiOSCreateBoardIntent",
+              "BundleIdentifier": "com.apple.freeform",
+              "Name": "Freeform",
+              "TeamIdentifier": "0000000000"
+            },
+            "UUID": "9dd2803a-b28c-431c-9ab4-2e4cbae2ffdc"
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.freeform.CRLiOSOpenBoardIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "CRLiOSOpenBoardIntent",
+              "BundleIdentifier": "com.apple.freeform",
+              "Name": "Freeform",
+              "TeamIdentifier": "0000000000"
+            },
+            "UUID": "b5432240-e9d9-44ef-aa91-f236f2124486",
+            "board": {
+              "Value": {
+                "Type": "ExtensionInput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            }
+          }
+        }
+      ],
+      "actionCount": 16,
+      "nativeEnumGatesOpen": 19,
+      "acceptedDeliveryCommit": "90e73ad642cfa55e60538b9f5891f12bd23bccc3",
+      "originalCLIReceiptSHA256": "bc78b25545d2b63961a22bc68e6867c7591f6e30913fdef1d698b3c6ba75cb2b",
+      "originalCLISourcePinsSHA256": "5995b77a30f2424e2577b35d92bd19d4d71e1dd05661b5f60820ba5efa44caa2"
+    },
+    "preview": {
+      "shortcutSHA256": "753b0a203d3109f37d73cdc8da66fd53a7f9d99374c7327edc23899a61aa996e",
+      "shortcutBytes": 16032,
+      "actions": [
+        {
+          "WFWorkflowActionIdentifier": "com.apple.Preview.OpenIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "OpenIntent",
+              "BundleIdentifier": "com.apple.Preview",
+              "Name": "Preview",
+              "TeamIdentifier": "0000000000"
+            },
+            "CustomOutputName": "documents",
+            "UUID": "80a20ab8-d0a0-4cba-abf3-152e4b4d538b",
+            "files": {
+              "Value": {
+                "Type": "ExtensionInput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            }
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.Preview.AutoEnhanceIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "AutoEnhanceIntent",
+              "BundleIdentifier": "com.apple.Preview",
+              "Name": "Preview",
+              "TeamIdentifier": "0000000000"
+            },
+            "CustomOutputName": "enhanced",
+            "UUID": "1609636d-8805-44b0-885b-f8070ccef2e6",
+            "target": {
+              "Value": {
+                "OutputName": "documents",
+                "OutputUUID": "80a20ab8-d0a0-4cba-abf3-152e4b4d538b",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            }
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.Preview.FlipIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "FlipIntent",
+              "BundleIdentifier": "com.apple.Preview",
+              "Name": "Preview",
+              "TeamIdentifier": "0000000000"
+            },
+            "CustomOutputName": "flipped",
+            "UUID": "a385509c-5722-4850-8630-cc88a36262be",
+            "documents": {
+              "Value": {
+                "OutputName": "enhanced",
+                "OutputUUID": "1609636d-8805-44b0-885b-f8070ccef2e6",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            },
+            "horizontally": true
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.Preview.ResizeIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "ResizeIntent",
+              "BundleIdentifier": "com.apple.Preview",
+              "Name": "Preview",
+              "TeamIdentifier": "0000000000"
+            },
+            "CustomOutputName": "resized",
+            "UUID": "2b8a5183-a12d-41bb-8abf-298b87cab42e",
+            "documents": {
+              "Value": {
+                "OutputName": "flipped",
+                "OutputUUID": "a385509c-5722-4850-8630-cc88a36262be",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            },
+            "height": 480.0,
+            "width": 640.5
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.Preview.RotateIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "RotateIntent",
+              "BundleIdentifier": "com.apple.Preview",
+              "Name": "Preview",
+              "TeamIdentifier": "0000000000"
+            },
+            "CustomOutputName": "rotated",
+            "UUID": "0d8b6a36-8406-4013-9d4c-3058079c7025",
+            "documents": {
+              "Value": {
+                "OutputName": "resized",
+                "OutputUUID": "2b8a5183-a12d-41bb-8abf-298b87cab42e",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            },
+            "isClockwise": false
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.Preview.RemoveBackgroundIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "RemoveBackgroundIntent",
+              "BundleIdentifier": "com.apple.Preview",
+              "Name": "Preview",
+              "TeamIdentifier": "0000000000"
+            },
+            "CustomOutputName": "withoutBackground",
+            "UUID": "3868c385-d904-4275-a8b8-6c650d34069f",
+            "documents": {
+              "Value": {
+                "OutputName": "rotated",
+                "OutputUUID": "0d8b6a36-8406-4013-9d4c-3058079c7025",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            }
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.Preview.SaveIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "SaveIntent",
+              "BundleIdentifier": "com.apple.Preview",
+              "Name": "Preview",
+              "TeamIdentifier": "0000000000"
+            },
+            "CustomOutputName": "saved",
+            "UUID": "776a1918-6039-4e2b-aeb7-3ae379d2a6e2",
+            "documents": {
+              "Value": {
+                "OutputName": "withoutBackground",
+                "OutputUUID": "3868c385-d904-4275-a8b8-6c650d34069f",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            }
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.Preview.ExportIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "ExportIntent",
+              "BundleIdentifier": "com.apple.Preview",
+              "Name": "Preview",
+              "TeamIdentifier": "0000000000"
+            },
+            "CustomOutputName": "exportedFiles",
+            "UUID": "e624fe36-d459-40d8-887a-184810ef4764",
+            "documents": {
+              "Value": {
+                "OutputName": "saved",
+                "OutputUUID": "776a1918-6039-4e2b-aeb7-3ae379d2a6e2",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            },
+            "folder": {
+              "Value": {
+                "Type": "ExtensionInput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            },
+            "overwriteIfExists": false,
+            "type": "pdf"
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.Preview.GetPagesIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "GetPagesIntent",
+              "BundleIdentifier": "com.apple.Preview",
+              "Name": "Preview",
+              "TeamIdentifier": "0000000000"
+            },
+            "CustomOutputName": "pages",
+            "UUID": "7966d5b6-f815-482d-84c8-9d5cf658c0a9",
+            "documents": {
+              "Value": {
+                "OutputName": "saved",
+                "OutputUUID": "776a1918-6039-4e2b-aeb7-3ae379d2a6e2",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            },
+            "pageSelector": "specific",
+            "pages": [
+              "1",
+              "3"
+            ]
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.Preview.BookmarkIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "BookmarkIntent",
+              "BundleIdentifier": "com.apple.Preview",
+              "Name": "Preview",
+              "TeamIdentifier": "0000000000"
+            },
+            "CustomOutputName": "bookmarked",
+            "UUID": "184db7e7-a02e-46ed-b08d-4f20fabfcb34",
+            "pages": {
+              "Value": {
+                "OutputName": "pages",
+                "OutputUUID": "7966d5b6-f815-482d-84c8-9d5cf658c0a9",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            }
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.Preview.RotatePageIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "RotatePageIntent",
+              "BundleIdentifier": "com.apple.Preview",
+              "Name": "Preview",
+              "TeamIdentifier": "0000000000"
+            },
+            "CustomOutputName": "rotatedPages",
+            "UUID": "52147ff3-63fc-47bd-a30a-a945cdd24cbb",
+            "isClockwise": true,
+            "pages": {
+              "Value": {
+                "OutputName": "bookmarked",
+                "OutputUUID": "184db7e7-a02e-46ed-b08d-4f20fabfcb34",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            }
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.Preview.RevealPageIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "RevealPageIntent",
+              "BundleIdentifier": "com.apple.Preview",
+              "Name": "Preview",
+              "TeamIdentifier": "0000000000"
+            },
+            "CustomOutputName": "insertionPage",
+            "UUID": "3f6ed59f-43b9-4773-8411-0c4335906b07",
+            "target": {
+              "Value": {
+                "Type": "ExtensionInput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            }
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.Preview.InsertPageIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "InsertPageIntent",
+              "BundleIdentifier": "com.apple.Preview",
+              "Name": "Preview",
+              "TeamIdentifier": "0000000000"
+            },
+            "UUID": "44d877ba-0619-416b-848e-3ffdc91a22cd",
+            "files": {
+              "Value": {
+                "OutputName": "exportedFiles",
+                "OutputUUID": "e624fe36-d459-40d8-887a-184810ef4764",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            },
+            "isAfter": true,
+            "page": {
+              "Value": {
+                "OutputName": "insertionPage",
+                "OutputUUID": "3f6ed59f-43b9-4773-8411-0c4335906b07",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            }
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.Preview.RevealDocumentIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "RevealDocumentIntent",
+              "BundleIdentifier": "com.apple.Preview",
+              "Name": "Preview",
+              "TeamIdentifier": "0000000000"
+            },
+            "CustomOutputName": "revealedDocument",
+            "UUID": "294a10d5-1ceb-40c4-b338-18c1bd53a8ea",
+            "target": {
+              "Value": {
+                "Type": "ExtensionInput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            }
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.Preview.SearchIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "SearchIntent",
+              "BundleIdentifier": "com.apple.Preview",
+              "Name": "Preview",
+              "TeamIdentifier": "0000000000"
+            },
+            "UUID": "bea5c177-e3fa-426c-a031-b6e75d6d8d6a",
+            "criteria": "Cherri — דוגמה <&> 🙂",
+            "documents": {
+              "Value": {
+                "OutputName": "saved",
+                "OutputUUID": "776a1918-6039-4e2b-aeb7-3ae379d2a6e2",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            }
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.Preview.DeletePageIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "DeletePageIntent",
+              "BundleIdentifier": "com.apple.Preview",
+              "Name": "Preview",
+              "TeamIdentifier": "0000000000"
+            },
+            "UUID": "67c19580-e751-44b6-b1bb-83c3179a33b0",
+            "entities": {
+              "Value": {
+                "OutputName": "rotatedPages",
+                "OutputUUID": "52147ff3-63fc-47bd-a30a-a945cdd24cbb",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            }
+          }
+        },
+        {
+          "WFWorkflowActionIdentifier": "com.apple.Preview.CloseIntent",
+          "WFWorkflowActionParameters": {
+            "AppIntentDescriptor": {
+              "AppIntentIdentifier": "CloseIntent",
+              "BundleIdentifier": "com.apple.Preview",
+              "Name": "Preview",
+              "TeamIdentifier": "0000000000"
+            },
+            "UUID": "197bb4f5-97bb-45be-a717-18b6be0d36bd",
+            "documents": {
+              "Value": {
+                "OutputName": "saved",
+                "OutputUUID": "776a1918-6039-4e2b-aeb7-3ae379d2a6e2",
+                "Type": "ActionOutput"
+              },
+              "WFSerializationType": "WFTextTokenAttachment"
+            }
+          }
+        }
+      ],
+      "actionCount": 17,
+      "nativeEnumGatesOpen": 12,
+      "acceptedDeliveryCommit": "8bc8278955738194d739ed52d437420a4561dcb4",
+      "originalCLIReceiptSHA256": "0114a6f9ff563b4735e30538d4b5f0bc524167366f02bdbf43eef898212cfa6d",
+      "originalCLISourcePinsSHA256": "7329281261af047785891b7133d5c24554c14df840923badb769dcb8e723a6d5"
+    }
+  }
+}
