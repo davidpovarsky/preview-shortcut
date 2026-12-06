@@ -71,3 +71,5 @@ Older completed/superseded items that still have historical value.
 
 - Actual original compiler a3b2e5a6 output revealed two shared renderer gaps: an unnamed ActionOutput displayed undefined, and the explicit Type=Variable conditional input wrapper was rendered raw. Keep the exact original source/output fixture; fix only value.ts label fallback and strict known wrapper recognition.
 - Preserve authored labels and all unknown/mismatched wrapper data. Original If/Date implementation, source maps, catalog, reference-index and panel behavior remain unchanged. The new packed-browser causal checks and site consumption qualify this delta; original compiler/native execution and older broad component cohorts are separate evidence.
+
+- The same actual packed case also exposed lost inline-reference navigation: renderActionHeader serialized its live child nodes. Preserve the identical item-title markup using the original nodes so the existing scoped pointer/keyboard listener survives. Retain the failed7909305a and unique-target diagnosticd464eccd; no replacement navigation engine.
