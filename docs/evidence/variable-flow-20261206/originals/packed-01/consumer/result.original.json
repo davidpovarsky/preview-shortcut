@@ -1,0 +1,102 @@
+{
+  "schema": "preview-variable-flow-packed-consumer/1",
+  "startedUTC": "2026-12-06T01:01:27.470Z",
+  "producerSHA256": "d4da61f2d336de28c0796be47522f0a221207089527ee93956704b3f9517da9b",
+  "targetsBefore": {
+    "manifest": {
+      "path": "package.json",
+      "sha256": "52d16b5310a97c8d0a5650204199e4e20885e17b91fa05d0b6918a9dd129e3b3"
+    },
+    "entry": {
+      "path": "./dist/main.mjs",
+      "sha256": "589c9358d816a5ba697337731097e84fe4da261389b06cbdd41476c0d32696f3"
+    },
+    "css": {
+      "path": "./dist/main.css",
+      "sha256": "433b57c50d852a8214e63a7c540b8277ce3bd34fa3adfb1e2f510effa34cbf3f"
+    },
+    "types": {
+      "path": "./dist/main.d.ts",
+      "sha256": "f24ba933794c89386e0985d1fc27bec2a5c96d56a0e887298d1b074cfd33cd8e"
+    },
+    "flowTypes": {
+      "path": "dist/variable-flow.d.ts",
+      "sha256": "cd22046987d5bec901c705e6dd10b79700292d98dd95604dcd2f146761be08e9"
+    },
+    "panelTypes": {
+      "path": "dist/variable-flow-panel.d.ts",
+      "sha256": "0811bbf27dea77ac323c47a1dde2d9b306b1c5d1f5322ac55e05eedfa3199d49"
+    }
+  },
+  "cases": [
+    {
+      "id": "packed-flow/declared-export-branch-alternatives-and-read-before-write",
+      "status": "PASS",
+      "join": [
+        2,
+        4
+      ],
+      "branchWrites": [
+        0
+      ]
+    },
+    {
+      "id": "packed-flow/scoped-keyboard-navigation-and-preserved-expansion",
+      "status": "PASS",
+      "actual": {
+        "index": "0",
+        "root": "preview-a",
+        "otherOpen": "true",
+        "identity": true,
+        "unchanged": true
+      }
+    },
+    {
+      "id": "packed-flow/loop-backedge-hebrew-and-shipped-narrow-css",
+      "status": "PASS",
+      "loopWrites": [
+        0,
+        3
+      ],
+      "widths": {
+        "scroll": 326,
+        "client": 326
+      }
+    },
+    {
+      "id": "packed-flow/malformed-groups-refuse-guesses-and-types-are-shipped",
+      "status": "PASS"
+    }
+  ],
+  "pageErrors": [],
+  "status": "PASS_PACKED_CONSUMER",
+  "browserVersion": "156.0.8078.4",
+  "targetsAfter": {
+    "manifest": {
+      "path": "package.json",
+      "sha256": "52d16b5310a97c8d0a5650204199e4e20885e17b91fa05d0b6918a9dd129e3b3"
+    },
+    "entry": {
+      "path": "./dist/main.mjs",
+      "sha256": "589c9358d816a5ba697337731097e84fe4da261389b06cbdd41476c0d32696f3"
+    },
+    "css": {
+      "path": "./dist/main.css",
+      "sha256": "433b57c50d852a8214e63a7c540b8277ce3bd34fa3adfb1e2f510effa34cbf3f"
+    },
+    "types": {
+      "path": "./dist/main.d.ts",
+      "sha256": "f24ba933794c89386e0985d1fc27bec2a5c96d56a0e887298d1b074cfd33cd8e"
+    },
+    "flowTypes": {
+      "path": "dist/variable-flow.d.ts",
+      "sha256": "cd22046987d5bec901c705e6dd10b79700292d98dd95604dcd2f146761be08e9"
+    },
+    "panelTypes": {
+      "path": "dist/variable-flow-panel.d.ts",
+      "sha256": "0811bbf27dea77ac323c47a1dde2d9b306b1c5d1f5322ac55e05eedfa3199d49"
+    }
+  },
+  "targetsUnchanged": true,
+  "finishedUTC": "2026-12-06T01:01:30.425Z"
+}

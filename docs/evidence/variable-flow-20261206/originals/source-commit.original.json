@@ -1,0 +1,103 @@
+{
+  "schema": "preview-variable-flow-source-commit/1",
+  "at": "2026-12-06T01:04:09.987471+00:00",
+  "base": "19de4b4c8af8e9a337f42ca05a096f5178c9c930",
+  "sourceCommit": "2942b22e8f4b0c5bc36eddf20396fc3267871bd5",
+  "branch": "next/preview-variable-flow-4343abda",
+  "members": {
+    "src/variable-flow.ts": {
+      "bytes": 13071,
+      "sha256": "9f460a580f67e9154785755396648b8a4308ab70c0f3d85abc5db2011192f181"
+    },
+    "src/variable-flow-panel.ts": {
+      "bytes": 8415,
+      "sha256": "11884fbad0a2a4acf9db3913c1522ecb363c79a6240f9dab22d521d14b2a7134"
+    },
+    "src/render.ts": {
+      "bytes": 39741,
+      "sha256": "f6626b41486ac5d850a19babcf89000ff148d3c82b9aa53d0e40169a4d79a72a"
+    },
+    "src/style.css": {
+      "bytes": 22745,
+      "sha256": "9e11a3f0522be781886e49b73caceb30cde702ad94b1b9a4d9ae75413a6be1e5"
+    },
+    "test/browser-variable-flow.mjs": {
+      "bytes": 23330,
+      "sha256": "c4b051519b5ce5531bbc8c20fbbc830ac2a55f51c8553f7a89f07238141f4ca8"
+    },
+    "docs/variable-flow.md": {
+      "bytes": 5976,
+      "sha256": "2888979a362afc7b6d46371cfa24fae90f718b177b1c498f15e3339f815fe14c"
+    }
+  },
+  "protectedAndTestInputs": {
+    "src/variable-flow.ts": "9f460a580f67e9154785755396648b8a4308ab70c0f3d85abc5db2011192f181",
+    "src/variable-flow-panel.ts": "11884fbad0a2a4acf9db3913c1522ecb363c79a6240f9dab22d521d14b2a7134",
+    "src/render.ts": "f6626b41486ac5d850a19babcf89000ff148d3c82b9aa53d0e40169a4d79a72a",
+    "src/style.css": "9e11a3f0522be781886e49b73caceb30cde702ad94b1b9a4d9ae75413a6be1e5",
+    "src/actions/if-otherwise.ts": "f2514f0b0992d532cfdb7e5276aea17a6e4b848bd6cc4d4e367e9df897ecb52a",
+    "src/action-layout.ts": "6bddf203506e1ba518ddf9f75198268b5a6e8b4735acbd74ef3068b74d163fd2",
+    "src/reference-index.ts": "941451bef9f4c6fc334fd817690fc26e45c6e7ce716a9a7929cbcb2d73c8b218",
+    "src/reference-panel.ts": "0f9260e59267e4cfe38f5b758662b244ce02f08280463e76c38c6d9f8625e457",
+    "src/main.ts": "2f14793b485afba81d30dcc70b739c3c5531c9a7e38217733f70bb45d5e61ee1",
+    "src/shortcut-input.ts": "03997f0c3fa1aacc4599ae1bdc5862e7c25b35e0f6818a218067f86fa74af4d6",
+    "test/browser-variable-flow.mjs": "c4b051519b5ce5531bbc8c20fbbc830ac2a55f51c8553f7a89f07238141f4ca8"
+  },
+  "peerReceiptSHA256": "8bb1638aa467a721c18215f2379d2d84d18872b798f16d47cb36c2cffc78ebba",
+  "commands": [
+    {
+      "args": [
+        "git",
+        "add",
+        "--",
+        "src/variable-flow.ts",
+        "src/variable-flow-panel.ts",
+        "src/render.ts",
+        "src/style.css",
+        "test/browser-variable-flow.mjs",
+        "docs/variable-flow.md"
+      ],
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "git",
+        "diff",
+        "--cached",
+        "--check"
+      ],
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "git",
+        "-c",
+        "user.name=GPT-6 Astra Pro",
+        "-c",
+        "user.email=noreply@openai.com",
+        "commit",
+        "-m",
+        "Show possible named-variable writes across control groups",
+        "-m",
+        "The Variables panel listed named writes and reads without relating each use to preceding writes. Add a bounded, conservative read-only flow explorer using the existing reference inventory and canonical group layout. Preserve exact names, paths and action indices; make branch, loop, unassigned and dynamic-target uncertainty explicit. Add scoped keyboard navigation and narrow RTL presentation.\n\nAsana: 1221196791552961\nConversation: conv-4343abda95674a4aa2f067e7634dc8af\n\nCo-authored-by: GPT-6 Astra Pro <noreply@openai.com>"
+      ],
+      "exitCode": 0,
+      "stdout": "[next/preview-variable-flow-4343abda 2942b22] Show possible named-variable writes across control groups\n 6 files changed, 768 insertions(+), 1 deletion(-)\n create mode 100644 docs/variable-flow.md\n create mode 100644 src/variable-flow-panel.ts\n create mode 100644 src/variable-flow.ts\n create mode 100644 test/browser-variable-flow.mjs\n",
+      "stderr": ""
+    }
+  ],
+  "status": {
+    "args": [
+      "git",
+      "status",
+      "--short"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+}

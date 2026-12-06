@@ -1,0 +1,28 @@
+{
+  "schema": "preview-variable-flow-candidate-controller/1",
+  "startedUTC": "2026-12-06T00:54:06.098432+00:00",
+  "finishedUTC": "2026-12-06T00:54:27.713675+00:00",
+  "commands": [
+    {
+      "name": "build",
+      "command": [
+        "/opt/homebrew/bin/npm",
+        "run",
+        "build"
+      ],
+      "exitCode": 0,
+      "stdoutSHA256": "bc244898d0243227003abff71b5a18b3a4e4324ae66ba60fae7ebad18498e3e5",
+      "stderrSHA256": "7183c5772ce22dd4f13fdb16379a92dc495c2ea5ee035e7e5a3856f01ceedb48"
+    },
+    {
+      "name": "browser",
+      "command": [
+        "/opt/homebrew/bin/node",
+        "/Users/m1/builds/cherri-next-preview-variable-flow-4343abda/source/test/browser-variable-flow.mjs"
+      ],
+      "exitCode": 1,
+      "stdoutSHA256": "f43d27e63c58ac13cd9bb95ea0dca678f631c109e71d465ea3d26b404600bd23",
+      "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

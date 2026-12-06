@@ -1,0 +1,11 @@
+{
+  "base": "19de4b4c8af8e9a337f42ca05a096f5178c9c930",
+  "hashes": {
+    "src/variable-flow.ts": "9f460a580f67e9154785755396648b8a4308ab70c0f3d85abc5db2011192f181",
+    "src/variable-flow-panel.ts": "11884fbad0a2a4acf9db3913c1522ecb363c79a6240f9dab22d521d14b2a7134",
+    "src/render.ts": "f6626b41486ac5d850a19babcf89000ff148d3c82b9aa53d0e40169a4d79a72a",
+    "src/style.css": "9e11a3f0522be781886e49b73caceb30cde702ad94b1b9a4d9ae75413a6be1e5",
+    "test/browser-variable-flow.mjs": "cd3cea962f9ac98db3fd0ca3fddb0fac8e8d6778f3dcc253bd1efc16bce9c3a6"
+  },
+  "testWaitAdjustment": "Await asynchronous native details toggle content; original baseline test source retained."
+}

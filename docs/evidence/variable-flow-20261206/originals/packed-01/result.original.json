@@ -1,0 +1,16 @@
+{
+  "schema": "preview-variable-flow-package-consumer-controller/1",
+  "at": "2026-12-06T01:01:30.437134+00:00",
+  "packageReceiptSHA256": "c808621badc92883bf83971eadc78939a729bd4ab2db6856fc8cdd35d761e349",
+  "command": [
+    "/opt/homebrew/bin/node",
+    "/Users/m1/builds/cherri-next-preview-variable-flow-4343abda/tools/packed-consumer.mjs"
+  ],
+  "exitCode": 0,
+  "stdoutSHA256": "41adf0c64c9a9000bb8872f5bc9f45c52f47b2ef1d0cff0ef2e5a89f8fe5a0e0",
+  "stderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "sourceUnchanged": true,
+  "archiveUnchanged": true,
+  "packReplay": false,
+  "buildReplayByRecovery": false
+}

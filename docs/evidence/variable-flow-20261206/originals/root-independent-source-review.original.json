@@ -1,0 +1,73 @@
+{
+  "schema": "cherri-next-independent-source-peer/1",
+  "utc": "2026-12-06T01:02:25.669321+00:00",
+  "reviewer": "agent-4d23f274d98447498018dd5e4b04da69",
+  "conversation": "conv-4343abda95674a4aa2f067e7634dc8af",
+  "decision": "APPROVED_SCOPED_SOURCE_AND_RETAINED_BROWSER_EVIDENCE; final packed-export qualification remains separate",
+  "base": "19de4b4c8af8e9a337f42ca05a096f5178c9c930",
+  "sourcePins": {
+    "src/variable-flow.ts": "9f460a580f67e9154785755396648b8a4308ab70c0f3d85abc5db2011192f181",
+    "src/variable-flow-panel.ts": "11884fbad0a2a4acf9db3913c1522ecb363c79a6240f9dab22d521d14b2a7134",
+    "src/render.ts": "f6626b41486ac5d850a19babcf89000ff148d3c82b9aa53d0e40169a4d79a72a",
+    "src/style.css": "9e11a3f0522be781886e49b73caceb30cde702ad94b1b9a4d9ae75413a6be1e5",
+    "src/actions/if-otherwise.ts": "f2514f0b0992d532cfdb7e5276aea17a6e4b848bd6cc4d4e367e9df897ecb52a",
+    "src/action-layout.ts": "6bddf203506e1ba518ddf9f75198268b5a6e8b4735acbd74ef3068b74d163fd2",
+    "src/reference-index.ts": "941451bef9f4c6fc334fd817690fc26e45c6e7ce716a9a7929cbcb2d73c8b218",
+    "src/reference-panel.ts": "0f9260e59267e4cfe38f5b758662b244ce02f08280463e76c38c6d9f8625e457",
+    "test/browser-variable-flow.mjs": "c4b051519b5ce5531bbc8c20fbbc830ac2a55f51c8553f7a89f07238141f4ca8"
+  },
+  "originalReceipts": {
+    "baseline-01": {
+      "path": "/Users/m1/builds/cherri-next-preview-variable-flow-4343abda/evidence/baseline-01/browser/result.original.json",
+      "sha256": "0a8598e67011840546d8d82489e8debb0a800c2e9852d7e70efac1a5f405545c",
+      "pass": 0,
+      "fail": 1,
+      "testSHA256": "6ebedbedf9a06ca4a0d1b89b4bf86cbce1ccef2a9ef808023406c7b47fd8f075"
+    },
+    "candidate-01": {
+      "path": "/Users/m1/builds/cherri-next-preview-variable-flow-4343abda/evidence/candidate-01/browser/result.original.json",
+      "sha256": "e375c148d9e1c91fbae4868549a04ce4be7db4da42a449774bfdddd7190acbda",
+      "pass": 12,
+      "fail": 1,
+      "testSHA256": "cd3cea962f9ac98db3fd0ca3fddb0fac8e8d6778f3dcc253bd1efc16bce9c3a6"
+    },
+    "candidate-02-delta": {
+      "path": "/Users/m1/builds/cherri-next-preview-variable-flow-4343abda/evidence/candidate-02-delta/browser/result.original.json",
+      "sha256": "70db26c62bf1e83dae9b4080f4e1c8ecea72f1237710b4de33483f3a74022d28",
+      "pass": 2,
+      "fail": 0,
+      "testSHA256": "c4b051519b5ce5531bbc8c20fbbc830ac2a55f51c8553f7a89f07238141f4ca8"
+    }
+  },
+  "acceptedDistinctBrowserCases": [
+    "control/variables-disabled-preserves-original-cards-and-data",
+    "flow/bounds-report-uninspected-work-and-lazy-use-pages",
+    "flow/delta-candidate-budget-and-variable-bounds-refuse-partial-results",
+    "flow/dynamic-write-target-and-opaque-values-remain-unknown",
+    "flow/exact-names-and-use-before-future-write",
+    "flow/hebrew-rtl-narrow-safe-labels-and-nested-root-navigation",
+    "flow/if-else-joins-without-cross-branch-contamination",
+    "flow/if-without-otherwise-retains-unassigned-and-prior-paths",
+    "flow/malformed-and-unsupported-groups-refuse-guessed-writes",
+    "flow/menu-branches-empty-choice-and-exact-join",
+    "flow/nested-repeat-each-keeps-outer-branch-exit",
+    "flow/repeat-carried-write-zero-iteration-and-read-before-write",
+    "flow/repeated-paths-duplicate-uuids-and-two-preview-keyboard-navigation",
+    "flow/sequential-last-write-and-input-before-same-action-write"
+  ],
+  "reviewerExecutions": 0,
+  "reviewed": [
+    "Read complete flow analyzer/panel, final browser driver, docs, canonical layout and exact render/CSS diff. Existing render changes are only import plus Variables child; scoped CSS append.",
+    "If/Otherwise and each Menu body have separate successor edges; empty arms and nested loop/branch boundaries remain explicit. Reverse traversal starts before the use action, stops at exact Set/Add writes and retains unknown dynamic targets plus earlier paths.",
+    "Repeat header inputs are entry-only; zero-iteration and backedge possibilities are included without evaluating counts or predicates. Malformed/unsupported marker layouts refuse all flow results.",
+    "All limits fail closed without partial candidate success:4096actions/128names/1024uses/200000visitedstates/128known or unknown writes. Original bounds receipts prove exact200000,368limited uses and129candidate refusal.",
+    "Names retain case/Unicode composition; paths/typed references and duplicate-UUID handling remain from untouched inventory. Data identity/content/cardindices/form-submit guards ran in each completed browser case.",
+    "Native details/summary keyboard controls, lazy50use pages, safely rendered bdi/textContent labels, scoped existing navigation and two/nested preview state were inspected. New test adds no force click or overlay/source mutation."
+  ],
+  "limits": [
+    "This is a static possible-last-write model, not values, definite assignment, actual Shortcuts execution or complete value provenance; Add retains earlier contents. Ordinary early exits, cancellation and external effects are deliberately overapproximated and documented.",
+    "Candidate01's nested RTL pointer-interception remains an actual retained failure. Candidate02 proves keyboard focus+Enter continuation with the same navigation/state assertions; it does not prove a pointer-overlay repair.",
+    "14 accepted distinct identities are an incremental union of12PASS and2PASS, not one all14 green run. Reviewer did not rerun tests.",
+    "This peer does not claim original193 suite, Apple runtime, whole-product integration or packed consumer acceptance."
+  ]
+}

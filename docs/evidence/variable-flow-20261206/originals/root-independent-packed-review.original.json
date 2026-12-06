@@ -1,0 +1,97 @@
+{
+  "schema": "cherri-next-packed-consumer-independent-peer/1",
+  "utc": "2026-12-06T01:06:46.009458+00:00",
+  "reviewer": "agent-4d23f274d98447498018dd5e4b04da69",
+  "sourceReviewSHA256": "8bb1638aa467a721c18215f2379d2d84d18872b798f16d47cb36c2cffc78ebba",
+  "decision": "APPROVED_DECLARED_PACKED_EXPORT_CONSUMER_EVIDENCE",
+  "receiptSHA256": "371c902b27fc190506204f0d929f9ff86c4aa3a9228d33191ccdbb540f95e4cb",
+  "producerSHA256": "d4da61f2d336de28c0796be47522f0a221207089527ee93956704b3f9517da9b",
+  "archiveSHA256": "16d59b77958e095e17414f2f512fb4139e7ef3bb28d74de724b1b4dc3006cf99",
+  "archiveBytes": 2400069,
+  "archiveMembers": 101,
+  "exportedTargetPins": {
+    "manifest": {
+      "path": "package.json",
+      "sha256": "52d16b5310a97c8d0a5650204199e4e20885e17b91fa05d0b6918a9dd129e3b3"
+    },
+    "entry": {
+      "path": "./dist/main.mjs",
+      "sha256": "589c9358d816a5ba697337731097e84fe4da261389b06cbdd41476c0d32696f3"
+    },
+    "css": {
+      "path": "./dist/main.css",
+      "sha256": "433b57c50d852a8214e63a7c540b8277ce3bd34fa3adfb1e2f510effa34cbf3f"
+    },
+    "types": {
+      "path": "./dist/main.d.ts",
+      "sha256": "f24ba933794c89386e0985d1fc27bec2a5c96d56a0e887298d1b074cfd33cd8e"
+    },
+    "flowTypes": {
+      "path": "dist/variable-flow.d.ts",
+      "sha256": "cd22046987d5bec901c705e6dd10b79700292d98dd95604dcd2f146761be08e9"
+    },
+    "panelTypes": {
+      "path": "dist/variable-flow-panel.d.ts",
+      "sha256": "0811bbf27dea77ac323c47a1dde2d9b306b1c5d1f5322ac55e05eedfa3199d49"
+    }
+  },
+  "independentlyReadBackTargets": [
+    "manifest",
+    "entry",
+    "css",
+    "types",
+    "flowTypes",
+    "panelTypes"
+  ],
+  "actualCases": [
+    {
+      "id": "packed-flow/declared-export-branch-alternatives-and-read-before-write",
+      "status": "PASS",
+      "join": [
+        2,
+        4
+      ],
+      "branchWrites": [
+        0
+      ]
+    },
+    {
+      "id": "packed-flow/scoped-keyboard-navigation-and-preserved-expansion",
+      "status": "PASS",
+      "actual": {
+        "index": "0",
+        "root": "preview-a",
+        "otherOpen": "true",
+        "identity": true,
+        "unchanged": true
+      }
+    },
+    {
+      "id": "packed-flow/loop-backedge-hebrew-and-shipped-narrow-css",
+      "status": "PASS",
+      "loopWrites": [
+        0,
+        3
+      ],
+      "widths": {
+        "scroll": 326,
+        "client": 326
+      }
+    },
+    {
+      "id": "packed-flow/malformed-groups-refuse-guesses-and-types-are-shipped",
+      "status": "PASS"
+    }
+  ],
+  "pageErrors": [],
+  "reviewerExecutions": 0,
+  "review": [
+    "Read complete actual retained producer: imports package.json exports[.]import and exported CSS from extracted npm tar, no source module fallback. Four assertion bodies compare exactwrite indices, originalinput identities/bytes, scopedactualkeyboardfocus/expansion, RepeatEachbackedges/Hebrewnarrowwidth, malformed refusal and shippeddeclarationcontent.",
+    "Independently hashed original receipt/producer/tar and every6 actual exported target; read exactbytesbackfrom101member archive and compared extracted package files.",
+    "Retain original npm prepare/build despite ignore-scripts and initial mixed-stdout parsing failure. Recovery consumes the already built same tar; no pack/build/test replay by reviewer."
+  ],
+  "limits": [
+    "Declarationfiles existence/content validated; no separate TypeScript consumer typecheck claimed.",
+    "Source14browseraccepted identities remain incremental12+2 with originalpointerinterception retained; this is a separate4case packedconsumer run, notprimary193 or Apple/runtime acceptance."
+  ]
+}
