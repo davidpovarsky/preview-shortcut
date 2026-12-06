@@ -899,3 +899,59 @@
 .sp-action-parameters summary:focus-visible,
 .sp-action-parameters .sp-parameter-heading:focus-visible {outline: 2px solid currentColor; outline-offset: 1px;}
 .sp-action-parameters .sp-reference-source {min-height: 2.75rem;}
+
+
+/* Named-variable flow stays within its own Variables panel. */
+.sp-variable-flow {
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    margin-block: 1rem;
+    overflow-wrap: anywhere;
+    text-align: start;
+}
+.sp-variable-flow .sp-variable-flow-help,
+.sp-variable-flow .sp-variable-flow-note,
+.sp-variable-flow .sp-variable-flow-status {
+    font-size: 0.85rem;
+    opacity: 0.85;
+}
+.sp-variable-flow .sp-variable-flow-variable,
+.sp-variable-flow .sp-variable-flow-use {
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    margin-block: 0.5rem;
+    border: 1px solid var(--f7-list-border-color, #aaa);
+    border-radius: 0.4rem;
+    padding: 0.5rem;
+}
+.sp-variable-flow summary {
+    cursor: pointer;
+    overflow-wrap: anywhere;
+}
+.sp-variable-flow .sp-variable-flow-status,
+.sp-variable-flow .sp-variable-flow-path {
+    display: block;
+    margin-block-start: 0.25rem;
+}
+.sp-variable-flow .sp-variable-flow-path {
+    white-space: pre-wrap;
+    unicode-bidi: isolate;
+    text-align: start;
+}
+.sp-variable-flow .sp-variable-flow-source,
+.sp-variable-flow .sp-variable-flow-more {
+    display: block;
+    max-inline-size: 100%;
+    margin-block: 0.35rem;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    text-align: start;
+}
+.sp-variable-flow .sp-variable-flow-context {
+    padding-inline-start: 0.5rem;
+}
+.sp-variable-flow button:focus-visible,
+.sp-variable-flow summary:focus-visible {
+    outline: 2px solid var(--f7-theme-color, #007aff);
+    outline-offset: 2px;
+}
