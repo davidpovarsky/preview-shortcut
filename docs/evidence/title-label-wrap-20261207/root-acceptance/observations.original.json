@@ -1,0 +1,16 @@
+{
+  "atUTC": "2026-12-07T19:55:47.248319+00:00",
+  "rootVisualHoldSHA256": "62fceba1fc2d619cd7e6e086479f21e056d1a0d9ed1c09639ed2e4abee3958d8",
+  "originalVisualReviewStatus": "UNDER_REVIEW_NOT_OVERRIDDEN",
+  "observations": [
+    "Root single-image view reported seven missing summaries in candidate320RTL.",
+    "Reviewer batch media view appeared to show summaries in candidateRTL but not candidateLTR; subsequent single-image RTL appeared blank. These view observations conflict.",
+    "Decoded original RGB pixels with valid PNG CRCs contain297 dark pixels and identical ink-row counts in the first summary rectangle for baselineRTL/candidateRTL/candidateLTR.",
+    "No production/CSS regression conclusion or new browser execution."
+  ],
+  "limits": [
+    "Pixel presence alone is not a new browser interaction or accessibility acceptance.",
+    "Historical 3 title/label assertions did not assert summary visibility.",
+    "Original frozen17ef/package/driver/PNGs and site proposal remain unchanged."
+  ]
+}

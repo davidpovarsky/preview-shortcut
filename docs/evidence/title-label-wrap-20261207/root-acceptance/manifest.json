@@ -1,0 +1,68 @@
+{
+  "schema": "preview-title-label-root-acceptance-custody/1",
+  "atUTC": "2026-12-07T20:10:41.138385+00:00",
+  "baseDelivery": "17ef686b30db5a03ef719dbfc7c8ff5792c83089",
+  "implementation": "a5c9adf83eab7cee05166ac80f4a9108a5a76241",
+  "rootAcceptanceSHA256": "49238b56a4d412e5e9e981f23ec5ac55cb49ab1c4607e6218929c063646ada16",
+  "files": {
+    "root-acceptance.original.json": {
+      "originalPath": "/mnt/development/projects/agent-evidence/cherri-continuous-root-11243ca6/title-component-root-acceptance02/receipt.json",
+      "bytes": 1779,
+      "sha256": "49238b56a4d412e5e9e981f23ec5ac55cb49ab1c4607e6218929c063646ada16"
+    },
+    "root-visual-hold.original.json": {
+      "originalPath": "/mnt/development/projects/agent-evidence/cherri-continuous-root-11243ca6/title-component-visual-review01/receipt.json",
+      "bytes": 1615,
+      "sha256": "62fceba1fc2d619cd7e6e086479f21e056d1a0d9ed1c09639ed2e4abee3958d8"
+    },
+    "pixel-readback.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/summary-visibility-diagnosis01/receipt.json",
+      "bytes": 7020,
+      "sha256": "e28dd6086f60e5c9da13586aaae66967a06ef5846df5d36794ca4610ea1e7692"
+    },
+    "seven-summary-pixels.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/summary-visibility-diagnosis01/seven-summary-pixels.original.json",
+      "bytes": 27578,
+      "sha256": "8c568eb232e71062e04b626825a51b805f1d5016bee4cac37953e295b3b2a8f7"
+    },
+    "png-pixel-comparison.original.py": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/summary-visibility-diagnosis01/png-pixel-comparison.original.py",
+      "bytes": 7027,
+      "sha256": "5b58cfe2ac01745a2c7b08dab107f2baf68253909fcc85bff27c0cd51165dc29"
+    },
+    "seven-summary-pixels.stdout.original": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/summary-visibility-diagnosis01/seven-summary-pixels.stdout.original",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "seven-summary-pixels.stderr.original": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/summary-visibility-diagnosis01/seven-summary-pixels.stderr.original",
+      "bytes": 329,
+      "sha256": "b1427feb7009b81c3ab41f00e9c33f43cc462878d1fefda8af2c255ec2f14b39"
+    },
+    "pixel-helper-syntax-failure.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/summary-visibility-diagnosis01/pixel-helper-syntax-failure.original.json",
+      "bytes": 641,
+      "sha256": "bb33026c5397c512353b3a3342fdb5c9ad0023db77a1ae3adbb3949a637836bd"
+    },
+    "first-summary-pixel-analysis.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/summary-visibility-diagnosis01/first-summary-pixel-analysis.original.json",
+      "bytes": 10908,
+      "sha256": "0fd2f2bfede684b2f0c6b41c605c351c9005d96fefd656e0ef560bd3796c78d4"
+    },
+    "observations.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/summary-visibility-diagnosis01/observations.original.json",
+      "bytes": 1013,
+      "sha256": "7f7bc94704d7c4c346169e89ea39f01598b06e9fc9c28413f536cd2dd6bb634c"
+    },
+    "README.md": {
+      "bytes": 1811,
+      "sha256": "2d25052a9142d7dc7d322ad9af1c0cddebcf787c8b80e29a38e4e290a11d7c52",
+      "originalPath": null
+    }
+  },
+  "pathRoot": "This manifest directory; originalPath is the source locator only",
+  "runtimeChanged": false,
+  "browserOrBuildReplayed": false,
+  "websitePublished": false
+}

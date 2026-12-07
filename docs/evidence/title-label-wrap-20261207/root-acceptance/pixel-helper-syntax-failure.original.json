@@ -1,0 +1,15 @@
+{
+  "ok": false,
+  "interpreter": "python3",
+  "sudo": false,
+  "cwd": null,
+  "cleanup": true,
+  "command": [
+    "python3",
+    "/var/lib/sentinelx/uploads/.sentinelx_uploads/script_job_7cb81ec8f6674c4982417910120f8d0d/script.py"
+  ],
+  "output": "File \"/var/lib/sentinelx/uploads/.sentinelx_uploads/script_job_7cb81ec8f6674c4982417910120f8d0d/script.py\", line 19\n    channels=3 if col==2 else4;stride=w*channels;raw=zlib.decompress(packed);assert len(raw)==(stride+1)*h\n             ^^^^^^^^^^^\nSyntaxError: expected 'else' after 'if' expression",
+  "duration": 0.23,
+  "returncode": 1,
+  "hub_request_id": "hreq_c03c37619d8a4fc7"
+}

@@ -1,0 +1,1161 @@
+{
+  "schema": "preview-title-original-summary-pixel-comparison/1",
+  "atUTC": "2026-12-07T19:56:40.629214+00:00",
+  "scope": "READ_ONLY_ORIGINAL_PNG_BYTES_AND_RETAINED_GEOMETRY",
+  "reviewer": "agent-9221ee8da3aa4f39bc7365bd8fc1d490",
+  "baseline": {
+    "png": {
+      "path": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline02/title-label-320-rtl.png",
+      "bytes": 110533,
+      "sha256": "c98a9f8c8c7ed32e64fe2c2c35796c27844e20f3af17ca6922b85813c256647e"
+    },
+    "geometrySource": {
+      "path": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline02/result.original.json",
+      "bytes": 100752,
+      "sha256": "bb7583571a4c9c724ff19fda862a01c20bcbe2d01f1505d81e33adaeed2d5293"
+    },
+    "format": {
+      "width": 320,
+      "height": 2209,
+      "color": "RGB8",
+      "interlace": 0,
+      "chunks": [
+        {
+          "kind": "IHDR",
+          "bytes": 13,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 3650,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 6,
+          "crcValid": true
+        },
+        {
+          "kind": "IEND",
+          "bytes": 0,
+          "crcValid": true
+        }
+      ],
+      "filterCounts": {
+        "4": 503,
+        "2": 1601,
+        "1": 105
+      }
+    },
+    "regionRule": "x=[30,190), y=[floor(first ordinary label top)-57, floor(first ordinary label top)-12); bounds independently verified inside each card, below title and above label",
+    "regions": [
+      {
+        "actionIndex": 0,
+        "originalTitle": "Rename Shortcut",
+        "titleBox": {
+          "left": 123.296875,
+          "right": 264,
+          "top": 726.65625,
+          "bottom": 749.703125,
+          "width": 140.703125,
+          "height": 23.046875
+        },
+        "firstParameter": "name",
+        "firstParameterBox": {
+          "left": 247.1875,
+          "right": 288,
+          "top": 821.84375,
+          "bottom": 844.890625,
+          "width": 40.8125,
+          "height": 23.046875
+        },
+        "cardBox": {
+          "left": 16,
+          "right": 304,
+          "top": 716.1875,
+          "bottom": 899.375,
+          "width": 288,
+          "height": 183.1875
+        },
+        "region": [
+          30,
+          764,
+          190,
+          809
+        ],
+        "rgbBytes": 21600,
+        "rgbSHA256": "d262225d4a55aa6ff16a5013beeee5c45ef02ce2c06676cd0c80b7e4d9d299b3",
+        "darkPixelCount": 297,
+        "darkPixelLocalBounds": [
+          2,
+          13,
+          134,
+          27
+        ],
+        "darkMaskSHA256": "7f0b7ee0ffdd00ed1cf8c790fb0dd5ede83b8ac3dd0f56a2ed97f755565933da"
+      },
+      {
+        "actionIndex": 1,
+        "originalTitle": "Add Shortcut to Home Screen",
+        "titleBox": {
+          "left": 35.1875,
+          "right": 264,
+          "top": 925.84375,
+          "bottom": 948.890625,
+          "width": 228.8125,
+          "height": 23.046875
+        },
+        "firstParameter": "image",
+        "firstParameterBox": {
+          "left": 243.171875,
+          "right": 288,
+          "top": 1021.03125,
+          "bottom": 1044.078125,
+          "width": 44.828125,
+          "height": 23.046875
+        },
+        "cardBox": {
+          "left": 16,
+          "right": 304,
+          "top": 915.375,
+          "bottom": 1142.5625,
+          "width": 288,
+          "height": 227.1875
+        },
+        "region": [
+          30,
+          964,
+          190,
+          1009
+        ],
+        "rgbBytes": 21600,
+        "rgbSHA256": "74cd2fa6c69ea83a26a787229369122ed62310b7e5c6f0a9cf62327f224d1a17",
+        "darkPixelCount": 297,
+        "darkPixelLocalBounds": [
+          2,
+          12,
+          134,
+          26
+        ],
+        "darkMaskSHA256": "d6e9f5f5a833748ac187b5f26cdcc4fd114f0d252881ed073185d9a7a6b81d32"
+      },
+      {
+        "actionIndex": 2,
+        "originalTitle": "Change Shortcut Icon",
+        "titleBox": {
+          "left": 89,
+          "right": 264,
+          "top": 1178.625,
+          "bottom": 1201.671875,
+          "width": 175,
+          "height": 23.046875
+        },
+        "firstParameter": "shortcut",
+        "firstParameterBox": {
+          "left": 228.328125,
+          "right": 288,
+          "top": 1273.8125,
+          "bottom": 1296.859375,
+          "width": 59.671875,
+          "height": 23.046875
+        },
+        "cardBox": {
+          "left": 16,
+          "right": 304,
+          "top": 1168.15625,
+          "bottom": 1307.34375,
+          "width": 288,
+          "height": 139.1875
+        },
+        "region": [
+          30,
+          1216,
+          190,
+          1261
+        ],
+        "rgbBytes": 21600,
+        "rgbSHA256": "d262225d4a55aa6ff16a5013beeee5c45ef02ce2c06676cd0c80b7e4d9d299b3",
+        "darkPixelCount": 297,
+        "darkPixelLocalBounds": [
+          2,
+          13,
+          134,
+          27
+        ],
+        "darkMaskSHA256": "7f0b7ee0ffdd00ed1cf8c790fb0dd5ede83b8ac3dd0f56a2ed97f755565933da"
+      },
+      {
+        "actionIndex": 3,
+        "originalTitle": "Get Shortcut Attributes",
+        "titleBox": {
+          "left": 72.71875,
+          "right": 264,
+          "top": 1343.40625,
+          "bottom": 1366.453125,
+          "width": 191.28125,
+          "height": 23.046875
+        },
+        "firstParameter": "attribute",
+        "firstParameterBox": {
+          "left": 225.21875,
+          "right": 288,
+          "top": 1438.59375,
+          "bottom": 1461.640625,
+          "width": 62.78125,
+          "height": 23.046875
+        },
+        "cardBox": {
+          "left": 16,
+          "right": 304,
+          "top": 1332.9375,
+          "bottom": 1516.125,
+          "width": 288,
+          "height": 183.1875
+        },
+        "region": [
+          30,
+          1381,
+          190,
+          1426
+        ],
+        "rgbBytes": 21600,
+        "rgbSHA256": "d262225d4a55aa6ff16a5013beeee5c45ef02ce2c06676cd0c80b7e4d9d299b3",
+        "darkPixelCount": 297,
+        "darkPixelLocalBounds": [
+          2,
+          13,
+          134,
+          27
+        ],
+        "darkMaskSHA256": "7f0b7ee0ffdd00ed1cf8c790fb0dd5ede83b8ac3dd0f56a2ed97f755565933da"
+      },
+      {
+        "actionIndex": 4,
+        "originalTitle": "Set Shortcut Attributes",
+        "titleBox": {
+          "left": 74.171875,
+          "right": 264,
+          "top": 1542.59375,
+          "bottom": 1565.640625,
+          "width": 189.828125,
+          "height": 23.046875
+        },
+        "firstParameter": "attribute",
+        "firstParameterBox": {
+          "left": 225.21875,
+          "right": 288,
+          "top": 1637.78125,
+          "bottom": 1660.828125,
+          "width": 62.78125,
+          "height": 23.046875
+        },
+        "cardBox": {
+          "left": 16,
+          "right": 304,
+          "top": 1532.125,
+          "bottom": 1803.3125,
+          "width": 288,
+          "height": 271.1875
+        },
+        "region": [
+          30,
+          1580,
+          190,
+          1625
+        ],
+        "rgbBytes": 21600,
+        "rgbSHA256": "d262225d4a55aa6ff16a5013beeee5c45ef02ce2c06676cd0c80b7e4d9d299b3",
+        "darkPixelCount": 297,
+        "darkPixelLocalBounds": [
+          2,
+          13,
+          134,
+          27
+        ],
+        "darkMaskSHA256": "7f0b7ee0ffdd00ed1cf8c790fb0dd5ede83b8ac3dd0f56a2ed97f755565933da"
+      },
+      {
+        "actionIndex": 5,
+        "originalTitle": "Move Shortcut",
+        "titleBox": {
+          "left": 145.515625,
+          "right": 264,
+          "top": 1839.375,
+          "bottom": 1862.421875,
+          "width": 118.484375,
+          "height": 23.046875
+        },
+        "firstParameter": "folder",
+        "firstParameterBox": {
+          "left": 246.21875,
+          "right": 288,
+          "top": 1934.5625,
+          "bottom": 1957.609375,
+          "width": 41.78125,
+          "height": 23.046875
+        },
+        "cardBox": {
+          "left": 16,
+          "right": 304,
+          "top": 1828.90625,
+          "bottom": 2012.09375,
+          "width": 288,
+          "height": 183.1875
+        },
+        "region": [
+          30,
+          1877,
+          190,
+          1922
+        ],
+        "rgbBytes": 21600,
+        "rgbSHA256": "d262225d4a55aa6ff16a5013beeee5c45ef02ce2c06676cd0c80b7e4d9d299b3",
+        "darkPixelCount": 297,
+        "darkPixelLocalBounds": [
+          2,
+          13,
+          134,
+          27
+        ],
+        "darkMaskSHA256": "7f0b7ee0ffdd00ed1cf8c790fb0dd5ede83b8ac3dd0f56a2ed97f755565933da"
+      },
+      {
+        "actionIndex": 6,
+        "originalTitle": "Open Folder",
+        "titleBox": {
+          "left": 165.21875,
+          "right": 264,
+          "top": 2048.15625,
+          "bottom": 2071.203125,
+          "width": 98.78125,
+          "height": 23.046875
+        },
+        "firstParameter": "target",
+        "firstParameterBox": {
+          "left": 244.234375,
+          "right": 288,
+          "top": 2143.34375,
+          "bottom": 2166.390625,
+          "width": 43.765625,
+          "height": 23.046875
+        },
+        "cardBox": {
+          "left": 16,
+          "right": 304,
+          "top": 2037.6875,
+          "bottom": 2176.875,
+          "width": 288,
+          "height": 139.1875
+        },
+        "region": [
+          30,
+          2086,
+          190,
+          2131
+        ],
+        "rgbBytes": 21600,
+        "rgbSHA256": "d262225d4a55aa6ff16a5013beeee5c45ef02ce2c06676cd0c80b7e4d9d299b3",
+        "darkPixelCount": 297,
+        "darkPixelLocalBounds": [
+          2,
+          13,
+          134,
+          27
+        ],
+        "darkMaskSHA256": "7f0b7ee0ffdd00ed1cf8c790fb0dd5ede83b8ac3dd0f56a2ed97f755565933da"
+      }
+    ]
+  },
+  "candidate": {
+    "png": {
+      "path": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/candidate01/title-label-320-rtl.png",
+      "bytes": 110936,
+      "sha256": "0835ba89b852d01c222604cfdcef0cc5cecd7b45c63e3d4947083d03bb42f25e"
+    },
+    "geometrySource": {
+      "path": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/candidate01/result.original.json",
+      "bytes": 98910,
+      "sha256": "e1c0b610f508b51ab0f40cd08bc27ebe1693a7f5b9b2122b04967b5e737910be"
+    },
+    "format": {
+      "width": 320,
+      "height": 2227,
+      "color": "RGB8",
+      "interlace": 0,
+      "chunks": [
+        {
+          "kind": "IHDR",
+          "bytes": 13,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4096,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 4053,
+          "crcValid": true
+        },
+        {
+          "kind": "IDAT",
+          "bytes": 6,
+          "crcValid": true
+        },
+        {
+          "kind": "IEND",
+          "bytes": 0,
+          "crcValid": true
+        }
+      ],
+      "filterCounts": {
+        "4": 505,
+        "2": 1615,
+        "1": 107
+      }
+    },
+    "regionRule": "x=[30,190), y=[floor(first ordinary label top)-57, floor(first ordinary label top)-12); bounds independently verified inside each card, below title and above label",
+    "regions": [
+      {
+        "actionIndex": 0,
+        "originalTitle": "Rename Shortcut",
+        "titleBox": {
+          "left": 123.296875,
+          "right": 264,
+          "top": 726.65625,
+          "bottom": 749.703125,
+          "width": 140.703125,
+          "height": 23.046875
+        },
+        "firstParameter": "name",
+        "firstParameterBox": {
+          "left": 247.1875,
+          "right": 288,
+          "top": 821.84375,
+          "bottom": 844.890625,
+          "width": 40.8125,
+          "height": 23.046875
+        },
+        "cardBox": {
+          "left": 16,
+          "right": 304,
+          "top": 716.1875,
+          "bottom": 899.375,
+          "width": 288,
+          "height": 183.1875
+        },
+        "region": [
+          30,
+          764,
+          190,
+          809
+        ],
+        "rgbBytes": 21600,
+        "rgbSHA256": "d262225d4a55aa6ff16a5013beeee5c45ef02ce2c06676cd0c80b7e4d9d299b3",
+        "darkPixelCount": 297,
+        "darkPixelLocalBounds": [
+          2,
+          13,
+          134,
+          27
+        ],
+        "darkMaskSHA256": "7f0b7ee0ffdd00ed1cf8c790fb0dd5ede83b8ac3dd0f56a2ed97f755565933da"
+      },
+      {
+        "actionIndex": 1,
+        "originalTitle": "Add Shortcut to Home Screen",
+        "titleBox": {
+          "left": 35.1875,
+          "right": 264,
+          "top": 923.375,
+          "bottom": 969.46875,
+          "width": 228.8125,
+          "height": 46.09375
+        },
+        "firstParameter": "image",
+        "firstParameterBox": {
+          "left": 243.171875,
+          "right": 288,
+          "top": 1039.125,
+          "bottom": 1062.171875,
+          "width": 44.828125,
+          "height": 23.046875
+        },
+        "cardBox": {
+          "left": 16,
+          "right": 304,
+          "top": 915.375,
+          "bottom": 1160.65625,
+          "width": 288,
+          "height": 245.28125
+        },
+        "region": [
+          30,
+          982,
+          190,
+          1027
+        ],
+        "rgbBytes": 21600,
+        "rgbSHA256": "74cd2fa6c69ea83a26a787229369122ed62310b7e5c6f0a9cf62327f224d1a17",
+        "darkPixelCount": 297,
+        "darkPixelLocalBounds": [
+          2,
+          12,
+          134,
+          26
+        ],
+        "darkMaskSHA256": "d6e9f5f5a833748ac187b5f26cdcc4fd114f0d252881ed073185d9a7a6b81d32"
+      },
+      {
+        "actionIndex": 2,
+        "originalTitle": "Change Shortcut Icon",
+        "titleBox": {
+          "left": 89,
+          "right": 264,
+          "top": 1196.71875,
+          "bottom": 1219.765625,
+          "width": 175,
+          "height": 23.046875
+        },
+        "firstParameter": "shortcut",
+        "firstParameterBox": {
+          "left": 228.328125,
+          "right": 288,
+          "top": 1291.90625,
+          "bottom": 1314.953125,
+          "width": 59.671875,
+          "height": 23.046875
+        },
+        "cardBox": {
+          "left": 16,
+          "right": 304,
+          "top": 1186.25,
+          "bottom": 1325.4375,
+          "width": 288,
+          "height": 139.1875
+        },
+        "region": [
+          30,
+          1234,
+          190,
+          1279
+        ],
+        "rgbBytes": 21600,
+        "rgbSHA256": "d262225d4a55aa6ff16a5013beeee5c45ef02ce2c06676cd0c80b7e4d9d299b3",
+        "darkPixelCount": 297,
+        "darkPixelLocalBounds": [
+          2,
+          13,
+          134,
+          27
+        ],
+        "darkMaskSHA256": "7f0b7ee0ffdd00ed1cf8c790fb0dd5ede83b8ac3dd0f56a2ed97f755565933da"
+      },
+      {
+        "actionIndex": 3,
+        "originalTitle": "Get Shortcut Attributes",
+        "titleBox": {
+          "left": 72.71875,
+          "right": 264,
+          "top": 1361.5,
+          "bottom": 1384.546875,
+          "width": 191.28125,
+          "height": 23.046875
+        },
+        "firstParameter": "attribute",
+        "firstParameterBox": {
+          "left": 225.21875,
+          "right": 288,
+          "top": 1456.6875,
+          "bottom": 1479.734375,
+          "width": 62.78125,
+          "height": 23.046875
+        },
+        "cardBox": {
+          "left": 16,
+          "right": 304,
+          "top": 1351.03125,
+          "bottom": 1534.21875,
+          "width": 288,
+          "height": 183.1875
+        },
+        "region": [
+          30,
+          1399,
+          190,
+          1444
+        ],
+        "rgbBytes": 21600,
+        "rgbSHA256": "d262225d4a55aa6ff16a5013beeee5c45ef02ce2c06676cd0c80b7e4d9d299b3",
+        "darkPixelCount": 297,
+        "darkPixelLocalBounds": [
+          2,
+          13,
+          134,
+          27
+        ],
+        "darkMaskSHA256": "7f0b7ee0ffdd00ed1cf8c790fb0dd5ede83b8ac3dd0f56a2ed97f755565933da"
+      },
+      {
+        "actionIndex": 4,
+        "originalTitle": "Set Shortcut Attributes",
+        "titleBox": {
+          "left": 74.171875,
+          "right": 264,
+          "top": 1560.6875,
+          "bottom": 1583.734375,
+          "width": 189.828125,
+          "height": 23.046875
+        },
+        "firstParameter": "attribute",
+        "firstParameterBox": {
+          "left": 225.21875,
+          "right": 288,
+          "top": 1655.875,
+          "bottom": 1678.921875,
+          "width": 62.78125,
+          "height": 23.046875
+        },
+        "cardBox": {
+          "left": 16,
+          "right": 304,
+          "top": 1550.21875,
+          "bottom": 1821.40625,
+          "width": 288,
+          "height": 271.1875
+        },
+        "region": [
+          30,
+          1598,
+          190,
+          1643
+        ],
+        "rgbBytes": 21600,
+        "rgbSHA256": "d262225d4a55aa6ff16a5013beeee5c45ef02ce2c06676cd0c80b7e4d9d299b3",
+        "darkPixelCount": 297,
+        "darkPixelLocalBounds": [
+          2,
+          13,
+          134,
+          27
+        ],
+        "darkMaskSHA256": "7f0b7ee0ffdd00ed1cf8c790fb0dd5ede83b8ac3dd0f56a2ed97f755565933da"
+      },
+      {
+        "actionIndex": 5,
+        "originalTitle": "Move Shortcut",
+        "titleBox": {
+          "left": 145.515625,
+          "right": 264,
+          "top": 1857.46875,
+          "bottom": 1880.515625,
+          "width": 118.484375,
+          "height": 23.046875
+        },
+        "firstParameter": "folder",
+        "firstParameterBox": {
+          "left": 246.21875,
+          "right": 288,
+          "top": 1952.65625,
+          "bottom": 1975.703125,
+          "width": 41.78125,
+          "height": 23.046875
+        },
+        "cardBox": {
+          "left": 16,
+          "right": 304,
+          "top": 1847,
+          "bottom": 2030.1875,
+          "width": 288,
+          "height": 183.1875
+        },
+        "region": [
+          30,
+          1895,
+          190,
+          1940
+        ],
+        "rgbBytes": 21600,
+        "rgbSHA256": "d262225d4a55aa6ff16a5013beeee5c45ef02ce2c06676cd0c80b7e4d9d299b3",
+        "darkPixelCount": 297,
+        "darkPixelLocalBounds": [
+          2,
+          13,
+          134,
+          27
+        ],
+        "darkMaskSHA256": "7f0b7ee0ffdd00ed1cf8c790fb0dd5ede83b8ac3dd0f56a2ed97f755565933da"
+      },
+      {
+        "actionIndex": 6,
+        "originalTitle": "Open Folder",
+        "titleBox": {
+          "left": 165.21875,
+          "right": 264,
+          "top": 2066.25,
+          "bottom": 2089.296875,
+          "width": 98.78125,
+          "height": 23.046875
+        },
+        "firstParameter": "target",
+        "firstParameterBox": {
+          "left": 244.234375,
+          "right": 288,
+          "top": 2161.4375,
+          "bottom": 2184.484375,
+          "width": 43.765625,
+          "height": 23.046875
+        },
+        "cardBox": {
+          "left": 16,
+          "right": 304,
+          "top": 2055.78125,
+          "bottom": 2194.96875,
+          "width": 288,
+          "height": 139.1875
+        },
+        "region": [
+          30,
+          2104,
+          190,
+          2149
+        ],
+        "rgbBytes": 21600,
+        "rgbSHA256": "d262225d4a55aa6ff16a5013beeee5c45ef02ce2c06676cd0c80b7e4d9d299b3",
+        "darkPixelCount": 297,
+        "darkPixelLocalBounds": [
+          2,
+          13,
+          134,
+          27
+        ],
+        "darkMaskSHA256": "7f0b7ee0ffdd00ed1cf8c790fb0dd5ede83b8ac3dd0f56a2ed97f755565933da"
+      }
+    ]
+  },
+  "comparisons": [
+    {
+      "actionIndex": 0,
+      "title": "Rename Shortcut",
+      "baselineRegion": [
+        30,
+        764,
+        190,
+        809
+      ],
+      "candidateRegion": [
+        30,
+        764,
+        190,
+        809
+      ],
+      "fullRGBEqual": true,
+      "darkMaskEqual": true,
+      "darkCounts": [
+        297,
+        297
+      ]
+    },
+    {
+      "actionIndex": 1,
+      "title": "Add Shortcut to Home Screen",
+      "baselineRegion": [
+        30,
+        964,
+        190,
+        1009
+      ],
+      "candidateRegion": [
+        30,
+        982,
+        190,
+        1027
+      ],
+      "fullRGBEqual": true,
+      "darkMaskEqual": true,
+      "darkCounts": [
+        297,
+        297
+      ]
+    },
+    {
+      "actionIndex": 2,
+      "title": "Change Shortcut Icon",
+      "baselineRegion": [
+        30,
+        1216,
+        190,
+        1261
+      ],
+      "candidateRegion": [
+        30,
+        1234,
+        190,
+        1279
+      ],
+      "fullRGBEqual": true,
+      "darkMaskEqual": true,
+      "darkCounts": [
+        297,
+        297
+      ]
+    },
+    {
+      "actionIndex": 3,
+      "title": "Get Shortcut Attributes",
+      "baselineRegion": [
+        30,
+        1381,
+        190,
+        1426
+      ],
+      "candidateRegion": [
+        30,
+        1399,
+        190,
+        1444
+      ],
+      "fullRGBEqual": true,
+      "darkMaskEqual": true,
+      "darkCounts": [
+        297,
+        297
+      ]
+    },
+    {
+      "actionIndex": 4,
+      "title": "Set Shortcut Attributes",
+      "baselineRegion": [
+        30,
+        1580,
+        190,
+        1625
+      ],
+      "candidateRegion": [
+        30,
+        1598,
+        190,
+        1643
+      ],
+      "fullRGBEqual": true,
+      "darkMaskEqual": true,
+      "darkCounts": [
+        297,
+        297
+      ]
+    },
+    {
+      "actionIndex": 5,
+      "title": "Move Shortcut",
+      "baselineRegion": [
+        30,
+        1877,
+        190,
+        1922
+      ],
+      "candidateRegion": [
+        30,
+        1895,
+        190,
+        1940
+      ],
+      "fullRGBEqual": true,
+      "darkMaskEqual": true,
+      "darkCounts": [
+        297,
+        297
+      ]
+    },
+    {
+      "actionIndex": 6,
+      "title": "Open Folder",
+      "baselineRegion": [
+        30,
+        2086,
+        190,
+        2131
+      ],
+      "candidateRegion": [
+        30,
+        2104,
+        190,
+        2149
+      ],
+      "fullRGBEqual": true,
+      "darkMaskEqual": true,
+      "darkCounts": [
+        297,
+        297
+      ]
+    }
+  ],
+  "allSevenNonblank": true,
+  "allSevenFullRGBEqual": true,
+  "allSevenDarkMasksEqual": true,
+  "browserInvocations": 0,
+  "packageBuilds": 0,
+  "imageEdits": 0,
+  "pixelsOnlyNotNewDOMOrInteractionAcceptance": true,
+  "originalPNGsUnchanged": true,
+  "analysisScript": {
+    "path": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/summary-visibility-diagnosis01/png-pixel-comparison.original.py",
+    "bytes": 7027,
+    "sha256": "5b58cfe2ac01745a2c7b08dab107f2baf68253909fcc85bff27c0cd51165dc29"
+  }
+}

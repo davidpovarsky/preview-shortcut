@@ -1,0 +1,234 @@
+{
+  "schema": "preview-title-summary-discrepancy-readback/1",
+  "atUTC": "2026-12-07T19:57:35.573282+00:00",
+  "status": "READ_ONLY_ORIGINAL_PIXELS_EQUIVALENT_SEVEN_OF_SEVEN",
+  "scope": "Exact original summary regions only; not new browser, accessibility or interaction acceptance",
+  "owner": "agent-9221ee8da3aa4f39bc7365bd8fc1d490",
+  "pixelAnalysis": {
+    "path": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/summary-visibility-diagnosis01/seven-summary-pixels.original.json",
+    "bytes": 27578,
+    "sha256": "8c568eb232e71062e04b626825a51b805f1d5016bee4cac37953e295b3b2a8f7"
+  },
+  "analysisSource": {
+    "path": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/summary-visibility-diagnosis01/png-pixel-comparison.original.py",
+    "bytes": 7027,
+    "sha256": "5b58cfe2ac01745a2c7b08dab107f2baf68253909fcc85bff27c0cd51165dc29"
+  },
+  "originalAnalysisFailure": {
+    "stdout": {
+      "path": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/summary-visibility-diagnosis01/seven-summary-pixels.stdout.original",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stderr": {
+      "path": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/summary-visibility-diagnosis01/seven-summary-pixels.stderr.original",
+      "bytes": 329,
+      "sha256": "b1427feb7009b81c3ab41f00e9c33f43cc462878d1fefda8af2c255ec2f14b39"
+    },
+    "cause": "Final in-memory JSON equality assertion compared integer filterCounts keys against JSON string keys. Pixel computation and complete exclusive output had finished; no pixel/schema/source/assertion change or browser replay. This supplement validates the retained actual output and original input pins."
+  },
+  "initialSyntaxFailure": {
+    "path": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/summary-visibility-diagnosis01/pixel-helper-syntax-failure.original.json",
+    "bytes": 641,
+    "sha256": "bb33026c5397c512353b3a3342fdb5c9ad0023db77a1ae3adbb3949a637836bd"
+  },
+  "contradictoryMediaObservations": {
+    "path": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/summary-visibility-diagnosis01/observations.original.json",
+    "bytes": 1013,
+    "sha256": "7f7bc94704d7c4c346169e89ea39f01598b06e9fc9c28413f536cd2dd6bb634c"
+  },
+  "frozenSource": {
+    "head": "17ef686b30db5a03ef719dbfc7c8ff5792c83089",
+    "status": "",
+    "historicalDriver": {
+      "path": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/source/test/browser-title-label-wrap.mjs",
+      "bytes": 10620,
+      "sha256": "45dd71dfeeebf4b643d01a62ef2a1f222a81751b028515e2dacf8b17d4eb7478"
+    },
+    "css": {
+      "path": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/source/src/style.css",
+      "bytes": 24089,
+      "sha256": "1c88bf4318df6c110858ee9c84ceb0410cf06fa78e399e3338234820fbbd9525"
+    },
+    "render": {
+      "path": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/source/src/render.ts",
+      "bytes": 40677,
+      "sha256": "393d6daf22a58e68db8694db6ae94913e323166d8bc2b00c4ae223c499007854"
+    }
+  },
+  "comparisons": [
+    {
+      "actionIndex": 0,
+      "title": "Rename Shortcut",
+      "baselineRegion": [
+        30,
+        764,
+        190,
+        809
+      ],
+      "candidateRegion": [
+        30,
+        764,
+        190,
+        809
+      ],
+      "fullRGBEqual": true,
+      "darkMaskEqual": true,
+      "darkCounts": [
+        297,
+        297
+      ]
+    },
+    {
+      "actionIndex": 1,
+      "title": "Add Shortcut to Home Screen",
+      "baselineRegion": [
+        30,
+        964,
+        190,
+        1009
+      ],
+      "candidateRegion": [
+        30,
+        982,
+        190,
+        1027
+      ],
+      "fullRGBEqual": true,
+      "darkMaskEqual": true,
+      "darkCounts": [
+        297,
+        297
+      ]
+    },
+    {
+      "actionIndex": 2,
+      "title": "Change Shortcut Icon",
+      "baselineRegion": [
+        30,
+        1216,
+        190,
+        1261
+      ],
+      "candidateRegion": [
+        30,
+        1234,
+        190,
+        1279
+      ],
+      "fullRGBEqual": true,
+      "darkMaskEqual": true,
+      "darkCounts": [
+        297,
+        297
+      ]
+    },
+    {
+      "actionIndex": 3,
+      "title": "Get Shortcut Attributes",
+      "baselineRegion": [
+        30,
+        1381,
+        190,
+        1426
+      ],
+      "candidateRegion": [
+        30,
+        1399,
+        190,
+        1444
+      ],
+      "fullRGBEqual": true,
+      "darkMaskEqual": true,
+      "darkCounts": [
+        297,
+        297
+      ]
+    },
+    {
+      "actionIndex": 4,
+      "title": "Set Shortcut Attributes",
+      "baselineRegion": [
+        30,
+        1580,
+        190,
+        1625
+      ],
+      "candidateRegion": [
+        30,
+        1598,
+        190,
+        1643
+      ],
+      "fullRGBEqual": true,
+      "darkMaskEqual": true,
+      "darkCounts": [
+        297,
+        297
+      ]
+    },
+    {
+      "actionIndex": 5,
+      "title": "Move Shortcut",
+      "baselineRegion": [
+        30,
+        1877,
+        190,
+        1922
+      ],
+      "candidateRegion": [
+        30,
+        1895,
+        190,
+        1940
+      ],
+      "fullRGBEqual": true,
+      "darkMaskEqual": true,
+      "darkCounts": [
+        297,
+        297
+      ]
+    },
+    {
+      "actionIndex": 6,
+      "title": "Open Folder",
+      "baselineRegion": [
+        30,
+        2086,
+        190,
+        2131
+      ],
+      "candidateRegion": [
+        30,
+        2104,
+        190,
+        2149
+      ],
+      "fullRGBEqual": true,
+      "darkMaskEqual": true,
+      "darkCounts": [
+        297,
+        297
+      ]
+    }
+  ],
+  "fullRGBRegionsEqual": 7,
+  "bytesComparedPerRegion": 21600,
+  "allRegionsContainTextAndMarkerInk": true,
+  "baselinePackage": {
+    "path": "/mnt/development/projects/cherri-continuous-preview-header-wrap-11243ca6/evidence/buildpack01/preview-shortcut-1.3.4.tgz",
+    "bytes": 2395868,
+    "sha256": "0a8bc58b03d536b0d6f58007e5f4b284f0babb1766b0326e43392a841496f843"
+  },
+  "candidatePackage": {
+    "path": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/buildpack01/preview-shortcut-1.3.4.tgz",
+    "bytes": 2395877,
+    "sha256": "83092970543251251e1d425b380bc48747934792b29b125e74124cd91e787be9"
+  },
+  "interpretation": "The suspected absent summaries are not absent from the original PNG pixel regions. The image-display observations conflict with unchanged raw pixels. No source/CSS/paint regression is established by these originals. Preserve root visual HOLD for independent disposition; no production fix or browser rerun is justified solely by the visual discrepancy.",
+  "browserInvocations": 0,
+  "builds": 0,
+  "imageEdits": 0,
+  "sourceEdits": 0,
+  "rootReview": "PENDING"
+}

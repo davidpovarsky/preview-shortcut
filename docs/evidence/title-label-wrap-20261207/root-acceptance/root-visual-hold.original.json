@@ -1,0 +1,28 @@
+{
+  "status": "HOLD_VISUAL_DISCREPANCY_CAUSE_UNRESOLVED",
+  "atUTC": "2026-12-07T19:39:30.677381+00:00",
+  "reviewer": "agent-9fa04e096836498dacd4766a1cd25f94",
+  "source": "17ef686b30db5a03ef719dbfc7c8ff5792c83089",
+  "actualImagesViewed": [
+    {
+      "file": "candidate01/title-label-320-ltr.png",
+      "sha256": "55876037b819e817cf54fbed454e9e9afd2888bed318a8c2fed932bb41f1ef7f",
+      "observation": "Seven full titles and15 parameter labels fit; Action details labels and disclosure triangles visibly present."
+    },
+    {
+      "file": "candidate01/title-label-320-rtl.png",
+      "sha256": "0835ba89b852d01c222604cfdcef0cc5cecd7b45c63e3d4947083d03bb42f25e",
+      "observation": "Seven titles and15 parameter labels fit; seven Action details text/triangle rows appear blank."
+    },
+    {
+      "file": "baseline02/title-label-320-rtl.png",
+      "sha256": "c98a9f8c8c7ed32e64fe2c2c35796c27844e20f3af17ca6922b85813c256647e",
+      "observation": "Seven Action details labels and triangles visible; Home Screen title is clipped."
+    }
+  ],
+  "driverSHA256": "45dd71dfeeebf4b643d01a62ef2a1f222a81751b028515e2dacf8b17d4eb7478",
+  "driverSourceReadInFull": true,
+  "finding": "Current3 cases measure title and15 visible generic parameter labels, but omit native details summary visibility/geometry. Their actual3PASS remains valid only in that limited scope. No CSS causality or timing diagnosis established.",
+  "next": "Pure source/DOM/paint diagnosis and minimal missing visibility control, retain original failures, no publication or new producer until reviewed.",
+  "producerExecutedByReview": false
+}

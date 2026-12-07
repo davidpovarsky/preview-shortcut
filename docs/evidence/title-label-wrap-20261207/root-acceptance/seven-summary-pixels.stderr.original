@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/summary-visibility-diagnosis01/png-pixel-comparison.original.py", line 119, in <module>
+    assert json.loads(out.read_text())==receipt
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
