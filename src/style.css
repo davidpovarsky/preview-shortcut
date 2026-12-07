@@ -287,6 +287,17 @@
     margin-left: 0.5rem;
 }
 
+/* Complete input summaries must not inherit Framework7 title ellipsis. */
+.sp-container #shortcut-input .action-header .item-title {
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.sp-container #shortcut-input .action-header .sp-value {
+    box-sizing: border-box;
+    max-inline-size: 100%;
+}
+
 .sp-container .list .item-after {
     white-space: pre-wrap !important;
     text-align: left !important;

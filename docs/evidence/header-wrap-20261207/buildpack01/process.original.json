@@ -1,0 +1,27 @@
+{
+  "argv": [
+    "npm",
+    "pack",
+    "--json",
+    "--pack-destination",
+    "/mnt/development/projects/cherri-continuous-preview-header-wrap-11243ca6/evidence/buildpack01"
+  ],
+  "completedUTC": "2026-12-07T14:13:40.218944+00:00",
+  "exitCode": 0,
+  "freeBytes": 2073755648,
+  "incrementalBudgetBytes": 134217728,
+  "inputsUnchanged": true,
+  "marginBytes": 1073741824,
+  "memAvailableBytes": 8972206080,
+  "npmCacheReused": "/mnt/development/projects/cherri-continuous-preview-descriptors-11243ca6/npm-cache",
+  "producerSHA256": "cc042a4495b9651edd34f5931c77fc899ca03a1636985a7edd71c67ef543c7e7",
+  "schema": "preview-header-package-producer/1",
+  "seconds": 26.05963536701165,
+  "source": "9ba2ef136756ed0978630e9de0bbcc28202aff78",
+  "sourcePinsSHA256": "3accf45921feaaa3960b1167a2f4e9bfcb08a086da34f7a1c2f50f9f1a13b11c",
+  "startedUTC": "2026-12-07T14:13:13.761817+00:00",
+  "stderrSHA256": "c641215571a9cec9b7617ae1de058bbb60e6fb0d601bad925a2eef110b455104",
+  "stdoutSHA256": "69fdb049454d46e45f0c4c2f19e0e57565735b8b15f49e428c431b948e8bf5d0",
+  "timedOut": false,
+  "timeoutSeconds": 120
+}
