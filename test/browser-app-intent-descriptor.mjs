@@ -144,6 +144,8 @@ const cases=[
   await page.locator('#preview .sp-modal [data-outline-inspect="2"]').click();
   const panel=page.locator('#preview .sp-modal .sp-action-parameters');
   const descriptor=manifest.cases.freeform.actions[2].WFWorkflowActionParameters.AppIntentDescriptor;
+  // The original Parameters explorer lazily creates stored children after a real disclosure toggle.
+  await panel.locator('[data-parameter-path="/WFWorkflowActions/2/WFWorkflowActionParameters/AppIntentDescriptor"] > details > summary').click();
   for(const [key,value]of Object.entries(descriptor)){
    const node=panel.locator('[data-parameter-path="/WFWorkflowActions/2/WFWorkflowActionParameters/AppIntentDescriptor/'+key+'"]');
    assert.equal(await node.locator('.sp-parameter-value').first().textContent(),JSON.stringify(value));
