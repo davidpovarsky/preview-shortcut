@@ -1,0 +1,15 @@
+{
+  "recordedUTC": "2026-12-07T14:13:13.054340+00:00",
+  "providerResult": {
+    "content": [
+      {
+        "type": "text",
+        "text": "tool call error: tool call failed for `codex_apps/sentinelx.sentinel_script_run`\n\nCaused by:\n    Mcp error: -32603: Internal error"
+      }
+    ],
+    "isError": true
+  },
+  "hostObservation": "UTC 2026-12-07T14:12:10.351573+00:00 OUTEXISTS False\nOWNPROCESSES []",
+  "notificationRunningJobs": 0,
+  "decision": "No owned output directory or producer was observed after the internal tool error. Reuse the original guarded producer; its exclusive output directory prevents duplicate pack execution."
+}

@@ -1,0 +1,18 @@
+{
+  "startedUTC": "2026-12-07T14:07:38.753078+00:00",
+  "completedUTC": "2026-12-07T14:07:45.654475+00:00",
+  "elapsedSeconds": 6.901410219958052,
+  "exitCode": 1,
+  "timedOut": false,
+  "source": "afe9b289bbc0f958636cdcfdf05deeccccdbbfb0",
+  "packageSHA256": "1038cf900246b9874dbded59830a7218bcb89ef0d2cdc280fe8d6df4c65686a1",
+  "testSHA256": "2a7dab737fae34cb04a5d79b8f86f9bf7b54776aa1dfb20f9982e47203585c1d",
+  "receiptSHA256": "69b2f4b2760b0515897b8817e8a0b26b382ebdee80c154d1d92b4bd3448227d4",
+  "admission": {
+    "UTC": "2026-12-07T14:07:38.752582+00:00",
+    "freeBytes": 2087297024,
+    "ownBudgetBytes": 67108864,
+    "marginBytes": 1073741824,
+    "admitted": true
+  }
+}
