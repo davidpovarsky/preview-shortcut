@@ -1,0 +1,35 @@
+{
+  "schema": "cherri-original-browser-visual-review-v1",
+  "reviewer": "pure_preview / GPT-6 Astra Pro",
+  "recordedAt": "2026-12-07T18:38:26.729880+00:00",
+  "source": "a5c9adf83eab7cee05166ac80f4a9108a5a76241",
+  "method": "All three original candidate PNGs individually emitted from cached sentinel_read_media results and actually viewed, without rerunning browser.",
+  "status": "PASS_SCOPED_VISUAL_REVIEW",
+  "files": [
+    {
+      "path": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/candidate01/title-label-320-ltr.png",
+      "bytes": 111680,
+      "sha256": "55876037b819e817cf54fbed454e9e9afd2888bed318a8c2fed932bb41f1ef7f"
+    },
+    {
+      "path": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/candidate01/title-label-320-rtl.png",
+      "bytes": 110936,
+      "sha256": "0835ba89b852d01c222604cfdcef0cc5cecd7b45c63e3d4947083d03bb42f25e"
+    },
+    {
+      "path": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/candidate01/title-label-390-rtl.png",
+      "bytes": 111081,
+      "sha256": "81842c1a459d88c1554b9eabddd176b2dcb20eff09f0421c5ca344a3018a5a55"
+    }
+  ],
+  "findings": [
+    "At 320 LTR and 320 RTL, Add Shortcut to Home Screen is displayed fully across two lines.",
+    "At 390 RTL, the complete Add Shortcut to Home Screen title fits on one line.",
+    "The fixture's name, attribute, operation, state, folder, shortcuts and target labels are readable at their recorded viewports; Hebrew/English and raw parameter tokens remain visible."
+  ],
+  "limits": [
+    "Only the frozen seven-action Shortcuts fixture and recorded viewports are covered.",
+    "Website consumption, Voice Memos folder labels and publication are separate; no acceptance is inherited from these component images.",
+    "Closed native details and unrelated header layouts are outside this CSS change's claim."
+  ]
+}

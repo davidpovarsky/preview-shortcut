@@ -1,0 +1,21 @@
+{
+  "allocation": "Root browser-only allocation 2026-12-07; no compiler/npm/package build.",
+  "assignedCPUs": [
+    0,
+    1
+  ],
+  "atUTC": "2026-12-07T17:21:28.915385+00:00",
+  "catalogReservedCPUs": [
+    2,
+    3
+  ],
+  "childSeconds": 60,
+  "cleanupSeconds": 5,
+  "diskFreeBytes": 59369156608,
+  "finalReserveSeconds": 10,
+  "memoryAvailableBytes": 9170485248,
+  "ownEvidenceBudgetBytes": 67108864,
+  "ownRSSLimitBytes": 1073741824,
+  "remainingDiskFloorBytes": 1073741824,
+  "wholeSeconds": 90
+}

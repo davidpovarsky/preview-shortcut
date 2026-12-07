@@ -1,0 +1,1001 @@
+@import "./shortcut-icons/shortcut-icons.css";
+@import "action-icons.css";
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --f7-theme-color: #007bff;
+        --f7-treeview-toggle-color: rgba(159, 159, 159, .5);
+    }
+
+    .sp-preview input[type=checkbox]:not(:checked) + .toggle-icon {
+        background: #39393e !important;
+    }
+
+    .sp-preview input[type=checkbox]:not(:checked) + .toggle-icon:before {
+        background: #39393e !important;
+    }
+
+    .sp-preview .sp-header {
+        background: #333233 !important;
+        color: #fafafa !important;
+        border-color: black !important;
+    }
+
+    .sp-preview .sp-header-action-count {
+        color: #b1b1b0 !important;
+    }
+
+    .sp-container {
+        background: #141414 !important;
+    }
+
+    .sp-container .sp-open-details, .sp-container .sp-show-variables {
+        background: #333233 !important;
+    }
+
+    .sp-container .card, .sp-container .list-strong ul {
+        color: white;
+        background: #242323;
+        border: 1px solid #373636;
+    }
+
+    .sp-container .sp-output-surface-behavior {
+        color: #9f9f9d !important;
+    }
+
+    .sp-container .sp-value.sp-unstyled-value {
+        background: transparent !important;
+        color: #ffffff !important;
+    }
+
+    .sp-container .sp-value {
+        background: #1d232b !important;
+        color: #007bff !important;
+    }
+
+    .sp-container .sp-variable-value,
+    .sp-container .sp-variable-icon.layers_fill,
+    .sp-container .sp-variable-icon.desktopcomputer,
+    .sp-container .sp-variable-icon.calendar,
+    .sp-container .sp-variable-icon.folder_fill,
+    .sp-container .sp-variable-icon.doc_fill,
+    .sp-container .sp-variable-icon.arrow_down_doc_fill,
+    .sp-container .sp-variable-icon.map_pin,
+    .sp-container .sp-variable-icon.text_bubble,
+    .sp-container .sp-variable-icon.link,
+    .sp-container .sp-variable-icon.doc_on_clipboard {
+        background: #1d222b !important;
+        color: #007aff !important;
+    }
+
+    .sp-container .sp-placeholder-value {
+        background: #1f242d !important;
+        color: #1c69d5 !important;
+    }
+
+    .sp-container .sp-action-list-content {
+        border-color: #252523 !important;
+    }
+
+    .sp-container .sp-action-list-content ul li:nth-child(even) {
+        background: #2a2a29 !important;
+    }
+
+    .sp-container .sp-action-list-footer {
+        border-color: #333231 !important;
+        background: #292927 !important;
+        color: #6e6e6d !important;
+    }
+
+    .sp-container .sp-scrollable-action-content {
+        border-color: #2d2d2c !important;
+    }
+
+    .sp-container .card.sp-linked-action:before {
+        background: #6f7178 !important;
+    }
+
+    .sp-container thead tr {
+        background: #1d1d1d !important;
+    }
+
+    .sp-container .table-container {
+        border-color: #333335 !important;
+    }
+
+    .sp-container table {
+        background: #222225 !important;
+    }
+
+    .sp-container .treeview-item:nth-child(even) {
+        background: #282828 !important;
+    }
+
+    .sp-container .treeview-item:hover {
+        background: #464646 !important;
+    }
+
+    .sp-container table th:not(:first-child), .sp-container table thead {
+        border-color: #414141 !important;
+    }
+
+    .sp-condition {
+        border-color: #3a3a3b !important;
+    }
+
+    .sp-container .sp-modal .sp-modal-content {
+        background: #121212 !important;
+    }
+
+    .sp-container .sp-variables-container {
+        background: #12121299 !important;
+    }
+
+    .sp-container .segmented .button {
+        color: #ffffff;
+    }
+
+    .sp-container .block-header {
+        color: #6e6e6d !important;
+    }
+
+    .sp-container .segmented {
+        background: #363633;
+    }
+
+    .sp-container .segmented-highlight {
+        background-color: #505051 !important;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .sp-container .sp-scrollable-action-content {
+        min-width: auto !important;
+    }
+
+    .sp-action-content {
+        margin-right: 0 !important;
+    }
+
+    .card .list ul {
+        padding-left: 0 !important;
+    }
+
+    .sp-action-content {
+        margin-left: 1rem !important;
+    }
+}
+
+:root {
+    --f7-theme-color: #007aff;
+}
+
+.sp-preview {
+    all: initial;
+    font-family: "SF Pro Text", system-ui, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color-scheme: light dark;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-text-size-adjust: 100%;
+    text-align: center;
+}
+
+.sp-preview .sp-container {
+    background: #ebebeb;
+    padding: 1rem;
+}
+
+.sp-preview .sp-sub-container {
+    padding-left: 1rem;
+}
+
+.sp-preview .sp-header {
+    padding: 1rem 0;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e6e6e6;
+    text-align: center;
+}
+
+.sp-preview .sp-header .sp-header-title {
+    color: var(--f7-list-item-title-text-color);
+    font-size: 1.3rem;
+    font-weight: 500;
+    display: flex;
+    place-content: center;
+    place-items: center;
+    text-shadow: 0 4px 6px -1px rgb(0 0 0 / .1), 0 2px 4px -2px rgb(0 0 0 / .1);
+}
+
+.sp-preview .sp-header .sp-header-action-count {
+    color: #474746;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.sp-preview .sp-header .shortcut-icon:after {
+    margin-left: -22px;
+}
+
+.sp-preview .sp-actions-empty {
+    padding: 10rem 0;
+    text-align: center;
+    color: #888888;
+}
+
+.sp-container .card {
+    margin-top: 0;
+    margin-left: 0;
+    margin-right: 0;
+    border-radius: 0.8rem;
+}
+
+.sp-container .card:target {
+    outline: 0.1rem solid #0b84ff;
+    box-shadow: 0 0 1rem #0b84ff;
+}
+
+.sp-action-content {
+    font-size: 0.8rem;
+    border-radius: 0.5rem;
+    margin-left: 2.5rem;
+    margin-right: 3.5rem;
+    width: 90%;
+}
+
+.sp-container .card:not(:first-child):not(.sp-linked-action) {
+    margin-top: 1.6rem;
+}
+
+.sp-container .card.sp-linked-action:before {
+    content: " ";
+    background: #9a9ca4;
+    width: 0.13rem;
+    height: 0.9rem;
+    top: -1rem;
+    position: absolute;
+}
+
+.sp-container .sp-action-icon {
+    display: flex;
+    place-content: center;
+    place-items: center;
+    position: relative;
+    border-radius: 0.25rem;
+    box-sizing: border-box;
+    padding: 0.25rem;
+    background-color: #c7c7c7;
+    user-select: none;
+    pointer-events: none;
+    line-height: 0;
+    background-size: 105%;
+    background-position: center;
+}
+
+.sp-container .sp-action-icon i {
+    font-size: 1rem;
+}
+
+.sp-container .action-header > .item-content {
+    padding-left: 0.7rem;
+}
+
+.sp-container .action-header > .item-content .item-inner {
+    padding: 0.5rem 1rem 0.5rem 0;
+    margin-left: 0.5rem;
+}
+
+/* Complete input summaries must not inherit Framework7 title ellipsis. */
+.sp-container #shortcut-input .action-header .item-title {
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.sp-container #shortcut-input .action-header .sp-value {
+    box-sizing: border-box;
+    max-inline-size: 100%;
+}
+
+/* Keep action titles and parameter labels complete on narrow cards. */
+.sp-container .card[data-action-index] .item-title {
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.sp-container .list .item-after {
+    white-space: pre-wrap !important;
+    text-align: left !important;
+    flex-wrap: wrap !important;
+    flex-shrink: 1;
+}
+
+.sp-container .sp-output-surface-behavior {
+    text-align: left;
+    font-weight: bold;
+    color: #808080;
+    margin: 0 16px;
+}
+
+.sp-container .sp-output-action .sp-action-icon i {
+    transform: rotate(180deg);
+}
+
+.sp-container .sp-action-title,
+.sp-container .sp-output-surface-behavior,
+.sp-container .item-title,
+.sp-container .sp-value,
+.sp-container .sp-placeholder-value,
+.sp-container table th {
+    font-size: 0.9rem;
+}
+
+.sp-container .sp-action-title,
+.sp-container .sp-variable-value,
+.sp-container .sp-value,
+.sp-container .sp-action-text {
+    font-weight: 600 !important;
+}
+
+.sp-container .sp-placeholder-value,
+.sp-container .sp-value,
+.sp-container .sp-variable-value {
+    padding: 0 0.50rem;
+    border-radius: 0.25rem;
+}
+
+.sp-container .sp-placeholder-value {
+    background: #f2f7ff;
+    color: #4694ff;
+    user-select: none;
+}
+
+.sp-container .sp-value,
+.sp-container .sp-variable-value {
+    color: #067aff;
+}
+
+.sp-container .sp-variable-value {
+    background: #e2f0ff;
+    padding: 0 5px;
+    display: inline-grid;
+    grid-template-columns: 0fr 1fr;
+    place-items: center;
+    place-content: center;
+    user-select: none;
+    cursor: default;
+    transition: 0.3s all;
+}
+
+.sp-container .sp-variable-value[href]:hover {
+    cursor: pointer;
+    filter: brightness(110%);
+}
+
+.sp-container .sp-value {
+    background: #f2f7ff;
+    display: flex;
+    flex-wrap: wrap;
+    word-break: break-word;
+    text-align: left !important;
+}
+
+.sp-container .sp-variable-icon {
+    width: 15px;
+    height: 15px;
+    background: #fc880f;
+    color: white;
+    margin-right: 0.25rem;
+}
+
+.sp-container .sp-variable-icon i {
+    font-size: 0.7rem;
+}
+
+.sp-container .sp-variable-icon.wand_stars {
+    background: #8e8e93
+}
+
+.sp-container .sp-variable-icon.link,
+.sp-container .sp-variable-icon.layers_fill,
+.sp-container .sp-variable-icon.desktopcomputer,
+.sp-container .sp-variable-icon.calendar,
+.sp-container .sp-variable-icon.text_bubble,
+.sp-container .sp-variable-icon.folder_fill,
+.sp-container .sp-variable-icon.arrow_down_doc_fill,
+.sp-container .sp-variable-icon.doc_fill,
+.sp-container .sp-variable-icon.map_pin,
+.sp-container .sp-variable-icon.doc_on_clipboard {
+    background: #e2f0ff;
+    color: #067aff;
+}
+
+.sp-container .sp-scrollable-action-content {
+    display: block;
+    border: 1px solid #f1f1f1;
+    border-radius: 0.5rem;
+    height: 5rem;
+    text-align: left;
+    min-width: 355px;
+    width: 90%;
+    white-space-collapse: break-spaces;
+    overflow-x: hidden;
+    overflow-y: auto;
+    padding: .3rem .5rem;
+}
+
+.sp-container .sp-scrollable-action-content .sp-placeholder-value {
+    opacity: .3;
+}
+
+.sp-container .sp-value.sp-unstyled-value {
+    border-radius: 0;
+    background: none;
+    color: inherit;
+    font-weight: 500 !important;
+    padding: 0;
+    display: block
+}
+
+.sp-container .fade {
+    opacity: .7;
+}
+
+.sp-container .treeview-item-root {
+    padding: 0 0.1rem
+}
+
+.sp-container .tree-row {
+    display: flex;
+    gap: 0 1rem;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    font-size: 0.9rem
+}
+
+.sp-container .tree-row > div {
+    text-align: left;
+    flex: 1;
+}
+
+.sp-container .treeview-item-content {
+    display: block;
+    width: 100%;
+}
+
+.sp-container .treeview-item:nth-child(even) {
+    background: #f4f5f5;
+}
+
+.sp-container .toggle {
+    user-select: none;
+    pointer-events: none;
+    transform: scale(0.8);
+}
+
+.sp-container .sp-action-list-content {
+    border: 1px solid #f1f1f1;
+    border-radius: 0.5rem;
+    margin-right: 15px;
+    margin-left: calc(var(--f7-list-item-padding-horizontal) + var(--f7-list-in-list-padding-left) + 10px);
+}
+
+.sp-container .sp-action-list-content ul {
+    padding: 0 !important;
+    height: 7rem;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.sp-container .sp-action-list-content ul li {
+    text-align: left;
+    padding: 5px 15px;
+}
+
+.sp-container .sp-action-list-content ul li:nth-child(even) {
+    background: #f4f5f5;
+}
+
+.sp-container .sp-action-list-footer {
+    border-top: 1px solid #dcdcdb;
+    border-radius: 0 0 5px 5px;
+    padding: 3px 15px;
+    font-size: 1rem;
+    text-align: left;
+    background: #e6e6e5;
+    color: #878787;
+}
+
+.sp-container .sp-label {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.sp-container .table-container {
+    border: 1px solid #f2f2f2;
+    border-radius: 0.5rem;
+    margin-left: 2.5rem;
+    margin-right: 3.5rem;
+    width: 80%;
+}
+
+.sp-container table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.sp-container table th, .sp-container table td {
+    text-align: left;
+    padding: 0.3rem 1rem;
+}
+
+.sp-container table th {
+    font-weight: normal;
+}
+
+.sp-container table th:not(:first-child) {
+    border-left: 1px solid #e5e5e6;
+}
+
+.sp-container table thead {
+    border-bottom: 1px solid #e3e3e3;
+}
+
+.sp-container table thead tr {
+    background: #ffffff;
+}
+
+.sp-container table tbody tr:nth-child(even) {
+    background: #f4f5f5;
+}
+
+.sp-action-content .sp-condition {
+    padding: 1rem 0;
+}
+
+.sp-action-content .sp-condition:not(:last-child) {
+    border-bottom: 0.1rem solid #e6e6e6;
+}
+
+.sp-open-details,
+.sp-close-details {
+    border: 0;
+    font: inherit;
+    width: auto;
+}
+
+.sp-close-details {
+    background: transparent;
+    padding: 0;
+}
+
+.sp-open-details {
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    z-index: 10;
+    background: #ffffff;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+}
+
+/* Variables */
+
+.sp-show-variables {
+    border: 0;
+    font: inherit;
+    width: auto;
+    position: absolute;
+    top: 2rem;
+    left: 2rem;
+    z-index: 10;
+    background: #ffffff;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+}
+
+.sp-variables-container {
+    display: none;
+    position: absolute;
+    flex-flow: wrap;
+    width: 25%;
+    padding: 1rem;
+    gap: 1rem;
+    top: 5rem;
+    left: 1rem;
+    z-index: 10;
+    background: #ffffff;
+    border-radius: 0.5rem;
+    backdrop-filter: blur(5px);
+    background: rgba(250, 250, 250, .7);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, .3);
+}
+
+/* Modal */
+.sp-modal {
+    position: fixed;
+    z-index: 20;
+    inset: 0;
+    display: none;
+    overflow-y: auto;
+    justify-content: center;
+    align-items: safe center;
+    background: rgba(50, 50, 50, .5);
+}
+
+.sp-modal-content {
+    background: #e7e7e8;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, .3);
+    border-radius: 0.5rem;
+}
+/* Malformed/unknown inputs remain readable alongside the original cards. */
+.sp-presentation-diagnostic {
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+    color: var(--f7-text-color);
+    opacity: 0.75;
+}
+
+.sp-raw-value {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+
+/* Reference inventories share source indices across Details and Variables. */
+.sp-variables-container {
+    width: min(34rem, calc(100% - 2rem));
+    max-height: min(70vh, 40rem);
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+.sp-reference-inventory {
+    width: 100%;
+    min-width: 0;
+    text-align: start;
+    padding: 0.5rem;
+    box-sizing: border-box;
+}
+.sp-reference-inventory h3 { margin: 0.25rem 0 0.75rem; }
+.sp-reference-entry, .sp-reference-uninspected {
+    border-block-start: 1px solid rgba(128, 128, 128, .35);
+    padding-block: 0.6rem;
+}
+.sp-reference-inventory summary { cursor: pointer; overflow-wrap: anywhere; }
+.sp-reference-name { font-weight: 600; }
+.sp-reference-status, .sp-reference-type { display: block; font-size: 0.85rem; opacity: .8; }
+.sp-reference-source {
+    display: inline;
+    border: 0;
+    background: transparent;
+    font: inherit;
+    text-align: start;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+    padding: 0.25rem;
+}
+.sp-reference-source:focus-visible, .sp-reference-inventory summary:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+.sp-reference-occurrence { margin-block: 0.65rem; padding-inline-start: 0.5rem; }
+.sp-reference-operation { font-size: 0.85rem; margin-inline-end: 0.35rem; }
+.sp-reference-path { display: block; font-size: 0.75rem; overflow-wrap: anywhere; white-space: normal; }
+.sp-reference-context { margin-block-start: 0.25rem; font-size: 0.8rem; }
+
+
+/* Read-only action navigation in Shortcut Details. */
+.sp-action-outline {
+    margin: 1rem;
+    min-width: 0;
+    max-width: calc(100% - 2rem);
+}
+.sp-action-outline .sp-outline-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem;
+    align-items: flex-end;
+}
+.sp-action-outline .sp-outline-label {
+    display: flex;
+    flex: 1 1 14rem;
+    flex-direction: column;
+    gap: .3rem;
+    min-width: 0;
+}
+.sp-action-outline .sp-outline-search {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    padding: .55rem;
+    border: 1px solid currentColor;
+    border-radius: .4rem;
+    color: inherit;
+    background: transparent;
+    font: inherit;
+}
+.sp-action-outline .sp-outline-group-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem;
+}
+.sp-action-outline .sp-outline-group-controls button,
+.sp-action-outline .sp-outline-toggle {
+    min-height: 2.75rem;
+    padding: .4rem;
+    color: inherit;
+    background: transparent;
+    border: 1px solid currentColor;
+    border-radius: .35rem;
+    font: inherit;
+}
+.sp-action-outline button:disabled {
+    opacity: .5;
+}
+.sp-action-outline .sp-outline-help,
+.sp-action-outline .sp-outline-status {
+    overflow-wrap: anywhere;
+    font-size: .85rem;
+}
+.sp-action-outline .sp-outline-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    max-height: 55vh;
+    max-height: 55dvh;
+    overflow: auto;
+    overscroll-behavior: contain;
+}
+.sp-action-outline .sp-outline-row {
+    display: grid;
+    grid-template-columns: 2rem minmax(0, 1fr);
+    align-items: start;
+    gap: .25rem;
+    box-sizing: border-box;
+    min-width: 0;
+    padding-block: .25rem;
+    padding-inline-start: calc(var(--sp-outline-depth, 0) * .55rem);
+    border-block-end: 1px solid rgba(128, 128, 128, .25);
+}
+.sp-action-outline .sp-outline-row[hidden] {
+    display: none;
+}
+.sp-action-outline .sp-outline-toggle,
+.sp-action-outline .sp-outline-toggle-space {
+    box-sizing: border-box;
+    width: 2rem;
+}
+.sp-action-outline .sp-outline-source {
+    display: flex;
+    gap: .4rem;
+    align-items: flex-start;
+    box-sizing: border-box;
+    min-width: 0;
+    width: 100%;
+    min-height: 2.75rem;
+    padding: .35rem;
+    color: inherit;
+    background: transparent;
+    border: 0;
+    border-radius: .35rem;
+    text-align: start;
+    font: inherit;
+    cursor: pointer;
+}
+.sp-action-outline .sp-outline-number {
+    flex: 0 0 auto;
+    font-variant-numeric: tabular-nums;
+}
+.sp-action-outline .sp-outline-icon {
+    flex: 0 0 1.1rem;
+    width: 1.1rem;
+    overflow: hidden;
+    font-size: 1rem;
+}
+.sp-action-outline .sp-outline-names,
+.sp-action-outline .sp-outline-title,
+.sp-action-outline .sp-outline-output,
+.sp-action-outline .sp-outline-identifier {
+    display: block;
+    min-width: 0;
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+.sp-action-outline .sp-outline-output,
+.sp-action-outline .sp-outline-identifier {
+    font-size: .8rem;
+}
+.sp-action-outline .sp-outline-context-only .sp-outline-title::after {
+    content: " · context";
+    font-size: .75rem;
+}
+.sp-action-outline .sp-outline-warning {
+    grid-column: 2;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    font-size: .85rem;
+}
+.sp-action-outline button:focus-visible,
+.sp-action-outline input:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 1px;
+}
+
+/* Per-action original parameter inspection in Details. */
+.sp-action-outline .sp-outline-inspect {
+    grid-column: 2;
+    justify-self: start;
+    min-height: 2.75rem;
+    padding: .35rem .65rem;
+    border: 1px solid currentColor;
+    border-radius: .35rem;
+    color: inherit;
+    background: transparent;
+    font: inherit;
+    cursor: pointer;
+}
+.sp-action-outline .sp-outline-inspect[aria-pressed="true"] {font-weight: 700;}
+.sp-action-parameters {
+    margin: 1rem;
+    min-width: 0;
+    max-width: calc(100% - 2rem);
+    text-align: start;
+    overflow-wrap: anywhere;
+    box-sizing: border-box;
+}
+.sp-action-parameters h3, .sp-action-parameters h4 {margin-block: .5rem;}
+.sp-action-parameters .sp-parameter-identifier,
+.sp-action-parameters .sp-parameter-path,
+.sp-action-parameters .sp-parameter-original-key {
+    display: block;
+    min-width: 0;
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    font-size: .75rem;
+}
+.sp-action-parameters .sp-parameter-fields,
+.sp-action-parameters .sp-parameter-children {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    min-width: 0;
+}
+.sp-action-parameters .sp-parameter-children {
+    padding-inline-start: .5rem;
+    border-inline-start: 1px solid rgba(128, 128, 128, .4);
+}
+.sp-action-parameters .sp-parameter-node {
+    padding-block: .5rem;
+    min-width: 0;
+    border-block-start: 1px solid rgba(128, 128, 128, .3);
+}
+.sp-action-parameters .sp-parameter-row {min-width: 0;}
+.sp-action-parameters .sp-parameter-key {font-weight: 600; white-space: pre-wrap;}
+.sp-action-parameters .sp-parameter-type,
+.sp-action-parameters .sp-parameter-size {
+    display: inline-block;
+    margin-inline-start: .4rem;
+    font-size: .8rem;
+}
+.sp-action-parameters .sp-parameter-value {
+    margin-block: .4rem;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    max-width: 100%;
+    font-size: .85rem;
+}
+.sp-action-parameters .sp-parameter-note,
+.sp-action-parameters .sp-parameter-context,
+.sp-action-parameters .sp-parameter-status,
+.sp-action-parameters .sp-parameter-collection-count {font-size: .8rem;}
+.sp-action-parameters .sp-parameter-controls {display: flex; flex-wrap: wrap; gap: .4rem; margin-block: .6rem;}
+.sp-action-parameters button {
+    min-height: 2.75rem;
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    padding: .35rem .6rem;
+    color: inherit;
+    background: transparent;
+    border: 1px solid currentColor;
+    border-radius: .35rem;
+    font: inherit;
+    text-align: start;
+    cursor: pointer;
+}
+.sp-action-parameters button:disabled {opacity: .65;}
+.sp-action-parameters summary {cursor: pointer; min-width: 0;}
+.sp-action-parameters button:focus-visible,
+.sp-action-parameters summary:focus-visible,
+.sp-action-parameters .sp-parameter-heading:focus-visible {outline: 2px solid currentColor; outline-offset: 1px;}
+.sp-action-parameters .sp-reference-source {min-height: 2.75rem;}
+
+
+/* Named-variable flow stays within its own Variables panel. */
+.sp-variable-flow {
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    margin-block: 1rem;
+    overflow-wrap: anywhere;
+    text-align: start;
+}
+.sp-variable-flow .sp-variable-flow-help,
+.sp-variable-flow .sp-variable-flow-note,
+.sp-variable-flow .sp-variable-flow-status {
+    font-size: 0.85rem;
+    opacity: 0.85;
+}
+.sp-variable-flow .sp-variable-flow-variable,
+.sp-variable-flow .sp-variable-flow-use {
+    min-inline-size: 0;
+    max-inline-size: 100%;
+    margin-block: 0.5rem;
+    border: 1px solid var(--f7-list-border-color, #aaa);
+    border-radius: 0.4rem;
+    padding: 0.5rem;
+}
+.sp-variable-flow summary {
+    cursor: pointer;
+    overflow-wrap: anywhere;
+}
+.sp-variable-flow .sp-variable-flow-status,
+.sp-variable-flow .sp-variable-flow-path {
+    display: block;
+    margin-block-start: 0.25rem;
+}
+.sp-variable-flow .sp-variable-flow-path {
+    white-space: pre-wrap;
+    unicode-bidi: isolate;
+    text-align: start;
+}
+.sp-variable-flow .sp-variable-flow-source,
+.sp-variable-flow .sp-variable-flow-more {
+    display: block;
+    max-inline-size: 100%;
+    margin-block: 0.35rem;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    text-align: start;
+}
+.sp-variable-flow .sp-variable-flow-context {
+    padding-inline-start: 0.5rem;
+}
+.sp-variable-flow button:focus-visible,
+.sp-variable-flow summary:focus-visible {
+    outline: 2px solid var(--f7-theme-color, #007aff);
+    outline-offset: 2px;
+}
+
+/* Panels are anchored to their actual preview, including embedded previews. */
+.sp-preview .sp-container.sp-panel-anchor {
+    position: relative;
+    padding-block-start: 5rem;
+}
+.sp-panel-anchor > .sp-modal.sp-panel-raised { z-index: 21; }
+.sp-panel-anchor > div > .sp-variables-container.sp-panel-raised { z-index: 11; }
+.sp-variables-container > .sp-panel-controls {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+}
+.sp-panel-controls > .sp-close-variables {
+    border: 0;
+    background: transparent;
+    font: inherit;
+    width: auto;
+    padding: 0.25rem;
+}
+.sp-panel-anchor .sp-close-variables:focus-visible,
+.sp-panel-anchor .sp-close-details:focus-visible,
+.sp-panel-anchor .sp-open-details:focus-visible,
+.sp-panel-anchor .sp-show-variables:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}

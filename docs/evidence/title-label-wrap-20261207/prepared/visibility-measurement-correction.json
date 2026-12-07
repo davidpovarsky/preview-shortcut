@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-07T17:26:20.875337+00:00",
+  "status": "PREPARED_VISIBILITY_MEASUREMENT_CORRECTION_ONLY",
+  "originalDriverSHA256": "7c9302ef9593474e7c6981e6b9905cf239c249cdd7dbab639d27915f85244182",
+  "correctedDriverSHA256": "45dd71dfeeebf4b643d01a62ef2a1f222a81751b028515e2dacf8b17d4eb7478",
+  "controllerSHA256": "1a72b2635340373f5c29f07fa08138496941c17aed8b73029ef9d648f55fb785",
+  "diffSHA256": "debda8a4092fca912010f4e47b9b16c0a1b5e98b26a05d1527449b217e4671c8",
+  "originalBaselineReceiptSHA256": "4f949420e109ae5b00798c0580f7e859bce9111588a2c4f7e74e6d273b9d4702",
+  "originalResultSHA256": "2b7d15a1f5a7632b1d3c4ddc974599ac08e763fa8a5ff22598b1b4e48a8c8e56",
+  "cause": "Chromium returns client rectangles for descendants within closed native details. Those descendant labels are not painted; old getClientRects alone incorrectly admitted seven hidden AppIntentDescriptor labels into the exact fifteen visible-label inventory. Actual screenshots confirm native Action details controls remain collapsed.",
+  "onlyChange": "Exclude descendants of native details:not([open]) from the visible label measurement. All expected text arrays/counts, range containment, raw graph, overflow assertions and time/resource limits remain exact.",
+  "visualReview": {
+    "320LTR": "Actual Add Shortcut to Home Screen title clips its ending. All visible ordinary parameter labels fit this component container.",
+    "320RTL": "Actual Add Shortcut to Home Screen title clips its beginning. All visible ordinary labels fit this component container.",
+    "390RTL": "Title and ordinary labels fit this wider component container; do not manufacture a third product failure. Published site has a distinct narrower content box."
+  },
+  "nodeCheckExit": 0,
+  "browserInvocationsThisPreparation": 0,
+  "productSourceChanges": 0
+}

@@ -1,0 +1,11 @@
+--- browser-title-label-wrap.mjs
++++ browser-title-label-wrap02.mjs
+@@ -101,7 +101,7 @@
+      const header=card.querySelector('.action-header .item-title');
+      if(!header)throw new Error('Original action title wrapper absent at '+index);
+      const labels=[...card.querySelectorAll('.item-inner > .item-title')].filter(node=>
+-      !node.closest('.action-header')&&node.closest('[data-action-index]')===card&&node.getClientRects().length>0);
++      !node.closest('.action-header')&&!node.closest('details:not([open])')&&node.closest('[data-action-index]')===card&&node.getClientRects().length>0);
+      labelTexts.push(labels.map(node=>node.textContent));
+      for(const [kind,nodes] of [['title',[header]],['label',labels]]){
+       for(const node of nodes){

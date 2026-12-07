@@ -1,0 +1,23 @@
+{
+  "argv": [
+    "taskset",
+    "-c",
+    "0,1",
+    "node",
+    "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/prepared/browser-title-label-wrap02.mjs"
+  ],
+  "cancelled": false,
+  "commandSeconds": 60,
+  "effectiveCommandSeconds": 60.00000502006151,
+  "error": null,
+  "exitCode": null,
+  "name": "browser",
+  "ownershipVerified": true,
+  "pgid": 2184073,
+  "pid": 2184073,
+  "sid": 2184073,
+  "startedAt": "2026-12-07T18:28:32.269769+00:00",
+  "status": "FAILED",
+  "timedOut": false,
+  "wholeOwnerSeconds": 90
+}

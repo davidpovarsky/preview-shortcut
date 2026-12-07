@@ -1,0 +1,17 @@
+diff --git a/src/style.css b/src/style.css
+index 9953965..7cc8e72 100644
+--- a/src/style.css
++++ b/src/style.css
+@@ -298,6 +298,12 @@
+     max-inline-size: 100%;
+ }
+ 
++/* Keep action titles and parameter labels complete on narrow cards. */
++.sp-container .card[data-action-index] .item-title {
++    white-space: normal;
++    overflow-wrap: anywhere;
++}
++
+ .sp-container .list .item-after {
+     white-space: pre-wrap !important;
+     text-align: left !important;

@@ -1,0 +1,16 @@
+{
+  "atUTC": "2026-12-07T16:46:15.054479+00:00",
+  "status": "PREPARED_NOT_BROWSER_RUN",
+  "path": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/prepared/browser-title-label-wrap.mjs",
+  "bytes": 10582,
+  "sha256": "7c9302ef9593474e7c6981e6b9905cf239c249cdd7dbab639d27915f85244182",
+  "syntaxExitCode": 0,
+  "syntaxStdout": "",
+  "syntaxStderr": "",
+  "cases": 3,
+  "originalActionsPerCase": 7,
+  "originalVisibleLabelsPerCase": 15,
+  "sourceProductMutations": 0,
+  "browserInvocations": 0,
+  "packageBuilds": 0
+}

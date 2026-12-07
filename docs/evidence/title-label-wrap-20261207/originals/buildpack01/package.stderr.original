@@ -1,0 +1,16 @@
+
+> preview-shortcut@1.3.4 prepare
+> npm run build
+
+
+> preview-shortcut@1.3.4 build
+> tsc && vite build
+
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+[33m[PLUGIN_TIMINGS] [0mYour build spent significant time in plugins. Here is a breakdown:
+  - typescript (91%)
+  - vite:css (7%)
+See https://rolldown.rs/options/checks#plugintimings for more details.
+

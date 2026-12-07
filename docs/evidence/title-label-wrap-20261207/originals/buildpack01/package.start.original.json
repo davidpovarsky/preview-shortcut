@@ -1,0 +1,26 @@
+{
+  "argv": [
+    "taskset",
+    "-c",
+    "0,1",
+    "npm",
+    "pack",
+    "--json",
+    "--pack-destination",
+    "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/buildpack01"
+  ],
+  "cancelled": false,
+  "commandSeconds": 120,
+  "effectiveCommandSeconds": 120.00000470399391,
+  "error": null,
+  "exitCode": null,
+  "name": "package",
+  "ownershipVerified": true,
+  "pgid": 2183100,
+  "pid": 2183100,
+  "sid": 2183100,
+  "startedAt": "2026-12-07T18:27:08.006312+00:00",
+  "status": "FAILED",
+  "timedOut": false,
+  "wholeOwnerSeconds": 150
+}

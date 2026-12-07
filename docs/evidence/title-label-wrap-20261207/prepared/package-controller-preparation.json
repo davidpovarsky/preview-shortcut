@@ -1,0 +1,10 @@
+{
+  "atUTC": "2026-12-07T18:26:46.927923+00:00",
+  "controller": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/prepared/package-controller.py",
+  "bytes": 11505,
+  "sha256": "a6f3e01b0a3c8a6f833ac689b2fe199e1c943c567e34cdb590966765f58f75fb",
+  "source": "a5c9adf83eab7cee05166ac80f4a9108a5a76241",
+  "allocation": "Root source-reviewed and allocated CPU0-1 one original120s pack, same60s three-case browser; no old-suite replay",
+  "parse": "PASS",
+  "execution": "NOT_RUN"
+}

@@ -1,0 +1,134 @@
+{
+  "admission": {
+    "allocation": "Root browser-only allocation 2026-12-07; no compiler/npm/package build.",
+    "assignedCPUs": [
+      0,
+      1
+    ],
+    "atUTC": "2026-12-07T17:26:28.711770+00:00",
+    "catalogReservedCPUs": [
+      2,
+      3
+    ],
+    "childSeconds": 60,
+    "cleanupSeconds": 5,
+    "diskFreeBytes": 59362988032,
+    "finalReserveSeconds": 10,
+    "memoryAvailableBytes": 9355210752,
+    "ownEvidenceBudgetBytes": 67108864,
+    "ownRSSLimitBytes": 1073741824,
+    "remainingDiskFloorBytes": 1073741824,
+    "wholeSeconds": 90
+  },
+  "atUTC": "2026-12-07T17:26:33.963782+00:00",
+  "browser": {
+    "bytes": 216255824,
+    "path": "/mnt/development/projects/cherri-continuous-preview-header-site-11243ca6/browser-cache/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell",
+    "sha256": "24eb0a14de64ab0c9c2e283a5512ca817db64af8fd853cdb4d818f19a8e23b9b"
+  },
+  "browserRestorationReceiptSHA256": "86d97583cf23a1603b75c71a8c4e93ffd05f3eda1fbcf3755abd494cee0655a0",
+  "browserResultSHA256": "bb7583571a4c9c724ff19fda862a01c20bcbe2d01f1505d81e33adaeed2d5293",
+  "browserStatus": "FAIL",
+  "builds": 0,
+  "cases": [
+    {
+      "clipped": 1,
+      "error": "AssertionError [ERR_ASSERTION]: action title/parameter label text clipped: [{\"kind\":\"title\",\"index\":1,\"text\":\"Add Shortcut to Home Screen\",\"rect\":{\"left\":59.1875,\"right\":300.3125,\"top\":928.84375,\"bottom\":944.84375,\"width\":241.125,\"height\":16}}]\n\n1 !== 0\n\n    at file:///mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/prepared/browser-title-label-wrap02.mjs:133:11",
+      "name": "original-shortcuts/title-label-text-320-ltr",
+      "status": "FAIL"
+    },
+    {
+      "clipped": 1,
+      "error": "AssertionError [ERR_ASSERTION]: action title/parameter label text clipped: [{\"kind\":\"title\",\"index\":1,\"text\":\"Add Shortcut to Home Screen\",\"rect\":{\"left\":22.875,\"right\":264,\"top\":928.84375,\"bottom\":944.84375,\"width\":241.125,\"height\":16}}]\n\n1 !== 0\n\n    at file:///mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/prepared/browser-title-label-wrap02.mjs:133:11",
+      "name": "original-shortcuts/title-label-text-320-rtl",
+      "status": "FAIL"
+    },
+    {
+      "clipped": 0,
+      "error": null,
+      "name": "original-shortcuts/title-label-text-390-rtl",
+      "status": "PASS"
+    }
+  ],
+  "driverSHA256": "45dd71dfeeebf4b643d01a62ef2a1f222a81751b028515e2dacf8b17d4eb7478",
+  "nativeInvocations": 0,
+  "oldComponentCasesReplayed": 0,
+  "oldWebsiteCasesReplayed": 0,
+  "ownership": {
+    "peakRSSBytes": 161021952,
+    "pid": 2150396,
+    "samples": 62,
+    "startTicks": 60387556
+  },
+  "packageFilesUnchanged": true,
+  "packageManifestSHA256": "209047b24acf80b1939a55a2b1b6defc76e3e0b8d0a5102f308f652120f7188a",
+  "packageSHA256": "0a8bc58b03d536b0d6f58007e5f4b284f0babb1766b0326e43392a841496f843",
+  "phase": "baseline02",
+  "process": {
+    "argv": [
+      "taskset",
+      "-c",
+      "0,1",
+      "node",
+      "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/prepared/browser-title-label-wrap02.mjs"
+    ],
+    "cancelSignal": null,
+    "cancelled": false,
+    "cleanup": {
+      "after": {
+        "kernelGroupExists": false,
+        "live": false,
+        "members": [],
+        "state": "ABSENT"
+      },
+      "before": {
+        "kernelGroupExists": false,
+        "live": false,
+        "members": [],
+        "state": "ABSENT"
+      },
+      "errors": [],
+      "groupSignalAuthorized": true,
+      "noLiveGroupMembers": true,
+      "parentReaped": true,
+      "signals": []
+    },
+    "commandSeconds": 60,
+    "effectiveCommandSeconds": 60.00000419700518,
+    "elapsedSeconds": 4.150187765946612,
+    "error": null,
+    "exitCode": 1,
+    "finishedAt": "2026-12-07T17:26:32.949843+00:00",
+    "groupAtParentExit": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "name": "browser",
+    "ownerElapsedSeconds": 4.15028091496788,
+    "pgid": 2150396,
+    "pid": 2150396,
+    "sid": 2150396,
+    "startedAt": "2026-12-07T17:26:28.799886+00:00",
+    "status": "EXIT_NONZERO",
+    "stderr": {
+      "bytes": 0,
+      "complete": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdout": {
+      "bytes": 422,
+      "complete": true,
+      "sha256": "95e1cd124d68025a47cf0159b63afd075959a7361eeaa4a82b74d052ff741978"
+    },
+    "timedOut": false,
+    "wholeDeadlineExceeded": false,
+    "wholeOwnerSeconds": 90
+  },
+  "schema": "cherri-preview-title-label-original-process/1",
+  "source": "8263c8a1c8fefda431218a6ed88050d85849af79",
+  "sourceFiles": 422,
+  "sourceStatus": "",
+  "sourceUnchanged": true
+}

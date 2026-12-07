@@ -1,0 +1,45 @@
+--- original-baseline02-controller
++++ candidate01-controller
+@@ -2,7 +2,7 @@
+ import os,sys,json,hashlib,datetime,shutil,subprocess,importlib.util
+ sys.dont_write_bytecode=True
+ root=Path('/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6')
+-source=root/'source';control=root/'evidence/baseline02-process';target=root/'evidence/baseline02'
++source=root/'source';control=root/'evidence/candidate01-process';target=root/'evidence/candidate01'
+ assert not control.exists() and not target.exists()
+ driver=root/'prepared/browser-title-label-wrap02.mjs'
+ sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
+@@ -10,10 +10,11 @@
+ helperPath=Path('/mnt/development/projects/cherri-final-native-references-af233cf2/tools/ci/distinct_functions/owned_source_process.py')
+ assert sha(helperPath)=='4672474ddb270a5857914041ebb279f20431f87e9da173e6cd8bf83b3fb11c85'
+ spec=importlib.util.spec_from_file_location('title_label_owned_original',helperPath);helper=importlib.util.module_from_spec(spec);sys.modules[spec.name]=helper;spec.loader.exec_module(helper)
+-artifactPath=Path('/mnt/development/projects/cherri-continuous-preview-header-wrap-11243ca6/evidence/buildpack01/artifact.original.json')
++artifactPath=Path('/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/buildpack01/artifact.original.json')
++assert sha(artifactPath)=='aa407f40a5e853603fe6de95cda96cfb0997ef92bdaa13f4b404f4d377c387fd'
+ artifact=json.loads(artifactPath.read_text());distribution=Path(artifact['packageRoot'])
+-assert artifact['packageSHA256']=='0a8bc58b03d536b0d6f58007e5f4b284f0babb1766b0326e43392a841496f843'
+-assert artifact['source']=='9ba2ef136756ed0978630e9de0bbcc28202aff78'
++assert artifact['packageSHA256']=='83092970543251251e1d425b380bc48747934792b29b125e74124cd91e787be9'
++assert artifact['source']=='a5c9adf83eab7cee05166ac80f4a9108a5a76241'
+ assert len(artifact['files'])==102
+ for name,pin in artifact['files'].items():
+  p=distribution/name;assert p.stat().st_size==pin['bytes'] and sha(p)==pin['sha256']
+@@ -23,7 +24,7 @@
+ browser=restoration['executable'];assert sha(browser['path'])==browser['sha256']=='24eb0a14de64ab0c9c2e283a5512ca817db64af8fd853cdb4d818f19a8e23b9b'
+ g=['git','-C',str(source)]
+ head=subprocess.check_output(g+['rev-parse','HEAD'],text=True).strip();status=subprocess.check_output(g+['status','--porcelain'],text=True)
+-assert head=='8263c8a1c8fefda431218a6ed88050d85849af79' and status==''
++assert head=='a5c9adf83eab7cee05166ac80f4a9108a5a76241' and status==''
+ assert {0,1}<=os.sched_getaffinity(0)
+ mem={l.split(':')[0]:int(l.split(':')[1].split()[0])*1024 for l in Path('/proc/meminfo').read_text().splitlines()}
+ admission={'atUTC':datetime.datetime.now(datetime.timezone.utc).isoformat(),'diskFreeBytes':shutil.disk_usage(root).free,'memoryAvailableBytes':mem['MemAvailable'],'ownEvidenceBudgetBytes':67108864,'remainingDiskFloorBytes':1073741824,'ownRSSLimitBytes':1073741824,'assignedCPUs':[0,1],'catalogReservedCPUs':[2,3],'childSeconds':60,'wholeSeconds':90,'cleanupSeconds':5,'finalReserveSeconds':10,'allocation':'Root browser-only allocation 2026-12-07; no compiler/npm/package build.'}
+@@ -71,7 +72,7 @@
+   assert sha(browser['path'])==browser['sha256']
+   for name,pin in artifact['files'].items():assert sha(distribution/name)==pin['sha256']
+   resultPath=target/'result.original.json';result=json.loads(resultPath.read_text())if resultPath.is_file()else None
+-  receipt={'schema':'cherri-preview-title-label-original-process/1','atUTC':datetime.datetime.now(datetime.timezone.utc).isoformat(),'phase':'baseline02','source':head,'sourceStatus':status,'sourceFiles':len(before),'sourceUnchanged':True,'driverSHA256':sha(driver),'packageSHA256':artifact['packageSHA256'],'packageManifestSHA256':sha(artifactPath),'packageFilesUnchanged':True,'browser':browser,'browserRestorationReceiptSHA256':sha(browserReceipt),'admission':admission,'ownership':ownership,'process':row,'browserStatus':result.get('status')if result else'MISSING','browserResultSHA256':sha(resultPath)if result else None,'cases':[{'name':x.get('name'),'status':x.get('status'),'error':x.get('error'),'clipped':len(x.get('geometry',{}).get('clipped',[]))}for x in result['cases']]if result else[],'oldWebsiteCasesReplayed':0,'oldComponentCasesReplayed':0,'builds':0,'nativeInvocations':0}
++  receipt={'schema':'cherri-preview-title-label-original-process/1','atUTC':datetime.datetime.now(datetime.timezone.utc).isoformat(),'phase':'candidate01','source':head,'sourceStatus':status,'sourceFiles':len(before),'sourceUnchanged':True,'driverSHA256':sha(driver),'packageSHA256':artifact['packageSHA256'],'packageManifestSHA256':sha(artifactPath),'packageFilesUnchanged':True,'browser':browser,'browserRestorationReceiptSHA256':sha(browserReceipt),'admission':admission,'ownership':ownership,'process':row,'browserStatus':result.get('status')if result else'MISSING','browserResultSHA256':sha(resultPath)if result else None,'cases':[{'name':x.get('name'),'status':x.get('status'),'error':x.get('error'),'clipped':len(x.get('geometry',{}).get('clipped',[]))}for x in result['cases']]if result else[],'oldWebsiteCasesReplayed':0,'oldComponentCasesReplayed':0,'builds':0,'nativeInvocations':0}
+   helper.original(control/'receipt.original.json',receipt)
+-  print(json.dumps({'phase':'baseline02','processStatus':row['status'],'exitCode':row['exitCode'],'seconds':row['elapsedSeconds'],'peakRSSBytes':ownership['peakRSSBytes'],'sourceUnchanged':True,'browserStatus':receipt['browserStatus'],'cases':receipt['cases'],'receipt':str(control/'receipt.original.json'),'sha256':sha(control/'receipt.original.json')}),flush=True)
++  print(json.dumps({'phase':'candidate01','processStatus':row['status'],'exitCode':row['exitCode'],'seconds':row['elapsedSeconds'],'peakRSSBytes':ownership['peakRSSBytes'],'sourceUnchanged':True,'browserStatus':receipt['browserStatus'],'cases':receipt['cases'],'receipt':str(control/'receipt.original.json'),'sha256':sha(control/'receipt.original.json')}),flush=True)
+ raise SystemExit(row['exitCode']if isinstance(row['exitCode'],int)and row['exitCode']>=0 else 1)

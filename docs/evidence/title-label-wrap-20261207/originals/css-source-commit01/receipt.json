@@ -1,0 +1,20 @@
+{
+  "schema": "cherri-preview-title-label-source-commit/1",
+  "atUTC": "2026-12-07T18:22:14.477667+00:00",
+  "base": "8263c8a1c8fefda431218a6ed88050d85849af79",
+  "head": "a5c9adf83eab7cee05166ac80f4a9108a5a76241",
+  "branch": "continuous/preview-title-label-wrap-11243ca6",
+  "changedFiles": [
+    "src/style.css"
+  ],
+  "sourceFiles": 422,
+  "insertedBytes": 182,
+  "cssSHA256": "1c88bf4318df6c110858ee9c84ceb0410cf06fa78e399e3338234820fbbd9525",
+  "patchSHA256": "f3a23c8ff3e069158c1f0e99e84af7438dd87472257949ae396b9b833886738b",
+  "sourcePinsSHA256": "dd52a1e3f88c2b32815d132d739696bf961fadedf4bbae3ed5756b9c7d5a5f7f",
+  "packageBuilds": 0,
+  "candidateBrowserRuns": 0,
+  "nativeInvocations": 0,
+  "remotePublished": false,
+  "status": "SOURCE_ONLY_PENDING_PACKAGE_AND_BROWSER"
+}

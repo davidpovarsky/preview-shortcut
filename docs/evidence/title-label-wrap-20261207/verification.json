@@ -1,0 +1,1097 @@
+{
+  "schema": "preview-title-label-wrap-verification/1",
+  "createdUTC": "2026-12-07T18:43:17.328474+00:00",
+  "task": "1221245448745058",
+  "baseSource": "8263c8a1c8fefda431218a6ed88050d85849af79",
+  "implementationSource": "a5c9adf83eab7cee05166ac80f4a9108a5a76241",
+  "scope": "Original packaged seven-action browser fixture; website adoption/publication and native acceptance remain separate.",
+  "pathRoots": {
+    "evidenceFiles": "This verification.json directory, including README.md.",
+    "originalCopies": "Keys relative to this verification.json directory; originalPath absolute remote-host locators.",
+    "sourceFiles": "Repository root.",
+    "originalTestsUnchanged": "Repository root."
+  },
+  "runtimeSource": {
+    "path": "src/style.css",
+    "bytes": 24089,
+    "sha256": "1c88bf4318df6c110858ee9c84ceb0410cf06fa78e399e3338234820fbbd9525",
+    "addedBytes": 182,
+    "removedBytes": 0
+  },
+  "driver": {
+    "path": "test/browser-title-label-wrap.mjs",
+    "bytes": 10620,
+    "sha256": "45dd71dfeeebf4b643d01a62ef2a1f222a81751b028515e2dacf8b17d4eb7478",
+    "matchesExecutedPreparedDriver": true
+  },
+  "sourceFiles": {
+    "src/style.css": {
+      "bytes": 24089,
+      "sha256": "1c88bf4318df6c110858ee9c84ceb0410cf06fa78e399e3338234820fbbd9525"
+    },
+    "test/browser-title-label-wrap.mjs": {
+      "bytes": 10620,
+      "sha256": "45dd71dfeeebf4b643d01a62ef2a1f222a81751b028515e2dacf8b17d4eb7478"
+    },
+    "PROJECT_BOARD.md": {
+      "bytes": 10604,
+      "sha256": "06f8de536d32b66c2d01ea48662c86a59803ee9e8168950acaa0b849ad72def4"
+    },
+    "package.json": {
+      "bytes": 1749,
+      "sha256": "52d16b5310a97c8d0a5650204199e4e20885e17b91fa05d0b6918a9dd129e3b3"
+    }
+  },
+  "originalTestsUnchanged": {
+    "test/action-layout.test.ts": {
+      "bytes": 3657,
+      "sha256": "af0b97db0b48d4892c80c1e3dfa95e61f551297ce1f6577716bece06a27d7ba8"
+    },
+    "test/app-intent-descriptor.test.ts": {
+      "bytes": 7886,
+      "sha256": "1d268c43c19f5019f93fa72402976018fcb69f6961fb533a00e5fef38491a0ca"
+    },
+    "test/browser-action-outline.mjs": {
+      "bytes": 19833,
+      "sha256": "4863ce672a0f76bec904852a72ece7abdc8f94b69edf02d11b8c43bda9c12241"
+    },
+    "test/browser-action-parameters.mjs": {
+      "bytes": 25925,
+      "sha256": "4fec345ee8aebf2bf220e153bb559ff73a42605daaa36c62720584d6a7d194c9"
+    },
+    "test/browser-action-title-text.mjs": {
+      "bytes": 14988,
+      "sha256": "bab9427fe76c54f9f85c12d5c865bc056fb0b7eb1704e02280feea2943b286b0"
+    },
+    "test/browser-aggrandizement-types.mjs": {
+      "bytes": 15165,
+      "sha256": "34eb98f2140f9f8dbbff6cad4fad8d9ab3b5b83836483ea121b8626c2a92a09a"
+    },
+    "test/browser-app-intent-descriptor.mjs": {
+      "bytes": 16134,
+      "sha256": "8a60fd5a2b8532187086dbf362bcd85255fd0c6917107f3e460e3bbf45f4ea90"
+    },
+    "test/browser-ask-input-type.mjs": {
+      "bytes": 15926,
+      "sha256": "d327d3eae77560b3a04b30ee05eaaf6076a7bbcb896743a8e9c6be15e3e91d57"
+    },
+    "test/browser-boolean-accessibility.mjs": {
+      "bytes": 10703,
+      "sha256": "be260547606d14bb3694205a552086e9930810b1e0b9bb751458817fcef90988"
+    },
+    "test/browser-builtin-registry.mjs": {
+      "bytes": 15834,
+      "sha256": "e6934664c25d699e6b72cf2299512fcfe53a0911a57f6da3f90aaa689e5d2c30"
+    },
+    "test/browser-byte-input.mjs": {
+      "bytes": 20984,
+      "sha256": "8a7b97912e001857e65059f0a79c5357959925f11c4ef1db20d94f651370f272"
+    },
+    "test/browser-catalog-metadata.mjs": {
+      "bytes": 15111,
+      "sha256": "81cac04f5cdd0e603f5a24166c36c02d63525e4729390699b40f01c86d8b17ff"
+    },
+    "test/browser-coercion-labels.mjs": {
+      "bytes": 14855,
+      "sha256": "c59bad9478ef8c323ddd3b891e0b34b02e5ca0d4de4f5e47530b95df42e2637c"
+    },
+    "test/browser-details-dialog.mjs": {
+      "bytes": 20189,
+      "sha256": "d12adaec503c2d73610edf06b17b4aa4dda3a2e9cc5d488989e2c0cb4b80183d"
+    },
+    "test/browser-details-tabs.mjs": {
+      "bytes": 20385,
+      "sha256": "2dc4f5ebfb59e1a52be55d734095cce25d0f278119bc44a35ff49d92682d39b3"
+    },
+    "test/browser-dictionary-values.mjs": {
+      "bytes": 17299,
+      "sha256": "f01b3f9d63de06df7a9668c36e229bb54f726aecb136e936353399101a251a8f"
+    },
+    "test/browser-empty-text-catalog.mjs": {
+      "bytes": 13421,
+      "sha256": "849ebc60c8d88f0e0d5efb19bd7bcd4b8053bb4b35cbcc64b99b72381698dd75"
+    },
+    "test/browser-generic-values.mjs": {
+      "bytes": 17648,
+      "sha256": "dc5dcc8319c833b3361d2dffd579de0b0ffa5eb4fc64c716d46ad44f5bf381dd"
+    },
+    "test/browser-header-wrap.mjs": {
+      "bytes": 9689,
+      "sha256": "2a7dab737fae34cb04a5d79b8f86f9bf7b54776aa1dfb20f9982e47203585c1d"
+    },
+    "test/browser-input-labels.mjs": {
+      "bytes": 15147,
+      "sha256": "c7563710665756a0d6af39e5c983bf409454fa88893c3cbe6de271fd815e666e"
+    },
+    "test/browser-list-values.mjs": {
+      "bytes": 17312,
+      "sha256": "2f34f8fdebe7d30d3136506abd29d5808a27ef3d7d6e1ee427a92d20a4a198ba"
+    },
+    "test/browser-metadata-registry.mjs": {
+      "bytes": 13708,
+      "sha256": "e565d6285b7223f7ae65d2be0e6fdc11f9b7c1b008b21e6125d7cc80b7d413dd"
+    },
+    "test/browser-no-input-behavior.mjs": {
+      "bytes": 14247,
+      "sha256": "55bca200fb5d2b977cb979c661829f4c40ccab8afb1ec66666653136feb69d63"
+    },
+    "test/browser-opaque-envelopes.mjs": {
+      "bytes": 12963,
+      "sha256": "8b4c8aaa21c73da8d67d7769ab4deb27e80280961b3e6f05415104725900d81b"
+    },
+    "test/browser-panel-navigation.mjs": {
+      "bytes": 21498,
+      "sha256": "c39290d0afca1a9acc161667c4c39d5cff1b7305102cec298855056a3ce9af10"
+    },
+    "test/browser-parameter-label-text.mjs": {
+      "bytes": 13982,
+      "sha256": "8649eface92e349aa58385651c2666a8418f77513eef11109e43c3d49a389ac6"
+    },
+    "test/browser-parameter-labels.mjs": {
+      "bytes": 13172,
+      "sha256": "a1919139e83046593888e7ef46a161ccb1645470129066f9d72306fd43ff870a"
+    },
+    "test/browser-preview-lifecycle.mjs": {
+      "bytes": 19455,
+      "sha256": "add08fc6e543220cf8e7679c01db4f3280f801cf37b093e19228f322f38a58b5"
+    },
+    "test/browser-preview-regression.mjs": {
+      "bytes": 9822,
+      "sha256": "abf73229aa3ba9627c38d260e8ee90cb20c705e6ba7cf2a41afb9a080eb57504"
+    },
+    "test/browser-reference-connections.mjs": {
+      "bytes": 14940,
+      "sha256": "59af463094b44bc45e94594737434aed8ce5dc7178b4bc6184623f757f69bbb7"
+    },
+    "test/browser-reference-inventory.mjs": {
+      "bytes": 23419,
+      "sha256": "89517c2ab53acf5e3f3c3dfc9f7e77a6f74af8b63c37de78a51083a0766c6508"
+    },
+    "test/browser-reference-names.mjs": {
+      "bytes": 12666,
+      "sha256": "879720f5e53cb89575647ab4932277478646f713865780e5525a7b8e309b973f"
+    },
+    "test/browser-reference-navigation.mjs": {
+      "bytes": 16669,
+      "sha256": "ab0b745593fba9be5c6652c3c0591f410ccf2af82bcf141403727b4110d3b0c4"
+    },
+    "test/browser-setup-questions.mjs": {
+      "bytes": 18252,
+      "sha256": "1d0f470e34d64b1ba382e21a14bce1ae480d487759826e649f1c7fee67096543"
+    },
+    "test/browser-url-load-order.mjs": {
+      "bytes": 13551,
+      "sha256": "e156811126e42fca00871a77b4f015340896746ee117eea74218bf7bd6627cb2"
+    },
+    "test/browser-uuid-lookup.mjs": {
+      "bytes": 13188,
+      "sha256": "84b5a1d1bf101de558bab1db5f1588b55d3f5586b3edb6667804f71b07a62301"
+    },
+    "test/browser-v2-carriers.mjs": {
+      "bytes": 10227,
+      "sha256": "30bc637e0fc6e939d5a1cfd296650fa828c1660783536697739eba987b924e40"
+    },
+    "test/browser-variable-flow.mjs": {
+      "bytes": 23330,
+      "sha256": "c4b051519b5ce5531bbc8c20fbbc830ac2a55f51c8553f7a89f07238141f4ca8"
+    },
+    "test/browser-variables-panel.mjs": {
+      "bytes": 14716,
+      "sha256": "1b880d7279d7737c80b2bff3e0fce2836aae407c8fd38f6459389573fb0a4af3"
+    },
+    "test/catalog-metadata.test.ts": {
+      "bytes": 8065,
+      "sha256": "06f620b338484e71336892a95144bf0ac3cb874abe876b4850f051f9d3631353"
+    },
+    "test/fixtures/byte-input.binary.plist": {
+      "bytes": 629,
+      "sha256": "80f7fda20c2fb1b58680f6660fcd9da7c2498b06779f7af985b644284addc7ab"
+    },
+    "test/fixtures/byte-input.xml.plist": {
+      "bytes": 1299,
+      "sha256": "63589f3e9d708b0622fd47ee84112696cbbde09c8bb7996e1648f3515663aea4"
+    },
+    "test/fixtures/catalog-empty-values-20261206/freeform.shortcut": {
+      "bytes": 15187,
+      "sha256": "7a64b205bb3d69260a4f880477331be420d64a33dd9e7e374b000983afd5a51c"
+    },
+    "test/fixtures/catalog-empty-values-20261206/manifest.json": {
+      "bytes": 34668,
+      "sha256": "4f40afb37acb9310149dcfe42f46fb51835e0a7185207274731af4d4f8c5fc2f"
+    },
+    "test/fixtures/catalog-empty-values-20261206/preview.shortcut": {
+      "bytes": 16032,
+      "sha256": "753b0a203d3109f37d73cdc8da66fd53a7f9d99374c7327edc23899a61aa996e"
+    },
+    "test/fixtures/catalog-empty-values-20261206/shortcuts.shortcut": {
+      "bytes": 8075,
+      "sha256": "84831bc62c41080b440e16615884cdacf65dd2451ef76568d79a510c83cab52a"
+    },
+    "test/fixtures/cherri-catalog-674-20261206/catalog.original.json": {
+      "bytes": 396365,
+      "sha256": "40bae346ab7046010dd13c1974e5950304a2ac6d5245e1d5bb3c2f1d5b28bc14"
+    },
+    "test/fixtures/cherri-catalog-674-20261206/manifest.json": {
+      "bytes": 806,
+      "sha256": "407f70b985f9d19ef3358fde866b8127e76c86a1e94b4d1a30056701ff5b2559"
+    },
+    "test/fixtures/current-v2-carriers.cherri": {
+      "bytes": 160,
+      "sha256": "d3092a875db43f1fda0459b30fa0eab51f6b53444473f0490756b830a4a92daf"
+    },
+    "test/fixtures/current-v2-carriers.json": {
+      "bytes": 507,
+      "sha256": "759114c284f87e47359ad9e611fbc51c4dbef7d13869263f31f006dc701adb01"
+    },
+    "test/fixtures/current-v2-carriers.shortcut": {
+      "bytes": 7438,
+      "sha256": "46da30bf92cd2b9dc58993bc6be3ee5cf4048e1c074ce2c4d69c29d04c44f522"
+    },
+    "test/generic-card.test.ts": {
+      "bytes": 4115,
+      "sha256": "d1eb1dba7152771dc5d7aa8c6dcbdcaf6e0ed40d0702f126f10c40cec8bc0abc"
+    },
+    "test/helpers/browser-test-host.mjs": {
+      "bytes": 638,
+      "sha256": "0564989940e2ad54b7384e5c6098d36807ab28a59c7713d21acccbaa0d991e84"
+    },
+    "test/metadata.test.ts": {
+      "bytes": 2073,
+      "sha256": "2c91899c102ed5fb130c023bf69ce655e83b7f04b0d01299c6e42bf436188673"
+    },
+    "test/presentation.test.ts": {
+      "bytes": 1578,
+      "sha256": "65637fb31cb4301ff22d31fadd701796eb612b49aa80491e58bdf74c1350c512"
+    },
+    "test/token-string.test.ts": {
+      "bytes": 4846,
+      "sha256": "3b6ff4774e6403e5749c992899c279622ccdc3653e009c367bad670954f6fe5b"
+    }
+  },
+  "sourceQualificationBeforeProof": {
+    "trackedFiles": 422,
+    "allSourcePinsUnchangedDuringPackageAndBrowser": true
+  },
+  "originalMeasurementFailure": {
+    "phase": "baseline01",
+    "status": "FAIL",
+    "cases": 3,
+    "cause": "Hidden closed-details label measurement; originals retained and predicate-only correction explained in README."
+  },
+  "baseline": {
+    "phase": "baseline02",
+    "status": "FAIL",
+    "cases": [
+      {
+        "name": "original-shortcuts/title-label-text-320-ltr",
+        "status": "FAIL",
+        "clipped": 1
+      },
+      {
+        "name": "original-shortcuts/title-label-text-320-rtl",
+        "status": "FAIL",
+        "clipped": 1
+      },
+      {
+        "name": "original-shortcuts/title-label-text-390-rtl",
+        "status": "PASS",
+        "clipped": 0
+      }
+    ],
+    "receipt": {
+      "bytes": 4790,
+      "sha256": "03cae21e87bdc75afcd03fdcc46606f72f0125990524e73dd25e8c521e0267c5"
+    },
+    "result": {
+      "bytes": 100752,
+      "sha256": "bb7583571a4c9c724ff19fda862a01c20bcbe2d01f1505d81e33adaeed2d5293"
+    }
+  },
+  "candidate": {
+    "phase": "candidate01",
+    "status": "PASS",
+    "cases": [
+      {
+        "name": "original-shortcuts/title-label-text-320-ltr",
+        "status": "PASS",
+        "clipped": 0
+      },
+      {
+        "name": "original-shortcuts/title-label-text-320-rtl",
+        "status": "PASS",
+        "clipped": 0
+      },
+      {
+        "name": "original-shortcuts/title-label-text-390-rtl",
+        "status": "PASS",
+        "clipped": 0
+      }
+    ],
+    "receipt": {
+      "bytes": 3952,
+      "sha256": "d62a7ba743faa88add20d4edc78a950e6e829789161a53e4f694de9dc881f2d0"
+    },
+    "result": {
+      "bytes": 98910,
+      "sha256": "e1c0b610f508b51ab0f40cd08bc27ebe1693a7f5b9b2122b04967b5e737910be"
+    },
+    "visualReview": {
+      "bytes": 1941,
+      "sha256": "9baaf8c1ce7ef541703ebd0473837d55412f6febf1bf63f7af18c3340ab031e4"
+    },
+    "pageErrors": [],
+    "consoleErrors": [],
+    "requests": 18,
+    "rawGraphUnchanged": true
+  },
+  "package": {
+    "path": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/buildpack01/preview-shortcut-1.3.4.tgz",
+    "bytes": 2395877,
+    "sha256": "83092970543251251e1d425b380bc48747934792b29b125e74124cd91e787be9",
+    "members": 102,
+    "unchangedMembers": 101,
+    "changed": {
+      "dist/main.css": {
+        "after": {
+          "bytes": 2785560,
+          "sha256": "4956d69c4841ca160fd0842986e01024026b0b722749e3c64f6c7492ee0f24ec"
+        },
+        "before": {
+          "bytes": 2785467,
+          "sha256": "c4901b220979857aa96dfa7790fb1e885ab785ce5aabe4728548ca010099e836"
+        }
+      }
+    },
+    "minifiedCSSAddedBytes": 93,
+    "minifiedCSSRemovedBytes": 0,
+    "artifactReceipt": {
+      "bytes": 16332,
+      "sha256": "aa407f40a5e853603fe6de95cda96cfb0997ef92bdaa13f4b404f4d377c387fd"
+    }
+  },
+  "fixtureSHA256": "84831bc62c41080b440e16615884cdacf65dd2451ef76568d79a510c83cab52a",
+  "catalogSHA256": "40bae346ab7046010dd13c1974e5950304a2ac6d5245e1d5bb3c2f1d5b28bc14",
+  "priorAcceptedTestsReplayed": 0,
+  "compilerInvocations": 0,
+  "nativeInvocations": 0,
+  "sitePublished": false,
+  "originalCopies": {
+    "prepared/browser-baseline-controller.py": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/prepared/browser-baseline-controller.py",
+      "bytes": 7315,
+      "sha256": "bc3bc23172486bb0458faa1b8de1530c6bbc24d177ab34e087164204c1d1c4f0"
+    },
+    "prepared/browser-baseline02-controller.py": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/prepared/browser-baseline02-controller.py",
+      "bytes": 7317,
+      "sha256": "1a72b2635340373f5c29f07fa08138496941c17aed8b73029ef9d648f55fb785"
+    },
+    "prepared/browser-candidate-controller.diff": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/prepared/browser-candidate-controller.diff",
+      "bytes": 6142,
+      "sha256": "07eb9c9b9c5349eafd8180861a015d414c27468a808b938fbe87e8544d1dd6cb"
+    },
+    "prepared/browser-candidate-preparation.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/prepared/browser-candidate-preparation.json",
+      "bytes": 773,
+      "sha256": "d8463e71c8d7cffb58c1fefb66b935e746d6c7cfffce91f395617eea33e5aaf8"
+    },
+    "prepared/browser-candidate01-controller.py": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/prepared/browser-candidate01-controller.py",
+      "bytes": 7419,
+      "sha256": "759811609473bb94d58488b756ac786727ccd6f9aae7768817b3db6e7ee7918e"
+    },
+    "prepared/browser-driver-preparation.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/prepared/browser-driver-preparation.json",
+      "bytes": 546,
+      "sha256": "8f59fd5b328f3555bf721fb0f8240c9a020f57a0e071f06fc608b9d035ca04f7"
+    },
+    "prepared/browser-title-label-wrap.mjs": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/prepared/browser-title-label-wrap.mjs",
+      "bytes": 10582,
+      "sha256": "7c9302ef9593474e7c6981e6b9905cf239c249cdd7dbab639d27915f85244182"
+    },
+    "prepared/browser-title-label-wrap02.mjs": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/prepared/browser-title-label-wrap02.mjs",
+      "bytes": 10620,
+      "sha256": "45dd71dfeeebf4b643d01a62ef2a1f222a81751b028515e2dacf8b17d4eb7478"
+    },
+    "prepared/controller-preparation-parse-failure.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/prepared/controller-preparation-parse-failure.original.json",
+      "bytes": 1940,
+      "sha256": "5949913ea166dfdc586506a2074ea1bd8b0729cdf473718c5fc10ef16a6a5b8d"
+    },
+    "prepared/package-controller-preparation.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/prepared/package-controller-preparation.json",
+      "bytes": 509,
+      "sha256": "383da5ad0a58e74818f0f1581585c825b86fcff4d60057046bbc276579bc4fe6"
+    },
+    "prepared/package-controller.py": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/prepared/package-controller.py",
+      "bytes": 11505,
+      "sha256": "a6f3e01b0a3c8a6f833ac689b2fe199e1c943c567e34cdb590966765f58f75fb"
+    },
+    "prepared/visibility-measurement-correction.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/prepared/visibility-measurement-correction.json",
+      "bytes": 1816,
+      "sha256": "e75f5ddbb439654a2c1ae1a6fc1a0aac3e3f734b6dcb66908fce17fae1ce023a"
+    },
+    "prepared/visibility-measurement.diff": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/prepared/visibility-measurement.diff",
+      "bytes": 766,
+      "sha256": "debda8a4092fca912010f4e47b9b16c0a1b5e98b26a05d1527449b217e4671c8"
+    },
+    "originals/baseline01/result.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline01/result.original.json",
+      "bytes": 147533,
+      "sha256": "2b7d15a1f5a7632b1d3c4ddc974599ac08e763fa8a5ff22598b1b4e48a8c8e56"
+    },
+    "originals/baseline01/title-label-320-ltr.png": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline01/title-label-320-ltr.png",
+      "bytes": 111268,
+      "sha256": "69bbb53cbfbaa3c5366ed04b911b2d81762cf2bd9a8f6d65f89d2eb47b19da91"
+    },
+    "originals/baseline01/title-label-320-rtl.png": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline01/title-label-320-rtl.png",
+      "bytes": 110533,
+      "sha256": "c98a9f8c8c7ed32e64fe2c2c35796c27844e20f3af17ca6922b85813c256647e"
+    },
+    "originals/baseline01/title-label-390-rtl.png": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline01/title-label-390-rtl.png",
+      "bytes": 111081,
+      "sha256": "81842c1a459d88c1554b9eabddd176b2dcb20eff09f0421c5ca344a3018a5a55"
+    },
+    "originals/baseline01-process/admission.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline01-process/admission.original.json",
+      "bytes": 503,
+      "sha256": "f92f8a855f044d4f2240bee6840266830b5cf188a947e7d9cf063e85a766ac12"
+    },
+    "originals/baseline01-process/browser.process.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline01-process/browser.process.original.json",
+      "bytes": 1508,
+      "sha256": "92809d9a61558dfdcf40ad7b9e30cfb8f0f34826ecff27b47ea526683f06ba09"
+    },
+    "originals/baseline01-process/browser.start.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline01-process/browser.start.original.json",
+      "bytes": 547,
+      "sha256": "aba20f8cd8c50b62d60b1c52b53245f297d356423aa87bec06e900154388f922"
+    },
+    "originals/baseline01-process/browser.stderr.original": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline01-process/browser.stderr.original",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/baseline01-process/browser.stdout.original": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline01-process/browser.stdout.original",
+      "bytes": 422,
+      "sha256": "4be4ef1fda9be7ee4c6bfa595c3b7542be03b0a823d222ad1bf3507aede8830c"
+    },
+    "originals/baseline01-process/producer.original.py": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline01-process/producer.original.py",
+      "bytes": 7315,
+      "sha256": "bc3bc23172486bb0458faa1b8de1530c6bbc24d177ab34e087164204c1d1c4f0"
+    },
+    "originals/baseline01-process/receipt.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline01-process/receipt.original.json",
+      "bytes": 6420,
+      "sha256": "4f949420e109ae5b00798c0580f7e859bce9111588a2c4f7e74e6d273b9d4702"
+    },
+    "originals/baseline01-process/source-after.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline01-process/source-after.original.json",
+      "bytes": 53653,
+      "sha256": "a5ce5ff1f5ff36e5322505ab09ea1f69fc54f4595bc6f9cc19ad685a96a7695c"
+    },
+    "originals/baseline01-process/source-before.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline01-process/source-before.original.json",
+      "bytes": 53653,
+      "sha256": "a5ce5ff1f5ff36e5322505ab09ea1f69fc54f4595bc6f9cc19ad685a96a7695c"
+    },
+    "originals/baseline02/result.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline02/result.original.json",
+      "bytes": 100752,
+      "sha256": "bb7583571a4c9c724ff19fda862a01c20bcbe2d01f1505d81e33adaeed2d5293"
+    },
+    "originals/baseline02/title-label-320-ltr.png": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline02/title-label-320-ltr.png",
+      "bytes": 111268,
+      "sha256": "69bbb53cbfbaa3c5366ed04b911b2d81762cf2bd9a8f6d65f89d2eb47b19da91"
+    },
+    "originals/baseline02/title-label-320-rtl.png": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline02/title-label-320-rtl.png",
+      "bytes": 110533,
+      "sha256": "c98a9f8c8c7ed32e64fe2c2c35796c27844e20f3af17ca6922b85813c256647e"
+    },
+    "originals/baseline02/title-label-390-rtl.png": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline02/title-label-390-rtl.png",
+      "bytes": 111081,
+      "sha256": "81842c1a459d88c1554b9eabddd176b2dcb20eff09f0421c5ca344a3018a5a55"
+    },
+    "originals/baseline02-process/admission.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline02-process/admission.original.json",
+      "bytes": 503,
+      "sha256": "670dbe91c0cb1e84ae1dc942800a24ec52a3dc380ddcff14e72f6fd4f1c0428a"
+    },
+    "originals/baseline02-process/browser.process.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline02-process/browser.process.original.json",
+      "bytes": 1509,
+      "sha256": "ac9856d6094a40a2511e5e787d32eff6bf7717e3ad525c1b166fc30970dcf1a5"
+    },
+    "originals/baseline02-process/browser.start.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline02-process/browser.start.original.json",
+      "bytes": 549,
+      "sha256": "d299da882c6215669e7557a407a0e3954745f97614cdc64827e8baf5c8906c9a"
+    },
+    "originals/baseline02-process/browser.stderr.original": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline02-process/browser.stderr.original",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/baseline02-process/browser.stdout.original": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline02-process/browser.stdout.original",
+      "bytes": 422,
+      "sha256": "95e1cd124d68025a47cf0159b63afd075959a7361eeaa4a82b74d052ff741978"
+    },
+    "originals/baseline02-process/producer.original.py": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline02-process/producer.original.py",
+      "bytes": 7317,
+      "sha256": "1a72b2635340373f5c29f07fa08138496941c17aed8b73029ef9d648f55fb785"
+    },
+    "originals/baseline02-process/receipt.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline02-process/receipt.original.json",
+      "bytes": 4790,
+      "sha256": "03cae21e87bdc75afcd03fdcc46606f72f0125990524e73dd25e8c521e0267c5"
+    },
+    "originals/baseline02-process/source-after.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline02-process/source-after.original.json",
+      "bytes": 53653,
+      "sha256": "a5ce5ff1f5ff36e5322505ab09ea1f69fc54f4595bc6f9cc19ad685a96a7695c"
+    },
+    "originals/baseline02-process/source-before.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/baseline02-process/source-before.original.json",
+      "bytes": 53653,
+      "sha256": "a5ce5ff1f5ff36e5322505ab09ea1f69fc54f4595bc6f9cc19ad685a96a7695c"
+    },
+    "originals/buildpack01/admission.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/buildpack01/admission.original.json",
+      "bytes": 885,
+      "sha256": "7bbc72b196451f6ad77621bac44e23202589fa38994ecb01a0f1a342d1812ac8"
+    },
+    "originals/buildpack01/artifact.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/buildpack01/artifact.original.json",
+      "bytes": 16332,
+      "sha256": "aa407f40a5e853603fe6de95cda96cfb0997ef92bdaa13f4b404f4d377c387fd"
+    },
+    "originals/buildpack01/dependency-link.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/buildpack01/dependency-link.original.json",
+      "bytes": 306,
+      "sha256": "5b9e7cdbecb77fd7be818e123885d2ae8ddfd2154c3ed0194652be1be9ed33d0"
+    },
+    "originals/buildpack01/dependency-pins.after.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/buildpack01/dependency-pins.after.original.json",
+      "bytes": 872,
+      "sha256": "32c553d88d7e0ff3cbad280ef5a3ae849af1dbf8a0de2bd01e3dbb0740f696d7"
+    },
+    "originals/buildpack01/dependency-pins.before.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/buildpack01/dependency-pins.before.original.json",
+      "bytes": 872,
+      "sha256": "32c553d88d7e0ff3cbad280ef5a3ae849af1dbf8a0de2bd01e3dbb0740f696d7"
+    },
+    "originals/buildpack01/package.process.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/buildpack01/package.process.original.json",
+      "bytes": 1542,
+      "sha256": "f2202a4627c291d7e4205c357021c156c7d37f3c153fdee67748d833565a2e21"
+    },
+    "originals/buildpack01/package.start.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/buildpack01/package.start.original.json",
+      "bytes": 584,
+      "sha256": "2f22ada7b3ca14f8881b3c448a556a1e8589b8a65b7ea7702091d4b9cc04f405"
+    },
+    "originals/buildpack01/package.stderr.original": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/buildpack01/package.stderr.original",
+      "bytes": 499,
+      "sha256": "fd3eb695c022c25f2c977675c93fa963b6a26b8e7c42253adc90eb7da1d3e2f1"
+    },
+    "originals/buildpack01/package.stdout.original": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/buildpack01/package.stdout.original",
+      "bytes": 22336,
+      "sha256": "feef1aa49764a93c6a819f6fad3b77913e6b47561d3c8ade60d03d8b07c86f34"
+    },
+    "originals/buildpack01/producer.original.py": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/buildpack01/producer.original.py",
+      "bytes": 11505,
+      "sha256": "a6f3e01b0a3c8a6f833ac689b2fe199e1c943c567e34cdb590966765f58f75fb"
+    },
+    "originals/buildpack01/receipt.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/buildpack01/receipt.original.json",
+      "bytes": 3091,
+      "sha256": "d6b5254047e5fbf1f34311f8d5cabfbdfaf12255bde0140ed4bbcc414b4b80fd"
+    },
+    "originals/buildpack01/source-after.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/buildpack01/source-after.original.json",
+      "bytes": 53653,
+      "sha256": "dd52a1e3f88c2b32815d132d739696bf961fadedf4bbae3ed5756b9c7d5a5f7f"
+    },
+    "originals/buildpack01/source-before.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/buildpack01/source-before.original.json",
+      "bytes": 53653,
+      "sha256": "dd52a1e3f88c2b32815d132d739696bf961fadedf4bbae3ed5756b9c7d5a5f7f"
+    },
+    "originals/candidate01/result.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/candidate01/result.original.json",
+      "bytes": 98910,
+      "sha256": "e1c0b610f508b51ab0f40cd08bc27ebe1693a7f5b9b2122b04967b5e737910be"
+    },
+    "originals/candidate01/title-label-320-ltr.png": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/candidate01/title-label-320-ltr.png",
+      "bytes": 111680,
+      "sha256": "55876037b819e817cf54fbed454e9e9afd2888bed318a8c2fed932bb41f1ef7f"
+    },
+    "originals/candidate01/title-label-320-rtl.png": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/candidate01/title-label-320-rtl.png",
+      "bytes": 110936,
+      "sha256": "0835ba89b852d01c222604cfdcef0cc5cecd7b45c63e3d4947083d03bb42f25e"
+    },
+    "originals/candidate01/title-label-390-rtl.png": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/candidate01/title-label-390-rtl.png",
+      "bytes": 111081,
+      "sha256": "81842c1a459d88c1554b9eabddd176b2dcb20eff09f0421c5ca344a3018a5a55"
+    },
+    "originals/candidate01/visual-review.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/candidate01/visual-review.original.json",
+      "bytes": 1941,
+      "sha256": "9baaf8c1ce7ef541703ebd0473837d55412f6febf1bf63f7af18c3340ab031e4"
+    },
+    "originals/candidate01-process/admission.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/candidate01-process/admission.original.json",
+      "bytes": 503,
+      "sha256": "c67591c7ecbe63fefeaf12baf78d5cba7d699ba34ddcefb93fef8c9681ac1b85"
+    },
+    "originals/candidate01-process/browser.process.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/candidate01-process/browser.process.original.json",
+      "bytes": 1502,
+      "sha256": "4fbd2b2c31a0df797935ee10270db6fa36eda1c7fbfbc002703d123963be06bf"
+    },
+    "originals/candidate01-process/browser.start.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/candidate01-process/browser.start.original.json",
+      "bytes": 549,
+      "sha256": "0e8ffbb15022d61bae1d3a71c3e48ba377e1b276a02c8bf0c422ba2e1cfa6af3"
+    },
+    "originals/candidate01-process/browser.stderr.original": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/candidate01-process/browser.stderr.original",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/candidate01-process/browser.stdout.original": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/candidate01-process/browser.stdout.original",
+      "bytes": 423,
+      "sha256": "5887d2f1007a70a27965e36426bb687e53acbbc2065921a1b589234d700bde43"
+    },
+    "originals/candidate01-process/producer.original.py": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/candidate01-process/producer.original.py",
+      "bytes": 7419,
+      "sha256": "759811609473bb94d58488b756ac786727ccd6f9aae7768817b3db6e7ee7918e"
+    },
+    "originals/candidate01-process/receipt.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/candidate01-process/receipt.original.json",
+      "bytes": 3952,
+      "sha256": "d62a7ba743faa88add20d4edc78a950e6e829789161a53e4f694de9dc881f2d0"
+    },
+    "originals/candidate01-process/source-after.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/candidate01-process/source-after.original.json",
+      "bytes": 53653,
+      "sha256": "dd52a1e3f88c2b32815d132d739696bf961fadedf4bbae3ed5756b9c7d5a5f7f"
+    },
+    "originals/candidate01-process/source-before.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/candidate01-process/source-before.original.json",
+      "bytes": 53653,
+      "sha256": "dd52a1e3f88c2b32815d132d739696bf961fadedf4bbae3ed5756b9c7d5a5f7f"
+    },
+    "originals/css-source-commit01/board-read-pin.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/css-source-commit01/board-read-pin.json",
+      "bytes": 223,
+      "sha256": "a58ce9897184793b02433b5bdf471e85cd2b11f6447f8c3647a4fbdb36e64abb"
+    },
+    "originals/css-source-commit01/commit-message.txt": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/css-source-commit01/commit-message.txt",
+      "bytes": 524,
+      "sha256": "7214e3c6addebc9c998af9e3c688a3f027aca8204dbcfe88a2eef4ed833ab316"
+    },
+    "originals/css-source-commit01/commit-process.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/css-source-commit01/commit-process.original.json",
+      "bytes": 772,
+      "sha256": "880694d449e87270f4a04f1ab743662e6ed4ed026fa518beb14355b8ab4e7322"
+    },
+    "originals/css-source-commit01/initial-mcp-error.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/css-source-commit01/initial-mcp-error.original.json",
+      "bytes": 498,
+      "sha256": "322781c245e9c21460b2748f02e8bc79ecc8c774c3ff80519c5d156885d52fe3"
+    },
+    "originals/css-source-commit01/receipt.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/css-source-commit01/receipt.json",
+      "bytes": 785,
+      "sha256": "545ef4a7afd4b051aed7ec71384c110b5907bd9c787b37bd82cf90be3ae753b1"
+    },
+    "originals/css-source-commit01/source-pins.original.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/css-source-commit01/source-pins.original.json",
+      "bytes": 53653,
+      "sha256": "dd52a1e3f88c2b32815d132d739696bf961fadedf4bbae3ed5756b9c7d5a5f7f"
+    },
+    "originals/css-source-commit01/source.patch": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/css-source-commit01/source.patch",
+      "bytes": 463,
+      "sha256": "f3a23c8ff3e069158c1f0e99e84af7438dd87472257949ae396b9b833886738b"
+    },
+    "originals/css-source-preparation01/receipt.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/css-source-preparation01/receipt.json",
+      "bytes": 1718,
+      "sha256": "577a0d007c73396a868fbadfa884bef96d78e230430685d0858fdbbd37ab12ef"
+    },
+    "originals/css-source-preparation01/source.patch": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/css-source-preparation01/source.patch",
+      "bytes": 463,
+      "sha256": "f3a23c8ff3e069158c1f0e99e84af7438dd87472257949ae396b9b833886738b"
+    },
+    "originals/css-source-preparation01/style.after.original.css": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/css-source-preparation01/style.after.original.css",
+      "bytes": 24089,
+      "sha256": "1c88bf4318df6c110858ee9c84ceb0410cf06fa78e399e3338234820fbbd9525"
+    },
+    "originals/css-source-preparation01/style.before.original.css": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/css-source-preparation01/style.before.original.css",
+      "bytes": 23907,
+      "sha256": "abca8337bfdf6e27c7dc8f231a0fff9d11fb9e857cf5d7c805bf64d799e0f6d6"
+    },
+    "originals/source-preparation01/receipt.json": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/source-preparation01/receipt.json",
+      "bytes": 803,
+      "sha256": "36eb08de1bc0aec3cfcd911c1dca82cc38971b594d87fd60455796aebee9c0d2"
+    },
+    "originals/source-preparation01/remote-heads.original.txt": {
+      "originalPath": "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/source-preparation01/remote-heads.original.txt",
+      "bytes": 4296,
+      "sha256": "bb00eb8b12ee7163eecc41c5618fd44f0a1146729653ba18c3dc27e080ec84f9"
+    }
+  },
+  "evidenceFiles": {
+    "README.md": {
+      "bytes": 5848,
+      "sha256": "5313c2df818032198596a3a047d302ab8f2596f3fd9508a3a2add8b3fb5b7caf"
+    },
+    "originals/baseline01/result.original.json": {
+      "bytes": 147533,
+      "sha256": "2b7d15a1f5a7632b1d3c4ddc974599ac08e763fa8a5ff22598b1b4e48a8c8e56"
+    },
+    "originals/baseline01/title-label-320-ltr.png": {
+      "bytes": 111268,
+      "sha256": "69bbb53cbfbaa3c5366ed04b911b2d81762cf2bd9a8f6d65f89d2eb47b19da91"
+    },
+    "originals/baseline01/title-label-320-rtl.png": {
+      "bytes": 110533,
+      "sha256": "c98a9f8c8c7ed32e64fe2c2c35796c27844e20f3af17ca6922b85813c256647e"
+    },
+    "originals/baseline01/title-label-390-rtl.png": {
+      "bytes": 111081,
+      "sha256": "81842c1a459d88c1554b9eabddd176b2dcb20eff09f0421c5ca344a3018a5a55"
+    },
+    "originals/baseline01-process/admission.original.json": {
+      "bytes": 503,
+      "sha256": "f92f8a855f044d4f2240bee6840266830b5cf188a947e7d9cf063e85a766ac12"
+    },
+    "originals/baseline01-process/browser.process.original.json": {
+      "bytes": 1508,
+      "sha256": "92809d9a61558dfdcf40ad7b9e30cfb8f0f34826ecff27b47ea526683f06ba09"
+    },
+    "originals/baseline01-process/browser.start.original.json": {
+      "bytes": 547,
+      "sha256": "aba20f8cd8c50b62d60b1c52b53245f297d356423aa87bec06e900154388f922"
+    },
+    "originals/baseline01-process/browser.stderr.original": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/baseline01-process/browser.stdout.original": {
+      "bytes": 422,
+      "sha256": "4be4ef1fda9be7ee4c6bfa595c3b7542be03b0a823d222ad1bf3507aede8830c"
+    },
+    "originals/baseline01-process/producer.original.py": {
+      "bytes": 7315,
+      "sha256": "bc3bc23172486bb0458faa1b8de1530c6bbc24d177ab34e087164204c1d1c4f0"
+    },
+    "originals/baseline01-process/receipt.original.json": {
+      "bytes": 6420,
+      "sha256": "4f949420e109ae5b00798c0580f7e859bce9111588a2c4f7e74e6d273b9d4702"
+    },
+    "originals/baseline01-process/source-after.original.json": {
+      "bytes": 53653,
+      "sha256": "a5ce5ff1f5ff36e5322505ab09ea1f69fc54f4595bc6f9cc19ad685a96a7695c"
+    },
+    "originals/baseline01-process/source-before.original.json": {
+      "bytes": 53653,
+      "sha256": "a5ce5ff1f5ff36e5322505ab09ea1f69fc54f4595bc6f9cc19ad685a96a7695c"
+    },
+    "originals/baseline02/result.original.json": {
+      "bytes": 100752,
+      "sha256": "bb7583571a4c9c724ff19fda862a01c20bcbe2d01f1505d81e33adaeed2d5293"
+    },
+    "originals/baseline02/title-label-320-ltr.png": {
+      "bytes": 111268,
+      "sha256": "69bbb53cbfbaa3c5366ed04b911b2d81762cf2bd9a8f6d65f89d2eb47b19da91"
+    },
+    "originals/baseline02/title-label-320-rtl.png": {
+      "bytes": 110533,
+      "sha256": "c98a9f8c8c7ed32e64fe2c2c35796c27844e20f3af17ca6922b85813c256647e"
+    },
+    "originals/baseline02/title-label-390-rtl.png": {
+      "bytes": 111081,
+      "sha256": "81842c1a459d88c1554b9eabddd176b2dcb20eff09f0421c5ca344a3018a5a55"
+    },
+    "originals/baseline02-process/admission.original.json": {
+      "bytes": 503,
+      "sha256": "670dbe91c0cb1e84ae1dc942800a24ec52a3dc380ddcff14e72f6fd4f1c0428a"
+    },
+    "originals/baseline02-process/browser.process.original.json": {
+      "bytes": 1509,
+      "sha256": "ac9856d6094a40a2511e5e787d32eff6bf7717e3ad525c1b166fc30970dcf1a5"
+    },
+    "originals/baseline02-process/browser.start.original.json": {
+      "bytes": 549,
+      "sha256": "d299da882c6215669e7557a407a0e3954745f97614cdc64827e8baf5c8906c9a"
+    },
+    "originals/baseline02-process/browser.stderr.original": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/baseline02-process/browser.stdout.original": {
+      "bytes": 422,
+      "sha256": "95e1cd124d68025a47cf0159b63afd075959a7361eeaa4a82b74d052ff741978"
+    },
+    "originals/baseline02-process/producer.original.py": {
+      "bytes": 7317,
+      "sha256": "1a72b2635340373f5c29f07fa08138496941c17aed8b73029ef9d648f55fb785"
+    },
+    "originals/baseline02-process/receipt.original.json": {
+      "bytes": 4790,
+      "sha256": "03cae21e87bdc75afcd03fdcc46606f72f0125990524e73dd25e8c521e0267c5"
+    },
+    "originals/baseline02-process/source-after.original.json": {
+      "bytes": 53653,
+      "sha256": "a5ce5ff1f5ff36e5322505ab09ea1f69fc54f4595bc6f9cc19ad685a96a7695c"
+    },
+    "originals/baseline02-process/source-before.original.json": {
+      "bytes": 53653,
+      "sha256": "a5ce5ff1f5ff36e5322505ab09ea1f69fc54f4595bc6f9cc19ad685a96a7695c"
+    },
+    "originals/buildpack01/admission.original.json": {
+      "bytes": 885,
+      "sha256": "7bbc72b196451f6ad77621bac44e23202589fa38994ecb01a0f1a342d1812ac8"
+    },
+    "originals/buildpack01/artifact.original.json": {
+      "bytes": 16332,
+      "sha256": "aa407f40a5e853603fe6de95cda96cfb0997ef92bdaa13f4b404f4d377c387fd"
+    },
+    "originals/buildpack01/dependency-link.original.json": {
+      "bytes": 306,
+      "sha256": "5b9e7cdbecb77fd7be818e123885d2ae8ddfd2154c3ed0194652be1be9ed33d0"
+    },
+    "originals/buildpack01/dependency-pins.after.original.json": {
+      "bytes": 872,
+      "sha256": "32c553d88d7e0ff3cbad280ef5a3ae849af1dbf8a0de2bd01e3dbb0740f696d7"
+    },
+    "originals/buildpack01/dependency-pins.before.original.json": {
+      "bytes": 872,
+      "sha256": "32c553d88d7e0ff3cbad280ef5a3ae849af1dbf8a0de2bd01e3dbb0740f696d7"
+    },
+    "originals/buildpack01/package.process.original.json": {
+      "bytes": 1542,
+      "sha256": "f2202a4627c291d7e4205c357021c156c7d37f3c153fdee67748d833565a2e21"
+    },
+    "originals/buildpack01/package.start.original.json": {
+      "bytes": 584,
+      "sha256": "2f22ada7b3ca14f8881b3c448a556a1e8589b8a65b7ea7702091d4b9cc04f405"
+    },
+    "originals/buildpack01/package.stderr.original": {
+      "bytes": 499,
+      "sha256": "fd3eb695c022c25f2c977675c93fa963b6a26b8e7c42253adc90eb7da1d3e2f1"
+    },
+    "originals/buildpack01/package.stdout.original": {
+      "bytes": 22336,
+      "sha256": "feef1aa49764a93c6a819f6fad3b77913e6b47561d3c8ade60d03d8b07c86f34"
+    },
+    "originals/buildpack01/producer.original.py": {
+      "bytes": 11505,
+      "sha256": "a6f3e01b0a3c8a6f833ac689b2fe199e1c943c567e34cdb590966765f58f75fb"
+    },
+    "originals/buildpack01/receipt.original.json": {
+      "bytes": 3091,
+      "sha256": "d6b5254047e5fbf1f34311f8d5cabfbdfaf12255bde0140ed4bbcc414b4b80fd"
+    },
+    "originals/buildpack01/source-after.original.json": {
+      "bytes": 53653,
+      "sha256": "dd52a1e3f88c2b32815d132d739696bf961fadedf4bbae3ed5756b9c7d5a5f7f"
+    },
+    "originals/buildpack01/source-before.original.json": {
+      "bytes": 53653,
+      "sha256": "dd52a1e3f88c2b32815d132d739696bf961fadedf4bbae3ed5756b9c7d5a5f7f"
+    },
+    "originals/candidate01/result.original.json": {
+      "bytes": 98910,
+      "sha256": "e1c0b610f508b51ab0f40cd08bc27ebe1693a7f5b9b2122b04967b5e737910be"
+    },
+    "originals/candidate01/title-label-320-ltr.png": {
+      "bytes": 111680,
+      "sha256": "55876037b819e817cf54fbed454e9e9afd2888bed318a8c2fed932bb41f1ef7f"
+    },
+    "originals/candidate01/title-label-320-rtl.png": {
+      "bytes": 110936,
+      "sha256": "0835ba89b852d01c222604cfdcef0cc5cecd7b45c63e3d4947083d03bb42f25e"
+    },
+    "originals/candidate01/title-label-390-rtl.png": {
+      "bytes": 111081,
+      "sha256": "81842c1a459d88c1554b9eabddd176b2dcb20eff09f0421c5ca344a3018a5a55"
+    },
+    "originals/candidate01/visual-review.original.json": {
+      "bytes": 1941,
+      "sha256": "9baaf8c1ce7ef541703ebd0473837d55412f6febf1bf63f7af18c3340ab031e4"
+    },
+    "originals/candidate01-process/admission.original.json": {
+      "bytes": 503,
+      "sha256": "c67591c7ecbe63fefeaf12baf78d5cba7d699ba34ddcefb93fef8c9681ac1b85"
+    },
+    "originals/candidate01-process/browser.process.original.json": {
+      "bytes": 1502,
+      "sha256": "4fbd2b2c31a0df797935ee10270db6fa36eda1c7fbfbc002703d123963be06bf"
+    },
+    "originals/candidate01-process/browser.start.original.json": {
+      "bytes": 549,
+      "sha256": "0e8ffbb15022d61bae1d3a71c3e48ba377e1b276a02c8bf0c422ba2e1cfa6af3"
+    },
+    "originals/candidate01-process/browser.stderr.original": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "originals/candidate01-process/browser.stdout.original": {
+      "bytes": 423,
+      "sha256": "5887d2f1007a70a27965e36426bb687e53acbbc2065921a1b589234d700bde43"
+    },
+    "originals/candidate01-process/producer.original.py": {
+      "bytes": 7419,
+      "sha256": "759811609473bb94d58488b756ac786727ccd6f9aae7768817b3db6e7ee7918e"
+    },
+    "originals/candidate01-process/receipt.original.json": {
+      "bytes": 3952,
+      "sha256": "d62a7ba743faa88add20d4edc78a950e6e829789161a53e4f694de9dc881f2d0"
+    },
+    "originals/candidate01-process/source-after.original.json": {
+      "bytes": 53653,
+      "sha256": "dd52a1e3f88c2b32815d132d739696bf961fadedf4bbae3ed5756b9c7d5a5f7f"
+    },
+    "originals/candidate01-process/source-before.original.json": {
+      "bytes": 53653,
+      "sha256": "dd52a1e3f88c2b32815d132d739696bf961fadedf4bbae3ed5756b9c7d5a5f7f"
+    },
+    "originals/css-source-commit01/board-read-pin.json": {
+      "bytes": 223,
+      "sha256": "a58ce9897184793b02433b5bdf471e85cd2b11f6447f8c3647a4fbdb36e64abb"
+    },
+    "originals/css-source-commit01/commit-message.txt": {
+      "bytes": 524,
+      "sha256": "7214e3c6addebc9c998af9e3c688a3f027aca8204dbcfe88a2eef4ed833ab316"
+    },
+    "originals/css-source-commit01/commit-process.original.json": {
+      "bytes": 772,
+      "sha256": "880694d449e87270f4a04f1ab743662e6ed4ed026fa518beb14355b8ab4e7322"
+    },
+    "originals/css-source-commit01/initial-mcp-error.original.json": {
+      "bytes": 498,
+      "sha256": "322781c245e9c21460b2748f02e8bc79ecc8c774c3ff80519c5d156885d52fe3"
+    },
+    "originals/css-source-commit01/receipt.json": {
+      "bytes": 785,
+      "sha256": "545ef4a7afd4b051aed7ec71384c110b5907bd9c787b37bd82cf90be3ae753b1"
+    },
+    "originals/css-source-commit01/source-pins.original.json": {
+      "bytes": 53653,
+      "sha256": "dd52a1e3f88c2b32815d132d739696bf961fadedf4bbae3ed5756b9c7d5a5f7f"
+    },
+    "originals/css-source-commit01/source.patch": {
+      "bytes": 463,
+      "sha256": "f3a23c8ff3e069158c1f0e99e84af7438dd87472257949ae396b9b833886738b"
+    },
+    "originals/css-source-preparation01/receipt.json": {
+      "bytes": 1718,
+      "sha256": "577a0d007c73396a868fbadfa884bef96d78e230430685d0858fdbbd37ab12ef"
+    },
+    "originals/css-source-preparation01/source.patch": {
+      "bytes": 463,
+      "sha256": "f3a23c8ff3e069158c1f0e99e84af7438dd87472257949ae396b9b833886738b"
+    },
+    "originals/css-source-preparation01/style.after.original.css": {
+      "bytes": 24089,
+      "sha256": "1c88bf4318df6c110858ee9c84ceb0410cf06fa78e399e3338234820fbbd9525"
+    },
+    "originals/css-source-preparation01/style.before.original.css": {
+      "bytes": 23907,
+      "sha256": "abca8337bfdf6e27c7dc8f231a0fff9d11fb9e857cf5d7c805bf64d799e0f6d6"
+    },
+    "originals/source-preparation01/receipt.json": {
+      "bytes": 803,
+      "sha256": "36eb08de1bc0aec3cfcd911c1dca82cc38971b594d87fd60455796aebee9c0d2"
+    },
+    "originals/source-preparation01/remote-heads.original.txt": {
+      "bytes": 4296,
+      "sha256": "bb00eb8b12ee7163eecc41c5618fd44f0a1146729653ba18c3dc27e080ec84f9"
+    },
+    "prepared/browser-baseline-controller.py": {
+      "bytes": 7315,
+      "sha256": "bc3bc23172486bb0458faa1b8de1530c6bbc24d177ab34e087164204c1d1c4f0"
+    },
+    "prepared/browser-baseline02-controller.py": {
+      "bytes": 7317,
+      "sha256": "1a72b2635340373f5c29f07fa08138496941c17aed8b73029ef9d648f55fb785"
+    },
+    "prepared/browser-candidate-controller.diff": {
+      "bytes": 6142,
+      "sha256": "07eb9c9b9c5349eafd8180861a015d414c27468a808b938fbe87e8544d1dd6cb"
+    },
+    "prepared/browser-candidate-preparation.json": {
+      "bytes": 773,
+      "sha256": "d8463e71c8d7cffb58c1fefb66b935e746d6c7cfffce91f395617eea33e5aaf8"
+    },
+    "prepared/browser-candidate01-controller.py": {
+      "bytes": 7419,
+      "sha256": "759811609473bb94d58488b756ac786727ccd6f9aae7768817b3db6e7ee7918e"
+    },
+    "prepared/browser-driver-preparation.json": {
+      "bytes": 546,
+      "sha256": "8f59fd5b328f3555bf721fb0f8240c9a020f57a0e071f06fc608b9d035ca04f7"
+    },
+    "prepared/browser-title-label-wrap.mjs": {
+      "bytes": 10582,
+      "sha256": "7c9302ef9593474e7c6981e6b9905cf239c249cdd7dbab639d27915f85244182"
+    },
+    "prepared/browser-title-label-wrap02.mjs": {
+      "bytes": 10620,
+      "sha256": "45dd71dfeeebf4b643d01a62ef2a1f222a81751b028515e2dacf8b17d4eb7478"
+    },
+    "prepared/controller-preparation-parse-failure.original.json": {
+      "bytes": 1940,
+      "sha256": "5949913ea166dfdc586506a2074ea1bd8b0729cdf473718c5fc10ef16a6a5b8d"
+    },
+    "prepared/package-controller-preparation.json": {
+      "bytes": 509,
+      "sha256": "383da5ad0a58e74818f0f1581585c825b86fcff4d60057046bbc276579bc4fe6"
+    },
+    "prepared/package-controller.py": {
+      "bytes": 11505,
+      "sha256": "a6f3e01b0a3c8a6f833ac689b2fe199e1c943c567e34cdb590966765f58f75fb"
+    },
+    "prepared/visibility-measurement-correction.json": {
+      "bytes": 1816,
+      "sha256": "e75f5ddbb439654a2c1ae1a6fc1a0aac3e3f734b6dcb66908fce17fae1ce023a"
+    },
+    "prepared/visibility-measurement.diff": {
+      "bytes": 766,
+      "sha256": "debda8a4092fca912010f4e47b9b16c0a1b5e98b26a05d1527449b217e4671c8"
+    }
+  }
+}

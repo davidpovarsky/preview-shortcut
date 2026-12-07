@@ -1,0 +1,134 @@
+{
+  "admission": {
+    "allocation": "Root browser-only allocation 2026-12-07; no compiler/npm/package build.",
+    "assignedCPUs": [
+      0,
+      1
+    ],
+    "atUTC": "2026-12-07T17:21:28.915385+00:00",
+    "catalogReservedCPUs": [
+      2,
+      3
+    ],
+    "childSeconds": 60,
+    "cleanupSeconds": 5,
+    "diskFreeBytes": 59369156608,
+    "finalReserveSeconds": 10,
+    "memoryAvailableBytes": 9170485248,
+    "ownEvidenceBudgetBytes": 67108864,
+    "ownRSSLimitBytes": 1073741824,
+    "remainingDiskFloorBytes": 1073741824,
+    "wholeSeconds": 90
+  },
+  "atUTC": "2026-12-07T17:21:34.972117+00:00",
+  "browser": {
+    "bytes": 216255824,
+    "path": "/mnt/development/projects/cherri-continuous-preview-header-site-11243ca6/browser-cache/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell",
+    "sha256": "24eb0a14de64ab0c9c2e283a5512ca817db64af8fd853cdb4d818f19a8e23b9b"
+  },
+  "browserRestorationReceiptSHA256": "86d97583cf23a1603b75c71a8c4e93ffd05f3eda1fbcf3755abd494cee0655a0",
+  "browserResultSHA256": "2b7d15a1f5a7632b1d3c4ddc974599ac08e763fa8a5ff22598b1b4e48a8c8e56",
+  "browserStatus": "FAIL",
+  "builds": 0,
+  "cases": [
+    {
+      "clipped": 8,
+      "error": "AssertionError [ERR_ASSERTION]: exact original generic parameter labels\n+ actual - expected\n\n  [\n    [\n+     'AppIntentDescriptor',\n      'name',\n      'shortcut'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'image',\n      'shortcut',\n      'title'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'shortcut'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'attribute',\n      'shortcut'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'attribute',\n      'operation',\n      'shortcut',\n      'state'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'folder',\n      'shortcuts'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'target'\n    ]\n  ]\n\n    at file:///mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/prepared/browser-title-label-wrap.mjs:127:11",
+      "name": "original-shortcuts/title-label-text-320-ltr",
+      "status": "FAIL"
+    },
+    {
+      "clipped": 8,
+      "error": "AssertionError [ERR_ASSERTION]: exact original generic parameter labels\n+ actual - expected\n\n  [\n    [\n+     'AppIntentDescriptor',\n      'name',\n      'shortcut'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'image',\n      'shortcut',\n      'title'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'shortcut'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'attribute',\n      'shortcut'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'attribute',\n      'operation',\n      'shortcut',\n      'state'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'folder',\n      'shortcuts'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'target'\n    ]\n  ]\n\n    at file:///mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/prepared/browser-title-label-wrap.mjs:127:11",
+      "name": "original-shortcuts/title-label-text-320-rtl",
+      "status": "FAIL"
+    },
+    {
+      "clipped": 7,
+      "error": "AssertionError [ERR_ASSERTION]: exact original generic parameter labels\n+ actual - expected\n\n  [\n    [\n+     'AppIntentDescriptor',\n      'name',\n      'shortcut'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'image',\n      'shortcut',\n      'title'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'shortcut'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'attribute',\n      'shortcut'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'attribute',\n      'operation',\n      'shortcut',\n      'state'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'folder',\n      'shortcuts'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'target'\n    ]\n  ]\n\n    at file:///mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/prepared/browser-title-label-wrap.mjs:127:11",
+      "name": "original-shortcuts/title-label-text-390-rtl",
+      "status": "FAIL"
+    }
+  ],
+  "driverSHA256": "7c9302ef9593474e7c6981e6b9905cf239c249cdd7dbab639d27915f85244182",
+  "nativeInvocations": 0,
+  "oldComponentCasesReplayed": 0,
+  "oldWebsiteCasesReplayed": 0,
+  "ownership": {
+    "peakRSSBytes": 164909056,
+    "pid": 2148002,
+    "samples": 69,
+    "startTicks": 60357609
+  },
+  "packageFilesUnchanged": true,
+  "packageManifestSHA256": "209047b24acf80b1939a55a2b1b6defc76e3e0b8d0a5102f308f652120f7188a",
+  "packageSHA256": "0a8bc58b03d536b0d6f58007e5f4b284f0babb1766b0326e43392a841496f843",
+  "phase": "baseline01",
+  "process": {
+    "argv": [
+      "taskset",
+      "-c",
+      "0,1",
+      "node",
+      "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/prepared/browser-title-label-wrap.mjs"
+    ],
+    "cancelSignal": null,
+    "cancelled": false,
+    "cleanup": {
+      "after": {
+        "kernelGroupExists": false,
+        "live": false,
+        "members": [],
+        "state": "ABSENT"
+      },
+      "before": {
+        "kernelGroupExists": false,
+        "live": false,
+        "members": [],
+        "state": "ABSENT"
+      },
+      "errors": [],
+      "groupSignalAuthorized": true,
+      "noLiveGroupMembers": true,
+      "parentReaped": true,
+      "signals": []
+    },
+    "commandSeconds": 60,
+    "effectiveCommandSeconds": 60.00000416103285,
+    "elapsedSeconds": 4.609010313986801,
+    "error": null,
+    "exitCode": 1,
+    "finishedAt": "2026-12-07T17:21:33.941785+00:00",
+    "groupAtParentExit": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "name": "browser",
+    "ownerElapsedSeconds": 4.609103291993961,
+    "pgid": 2148002,
+    "pid": 2148002,
+    "sid": 2148002,
+    "startedAt": "2026-12-07T17:21:29.333032+00:00",
+    "status": "EXIT_NONZERO",
+    "stderr": {
+      "bytes": 0,
+      "complete": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdout": {
+      "bytes": 422,
+      "complete": true,
+      "sha256": "4be4ef1fda9be7ee4c6bfa595c3b7542be03b0a823d222ad1bf3507aede8830c"
+    },
+    "timedOut": false,
+    "wholeDeadlineExceeded": false,
+    "wholeOwnerSeconds": 90
+  },
+  "schema": "cherri-preview-title-label-original-process/1",
+  "source": "8263c8a1c8fefda431218a6ed88050d85849af79",
+  "sourceFiles": 422,
+  "sourceStatus": "",
+  "sourceUnchanged": true
+}

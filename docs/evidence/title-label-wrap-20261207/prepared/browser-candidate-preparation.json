@@ -1,0 +1,12 @@
+{
+  "atUTC": "2026-12-07T18:28:19.712714+00:00",
+  "originalControllerSHA256": "1a72b2635340373f5c29f07fa08138496941c17aed8b73029ef9d648f55fb785",
+  "candidateControllerSHA256": "759811609473bb94d58488b756ac786727ccd6f9aae7768817b3db6e7ee7918e",
+  "driverSHA256": "45dd71dfeeebf4b643d01a62ef2a1f222a81751b028515e2dacf8b17d4eb7478",
+  "diffSHA256": "07eb9c9b9c5349eafd8180861a015d414c27468a808b938fbe87e8544d1dd6cb",
+  "changes": "Only source/package/phase/output identity plus exact candidate artifact hash; original three-case driver, limits and ownership checks unchanged.",
+  "packageSource": "a5c9adf83eab7cee05166ac80f4a9108a5a76241",
+  "packageSHA256": "83092970543251251e1d425b380bc48747934792b29b125e74124cd91e787be9",
+  "parse": "PASS",
+  "execution": "NOT_RUN"
+}

@@ -1,0 +1,22 @@
+{
+  "atUTC": "2026-12-07T16:43:56.330598+00:00",
+  "argv": [
+    "git",
+    "-C",
+    "/mnt/development/projects/cherri-continuous-preview-header-wrap-11243ca6/source",
+    "worktree",
+    "add",
+    "-b",
+    "continuous/preview-title-label-wrap-11243ca6",
+    "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/source",
+    "8263c8a1c8fefda431218a6ed88050d85849af79"
+  ],
+  "exitCode": 0,
+  "stdout": "HEAD is now at 8263c8a Preserve declared original browser and build logs in proof\n",
+  "stderr": "Preparing worktree (new branch 'continuous/preview-title-label-wrap-11243ca6')\n",
+  "base": "8263c8a1c8fefda431218a6ed88050d85849af79",
+  "branch": "continuous/preview-title-label-wrap-11243ca6",
+  "allRemoteHeads": 45,
+  "productChanges": 0,
+  "producerInvocations": 0
+}

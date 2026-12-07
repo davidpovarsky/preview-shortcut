@@ -1,0 +1,11 @@
+Wrap action titles and parameter labels on narrow cards
+
+Permit the existing card title elements to wrap, including unbroken text.
+Keep the change scoped to action cards and retain original parameter values,
+renderer behavior and accepted input-header styling.
+
+The original three new browser cases are preserved: two narrow title failures
+and one wider pass. This source-only candidate still requires the same browser
+cases and actual package intake before acceptance.
+
+Co-authored-by: GPT-6 Astra Pro <noreply@openai.com>

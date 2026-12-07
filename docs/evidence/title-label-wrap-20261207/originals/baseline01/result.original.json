@@ -1,0 +1,5087 @@
+{
+  "schema": "preview-title-label-wrap-browser/1",
+  "startedUTC": "2026-12-07T17:21:30.112Z",
+  "sourceCommit": "8263c8a1c8fefda431218a6ed88050d85849af79",
+  "sourceStatus": "",
+  "testSHA256": "7c9302ef9593474e7c6981e6b9905cf239c249cdd7dbab639d27915f85244182",
+  "fixtureSHA256": "84831bc62c41080b440e16615884cdacf65dd2451ef76568d79a510c83cab52a",
+  "catalogSHA256": "40bae346ab7046010dd13c1974e5950304a2ac6d5245e1d5bb3c2f1d5b28bc14",
+  "packageFiles": [
+    {
+      "path": "dist/.vite/manifest.json",
+      "bytes": 184,
+      "sha256": "557b1e6f1e457e095a3bfd1a4ae0ca66f85e1d7dd26bd7a83aa39e9c522fbe1c"
+    },
+    {
+      "path": "dist/action-layout.d.ts",
+      "bytes": 840,
+      "sha256": "efab8bf4d647745a98802ec74f35dbdab3b523f00a881a4167b7cbebbf7907cf"
+    },
+    {
+      "path": "dist/action-outline.d.ts",
+      "bytes": 343,
+      "sha256": "f1032f81fccec226a986cc4a753e2566b4f793555cd3bf9d1dde6622d984b798"
+    },
+    {
+      "path": "dist/action-parameters.d.ts",
+      "bytes": 382,
+      "sha256": "14f2f33a7f695fd921bb0d38f6ed5c3f395b6b40e6178a08440cb6696fec8f28"
+    },
+    {
+      "path": "dist/actions/add-to-variable.d.ts",
+      "bytes": 268,
+      "sha256": "d054829feefb864fe8730d706556b25637a1203e6d352ffa59e327d0135e1e55"
+    },
+    {
+      "path": "dist/actions/ask-for-input.d.ts",
+      "bytes": 409,
+      "sha256": "e6c9bfdf387aed805f91b2dc7861e2692b9fb6d4b0320636eb745ceaa146b903"
+    },
+    {
+      "path": "dist/actions/ask-llm.d.ts",
+      "bytes": 348,
+      "sha256": "a069d254c3a03ae619811cde458fe63aebf726ea955c08fb51aab03be806874c"
+    },
+    {
+      "path": "dist/actions/base64-encode.d.ts",
+      "bytes": 287,
+      "sha256": "4076c4b4dcf2bf49fdf91641d4ccab0b5c75b110762bc31194e25e6783076aa1"
+    },
+    {
+      "path": "dist/actions/calculate-expression.d.ts",
+      "bytes": 279,
+      "sha256": "f8e162f1cad93516351e7f7bf562d9a8655fd6cce558fa107b2e1eec33a1a88b"
+    },
+    {
+      "path": "dist/actions/choose-from-list.d.ts",
+      "bytes": 401,
+      "sha256": "a6a932add6698a3f24e7326c0e7e030f2963eb241424ea3037aa823d154fac56"
+    },
+    {
+      "path": "dist/actions/choose-from-menu.d.ts",
+      "bytes": 575,
+      "sha256": "1e6af7eaf27be2133eb419b052f128fe67ab02215d4c5f832d3e146c51c76f35"
+    },
+    {
+      "path": "dist/actions/combine-text.d.ts",
+      "bytes": 317,
+      "sha256": "7d8ba8ee7861677ab06aad81ffbbd5d10460ff4ca736a7d344ab3d7aa3b33d4f"
+    },
+    {
+      "path": "dist/actions/comment.d.ts",
+      "bytes": 291,
+      "sha256": "99fa61a85993dc62ab2b022e3cf4a2874c2e4ec3435a583fd67501b304c02722"
+    },
+    {
+      "path": "dist/actions/copy-to-clipboard.d.ts",
+      "bytes": 314,
+      "sha256": "435be832d002102ed1a791ba63e6841c0519c24a0d9b97c5b99cdce62d00ef13"
+    },
+    {
+      "path": "dist/actions/count.d.ts",
+      "bytes": 285,
+      "sha256": "9e9c62019daa4af8e83248a7ae77cc656f6f51b8241422f25fd29fdffd7e3ec3"
+    },
+    {
+      "path": "dist/actions/create-folder.d.ts",
+      "bytes": 246,
+      "sha256": "34f06ea8255920b39344b38a29fa58f43579f0d9e7cdb9a5b60562ce996172ce"
+    },
+    {
+      "path": "dist/actions/date.d.ts",
+      "bytes": 247,
+      "sha256": "e86ce6ed9ce64bc01a7248461623d8b17747f7153cdbdfaaa211974fe8f89968"
+    },
+    {
+      "path": "dist/actions/delete-files.d.ts",
+      "bytes": 287,
+      "sha256": "c2ff4b3b9eac95eaf6e3fc6c65539a6c71a86cf2faf0579c4e64123fab44bb96"
+    },
+    {
+      "path": "dist/actions/detect-language.d.ts",
+      "bytes": 243,
+      "sha256": "492ab2f7c2f94dffe354d5211a9facc01b3d4c499aa1345159286a5f846db43c"
+    },
+    {
+      "path": "dist/actions/detect-text.d.ts",
+      "bytes": 264,
+      "sha256": "20250b8725c5ed272269e4c8b041647ab9de5136d78ebbb05221656873105a00"
+    },
+    {
+      "path": "dist/actions/dictionary.d.ts",
+      "bytes": 728,
+      "sha256": "0a78ad6b861b8e637cccc30873dccb77222c500befa19e1c7b7d13b985d4079f"
+    },
+    {
+      "path": "dist/actions/download-url.d.ts",
+      "bytes": 661,
+      "sha256": "b20f4b0df8ad2226a8675a87bbc395fdfcfa686a556443193b7a8a93c933477f"
+    },
+    {
+      "path": "dist/actions/email-address.d.ts",
+      "bytes": 427,
+      "sha256": "e92813344eb6bbd61e4bf554f6fc0f24d493e84e129bcfb2c11b5258aa3f5466"
+    },
+    {
+      "path": "dist/actions/file-select.d.ts",
+      "bytes": 283,
+      "sha256": "b4c27bf71d93b3b906d0d0993c7c8da91b35b74bfee6c1741bc95de5ee3f1741"
+    },
+    {
+      "path": "dist/actions/file.d.ts",
+      "bytes": 393,
+      "sha256": "3ffe3cadd60f271b23de6551ae0468d64cff908b5fb17378708602e23794c51e"
+    },
+    {
+      "path": "dist/actions/get-battery-level.d.ts",
+      "bytes": 276,
+      "sha256": "f1670da5fc93e5fd7ef994507e583f4bf2ea19c9b2f598d97d6be384bad16693"
+    },
+    {
+      "path": "dist/actions/get-contents-of-webpage.d.ts",
+      "bytes": 259,
+      "sha256": "de343a8bb895ead9be165f4394784c3fadbe6188c0ca3590f657f9e7cd4ce999"
+    },
+    {
+      "path": "dist/actions/get-device-details.d.ts",
+      "bytes": 278,
+      "sha256": "2d517e9ed6301c743568766118a90ef775c73933a98d09c975680556c65a86a2"
+    },
+    {
+      "path": "dist/actions/get-dictionary-value.d.ts",
+      "bytes": 355,
+      "sha256": "fc2a09017237f705561e8edebf0df58e096537351c5c2c3fedce47830b9c841a"
+    },
+    {
+      "path": "dist/actions/get-dictionary.d.ts",
+      "bytes": 269,
+      "sha256": "2da748e348f6b43f12de566379f9188ad065d10535a5acfc8abbc392f51531d6"
+    },
+    {
+      "path": "dist/actions/get-file-from-folder.d.ts",
+      "bytes": 381,
+      "sha256": "0707376a51bcc4e0299c3fa7ff748e66663812f6389c2e7923ce611bd4f9970f"
+    },
+    {
+      "path": "dist/actions/get-ip-address.d.ts",
+      "bytes": 307,
+      "sha256": "74794706ce3452783cfef4b1d6999ce6764772984f668b79ee68747b07ab0405"
+    },
+    {
+      "path": "dist/actions/get-item-from-list.d.ts",
+      "bytes": 399,
+      "sha256": "6c1bfe438efef542074c5b1eb46d8684276c6faecd6a4f9cb7d13f012c3c939a"
+    },
+    {
+      "path": "dist/actions/get-location.d.ts",
+      "bytes": 296,
+      "sha256": "67d23b436c8b27877d7f66ff6f1f9162934355a2eb91c2f32003939ad00e0dbf"
+    },
+    {
+      "path": "dist/actions/get-numbers.d.ts",
+      "bytes": 263,
+      "sha256": "20bea26bacce70cf166110dccb168c397274d60923d8c126ac1baeb5022f77a3"
+    },
+    {
+      "path": "dist/actions/get-shortcuts.d.ts",
+      "bytes": 213,
+      "sha256": "09503e16bf79dc755a2792c9a10ee222dfa3a9aacfb6f019b271bf31dfc3de66"
+    },
+    {
+      "path": "dist/actions/get-type.d.ts",
+      "bytes": 309,
+      "sha256": "5de9ed20005ad29fa616e3d02611ff4d5120c5a43991cad10766de5d44142d4e"
+    },
+    {
+      "path": "dist/actions/get-variable.d.ts",
+      "bytes": 268,
+      "sha256": "d9de6b8fdfa265db3e4399a4368b197b7b7850f54abff1ddcfad777c4fc685e2"
+    },
+    {
+      "path": "dist/actions/if-otherwise.d.ts",
+      "bytes": 857,
+      "sha256": "2db37bb2f3c0c0cd6ba04f6e61d71ee3434eb04818593c44c63aa76d6455b113"
+    },
+    {
+      "path": "dist/actions/list.d.ts",
+      "bytes": 245,
+      "sha256": "61affc6b71e8d6bc1ea54d111f4bcd19a8e15623159809e0a361708f15e4e1fd"
+    },
+    {
+      "path": "dist/actions/math.d.ts",
+      "bytes": 306,
+      "sha256": "d0ed428418c8582634a841449a7418776658b4294aafc7c38f55b48c897bb8cc"
+    },
+    {
+      "path": "dist/actions/nothing.d.ts",
+      "bytes": 187,
+      "sha256": "276392f40373d6c048c4c26ecf4ef752404a9975e938f1868968a4dd23de4940"
+    },
+    {
+      "path": "dist/actions/number.d.ts",
+      "bytes": 249,
+      "sha256": "a7d4cd798dad865e7782815b9b8a18dc7603b6cf859e06dd9d1055102c032e76"
+    },
+    {
+      "path": "dist/actions/open-app.d.ts",
+      "bytes": 261,
+      "sha256": "b7bc26ce3427c3dd597233492e4dbb2bd810d603ef7a6363f780a1ba7a09aac9"
+    },
+    {
+      "path": "dist/actions/open-url.d.ts",
+      "bytes": 233,
+      "sha256": "0962fe37a1e2654512cdaf4075e2e08c773972eb816d2fdd84998befff576b36"
+    },
+    {
+      "path": "dist/actions/output.d.ts",
+      "bytes": 258,
+      "sha256": "48d28e2557ef2592acc55f5fa044c91cc36fbb2fd101c679fa8ed512076b5759"
+    },
+    {
+      "path": "dist/actions/phone-number.d.ts",
+      "bytes": 422,
+      "sha256": "08f0984e44e2012d6c757a3cdf529d38202def1feadb83088953334d9e832417"
+    },
+    {
+      "path": "dist/actions/quicklook.d.ts",
+      "bytes": 261,
+      "sha256": "e71b8eecd2e4cffa4ca96384d8cec28805d7ee9bda0cad41325bf2a3e779affe"
+    },
+    {
+      "path": "dist/actions/repeat-with-each.d.ts",
+      "bytes": 421,
+      "sha256": "1abac45ec032ea36b021886903be31a25cde2803eb85a4b511ac9e17b9be1ebc"
+    },
+    {
+      "path": "dist/actions/repeat.d.ts",
+      "bytes": 396,
+      "sha256": "2c8b8dbd6d94d39b2667faf18a3eabf2b7af9a6247c8fe6e439a4b81b20390e4"
+    },
+    {
+      "path": "dist/actions/replace-text.d.ts",
+      "bytes": 448,
+      "sha256": "34cffe7c1bade1bddbeda44aff5585bcf4a98c01cd666a98979d7fea0894f827"
+    },
+    {
+      "path": "dist/actions/run-shortcut.d.ts",
+      "bytes": 407,
+      "sha256": "8e633a078a76fbcec1c7a6048f53e6e20769c152f5d43edb631f85321e4eeeed"
+    },
+    {
+      "path": "dist/actions/save-file.d.ts",
+      "bytes": 403,
+      "sha256": "a2cc167dbab7015fb389e4ef3c64f3512d507246f5da75b0faa00e58ec412315"
+    },
+    {
+      "path": "dist/actions/save-to-camera-roll.d.ts",
+      "bytes": 290,
+      "sha256": "5e6911d703f954a6a4e9489f5717ccb3bc02e5c1aa12ee40381e5a1e0fae8144"
+    },
+    {
+      "path": "dist/actions/select-photo.d.ts",
+      "bytes": 249,
+      "sha256": "084b6309626834dd4b6c4b9cf2f33cc5fa16538b2b13862f9aaa321c3ccfdee1"
+    },
+    {
+      "path": "dist/actions/set-airplane-mode.d.ts",
+      "bytes": 228,
+      "sha256": "079901252be54e2869ad6a1f5e67f33685a59b6c3a0e1baf498757f6bdb6328e"
+    },
+    {
+      "path": "dist/actions/set-appearance.d.ts",
+      "bytes": 326,
+      "sha256": "d7e08af4584da19fe6756a379a45e793de72d5356223980fe8522b18c380b787"
+    },
+    {
+      "path": "dist/actions/set-bluetooth.d.ts",
+      "bytes": 228,
+      "sha256": "079901252be54e2869ad6a1f5e67f33685a59b6c3a0e1baf498757f6bdb6328e"
+    },
+    {
+      "path": "dist/actions/set-brightness.d.ts",
+      "bytes": 270,
+      "sha256": "fb0b0455aeee8980ee4d0e4e71518d83a46b02af79f3036de7b5c7fafb9475c1"
+    },
+    {
+      "path": "dist/actions/set-cellulardata.d.ts",
+      "bytes": 228,
+      "sha256": "079901252be54e2869ad6a1f5e67f33685a59b6c3a0e1baf498757f6bdb6328e"
+    },
+    {
+      "path": "dist/actions/set-dictionary-value.d.ts",
+      "bytes": 362,
+      "sha256": "213d665f5e69d97697ee8a2b5cb918fe73916612127f400e8785e2205dcdc956"
+    },
+    {
+      "path": "dist/actions/set-focus-mode.d.ts",
+      "bytes": 448,
+      "sha256": "9ff384ab2ec74de5ca6d8fbb103e46e7f3b521148dcd577d4ddef328862b118f"
+    },
+    {
+      "path": "dist/actions/set-lower-power-mode.d.ts",
+      "bytes": 228,
+      "sha256": "079901252be54e2869ad6a1f5e67f33685a59b6c3a0e1baf498757f6bdb6328e"
+    },
+    {
+      "path": "dist/actions/set-name.d.ts",
+      "bytes": 309,
+      "sha256": "ae161addac9865458ebd3e881a4b8749f0ca670e968ec5752c7a14ebf84fb2c7"
+    },
+    {
+      "path": "dist/actions/set-variable.d.ts",
+      "bytes": 309,
+      "sha256": "34593faa7e4b456a63ec35d199fe5462d679096f7004c49e17c46df96fc5c420"
+    },
+    {
+      "path": "dist/actions/set-volume.d.ts",
+      "bytes": 262,
+      "sha256": "3e4db0b7110a706ffd3e4b57440920dbd033132e98f29df7faae7da8d2e3faec"
+    },
+    {
+      "path": "dist/actions/set-wifi.d.ts",
+      "bytes": 228,
+      "sha256": "079901252be54e2869ad6a1f5e67f33685a59b6c3a0e1baf498757f6bdb6328e"
+    },
+    {
+      "path": "dist/actions/show-alert.d.ts",
+      "bytes": 360,
+      "sha256": "8b9ebdb06cb90dbdfa4fcddac8ef1cc6bedc51b62374e509a218ac5219ce07a6"
+    },
+    {
+      "path": "dist/actions/show-notification.d.ts",
+      "bytes": 415,
+      "sha256": "7b074f0e7c8cb664e6b6a00b15884d50f6959a87b01ddd69c7b8d5e780ed5e94"
+    },
+    {
+      "path": "dist/actions/show-result.d.ts",
+      "bytes": 260,
+      "sha256": "78a3f137fa00d5286d61727e3906d409d6c2150e6daf75dfdb39ea2e0ca0d73b"
+    },
+    {
+      "path": "dist/actions/show-webpage.d.ts",
+      "bytes": 239,
+      "sha256": "3a1b9d372d52206db7aaa148e748a118f4f41eb79520eae23e05332150f33724"
+    },
+    {
+      "path": "dist/actions/split-text.d.ts",
+      "bytes": 313,
+      "sha256": "85f2d7cee8737755062ce74bad07232e7ccf5b6e7111913b97e337646ecf0fd8"
+    },
+    {
+      "path": "dist/actions/stop.d.ts",
+      "bytes": 115,
+      "sha256": "9bf102b9047cfde5b0ff710606f548db9ddb8ffb014f6687c8f4aa4ecdfa7f24"
+    },
+    {
+      "path": "dist/actions/text.d.ts",
+      "bytes": 263,
+      "sha256": "8efab851dea61035f71dc74d01008823b52b12ecaa3ab2bd3df3893db29b658c"
+    },
+    {
+      "path": "dist/actions/translate.d.ts",
+      "bytes": 323,
+      "sha256": "7e902fea2d8a84719e98673142582fc257decad22e4bfa9911f6daafc73777a8"
+    },
+    {
+      "path": "dist/actions/url-encode.d.ts",
+      "bytes": 254,
+      "sha256": "dbd146411b6d9596e429b2bcc78a512699b0d7dfff035942736b515508d9973d"
+    },
+    {
+      "path": "dist/actions/url.d.ts",
+      "bytes": 260,
+      "sha256": "2fa07928caef5fc67fd7409d1b3ae960e469697456c987676067c23999b0e244"
+    },
+    {
+      "path": "dist/actions/wait.d.ts",
+      "bytes": 255,
+      "sha256": "749a1b691a0916d15c0fcce1c455db1ea96e519035a9c052f2bd583bda408f26"
+    },
+    {
+      "path": "dist/actions.d.ts",
+      "bytes": 768,
+      "sha256": "274243b5121abeac87ec97f1c704dab47d6fdd15f835cfd1dae1828f6acfad92"
+    },
+    {
+      "path": "dist/colors.d.ts",
+      "bytes": 187,
+      "sha256": "23f657168266f3b04166ec0d046d2735b2c9398f23510c48134ac8d09853cbf3"
+    },
+    {
+      "path": "dist/dictionary-value.d.ts",
+      "bytes": 350,
+      "sha256": "d3f1eff2e543822331327215657bec61685c10ca49f697271ca5d80b06bb9bae"
+    },
+    {
+      "path": "dist/element.d.ts",
+      "bytes": 348,
+      "sha256": "1dcd08e7ead1148bb36225db66538767d6def0d6e80b725f32351d1c566302bd"
+    },
+    {
+      "path": "dist/generic-card.d.ts",
+      "bytes": 481,
+      "sha256": "29fc742cd9398afdacea04f278c7d7b7abbdda0496af7b6f931014f8d53de6b2"
+    },
+    {
+      "path": "dist/main.css",
+      "bytes": 2785467,
+      "sha256": "c4901b220979857aa96dfa7790fb1e885ab785ce5aabe4728548ca010099e836"
+    },
+    {
+      "path": "dist/main.d.ts",
+      "bytes": 3188,
+      "sha256": "df837cb39d54903ae907b4a1528611fbcde43b54ac4bd74c0e9eeac682d6b4f0"
+    },
+    {
+      "path": "dist/main.js",
+      "bytes": 861433,
+      "sha256": "61a67c349ae904c16c8dc6a687b0abc6b42f140a5baa9d0e94c1c0ca20468c7b"
+    },
+    {
+      "path": "dist/main.mjs",
+      "bytes": 1064428,
+      "sha256": "8f0f038ee711a47ce7df73d2ce1b23d56e3dbde3b5f7eeb26e474af752f68415"
+    },
+    {
+      "path": "dist/metadata.d.ts",
+      "bytes": 1639,
+      "sha256": "f41e10d8f8e0dbc2c43f87fe56869610a8192e8417890c6d62bbbff7bb7a7e0d"
+    },
+    {
+      "path": "dist/panel-navigation.d.ts",
+      "bytes": 544,
+      "sha256": "b6b6f40a054c3d3d3405e61db506c28088af92b25363507a90af7c6968fb3cc7"
+    },
+    {
+      "path": "dist/presentation.d.ts",
+      "bytes": 450,
+      "sha256": "7770f924ddc7853058d6bc319c631aed0d7cd98acf90e74c7a8b01e41048ffbd"
+    },
+    {
+      "path": "dist/preview-lifecycle.d.ts",
+      "bytes": 587,
+      "sha256": "4f346b96e3c5a9d4b7def9c1ea8be5f31d5e3f2c27ee8bb768b8184d14164aa2"
+    },
+    {
+      "path": "dist/reference-index.d.ts",
+      "bytes": 1123,
+      "sha256": "fcc8fb287212dfa87d226ae5434468b27035eb06c0742a4f84138f29992a190f"
+    },
+    {
+      "path": "dist/reference-panel.d.ts",
+      "bytes": 366,
+      "sha256": "1b7cbddf0819ba6df2d40332a179d5f1f7b74d6124ff317a9a148dd256f15090"
+    },
+    {
+      "path": "dist/render.d.ts",
+      "bytes": 4495,
+      "sha256": "d2d24881ad5f4d6bb94ff1cc17d2db805f5ba2871eac06e34883926e1dfa2d48"
+    },
+    {
+      "path": "dist/shortcut-input.d.ts",
+      "bytes": 371,
+      "sha256": "34150065d4fea7fb200229852689eb6795bc5695ea110a6ce62fa32c61847c0f"
+    },
+    {
+      "path": "dist/token-string.d.ts",
+      "bytes": 596,
+      "sha256": "281b58dd5ec2e6d320753932f5cb4157bfc2acc2f2cbc74ae39fd79a40190c8d"
+    },
+    {
+      "path": "dist/value.d.ts",
+      "bytes": 690,
+      "sha256": "526831ae0324d64fdd31d394a37ec639a411fee187a7723bbd371d1a897c57f9"
+    },
+    {
+      "path": "dist/variable-flow-panel.d.ts",
+      "bytes": 388,
+      "sha256": "0811bbf27dea77ac323c47a1dde2d9b306b1c5d1f5322ac55e05eedfa3199d49"
+    },
+    {
+      "path": "dist/variable-flow.d.ts",
+      "bytes": 1426,
+      "sha256": "cd22046987d5bec901c705e6dd10b79700292d98dd95604dcd2f146761be08e9"
+    }
+  ],
+  "cases": [
+    {
+      "name": "original-shortcuts/title-label-text-320-ltr",
+      "startedUTC": "2026-12-07T17:21:30.481Z",
+      "status": "FAIL",
+      "geometry": {
+        "direction": "ltr",
+        "boxes": [
+          {
+            "kind": "title",
+            "index": 0,
+            "text": "Rename Shortcut",
+            "box": {
+              "left": 59.1875,
+              "right": 199.890625,
+              "top": 726.65625,
+              "bottom": 749.703125,
+              "width": 140.703125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 716.1875,
+              "bottom": 899.375,
+              "width": 288,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "Rename Shortcut",
+                "rects": [
+                  {
+                    "left": 59.1875,
+                    "right": 199.890625,
+                    "top": 729.65625,
+                    "bottom": 745.65625,
+                    "width": 140.703125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 0,
+            "text": "AppIntentDescriptor",
+            "box": {
+              "left": 32,
+              "right": 97.078125,
+              "top": 969.171875,
+              "bottom": 992.21875,
+              "width": 65.078125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 716.1875,
+              "bottom": 899.375,
+              "width": 288,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "AppIntentDescriptor",
+                "rects": [
+                  {
+                    "left": 32,
+                    "right": 177.5,
+                    "top": 972.171875,
+                    "bottom": 988.171875,
+                    "width": 145.5,
+                    "height": 16
+                  },
+                  {
+                    "left": 32,
+                    "right": 79.125,
+                    "top": 972.171875,
+                    "bottom": 988.171875,
+                    "width": 47.125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [
+              {
+                "text": "AppIntentDescriptor",
+                "rect": {
+                  "left": 32,
+                  "right": 177.5,
+                  "top": 972.171875,
+                  "bottom": 988.171875,
+                  "width": 145.5,
+                  "height": 16
+                }
+              }
+            ],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 0,
+            "text": "name",
+            "box": {
+              "left": 32,
+              "right": 72.8125,
+              "top": 821.84375,
+              "bottom": 844.890625,
+              "width": 40.8125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 716.1875,
+              "bottom": 899.375,
+              "width": 288,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "name",
+                "rects": [
+                  {
+                    "left": 32,
+                    "right": 72.8125,
+                    "top": 824.84375,
+                    "bottom": 840.84375,
+                    "width": 40.8125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 0,
+            "text": "shortcut",
+            "box": {
+              "left": 32,
+              "right": 91.671875,
+              "top": 865.84375,
+              "bottom": 888.890625,
+              "width": 59.671875,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 716.1875,
+              "bottom": 899.375,
+              "width": 288,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "shortcut",
+                "rects": [
+                  {
+                    "left": 32,
+                    "right": 91.671875,
+                    "top": 868.84375,
+                    "bottom": 884.84375,
+                    "width": 59.671875,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "title",
+            "index": 1,
+            "text": "Add Shortcut to Home Screen",
+            "box": {
+              "left": 59.1875,
+              "right": 288,
+              "top": 925.84375,
+              "bottom": 948.890625,
+              "width": 228.8125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 915.375,
+              "bottom": 1142.5625,
+              "width": 288,
+              "height": 227.1875
+            },
+            "texts": [
+              {
+                "text": "Add Shortcut to Home Screen",
+                "rects": [
+                  {
+                    "left": 59.1875,
+                    "right": 300.3125,
+                    "top": 928.84375,
+                    "bottom": 944.84375,
+                    "width": 241.125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [
+              {
+                "text": "Add Shortcut to Home Screen",
+                "rect": {
+                  "left": 59.1875,
+                  "right": 300.3125,
+                  "top": 928.84375,
+                  "bottom": 944.84375,
+                  "width": 241.125,
+                  "height": 16
+                }
+              }
+            ],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 1,
+            "text": "AppIntentDescriptor",
+            "box": {
+              "left": 32,
+              "right": 88.390625,
+              "top": 1156.84375,
+              "bottom": 1179.890625,
+              "width": 56.390625,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 915.375,
+              "bottom": 1142.5625,
+              "width": 288,
+              "height": 227.1875
+            },
+            "texts": [
+              {
+                "text": "AppIntentDescriptor",
+                "rects": [
+                  {
+                    "left": 32,
+                    "right": 177.5,
+                    "top": 1159.84375,
+                    "bottom": 1175.84375,
+                    "width": 145.5,
+                    "height": 16
+                  },
+                  {
+                    "left": 32,
+                    "right": 73.484375,
+                    "top": 1159.84375,
+                    "bottom": 1175.84375,
+                    "width": 41.484375,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [
+              {
+                "text": "AppIntentDescriptor",
+                "rect": {
+                  "left": 32,
+                  "right": 177.5,
+                  "top": 1159.84375,
+                  "bottom": 1175.84375,
+                  "width": 145.5,
+                  "height": 16
+                }
+              }
+            ],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 1,
+            "text": "image",
+            "box": {
+              "left": 32,
+              "right": 76.828125,
+              "top": 1021.03125,
+              "bottom": 1044.078125,
+              "width": 44.828125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 915.375,
+              "bottom": 1142.5625,
+              "width": 288,
+              "height": 227.1875
+            },
+            "texts": [
+              {
+                "text": "image",
+                "rects": [
+                  {
+                    "left": 32,
+                    "right": 76.828125,
+                    "top": 1024.03125,
+                    "bottom": 1040.03125,
+                    "width": 44.828125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 1,
+            "text": "shortcut",
+            "box": {
+              "left": 32,
+              "right": 91.671875,
+              "top": 1065.03125,
+              "bottom": 1088.078125,
+              "width": 59.671875,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 915.375,
+              "bottom": 1142.5625,
+              "width": 288,
+              "height": 227.1875
+            },
+            "texts": [
+              {
+                "text": "shortcut",
+                "rects": [
+                  {
+                    "left": 32,
+                    "right": 91.671875,
+                    "top": 1068.03125,
+                    "bottom": 1084.03125,
+                    "width": 59.671875,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 1,
+            "text": "title",
+            "box": {
+              "left": 32,
+              "right": 60.140625,
+              "top": 1109.03125,
+              "bottom": 1132.078125,
+              "width": 28.140625,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 915.375,
+              "bottom": 1142.5625,
+              "width": 288,
+              "height": 227.1875
+            },
+            "texts": [
+              {
+                "text": "title",
+                "rects": [
+                  {
+                    "left": 32,
+                    "right": 60.140625,
+                    "top": 1112.03125,
+                    "bottom": 1128.03125,
+                    "width": 28.140625,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "title",
+            "index": 2,
+            "text": "Change Shortcut Icon",
+            "box": {
+              "left": 59.1875,
+              "right": 234.1875,
+              "top": 1178.625,
+              "bottom": 1201.671875,
+              "width": 175,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1168.15625,
+              "bottom": 1307.34375,
+              "width": 288,
+              "height": 139.1875
+            },
+            "texts": [
+              {
+                "text": "Change Shortcut Icon",
+                "rects": [
+                  {
+                    "left": 59.1875,
+                    "right": 234.1875,
+                    "top": 1181.625,
+                    "bottom": 1197.625,
+                    "width": 175,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 2,
+            "text": "AppIntentDescriptor",
+            "box": {
+              "left": 32,
+              "right": 93.859375,
+              "top": 1421.140625,
+              "bottom": 1444.1875,
+              "width": 61.859375,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1168.15625,
+              "bottom": 1307.34375,
+              "width": 288,
+              "height": 139.1875
+            },
+            "texts": [
+              {
+                "text": "AppIntentDescriptor",
+                "rects": [
+                  {
+                    "left": 32,
+                    "right": 177.5,
+                    "top": 1424.140625,
+                    "bottom": 1440.140625,
+                    "width": 145.5,
+                    "height": 16
+                  },
+                  {
+                    "left": 32,
+                    "right": 79.125,
+                    "top": 1424.140625,
+                    "bottom": 1440.140625,
+                    "width": 47.125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [
+              {
+                "text": "AppIntentDescriptor",
+                "rect": {
+                  "left": 32,
+                  "right": 177.5,
+                  "top": 1424.140625,
+                  "bottom": 1440.140625,
+                  "width": 145.5,
+                  "height": 16
+                }
+              }
+            ],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 2,
+            "text": "shortcut",
+            "box": {
+              "left": 32,
+              "right": 91.671875,
+              "top": 1273.8125,
+              "bottom": 1296.859375,
+              "width": 59.671875,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1168.15625,
+              "bottom": 1307.34375,
+              "width": 288,
+              "height": 139.1875
+            },
+            "texts": [
+              {
+                "text": "shortcut",
+                "rects": [
+                  {
+                    "left": 32,
+                    "right": 91.671875,
+                    "top": 1276.8125,
+                    "bottom": 1292.8125,
+                    "width": 59.671875,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "title",
+            "index": 3,
+            "text": "Get Shortcut Attributes",
+            "box": {
+              "left": 59.1875,
+              "right": 250.46875,
+              "top": 1343.40625,
+              "bottom": 1366.453125,
+              "width": 191.28125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1332.9375,
+              "bottom": 1516.125,
+              "width": 288,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "Get Shortcut Attributes",
+                "rects": [
+                  {
+                    "left": 59.1875,
+                    "right": 250.46875,
+                    "top": 1346.40625,
+                    "bottom": 1362.40625,
+                    "width": 191.28125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 3,
+            "text": "AppIntentDescriptor",
+            "box": {
+              "left": 32,
+              "right": 92.1875,
+              "top": 1585.921875,
+              "bottom": 1608.96875,
+              "width": 60.1875,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1332.9375,
+              "bottom": 1516.125,
+              "width": 288,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "AppIntentDescriptor",
+                "rects": [
+                  {
+                    "left": 32,
+                    "right": 177.5,
+                    "top": 1588.921875,
+                    "bottom": 1604.921875,
+                    "width": 145.5,
+                    "height": 16
+                  },
+                  {
+                    "left": 32,
+                    "right": 73.484375,
+                    "top": 1588.921875,
+                    "bottom": 1604.921875,
+                    "width": 41.484375,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [
+              {
+                "text": "AppIntentDescriptor",
+                "rect": {
+                  "left": 32,
+                  "right": 177.5,
+                  "top": 1588.921875,
+                  "bottom": 1604.921875,
+                  "width": 145.5,
+                  "height": 16
+                }
+              }
+            ],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 3,
+            "text": "attribute",
+            "box": {
+              "left": 32,
+              "right": 94.78125,
+              "top": 1438.59375,
+              "bottom": 1461.640625,
+              "width": 62.78125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1332.9375,
+              "bottom": 1516.125,
+              "width": 288,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "attribute",
+                "rects": [
+                  {
+                    "left": 32,
+                    "right": 94.78125,
+                    "top": 1441.59375,
+                    "bottom": 1457.59375,
+                    "width": 62.78125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 3,
+            "text": "shortcut",
+            "box": {
+              "left": 32,
+              "right": 91.671875,
+              "top": 1482.59375,
+              "bottom": 1505.640625,
+              "width": 59.671875,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1332.9375,
+              "bottom": 1516.125,
+              "width": 288,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "shortcut",
+                "rects": [
+                  {
+                    "left": 32,
+                    "right": 91.671875,
+                    "top": 1485.59375,
+                    "bottom": 1501.59375,
+                    "width": 59.671875,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "title",
+            "index": 4,
+            "text": "Set Shortcut Attributes",
+            "box": {
+              "left": 59.1875,
+              "right": 249.015625,
+              "top": 1542.59375,
+              "bottom": 1565.640625,
+              "width": 189.828125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1532.125,
+              "bottom": 1803.3125,
+              "width": 288,
+              "height": 271.1875
+            },
+            "texts": [
+              {
+                "text": "Set Shortcut Attributes",
+                "rects": [
+                  {
+                    "left": 59.1875,
+                    "right": 249.015625,
+                    "top": 1545.59375,
+                    "bottom": 1561.59375,
+                    "width": 189.828125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 4,
+            "text": "AppIntentDescriptor",
+            "box": {
+              "left": 32,
+              "right": 92.34375,
+              "top": 1785.109375,
+              "bottom": 1808.15625,
+              "width": 60.34375,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1532.125,
+              "bottom": 1803.3125,
+              "width": 288,
+              "height": 271.1875
+            },
+            "texts": [
+              {
+                "text": "AppIntentDescriptor",
+                "rects": [
+                  {
+                    "left": 32,
+                    "right": 177.5,
+                    "top": 1788.109375,
+                    "bottom": 1804.109375,
+                    "width": 145.5,
+                    "height": 16
+                  },
+                  {
+                    "left": 32,
+                    "right": 73.484375,
+                    "top": 1788.109375,
+                    "bottom": 1804.109375,
+                    "width": 41.484375,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [
+              {
+                "text": "AppIntentDescriptor",
+                "rect": {
+                  "left": 32,
+                  "right": 177.5,
+                  "top": 1788.109375,
+                  "bottom": 1804.109375,
+                  "width": 145.5,
+                  "height": 16
+                }
+              }
+            ],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 4,
+            "text": "attribute",
+            "box": {
+              "left": 32,
+              "right": 94.78125,
+              "top": 1637.78125,
+              "bottom": 1660.828125,
+              "width": 62.78125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1532.125,
+              "bottom": 1803.3125,
+              "width": 288,
+              "height": 271.1875
+            },
+            "texts": [
+              {
+                "text": "attribute",
+                "rects": [
+                  {
+                    "left": 32,
+                    "right": 94.78125,
+                    "top": 1640.78125,
+                    "bottom": 1656.78125,
+                    "width": 62.78125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 4,
+            "text": "operation",
+            "box": {
+              "left": 32,
+              "right": 101.09375,
+              "top": 1681.78125,
+              "bottom": 1704.828125,
+              "width": 69.09375,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1532.125,
+              "bottom": 1803.3125,
+              "width": 288,
+              "height": 271.1875
+            },
+            "texts": [
+              {
+                "text": "operation",
+                "rects": [
+                  {
+                    "left": 32,
+                    "right": 101.09375,
+                    "top": 1684.78125,
+                    "bottom": 1700.78125,
+                    "width": 69.09375,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 4,
+            "text": "shortcut",
+            "box": {
+              "left": 32,
+              "right": 91.671875,
+              "top": 1725.78125,
+              "bottom": 1748.828125,
+              "width": 59.671875,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1532.125,
+              "bottom": 1803.3125,
+              "width": 288,
+              "height": 271.1875
+            },
+            "texts": [
+              {
+                "text": "shortcut",
+                "rects": [
+                  {
+                    "left": 32,
+                    "right": 91.671875,
+                    "top": 1728.78125,
+                    "bottom": 1744.78125,
+                    "width": 59.671875,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 4,
+            "text": "state",
+            "box": {
+              "left": 32,
+              "right": 68.46875,
+              "top": 1769.78125,
+              "bottom": 1792.828125,
+              "width": 36.46875,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1532.125,
+              "bottom": 1803.3125,
+              "width": 288,
+              "height": 271.1875
+            },
+            "texts": [
+              {
+                "text": "state",
+                "rects": [
+                  {
+                    "left": 32,
+                    "right": 68.46875,
+                    "top": 1772.78125,
+                    "bottom": 1788.78125,
+                    "width": 36.46875,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "title",
+            "index": 5,
+            "text": "Move Shortcut",
+            "box": {
+              "left": 59.1875,
+              "right": 177.671875,
+              "top": 1839.375,
+              "bottom": 1862.421875,
+              "width": 118.484375,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1828.90625,
+              "bottom": 2012.09375,
+              "width": 288,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "Move Shortcut",
+                "rects": [
+                  {
+                    "left": 59.1875,
+                    "right": 177.671875,
+                    "top": 1842.375,
+                    "bottom": 1858.375,
+                    "width": 118.484375,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 5,
+            "text": "AppIntentDescriptor",
+            "box": {
+              "left": 32,
+              "right": 92.078125,
+              "top": 2081.890625,
+              "bottom": 2104.9375,
+              "width": 60.078125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1828.90625,
+              "bottom": 2012.09375,
+              "width": 288,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "AppIntentDescriptor",
+                "rects": [
+                  {
+                    "left": 32,
+                    "right": 177.5,
+                    "top": 2084.890625,
+                    "bottom": 2100.890625,
+                    "width": 145.5,
+                    "height": 16
+                  },
+                  {
+                    "left": 32,
+                    "right": 73.484375,
+                    "top": 2084.890625,
+                    "bottom": 2100.890625,
+                    "width": 41.484375,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [
+              {
+                "text": "AppIntentDescriptor",
+                "rect": {
+                  "left": 32,
+                  "right": 177.5,
+                  "top": 2084.890625,
+                  "bottom": 2100.890625,
+                  "width": 145.5,
+                  "height": 16
+                }
+              }
+            ],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 5,
+            "text": "folder",
+            "box": {
+              "left": 32,
+              "right": 73.78125,
+              "top": 1934.5625,
+              "bottom": 1957.609375,
+              "width": 41.78125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1828.90625,
+              "bottom": 2012.09375,
+              "width": 288,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "folder",
+                "rects": [
+                  {
+                    "left": 32,
+                    "right": 73.78125,
+                    "top": 1937.5625,
+                    "bottom": 1953.5625,
+                    "width": 41.78125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 5,
+            "text": "shortcuts",
+            "box": {
+              "left": 32,
+              "right": 99.15625,
+              "top": 1978.5625,
+              "bottom": 2001.609375,
+              "width": 67.15625,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1828.90625,
+              "bottom": 2012.09375,
+              "width": 288,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "shortcuts",
+                "rects": [
+                  {
+                    "left": 32,
+                    "right": 99.15625,
+                    "top": 1981.5625,
+                    "bottom": 1997.5625,
+                    "width": 67.15625,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "title",
+            "index": 6,
+            "text": "Open Folder",
+            "box": {
+              "left": 59.1875,
+              "right": 157.96875,
+              "top": 2048.15625,
+              "bottom": 2071.203125,
+              "width": 98.78125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 2037.6875,
+              "bottom": 2176.875,
+              "width": 288,
+              "height": 139.1875
+            },
+            "texts": [
+              {
+                "text": "Open Folder",
+                "rects": [
+                  {
+                    "left": 59.1875,
+                    "right": 157.96875,
+                    "top": 2051.15625,
+                    "bottom": 2067.15625,
+                    "width": 98.78125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 6,
+            "text": "AppIntentDescriptor",
+            "box": {
+              "left": 32,
+              "right": 88.1875,
+              "top": 2279.15625,
+              "bottom": 2302.203125,
+              "width": 56.1875,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 2037.6875,
+              "bottom": 2176.875,
+              "width": 288,
+              "height": 139.1875
+            },
+            "texts": [
+              {
+                "text": "AppIntentDescriptor",
+                "rects": [
+                  {
+                    "left": 32,
+                    "right": 177.5,
+                    "top": 2282.15625,
+                    "bottom": 2298.15625,
+                    "width": 145.5,
+                    "height": 16
+                  },
+                  {
+                    "left": 32,
+                    "right": 73.484375,
+                    "top": 2282.15625,
+                    "bottom": 2298.15625,
+                    "width": 41.484375,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [
+              {
+                "text": "AppIntentDescriptor",
+                "rect": {
+                  "left": 32,
+                  "right": 177.5,
+                  "top": 2282.15625,
+                  "bottom": 2298.15625,
+                  "width": 145.5,
+                  "height": 16
+                }
+              }
+            ],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 6,
+            "text": "target",
+            "box": {
+              "left": 32,
+              "right": 75.765625,
+              "top": 2143.34375,
+              "bottom": 2166.390625,
+              "width": 43.765625,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 2037.6875,
+              "bottom": 2176.875,
+              "width": 288,
+              "height": 139.1875
+            },
+            "texts": [
+              {
+                "text": "target",
+                "rects": [
+                  {
+                    "left": 32,
+                    "right": 75.765625,
+                    "top": 2146.34375,
+                    "bottom": 2162.34375,
+                    "width": 43.765625,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          }
+        ],
+        "labelTexts": [
+          [
+            "AppIntentDescriptor",
+            "name",
+            "shortcut"
+          ],
+          [
+            "AppIntentDescriptor",
+            "image",
+            "shortcut",
+            "title"
+          ],
+          [
+            "AppIntentDescriptor",
+            "shortcut"
+          ],
+          [
+            "AppIntentDescriptor",
+            "attribute",
+            "shortcut"
+          ],
+          [
+            "AppIntentDescriptor",
+            "attribute",
+            "operation",
+            "shortcut",
+            "state"
+          ],
+          [
+            "AppIntentDescriptor",
+            "folder",
+            "shortcuts"
+          ],
+          [
+            "AppIntentDescriptor",
+            "target"
+          ]
+        ],
+        "clipped": [
+          {
+            "kind": "label",
+            "index": 0,
+            "text": "AppIntentDescriptor",
+            "rect": {
+              "left": 32,
+              "right": 177.5,
+              "top": 972.171875,
+              "bottom": 988.171875,
+              "width": 145.5,
+              "height": 16
+            }
+          },
+          {
+            "kind": "title",
+            "index": 1,
+            "text": "Add Shortcut to Home Screen",
+            "rect": {
+              "left": 59.1875,
+              "right": 300.3125,
+              "top": 928.84375,
+              "bottom": 944.84375,
+              "width": 241.125,
+              "height": 16
+            }
+          },
+          {
+            "kind": "label",
+            "index": 1,
+            "text": "AppIntentDescriptor",
+            "rect": {
+              "left": 32,
+              "right": 177.5,
+              "top": 1159.84375,
+              "bottom": 1175.84375,
+              "width": 145.5,
+              "height": 16
+            }
+          },
+          {
+            "kind": "label",
+            "index": 2,
+            "text": "AppIntentDescriptor",
+            "rect": {
+              "left": 32,
+              "right": 177.5,
+              "top": 1424.140625,
+              "bottom": 1440.140625,
+              "width": 145.5,
+              "height": 16
+            }
+          },
+          {
+            "kind": "label",
+            "index": 3,
+            "text": "AppIntentDescriptor",
+            "rect": {
+              "left": 32,
+              "right": 177.5,
+              "top": 1588.921875,
+              "bottom": 1604.921875,
+              "width": 145.5,
+              "height": 16
+            }
+          },
+          {
+            "kind": "label",
+            "index": 4,
+            "text": "AppIntentDescriptor",
+            "rect": {
+              "left": 32,
+              "right": 177.5,
+              "top": 1788.109375,
+              "bottom": 1804.109375,
+              "width": 145.5,
+              "height": 16
+            }
+          },
+          {
+            "kind": "label",
+            "index": 5,
+            "text": "AppIntentDescriptor",
+            "rect": {
+              "left": 32,
+              "right": 177.5,
+              "top": 2084.890625,
+              "bottom": 2100.890625,
+              "width": 145.5,
+              "height": 16
+            }
+          },
+          {
+            "kind": "label",
+            "index": 6,
+            "text": "AppIntentDescriptor",
+            "rect": {
+              "left": 32,
+              "right": 177.5,
+              "top": 2282.15625,
+              "bottom": 2298.15625,
+              "width": 145.5,
+              "height": 16
+            }
+          }
+        ],
+        "documentWidth": 320,
+        "documentScrollWidth": 320
+      },
+      "sourceUnchanged": true,
+      "error": "AssertionError [ERR_ASSERTION]: exact original generic parameter labels\n+ actual - expected\n\n  [\n    [\n+     'AppIntentDescriptor',\n      'name',\n      'shortcut'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'image',\n      'shortcut',\n      'title'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'shortcut'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'attribute',\n      'shortcut'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'attribute',\n      'operation',\n      'shortcut',\n      'state'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'folder',\n      'shortcuts'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'target'\n    ]\n  ]\n\n    at file:///mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/prepared/browser-title-label-wrap.mjs:127:11",
+      "completedUTC": "2026-12-07T17:21:31.707Z"
+    },
+    {
+      "name": "original-shortcuts/title-label-text-320-rtl",
+      "startedUTC": "2026-12-07T17:21:31.729Z",
+      "status": "FAIL",
+      "geometry": {
+        "direction": "rtl",
+        "boxes": [
+          {
+            "kind": "title",
+            "index": 0,
+            "text": "Rename Shortcut",
+            "box": {
+              "left": 123.296875,
+              "right": 264,
+              "top": 726.65625,
+              "bottom": 749.703125,
+              "width": 140.703125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 716.1875,
+              "bottom": 899.375,
+              "width": 288,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "Rename Shortcut",
+                "rects": [
+                  {
+                    "left": 123.296875,
+                    "right": 264,
+                    "top": 729.65625,
+                    "bottom": 745.65625,
+                    "width": 140.703125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 0,
+            "text": "AppIntentDescriptor",
+            "box": {
+              "left": 222.921875,
+              "right": 288,
+              "top": 969.171875,
+              "bottom": 992.21875,
+              "width": 65.078125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 716.1875,
+              "bottom": 899.375,
+              "width": 288,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "AppIntentDescriptor",
+                "rects": [
+                  {
+                    "left": 142.5,
+                    "right": 288,
+                    "top": 972.171875,
+                    "bottom": 988.171875,
+                    "width": 145.5,
+                    "height": 16
+                  },
+                  {
+                    "left": 240.671875,
+                    "right": 288,
+                    "top": 972.171875,
+                    "bottom": 988.171875,
+                    "width": 47.328125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [
+              {
+                "text": "AppIntentDescriptor",
+                "rect": {
+                  "left": 142.5,
+                  "right": 288,
+                  "top": 972.171875,
+                  "bottom": 988.171875,
+                  "width": 145.5,
+                  "height": 16
+                }
+              }
+            ],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 0,
+            "text": "name",
+            "box": {
+              "left": 247.1875,
+              "right": 288,
+              "top": 821.84375,
+              "bottom": 844.890625,
+              "width": 40.8125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 716.1875,
+              "bottom": 899.375,
+              "width": 288,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "name",
+                "rects": [
+                  {
+                    "left": 247.1875,
+                    "right": 288,
+                    "top": 824.84375,
+                    "bottom": 840.84375,
+                    "width": 40.8125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 0,
+            "text": "shortcut",
+            "box": {
+              "left": 228.328125,
+              "right": 288,
+              "top": 865.84375,
+              "bottom": 888.890625,
+              "width": 59.671875,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 716.1875,
+              "bottom": 899.375,
+              "width": 288,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "shortcut",
+                "rects": [
+                  {
+                    "left": 228.328125,
+                    "right": 288,
+                    "top": 868.84375,
+                    "bottom": 884.84375,
+                    "width": 59.671875,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "title",
+            "index": 1,
+            "text": "Add Shortcut to Home Screen",
+            "box": {
+              "left": 35.1875,
+              "right": 264,
+              "top": 925.84375,
+              "bottom": 948.890625,
+              "width": 228.8125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 915.375,
+              "bottom": 1142.5625,
+              "width": 288,
+              "height": 227.1875
+            },
+            "texts": [
+              {
+                "text": "Add Shortcut to Home Screen",
+                "rects": [
+                  {
+                    "left": 22.875,
+                    "right": 264,
+                    "top": 928.84375,
+                    "bottom": 944.84375,
+                    "width": 241.125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [
+              {
+                "text": "Add Shortcut to Home Screen",
+                "rect": {
+                  "left": 22.875,
+                  "right": 264,
+                  "top": 928.84375,
+                  "bottom": 944.84375,
+                  "width": 241.125,
+                  "height": 16
+                }
+              }
+            ],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 1,
+            "text": "AppIntentDescriptor",
+            "box": {
+              "left": 231.609375,
+              "right": 288,
+              "top": 1156.84375,
+              "bottom": 1179.890625,
+              "width": 56.390625,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 915.375,
+              "bottom": 1142.5625,
+              "width": 288,
+              "height": 227.1875
+            },
+            "texts": [
+              {
+                "text": "AppIntentDescriptor",
+                "rects": [
+                  {
+                    "left": 142.5,
+                    "right": 288,
+                    "top": 1159.84375,
+                    "bottom": 1175.84375,
+                    "width": 145.5,
+                    "height": 16
+                  },
+                  {
+                    "left": 248.578125,
+                    "right": 288,
+                    "top": 1159.84375,
+                    "bottom": 1175.84375,
+                    "width": 39.421875,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [
+              {
+                "text": "AppIntentDescriptor",
+                "rect": {
+                  "left": 142.5,
+                  "right": 288,
+                  "top": 1159.84375,
+                  "bottom": 1175.84375,
+                  "width": 145.5,
+                  "height": 16
+                }
+              }
+            ],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 1,
+            "text": "image",
+            "box": {
+              "left": 243.171875,
+              "right": 288,
+              "top": 1021.03125,
+              "bottom": 1044.078125,
+              "width": 44.828125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 915.375,
+              "bottom": 1142.5625,
+              "width": 288,
+              "height": 227.1875
+            },
+            "texts": [
+              {
+                "text": "image",
+                "rects": [
+                  {
+                    "left": 243.171875,
+                    "right": 288,
+                    "top": 1024.03125,
+                    "bottom": 1040.03125,
+                    "width": 44.828125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 1,
+            "text": "shortcut",
+            "box": {
+              "left": 228.328125,
+              "right": 288,
+              "top": 1065.03125,
+              "bottom": 1088.078125,
+              "width": 59.671875,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 915.375,
+              "bottom": 1142.5625,
+              "width": 288,
+              "height": 227.1875
+            },
+            "texts": [
+              {
+                "text": "shortcut",
+                "rects": [
+                  {
+                    "left": 228.328125,
+                    "right": 288,
+                    "top": 1068.03125,
+                    "bottom": 1084.03125,
+                    "width": 59.671875,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 1,
+            "text": "title",
+            "box": {
+              "left": 259.859375,
+              "right": 288,
+              "top": 1109.03125,
+              "bottom": 1132.078125,
+              "width": 28.140625,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 915.375,
+              "bottom": 1142.5625,
+              "width": 288,
+              "height": 227.1875
+            },
+            "texts": [
+              {
+                "text": "title",
+                "rects": [
+                  {
+                    "left": 259.859375,
+                    "right": 288,
+                    "top": 1112.03125,
+                    "bottom": 1128.03125,
+                    "width": 28.140625,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "title",
+            "index": 2,
+            "text": "Change Shortcut Icon",
+            "box": {
+              "left": 89,
+              "right": 264,
+              "top": 1178.625,
+              "bottom": 1201.671875,
+              "width": 175,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1168.15625,
+              "bottom": 1307.34375,
+              "width": 288,
+              "height": 139.1875
+            },
+            "texts": [
+              {
+                "text": "Change Shortcut Icon",
+                "rects": [
+                  {
+                    "left": 89,
+                    "right": 264,
+                    "top": 1181.625,
+                    "bottom": 1197.625,
+                    "width": 175,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 2,
+            "text": "AppIntentDescriptor",
+            "box": {
+              "left": 226.140625,
+              "right": 288,
+              "top": 1421.140625,
+              "bottom": 1444.1875,
+              "width": 61.859375,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1168.15625,
+              "bottom": 1307.34375,
+              "width": 288,
+              "height": 139.1875
+            },
+            "texts": [
+              {
+                "text": "AppIntentDescriptor",
+                "rects": [
+                  {
+                    "left": 142.5,
+                    "right": 288,
+                    "top": 1424.140625,
+                    "bottom": 1440.140625,
+                    "width": 145.5,
+                    "height": 16
+                  },
+                  {
+                    "left": 240.671875,
+                    "right": 288,
+                    "top": 1424.140625,
+                    "bottom": 1440.140625,
+                    "width": 47.328125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [
+              {
+                "text": "AppIntentDescriptor",
+                "rect": {
+                  "left": 142.5,
+                  "right": 288,
+                  "top": 1424.140625,
+                  "bottom": 1440.140625,
+                  "width": 145.5,
+                  "height": 16
+                }
+              }
+            ],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 2,
+            "text": "shortcut",
+            "box": {
+              "left": 228.328125,
+              "right": 288,
+              "top": 1273.8125,
+              "bottom": 1296.859375,
+              "width": 59.671875,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1168.15625,
+              "bottom": 1307.34375,
+              "width": 288,
+              "height": 139.1875
+            },
+            "texts": [
+              {
+                "text": "shortcut",
+                "rects": [
+                  {
+                    "left": 228.328125,
+                    "right": 288,
+                    "top": 1276.8125,
+                    "bottom": 1292.8125,
+                    "width": 59.671875,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "title",
+            "index": 3,
+            "text": "Get Shortcut Attributes",
+            "box": {
+              "left": 72.71875,
+              "right": 264,
+              "top": 1343.40625,
+              "bottom": 1366.453125,
+              "width": 191.28125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1332.9375,
+              "bottom": 1516.125,
+              "width": 288,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "Get Shortcut Attributes",
+                "rects": [
+                  {
+                    "left": 72.71875,
+                    "right": 264,
+                    "top": 1346.40625,
+                    "bottom": 1362.40625,
+                    "width": 191.28125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 3,
+            "text": "AppIntentDescriptor",
+            "box": {
+              "left": 227.8125,
+              "right": 288,
+              "top": 1585.921875,
+              "bottom": 1608.96875,
+              "width": 60.1875,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1332.9375,
+              "bottom": 1516.125,
+              "width": 288,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "AppIntentDescriptor",
+                "rects": [
+                  {
+                    "left": 142.5,
+                    "right": 288,
+                    "top": 1588.921875,
+                    "bottom": 1604.921875,
+                    "width": 145.5,
+                    "height": 16
+                  },
+                  {
+                    "left": 248.578125,
+                    "right": 288,
+                    "top": 1588.921875,
+                    "bottom": 1604.921875,
+                    "width": 39.421875,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [
+              {
+                "text": "AppIntentDescriptor",
+                "rect": {
+                  "left": 142.5,
+                  "right": 288,
+                  "top": 1588.921875,
+                  "bottom": 1604.921875,
+                  "width": 145.5,
+                  "height": 16
+                }
+              }
+            ],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 3,
+            "text": "attribute",
+            "box": {
+              "left": 225.21875,
+              "right": 288,
+              "top": 1438.59375,
+              "bottom": 1461.640625,
+              "width": 62.78125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1332.9375,
+              "bottom": 1516.125,
+              "width": 288,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "attribute",
+                "rects": [
+                  {
+                    "left": 225.21875,
+                    "right": 288,
+                    "top": 1441.59375,
+                    "bottom": 1457.59375,
+                    "width": 62.78125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 3,
+            "text": "shortcut",
+            "box": {
+              "left": 228.328125,
+              "right": 288,
+              "top": 1482.59375,
+              "bottom": 1505.640625,
+              "width": 59.671875,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1332.9375,
+              "bottom": 1516.125,
+              "width": 288,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "shortcut",
+                "rects": [
+                  {
+                    "left": 228.328125,
+                    "right": 288,
+                    "top": 1485.59375,
+                    "bottom": 1501.59375,
+                    "width": 59.671875,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "title",
+            "index": 4,
+            "text": "Set Shortcut Attributes",
+            "box": {
+              "left": 74.171875,
+              "right": 264,
+              "top": 1542.59375,
+              "bottom": 1565.640625,
+              "width": 189.828125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1532.125,
+              "bottom": 1803.3125,
+              "width": 288,
+              "height": 271.1875
+            },
+            "texts": [
+              {
+                "text": "Set Shortcut Attributes",
+                "rects": [
+                  {
+                    "left": 74.171875,
+                    "right": 264,
+                    "top": 1545.59375,
+                    "bottom": 1561.59375,
+                    "width": 189.828125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 4,
+            "text": "AppIntentDescriptor",
+            "box": {
+              "left": 227.65625,
+              "right": 288,
+              "top": 1785.109375,
+              "bottom": 1808.15625,
+              "width": 60.34375,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1532.125,
+              "bottom": 1803.3125,
+              "width": 288,
+              "height": 271.1875
+            },
+            "texts": [
+              {
+                "text": "AppIntentDescriptor",
+                "rects": [
+                  {
+                    "left": 142.5,
+                    "right": 288,
+                    "top": 1788.109375,
+                    "bottom": 1804.109375,
+                    "width": 145.5,
+                    "height": 16
+                  },
+                  {
+                    "left": 248.578125,
+                    "right": 288,
+                    "top": 1788.109375,
+                    "bottom": 1804.109375,
+                    "width": 39.421875,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [
+              {
+                "text": "AppIntentDescriptor",
+                "rect": {
+                  "left": 142.5,
+                  "right": 288,
+                  "top": 1788.109375,
+                  "bottom": 1804.109375,
+                  "width": 145.5,
+                  "height": 16
+                }
+              }
+            ],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 4,
+            "text": "attribute",
+            "box": {
+              "left": 225.21875,
+              "right": 288,
+              "top": 1637.78125,
+              "bottom": 1660.828125,
+              "width": 62.78125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1532.125,
+              "bottom": 1803.3125,
+              "width": 288,
+              "height": 271.1875
+            },
+            "texts": [
+              {
+                "text": "attribute",
+                "rects": [
+                  {
+                    "left": 225.21875,
+                    "right": 288,
+                    "top": 1640.78125,
+                    "bottom": 1656.78125,
+                    "width": 62.78125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 4,
+            "text": "operation",
+            "box": {
+              "left": 218.90625,
+              "right": 288,
+              "top": 1681.78125,
+              "bottom": 1704.828125,
+              "width": 69.09375,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1532.125,
+              "bottom": 1803.3125,
+              "width": 288,
+              "height": 271.1875
+            },
+            "texts": [
+              {
+                "text": "operation",
+                "rects": [
+                  {
+                    "left": 218.90625,
+                    "right": 288,
+                    "top": 1684.78125,
+                    "bottom": 1700.78125,
+                    "width": 69.09375,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 4,
+            "text": "shortcut",
+            "box": {
+              "left": 228.328125,
+              "right": 288,
+              "top": 1725.78125,
+              "bottom": 1748.828125,
+              "width": 59.671875,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1532.125,
+              "bottom": 1803.3125,
+              "width": 288,
+              "height": 271.1875
+            },
+            "texts": [
+              {
+                "text": "shortcut",
+                "rects": [
+                  {
+                    "left": 228.328125,
+                    "right": 288,
+                    "top": 1728.78125,
+                    "bottom": 1744.78125,
+                    "width": 59.671875,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 4,
+            "text": "state",
+            "box": {
+              "left": 251.53125,
+              "right": 288,
+              "top": 1769.78125,
+              "bottom": 1792.828125,
+              "width": 36.46875,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1532.125,
+              "bottom": 1803.3125,
+              "width": 288,
+              "height": 271.1875
+            },
+            "texts": [
+              {
+                "text": "state",
+                "rects": [
+                  {
+                    "left": 251.53125,
+                    "right": 288,
+                    "top": 1772.78125,
+                    "bottom": 1788.78125,
+                    "width": 36.46875,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "title",
+            "index": 5,
+            "text": "Move Shortcut",
+            "box": {
+              "left": 145.515625,
+              "right": 264,
+              "top": 1839.375,
+              "bottom": 1862.421875,
+              "width": 118.484375,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1828.90625,
+              "bottom": 2012.09375,
+              "width": 288,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "Move Shortcut",
+                "rects": [
+                  {
+                    "left": 145.515625,
+                    "right": 264,
+                    "top": 1842.375,
+                    "bottom": 1858.375,
+                    "width": 118.484375,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 5,
+            "text": "AppIntentDescriptor",
+            "box": {
+              "left": 227.9375,
+              "right": 288,
+              "top": 2081.890625,
+              "bottom": 2104.9375,
+              "width": 60.0625,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1828.90625,
+              "bottom": 2012.09375,
+              "width": 288,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "AppIntentDescriptor",
+                "rects": [
+                  {
+                    "left": 142.5,
+                    "right": 288,
+                    "top": 2084.890625,
+                    "bottom": 2100.890625,
+                    "width": 145.5,
+                    "height": 16
+                  },
+                  {
+                    "left": 248.578125,
+                    "right": 288,
+                    "top": 2084.890625,
+                    "bottom": 2100.890625,
+                    "width": 39.421875,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [
+              {
+                "text": "AppIntentDescriptor",
+                "rect": {
+                  "left": 142.5,
+                  "right": 288,
+                  "top": 2084.890625,
+                  "bottom": 2100.890625,
+                  "width": 145.5,
+                  "height": 16
+                }
+              }
+            ],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 5,
+            "text": "folder",
+            "box": {
+              "left": 246.21875,
+              "right": 288,
+              "top": 1934.5625,
+              "bottom": 1957.609375,
+              "width": 41.78125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1828.90625,
+              "bottom": 2012.09375,
+              "width": 288,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "folder",
+                "rects": [
+                  {
+                    "left": 246.21875,
+                    "right": 288,
+                    "top": 1937.5625,
+                    "bottom": 1953.5625,
+                    "width": 41.78125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 5,
+            "text": "shortcuts",
+            "box": {
+              "left": 220.84375,
+              "right": 288,
+              "top": 1978.5625,
+              "bottom": 2001.609375,
+              "width": 67.15625,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 1828.90625,
+              "bottom": 2012.09375,
+              "width": 288,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "shortcuts",
+                "rects": [
+                  {
+                    "left": 220.84375,
+                    "right": 288,
+                    "top": 1981.5625,
+                    "bottom": 1997.5625,
+                    "width": 67.15625,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "title",
+            "index": 6,
+            "text": "Open Folder",
+            "box": {
+              "left": 165.21875,
+              "right": 264,
+              "top": 2048.15625,
+              "bottom": 2071.203125,
+              "width": 98.78125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 2037.6875,
+              "bottom": 2176.875,
+              "width": 288,
+              "height": 139.1875
+            },
+            "texts": [
+              {
+                "text": "Open Folder",
+                "rects": [
+                  {
+                    "left": 165.21875,
+                    "right": 264,
+                    "top": 2051.15625,
+                    "bottom": 2067.15625,
+                    "width": 98.78125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 6,
+            "text": "AppIntentDescriptor",
+            "box": {
+              "left": 231.8125,
+              "right": 288,
+              "top": 2279.15625,
+              "bottom": 2302.203125,
+              "width": 56.1875,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 2037.6875,
+              "bottom": 2176.875,
+              "width": 288,
+              "height": 139.1875
+            },
+            "texts": [
+              {
+                "text": "AppIntentDescriptor",
+                "rects": [
+                  {
+                    "left": 142.5,
+                    "right": 288,
+                    "top": 2282.15625,
+                    "bottom": 2298.15625,
+                    "width": 145.5,
+                    "height": 16
+                  },
+                  {
+                    "left": 248.578125,
+                    "right": 288,
+                    "top": 2282.15625,
+                    "bottom": 2298.15625,
+                    "width": 39.421875,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [
+              {
+                "text": "AppIntentDescriptor",
+                "rect": {
+                  "left": 142.5,
+                  "right": 288,
+                  "top": 2282.15625,
+                  "bottom": 2298.15625,
+                  "width": 145.5,
+                  "height": 16
+                }
+              }
+            ],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 6,
+            "text": "target",
+            "box": {
+              "left": 244.234375,
+              "right": 288,
+              "top": 2143.34375,
+              "bottom": 2166.390625,
+              "width": 43.765625,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 304,
+              "top": 2037.6875,
+              "bottom": 2176.875,
+              "width": 288,
+              "height": 139.1875
+            },
+            "texts": [
+              {
+                "text": "target",
+                "rects": [
+                  {
+                    "left": 244.234375,
+                    "right": 288,
+                    "top": 2146.34375,
+                    "bottom": 2162.34375,
+                    "width": 43.765625,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          }
+        ],
+        "labelTexts": [
+          [
+            "AppIntentDescriptor",
+            "name",
+            "shortcut"
+          ],
+          [
+            "AppIntentDescriptor",
+            "image",
+            "shortcut",
+            "title"
+          ],
+          [
+            "AppIntentDescriptor",
+            "shortcut"
+          ],
+          [
+            "AppIntentDescriptor",
+            "attribute",
+            "shortcut"
+          ],
+          [
+            "AppIntentDescriptor",
+            "attribute",
+            "operation",
+            "shortcut",
+            "state"
+          ],
+          [
+            "AppIntentDescriptor",
+            "folder",
+            "shortcuts"
+          ],
+          [
+            "AppIntentDescriptor",
+            "target"
+          ]
+        ],
+        "clipped": [
+          {
+            "kind": "label",
+            "index": 0,
+            "text": "AppIntentDescriptor",
+            "rect": {
+              "left": 142.5,
+              "right": 288,
+              "top": 972.171875,
+              "bottom": 988.171875,
+              "width": 145.5,
+              "height": 16
+            }
+          },
+          {
+            "kind": "title",
+            "index": 1,
+            "text": "Add Shortcut to Home Screen",
+            "rect": {
+              "left": 22.875,
+              "right": 264,
+              "top": 928.84375,
+              "bottom": 944.84375,
+              "width": 241.125,
+              "height": 16
+            }
+          },
+          {
+            "kind": "label",
+            "index": 1,
+            "text": "AppIntentDescriptor",
+            "rect": {
+              "left": 142.5,
+              "right": 288,
+              "top": 1159.84375,
+              "bottom": 1175.84375,
+              "width": 145.5,
+              "height": 16
+            }
+          },
+          {
+            "kind": "label",
+            "index": 2,
+            "text": "AppIntentDescriptor",
+            "rect": {
+              "left": 142.5,
+              "right": 288,
+              "top": 1424.140625,
+              "bottom": 1440.140625,
+              "width": 145.5,
+              "height": 16
+            }
+          },
+          {
+            "kind": "label",
+            "index": 3,
+            "text": "AppIntentDescriptor",
+            "rect": {
+              "left": 142.5,
+              "right": 288,
+              "top": 1588.921875,
+              "bottom": 1604.921875,
+              "width": 145.5,
+              "height": 16
+            }
+          },
+          {
+            "kind": "label",
+            "index": 4,
+            "text": "AppIntentDescriptor",
+            "rect": {
+              "left": 142.5,
+              "right": 288,
+              "top": 1788.109375,
+              "bottom": 1804.109375,
+              "width": 145.5,
+              "height": 16
+            }
+          },
+          {
+            "kind": "label",
+            "index": 5,
+            "text": "AppIntentDescriptor",
+            "rect": {
+              "left": 142.5,
+              "right": 288,
+              "top": 2084.890625,
+              "bottom": 2100.890625,
+              "width": 145.5,
+              "height": 16
+            }
+          },
+          {
+            "kind": "label",
+            "index": 6,
+            "text": "AppIntentDescriptor",
+            "rect": {
+              "left": 142.5,
+              "right": 288,
+              "top": 2282.15625,
+              "bottom": 2298.15625,
+              "width": 145.5,
+              "height": 16
+            }
+          }
+        ],
+        "documentWidth": 320,
+        "documentScrollWidth": 320
+      },
+      "sourceUnchanged": true,
+      "error": "AssertionError [ERR_ASSERTION]: exact original generic parameter labels\n+ actual - expected\n\n  [\n    [\n+     'AppIntentDescriptor',\n      'name',\n      'shortcut'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'image',\n      'shortcut',\n      'title'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'shortcut'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'attribute',\n      'shortcut'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'attribute',\n      'operation',\n      'shortcut',\n      'state'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'folder',\n      'shortcuts'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'target'\n    ]\n  ]\n\n    at file:///mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/prepared/browser-title-label-wrap.mjs:127:11",
+      "completedUTC": "2026-12-07T17:21:32.735Z"
+    },
+    {
+      "name": "original-shortcuts/title-label-text-390-rtl",
+      "startedUTC": "2026-12-07T17:21:32.744Z",
+      "status": "FAIL",
+      "geometry": {
+        "direction": "rtl",
+        "boxes": [
+          {
+            "kind": "title",
+            "index": 0,
+            "text": "Rename Shortcut",
+            "box": {
+              "left": 193.296875,
+              "right": 334,
+              "top": 629.671875,
+              "bottom": 652.71875,
+              "width": 140.703125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 619.203125,
+              "bottom": 802.390625,
+              "width": 358,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "Rename Shortcut",
+                "rects": [
+                  {
+                    "left": 193.296875,
+                    "right": 334,
+                    "top": 632.671875,
+                    "bottom": 648.671875,
+                    "width": 140.703125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 0,
+            "text": "AppIntentDescriptor",
+            "box": {
+              "left": 274.765625,
+              "right": 358,
+              "top": 814.578125,
+              "bottom": 837.625,
+              "width": 83.234375,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 619.203125,
+              "bottom": 802.390625,
+              "width": 358,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "AppIntentDescriptor",
+                "rects": [
+                  {
+                    "left": 212.5,
+                    "right": 358,
+                    "top": 817.578125,
+                    "bottom": 833.578125,
+                    "width": 145.5,
+                    "height": 16
+                  },
+                  {
+                    "left": 294.3125,
+                    "right": 358,
+                    "top": 817.578125,
+                    "bottom": 833.578125,
+                    "width": 63.6875,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [
+              {
+                "text": "AppIntentDescriptor",
+                "rect": {
+                  "left": 212.5,
+                  "right": 358,
+                  "top": 817.578125,
+                  "bottom": 833.578125,
+                  "width": 145.5,
+                  "height": 16
+                }
+              }
+            ],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 0,
+            "text": "name",
+            "box": {
+              "left": 317.1875,
+              "right": 358,
+              "top": 724.859375,
+              "bottom": 747.90625,
+              "width": 40.8125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 619.203125,
+              "bottom": 802.390625,
+              "width": 358,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "name",
+                "rects": [
+                  {
+                    "left": 317.1875,
+                    "right": 358,
+                    "top": 727.859375,
+                    "bottom": 743.859375,
+                    "width": 40.8125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 0,
+            "text": "shortcut",
+            "box": {
+              "left": 298.328125,
+              "right": 358,
+              "top": 768.859375,
+              "bottom": 791.90625,
+              "width": 59.671875,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 619.203125,
+              "bottom": 802.390625,
+              "width": 358,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "shortcut",
+                "rects": [
+                  {
+                    "left": 298.328125,
+                    "right": 358,
+                    "top": 771.859375,
+                    "bottom": 787.859375,
+                    "width": 59.671875,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "title",
+            "index": 1,
+            "text": "Add Shortcut to Home Screen",
+            "box": {
+              "left": 92.875,
+              "right": 334,
+              "top": 828.859375,
+              "bottom": 851.90625,
+              "width": 241.125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 818.390625,
+              "bottom": 1045.578125,
+              "width": 358,
+              "height": 227.1875
+            },
+            "texts": [
+              {
+                "text": "Add Shortcut to Home Screen",
+                "rects": [
+                  {
+                    "left": 92.875,
+                    "right": 334,
+                    "top": 831.859375,
+                    "bottom": 847.859375,
+                    "width": 241.125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 1,
+            "text": "AppIntentDescriptor",
+            "box": {
+              "left": 285.875,
+              "right": 358,
+              "top": 1025.28125,
+              "bottom": 1048.328125,
+              "width": 72.125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 818.390625,
+              "bottom": 1045.578125,
+              "width": 358,
+              "height": 227.1875
+            },
+            "texts": [
+              {
+                "text": "AppIntentDescriptor",
+                "rects": [
+                  {
+                    "left": 212.5,
+                    "right": 358,
+                    "top": 1028.28125,
+                    "bottom": 1044.28125,
+                    "width": 145.5,
+                    "height": 16
+                  },
+                  {
+                    "left": 303.171875,
+                    "right": 358,
+                    "top": 1028.28125,
+                    "bottom": 1044.28125,
+                    "width": 54.828125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [
+              {
+                "text": "AppIntentDescriptor",
+                "rect": {
+                  "left": 212.5,
+                  "right": 358,
+                  "top": 1028.28125,
+                  "bottom": 1044.28125,
+                  "width": 145.5,
+                  "height": 16
+                }
+              }
+            ],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 1,
+            "text": "image",
+            "box": {
+              "left": 313.171875,
+              "right": 358,
+              "top": 924.046875,
+              "bottom": 947.09375,
+              "width": 44.828125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 818.390625,
+              "bottom": 1045.578125,
+              "width": 358,
+              "height": 227.1875
+            },
+            "texts": [
+              {
+                "text": "image",
+                "rects": [
+                  {
+                    "left": 313.171875,
+                    "right": 358,
+                    "top": 927.046875,
+                    "bottom": 943.046875,
+                    "width": 44.828125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 1,
+            "text": "shortcut",
+            "box": {
+              "left": 298.328125,
+              "right": 358,
+              "top": 968.046875,
+              "bottom": 991.09375,
+              "width": 59.671875,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 818.390625,
+              "bottom": 1045.578125,
+              "width": 358,
+              "height": 227.1875
+            },
+            "texts": [
+              {
+                "text": "shortcut",
+                "rects": [
+                  {
+                    "left": 298.328125,
+                    "right": 358,
+                    "top": 971.046875,
+                    "bottom": 987.046875,
+                    "width": 59.671875,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 1,
+            "text": "title",
+            "box": {
+              "left": 329.859375,
+              "right": 358,
+              "top": 1012.046875,
+              "bottom": 1035.09375,
+              "width": 28.140625,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 818.390625,
+              "bottom": 1045.578125,
+              "width": 358,
+              "height": 227.1875
+            },
+            "texts": [
+              {
+                "text": "title",
+                "rects": [
+                  {
+                    "left": 329.859375,
+                    "right": 358,
+                    "top": 1015.046875,
+                    "bottom": 1031.046875,
+                    "width": 28.140625,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "title",
+            "index": 2,
+            "text": "Change Shortcut Icon",
+            "box": {
+              "left": 159,
+              "right": 334,
+              "top": 1081.640625,
+              "bottom": 1104.6875,
+              "width": 175,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 1071.171875,
+              "bottom": 1210.359375,
+              "width": 358,
+              "height": 139.1875
+            },
+            "texts": [
+              {
+                "text": "Change Shortcut Icon",
+                "rects": [
+                  {
+                    "left": 159,
+                    "right": 334,
+                    "top": 1084.640625,
+                    "bottom": 1100.640625,
+                    "width": 175,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 2,
+            "text": "AppIntentDescriptor",
+            "box": {
+              "left": 278.890625,
+              "right": 358,
+              "top": 1278.0625,
+              "bottom": 1301.109375,
+              "width": 79.109375,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 1071.171875,
+              "bottom": 1210.359375,
+              "width": 358,
+              "height": 139.1875
+            },
+            "texts": [
+              {
+                "text": "AppIntentDescriptor",
+                "rects": [
+                  {
+                    "left": 212.5,
+                    "right": 358,
+                    "top": 1281.0625,
+                    "bottom": 1297.0625,
+                    "width": 145.5,
+                    "height": 16
+                  },
+                  {
+                    "left": 294.3125,
+                    "right": 358,
+                    "top": 1281.0625,
+                    "bottom": 1297.0625,
+                    "width": 63.6875,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [
+              {
+                "text": "AppIntentDescriptor",
+                "rect": {
+                  "left": 212.5,
+                  "right": 358,
+                  "top": 1281.0625,
+                  "bottom": 1297.0625,
+                  "width": 145.5,
+                  "height": 16
+                }
+              }
+            ],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 2,
+            "text": "shortcut",
+            "box": {
+              "left": 298.328125,
+              "right": 358,
+              "top": 1176.828125,
+              "bottom": 1199.875,
+              "width": 59.671875,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 1071.171875,
+              "bottom": 1210.359375,
+              "width": 358,
+              "height": 139.1875
+            },
+            "texts": [
+              {
+                "text": "shortcut",
+                "rects": [
+                  {
+                    "left": 298.328125,
+                    "right": 358,
+                    "top": 1179.828125,
+                    "bottom": 1195.828125,
+                    "width": 59.671875,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "title",
+            "index": 3,
+            "text": "Get Shortcut Attributes",
+            "box": {
+              "left": 142.71875,
+              "right": 334,
+              "top": 1246.421875,
+              "bottom": 1269.46875,
+              "width": 191.28125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 1235.953125,
+              "bottom": 1419.140625,
+              "width": 358,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "Get Shortcut Attributes",
+                "rects": [
+                  {
+                    "left": 142.71875,
+                    "right": 334,
+                    "top": 1249.421875,
+                    "bottom": 1265.421875,
+                    "width": 191.28125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 3,
+            "text": "AppIntentDescriptor",
+            "box": {
+              "left": 281.015625,
+              "right": 358,
+              "top": 1442.84375,
+              "bottom": 1465.890625,
+              "width": 76.984375,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 1235.953125,
+              "bottom": 1419.140625,
+              "width": 358,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "AppIntentDescriptor",
+                "rects": [
+                  {
+                    "left": 212.5,
+                    "right": 358,
+                    "top": 1445.84375,
+                    "bottom": 1461.84375,
+                    "width": 145.5,
+                    "height": 16
+                  },
+                  {
+                    "left": 303.171875,
+                    "right": 358,
+                    "top": 1445.84375,
+                    "bottom": 1461.84375,
+                    "width": 54.828125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [
+              {
+                "text": "AppIntentDescriptor",
+                "rect": {
+                  "left": 212.5,
+                  "right": 358,
+                  "top": 1445.84375,
+                  "bottom": 1461.84375,
+                  "width": 145.5,
+                  "height": 16
+                }
+              }
+            ],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 3,
+            "text": "attribute",
+            "box": {
+              "left": 295.21875,
+              "right": 358,
+              "top": 1341.609375,
+              "bottom": 1364.65625,
+              "width": 62.78125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 1235.953125,
+              "bottom": 1419.140625,
+              "width": 358,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "attribute",
+                "rects": [
+                  {
+                    "left": 295.21875,
+                    "right": 358,
+                    "top": 1344.609375,
+                    "bottom": 1360.609375,
+                    "width": 62.78125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 3,
+            "text": "shortcut",
+            "box": {
+              "left": 298.328125,
+              "right": 358,
+              "top": 1385.609375,
+              "bottom": 1408.65625,
+              "width": 59.671875,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 1235.953125,
+              "bottom": 1419.140625,
+              "width": 358,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "shortcut",
+                "rects": [
+                  {
+                    "left": 298.328125,
+                    "right": 358,
+                    "top": 1388.609375,
+                    "bottom": 1404.609375,
+                    "width": 59.671875,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "title",
+            "index": 4,
+            "text": "Set Shortcut Attributes",
+            "box": {
+              "left": 144.171875,
+              "right": 334,
+              "top": 1445.609375,
+              "bottom": 1468.65625,
+              "width": 189.828125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 1435.140625,
+              "bottom": 1706.328125,
+              "width": 358,
+              "height": 271.1875
+            },
+            "texts": [
+              {
+                "text": "Set Shortcut Attributes",
+                "rects": [
+                  {
+                    "left": 144.171875,
+                    "right": 334,
+                    "top": 1448.609375,
+                    "bottom": 1464.609375,
+                    "width": 189.828125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 4,
+            "text": "AppIntentDescriptor",
+            "box": {
+              "left": 280.84375,
+              "right": 358,
+              "top": 1642.03125,
+              "bottom": 1665.078125,
+              "width": 77.15625,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 1435.140625,
+              "bottom": 1706.328125,
+              "width": 358,
+              "height": 271.1875
+            },
+            "texts": [
+              {
+                "text": "AppIntentDescriptor",
+                "rects": [
+                  {
+                    "left": 212.5,
+                    "right": 358,
+                    "top": 1645.03125,
+                    "bottom": 1661.03125,
+                    "width": 145.5,
+                    "height": 16
+                  },
+                  {
+                    "left": 303.171875,
+                    "right": 358,
+                    "top": 1645.03125,
+                    "bottom": 1661.03125,
+                    "width": 54.828125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [
+              {
+                "text": "AppIntentDescriptor",
+                "rect": {
+                  "left": 212.5,
+                  "right": 358,
+                  "top": 1645.03125,
+                  "bottom": 1661.03125,
+                  "width": 145.5,
+                  "height": 16
+                }
+              }
+            ],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 4,
+            "text": "attribute",
+            "box": {
+              "left": 295.21875,
+              "right": 358,
+              "top": 1540.796875,
+              "bottom": 1563.84375,
+              "width": 62.78125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 1435.140625,
+              "bottom": 1706.328125,
+              "width": 358,
+              "height": 271.1875
+            },
+            "texts": [
+              {
+                "text": "attribute",
+                "rects": [
+                  {
+                    "left": 295.21875,
+                    "right": 358,
+                    "top": 1543.796875,
+                    "bottom": 1559.796875,
+                    "width": 62.78125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 4,
+            "text": "operation",
+            "box": {
+              "left": 288.90625,
+              "right": 358,
+              "top": 1584.796875,
+              "bottom": 1607.84375,
+              "width": 69.09375,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 1435.140625,
+              "bottom": 1706.328125,
+              "width": 358,
+              "height": 271.1875
+            },
+            "texts": [
+              {
+                "text": "operation",
+                "rects": [
+                  {
+                    "left": 288.90625,
+                    "right": 358,
+                    "top": 1587.796875,
+                    "bottom": 1603.796875,
+                    "width": 69.09375,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 4,
+            "text": "shortcut",
+            "box": {
+              "left": 298.328125,
+              "right": 358,
+              "top": 1628.796875,
+              "bottom": 1651.84375,
+              "width": 59.671875,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 1435.140625,
+              "bottom": 1706.328125,
+              "width": 358,
+              "height": 271.1875
+            },
+            "texts": [
+              {
+                "text": "shortcut",
+                "rects": [
+                  {
+                    "left": 298.328125,
+                    "right": 358,
+                    "top": 1631.796875,
+                    "bottom": 1647.796875,
+                    "width": 59.671875,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 4,
+            "text": "state",
+            "box": {
+              "left": 321.53125,
+              "right": 358,
+              "top": 1672.796875,
+              "bottom": 1695.84375,
+              "width": 36.46875,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 1435.140625,
+              "bottom": 1706.328125,
+              "width": 358,
+              "height": 271.1875
+            },
+            "texts": [
+              {
+                "text": "state",
+                "rects": [
+                  {
+                    "left": 321.53125,
+                    "right": 358,
+                    "top": 1675.796875,
+                    "bottom": 1691.796875,
+                    "width": 36.46875,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "title",
+            "index": 5,
+            "text": "Move Shortcut",
+            "box": {
+              "left": 215.515625,
+              "right": 334,
+              "top": 1742.390625,
+              "bottom": 1765.4375,
+              "width": 118.484375,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 1731.921875,
+              "bottom": 1915.109375,
+              "width": 358,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "Move Shortcut",
+                "rects": [
+                  {
+                    "left": 215.515625,
+                    "right": 334,
+                    "top": 1745.390625,
+                    "bottom": 1761.390625,
+                    "width": 118.484375,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 5,
+            "text": "AppIntentDescriptor",
+            "box": {
+              "left": 281.171875,
+              "right": 358,
+              "top": 1938.8125,
+              "bottom": 1961.859375,
+              "width": 76.828125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 1731.921875,
+              "bottom": 1915.109375,
+              "width": 358,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "AppIntentDescriptor",
+                "rects": [
+                  {
+                    "left": 212.5,
+                    "right": 358,
+                    "top": 1941.8125,
+                    "bottom": 1957.8125,
+                    "width": 145.5,
+                    "height": 16
+                  },
+                  {
+                    "left": 303.171875,
+                    "right": 358,
+                    "top": 1941.8125,
+                    "bottom": 1957.8125,
+                    "width": 54.828125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [
+              {
+                "text": "AppIntentDescriptor",
+                "rect": {
+                  "left": 212.5,
+                  "right": 358,
+                  "top": 1941.8125,
+                  "bottom": 1957.8125,
+                  "width": 145.5,
+                  "height": 16
+                }
+              }
+            ],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 5,
+            "text": "folder",
+            "box": {
+              "left": 316.21875,
+              "right": 358,
+              "top": 1837.578125,
+              "bottom": 1860.625,
+              "width": 41.78125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 1731.921875,
+              "bottom": 1915.109375,
+              "width": 358,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "folder",
+                "rects": [
+                  {
+                    "left": 316.21875,
+                    "right": 358,
+                    "top": 1840.578125,
+                    "bottom": 1856.578125,
+                    "width": 41.78125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 5,
+            "text": "shortcuts",
+            "box": {
+              "left": 290.84375,
+              "right": 358,
+              "top": 1881.578125,
+              "bottom": 1904.625,
+              "width": 67.15625,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 1731.921875,
+              "bottom": 1915.109375,
+              "width": 358,
+              "height": 183.1875
+            },
+            "texts": [
+              {
+                "text": "shortcuts",
+                "rects": [
+                  {
+                    "left": 290.84375,
+                    "right": 358,
+                    "top": 1884.578125,
+                    "bottom": 1900.578125,
+                    "width": 67.15625,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "title",
+            "index": 6,
+            "text": "Open Folder",
+            "box": {
+              "left": 235.21875,
+              "right": 334,
+              "top": 1951.171875,
+              "bottom": 1974.21875,
+              "width": 98.78125,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 1940.703125,
+              "bottom": 2079.890625,
+              "width": 358,
+              "height": 139.1875
+            },
+            "texts": [
+              {
+                "text": "Open Folder",
+                "rects": [
+                  {
+                    "left": 235.21875,
+                    "right": 334,
+                    "top": 1954.171875,
+                    "bottom": 1970.171875,
+                    "width": 98.78125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 6,
+            "text": "AppIntentDescriptor",
+            "box": {
+              "left": 286.140625,
+              "right": 358,
+              "top": 2147.59375,
+              "bottom": 2170.640625,
+              "width": 71.859375,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 1940.703125,
+              "bottom": 2079.890625,
+              "width": 358,
+              "height": 139.1875
+            },
+            "texts": [
+              {
+                "text": "AppIntentDescriptor",
+                "rects": [
+                  {
+                    "left": 212.5,
+                    "right": 358,
+                    "top": 2150.59375,
+                    "bottom": 2166.59375,
+                    "width": 145.5,
+                    "height": 16
+                  },
+                  {
+                    "left": 303.171875,
+                    "right": 358,
+                    "top": 2150.59375,
+                    "bottom": 2166.59375,
+                    "width": 54.828125,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [
+              {
+                "text": "AppIntentDescriptor",
+                "rect": {
+                  "left": 212.5,
+                  "right": 358,
+                  "top": 2150.59375,
+                  "bottom": 2166.59375,
+                  "width": 145.5,
+                  "height": 16
+                }
+              }
+            ],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          },
+          {
+            "kind": "label",
+            "index": 6,
+            "text": "target",
+            "box": {
+              "left": 314.234375,
+              "right": 358,
+              "top": 2046.359375,
+              "bottom": 2069.40625,
+              "width": 43.765625,
+              "height": 23.046875
+            },
+            "card": {
+              "left": 16,
+              "right": 374,
+              "top": 1940.703125,
+              "bottom": 2079.890625,
+              "width": 358,
+              "height": 139.1875
+            },
+            "texts": [
+              {
+                "text": "target",
+                "rects": [
+                  {
+                    "left": 314.234375,
+                    "right": 358,
+                    "top": 2049.359375,
+                    "bottom": 2065.359375,
+                    "width": 43.765625,
+                    "height": 16
+                  }
+                ]
+              }
+            ],
+            "clipped": [],
+            "whiteSpace": "nowrap",
+            "textOverflow": "ellipsis",
+            "overflow": "hidden",
+            "flexShrink": "1"
+          }
+        ],
+        "labelTexts": [
+          [
+            "AppIntentDescriptor",
+            "name",
+            "shortcut"
+          ],
+          [
+            "AppIntentDescriptor",
+            "image",
+            "shortcut",
+            "title"
+          ],
+          [
+            "AppIntentDescriptor",
+            "shortcut"
+          ],
+          [
+            "AppIntentDescriptor",
+            "attribute",
+            "shortcut"
+          ],
+          [
+            "AppIntentDescriptor",
+            "attribute",
+            "operation",
+            "shortcut",
+            "state"
+          ],
+          [
+            "AppIntentDescriptor",
+            "folder",
+            "shortcuts"
+          ],
+          [
+            "AppIntentDescriptor",
+            "target"
+          ]
+        ],
+        "clipped": [
+          {
+            "kind": "label",
+            "index": 0,
+            "text": "AppIntentDescriptor",
+            "rect": {
+              "left": 212.5,
+              "right": 358,
+              "top": 817.578125,
+              "bottom": 833.578125,
+              "width": 145.5,
+              "height": 16
+            }
+          },
+          {
+            "kind": "label",
+            "index": 1,
+            "text": "AppIntentDescriptor",
+            "rect": {
+              "left": 212.5,
+              "right": 358,
+              "top": 1028.28125,
+              "bottom": 1044.28125,
+              "width": 145.5,
+              "height": 16
+            }
+          },
+          {
+            "kind": "label",
+            "index": 2,
+            "text": "AppIntentDescriptor",
+            "rect": {
+              "left": 212.5,
+              "right": 358,
+              "top": 1281.0625,
+              "bottom": 1297.0625,
+              "width": 145.5,
+              "height": 16
+            }
+          },
+          {
+            "kind": "label",
+            "index": 3,
+            "text": "AppIntentDescriptor",
+            "rect": {
+              "left": 212.5,
+              "right": 358,
+              "top": 1445.84375,
+              "bottom": 1461.84375,
+              "width": 145.5,
+              "height": 16
+            }
+          },
+          {
+            "kind": "label",
+            "index": 4,
+            "text": "AppIntentDescriptor",
+            "rect": {
+              "left": 212.5,
+              "right": 358,
+              "top": 1645.03125,
+              "bottom": 1661.03125,
+              "width": 145.5,
+              "height": 16
+            }
+          },
+          {
+            "kind": "label",
+            "index": 5,
+            "text": "AppIntentDescriptor",
+            "rect": {
+              "left": 212.5,
+              "right": 358,
+              "top": 1941.8125,
+              "bottom": 1957.8125,
+              "width": 145.5,
+              "height": 16
+            }
+          },
+          {
+            "kind": "label",
+            "index": 6,
+            "text": "AppIntentDescriptor",
+            "rect": {
+              "left": 212.5,
+              "right": 358,
+              "top": 2150.59375,
+              "bottom": 2166.59375,
+              "width": 145.5,
+              "height": 16
+            }
+          }
+        ],
+        "documentWidth": 390,
+        "documentScrollWidth": 390
+      },
+      "sourceUnchanged": true,
+      "error": "AssertionError [ERR_ASSERTION]: exact original generic parameter labels\n+ actual - expected\n\n  [\n    [\n+     'AppIntentDescriptor',\n      'name',\n      'shortcut'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'image',\n      'shortcut',\n      'title'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'shortcut'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'attribute',\n      'shortcut'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'attribute',\n      'operation',\n      'shortcut',\n      'state'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'folder',\n      'shortcuts'\n    ],\n    [\n+     'AppIntentDescriptor',\n      'target'\n    ]\n  ]\n\n    at file:///mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/prepared/browser-title-label-wrap.mjs:127:11",
+      "completedUTC": "2026-12-07T17:21:33.810Z"
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": [],
+  "requests": [
+    {
+      "case": "original-shortcuts/title-label-text-320-ltr",
+      "method": "GET",
+      "url": "http://127.0.0.1:42799/"
+    },
+    {
+      "case": "original-shortcuts/title-label-text-320-ltr",
+      "method": "GET",
+      "url": "http://127.0.0.1:42799/dist/main.css"
+    },
+    {
+      "case": "original-shortcuts/title-label-text-320-ltr",
+      "method": "GET",
+      "url": "http://127.0.0.1:42799/host.mjs"
+    },
+    {
+      "case": "original-shortcuts/title-label-text-320-ltr",
+      "method": "GET",
+      "url": "http://127.0.0.1:42799/dist/main.mjs"
+    },
+    {
+      "case": "original-shortcuts/title-label-text-320-ltr",
+      "method": "GET",
+      "url": "http://127.0.0.1:42799/catalog.json"
+    },
+    {
+      "case": "original-shortcuts/title-label-text-320-ltr",
+      "method": "GET",
+      "url": "http://127.0.0.1:42799/fixture.shortcut"
+    },
+    {
+      "case": "original-shortcuts/title-label-text-320-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:42799/"
+    },
+    {
+      "case": "original-shortcuts/title-label-text-320-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:42799/dist/main.css"
+    },
+    {
+      "case": "original-shortcuts/title-label-text-320-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:42799/host.mjs"
+    },
+    {
+      "case": "original-shortcuts/title-label-text-320-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:42799/dist/main.mjs"
+    },
+    {
+      "case": "original-shortcuts/title-label-text-320-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:42799/catalog.json"
+    },
+    {
+      "case": "original-shortcuts/title-label-text-320-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:42799/fixture.shortcut"
+    },
+    {
+      "case": "original-shortcuts/title-label-text-390-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:42799/"
+    },
+    {
+      "case": "original-shortcuts/title-label-text-390-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:42799/dist/main.css"
+    },
+    {
+      "case": "original-shortcuts/title-label-text-390-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:42799/host.mjs"
+    },
+    {
+      "case": "original-shortcuts/title-label-text-390-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:42799/dist/main.mjs"
+    },
+    {
+      "case": "original-shortcuts/title-label-text-390-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:42799/catalog.json"
+    },
+    {
+      "case": "original-shortcuts/title-label-text-390-rtl",
+      "method": "GET",
+      "url": "http://127.0.0.1:42799/fixture.shortcut"
+    }
+  ],
+  "status": "FAIL",
+  "priorBrowserCasesRun": 0,
+  "compilerInvocations": 0,
+  "nativeRuntimeInvocations": 0,
+  "sitePublished": false,
+  "browserVersion": "159.0.8154.6",
+  "packageUnchanged": true,
+  "fixtureUnchanged": true,
+  "catalogUnchanged": true,
+  "completedUTC": "2026-12-07T17:21:33.903Z"
+}

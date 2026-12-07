@@ -1,0 +1,23 @@
+{
+  "allocation": "Root accepted a5c9 source and allocated one npm pack <=120s plus frozen3-case browser <=60s on CPU0-1; no old suite replay.",
+  "assignedCPUs": [
+    0,
+    1
+  ],
+  "atUTC": "2026-12-07T18:27:07.521167+00:00",
+  "cacheRoot": "/mnt/development/projects/cherri-continuous-preview-descriptors-11243ca6/npm-cache",
+  "childSeconds": 120,
+  "cleanupSeconds": 5,
+  "dependencyInstallation": false,
+  "dependencyRoot": "/mnt/development/projects/cherri-final-presentation-af233cf2/shared-source/node_modules",
+  "diskFreeBytes": 56142766080,
+  "evidenceBudgetBytes": 67108864,
+  "finalReserveSeconds": 10,
+  "memoryAvailableBytes": 9417187328,
+  "observedOtherCherriProducers": [],
+  "ownRSSLimitBytes": 1073741824,
+  "packageBudgetBytes": 134217728,
+  "remainingDiskFloorBytes": 1073741824,
+  "source": "a5c9adf83eab7cee05166ac80f4a9108a5a76241",
+  "wholeSeconds": 150
+}

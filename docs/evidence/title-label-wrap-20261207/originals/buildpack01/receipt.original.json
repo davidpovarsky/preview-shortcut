@@ -1,0 +1,105 @@
+{
+  "admission": {
+    "allocation": "Root accepted a5c9 source and allocated one npm pack <=120s plus frozen3-case browser <=60s on CPU0-1; no old suite replay.",
+    "assignedCPUs": [
+      0,
+      1
+    ],
+    "atUTC": "2026-12-07T18:27:07.521167+00:00",
+    "cacheRoot": "/mnt/development/projects/cherri-continuous-preview-descriptors-11243ca6/npm-cache",
+    "childSeconds": 120,
+    "cleanupSeconds": 5,
+    "dependencyInstallation": false,
+    "dependencyRoot": "/mnt/development/projects/cherri-final-presentation-af233cf2/shared-source/node_modules",
+    "diskFreeBytes": 56142766080,
+    "evidenceBudgetBytes": 67108864,
+    "finalReserveSeconds": 10,
+    "memoryAvailableBytes": 9417187328,
+    "observedOtherCherriProducers": [],
+    "ownRSSLimitBytes": 1073741824,
+    "packageBudgetBytes": 134217728,
+    "remainingDiskFloorBytes": 1073741824,
+    "source": "a5c9adf83eab7cee05166ac80f4a9108a5a76241",
+    "wholeSeconds": 150
+  },
+  "atUTC": "2026-12-07T18:27:28.427776+00:00",
+  "dependencyPinsUnchanged": true,
+  "nativeInvocations": 0,
+  "oldComponentCasesReplayed": 0,
+  "oldWebsiteCasesReplayed": 0,
+  "ownership": {
+    "peakRSSBytes": 825393152,
+    "pid": 2183100,
+    "samples": 275,
+    "startTicks": 60751476
+  },
+  "packageAcceptance": false,
+  "process": {
+    "argv": [
+      "taskset",
+      "-c",
+      "0,1",
+      "npm",
+      "pack",
+      "--json",
+      "--pack-destination",
+      "/mnt/development/projects/cherri-continuous-preview-title-label-wrap-11243ca6/evidence/buildpack01"
+    ],
+    "cancelSignal": null,
+    "cancelled": false,
+    "cleanup": {
+      "after": {
+        "kernelGroupExists": false,
+        "live": false,
+        "members": [],
+        "state": "ABSENT"
+      },
+      "before": {
+        "kernelGroupExists": false,
+        "live": false,
+        "members": [],
+        "state": "ABSENT"
+      },
+      "errors": [],
+      "groupSignalAuthorized": true,
+      "noLiveGroupMembers": true,
+      "parentReaped": true,
+      "signals": []
+    },
+    "commandSeconds": 120,
+    "effectiveCommandSeconds": 120.00000470399391,
+    "elapsedSeconds": 20.29280930303503,
+    "error": null,
+    "exitCode": 0,
+    "finishedAt": "2026-12-07T18:27:28.298815+00:00",
+    "groupAtParentExit": {
+      "kernelGroupExists": false,
+      "live": false,
+      "members": [],
+      "state": "ABSENT"
+    },
+    "name": "package",
+    "ownerElapsedSeconds": 20.292938568047248,
+    "pgid": 2183100,
+    "pid": 2183100,
+    "sid": 2183100,
+    "startedAt": "2026-12-07T18:27:08.006312+00:00",
+    "status": "PASS",
+    "stderr": {
+      "bytes": 499,
+      "complete": true,
+      "sha256": "fd3eb695c022c25f2c977675c93fa963b6a26b8e7c42253adc90eb7da1d3e2f1"
+    },
+    "stdout": {
+      "bytes": 22336,
+      "complete": true,
+      "sha256": "feef1aa49764a93c6a819f6fad3b77913e6b47561d3c8ade60d03d8b07c86f34"
+    },
+    "timedOut": false,
+    "wholeDeadlineExceeded": false,
+    "wholeOwnerSeconds": 150
+  },
+  "schema": "cherri-title-label-package-process/1",
+  "source": "a5c9adf83eab7cee05166ac80f4a9108a5a76241",
+  "sourceUnchanged": true
+}
