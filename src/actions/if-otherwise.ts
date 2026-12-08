@@ -9,6 +9,7 @@ interface IfOtherwiseParameters {
     WFInput: string | object
     WFConditionalActionString: string | object
     WFNumberValue: number | string | object
+    WFAnotherNumber?: number | string | object
     WFControlFlowMode: number
     WFCondition: number
     WFConditions: WFConditions
@@ -138,8 +139,11 @@ function renderConditional(params: IfOtherwiseParameters): HTMLElement[] {
     if (params.WFConditionalActionString && (params.WFCondition !== 100 && params.WFCondition !== 101)) {
         conditional.push(renderValue(params.WFConditionalActionString, 'Text'));
     }
-    if (params.WFNumberValue) {
+    if (params.WFNumberValue || params.WFNumberValue === 0) {
         conditional.push(renderValue(params.WFNumberValue ?? null, 'Number'));
+    }
+    if (params.WFCondition === 1003 && (params.WFAnotherNumber || params.WFAnotherNumber === 0)) {
+        conditional.push(actionText('and'), renderValue(params.WFAnotherNumber, 'Number'));
     }
 
     return conditional;

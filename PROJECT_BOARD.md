@@ -107,3 +107,9 @@ Source 9ba2ef13 is qualified by three new actual packaged-browser cases: the ori
 ## 2026-12-07 — Complete action titles and parameter labels
 
 The actual website exposed card text clipping that document overflow checks missed. Source a5c9adf8 adds a scoped wrapping rule for ordinary action/parameter item-title containers. The same three new packaged-browser cases preserve the original 320 LTR/RTL title failures and the existing 390 RTL pass; candidate package 83092970 passes all three with raw data and all 101 non-CSS package members unchanged. Closed native details need an explicit visibility exclusion when measuring text ranges; the first measurement failure remains preserved. See docs/evidence/title-label-wrap-20261207. All 56 pre-existing test/fixture files stay exact. Actual website adoption and narrower Voice Memos labels remain open under task1221245448745058; component qualification is not publication.
+
+
+## 2026-12-08 - Recovered numeric conditional fixes
+
+- The accepted zero and numeric Between components (PR26/PR27) were absent from the integrated PR40 source: its complete conditional renderer still matched the original baseline. The isolated integration restores the original one-guard zero change and four-line upper-operand change, plus both unchanged original drivers and public evidence summaries. All existing renderer inputs, lifecycle, byte decoder, parameter explorer, title wrapping and prior tests are preserved.
+- Historical qualification remains attributed to its original sources and private archives. Combined-source and packaged-consumer qualification must be recorded separately before host adoption; the historical diagnostic workflow is not Apple runtime acceptance.
