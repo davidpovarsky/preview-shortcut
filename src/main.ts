@@ -291,9 +291,10 @@ export class ShortcutPreview {
                 });
                 header.appendChild(title);
 
+                const actionCount = this.data?.WFWorkflowActions?.length ?? 0;
                 const count = renderElement('div', {
                     className: 'sp-header-action-count',
-                    innerText: (this.data?.WFWorkflowActions?.length ?? 0) + ' actions'
+                    innerText: actionCount + (actionCount === 1 ? ' action' : ' actions')
                 });
                 header.appendChild(count);
 
