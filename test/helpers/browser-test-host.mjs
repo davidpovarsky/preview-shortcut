@@ -3,6 +3,8 @@
 export function browserTestHost() {
     return {
         name: 'preview-browser-test-host',
+        // Prebundle the dynamically imported entry before the first browser evaluation.
+        config: () => ({optimizeDeps: {entries: ['src/main.ts']}}),
         configureServer(server) {
             server.middlewares.use((request, response, next) => {
                 if (request.url !== '/') return next();

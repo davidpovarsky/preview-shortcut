@@ -1,0 +1,29 @@
+import {type AutomationDefinition, renderAutomationContent, renderEnumValue} from "~/automations";
+import {Colors} from "~/colors";
+
+interface DisplayTriggerParameters {
+    WFConnectionType?: string
+}
+
+const connectionTitles = {
+    connect: 'Is Connected',
+    disconnect: 'Is Disconnected',
+    both: 'Is Connected or Disconnected',
+};
+
+const definition: AutomationDefinition = {
+    title: 'When display',
+    icon: 'tv',
+    color: Colors.Blue,
+    background: 'transparent',
+    render: (_container: HTMLElement, params: DisplayTriggerParameters) => {
+        return renderAutomationContent(
+            definition,
+            params,
+            ['WFConnectionType'],
+            renderEnumValue(connectionTitles, params.WFConnectionType, 'connect'),
+        );
+    }
+}
+
+export default definition;

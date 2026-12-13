@@ -13,7 +13,7 @@ export function renderValue(value?: any, placeholder: string = 'Value'): HTMLEle
                 renderLiteralText(container, value);
                 break;
             case 'number':
-                container.innerHTML = `${value}`;
+                container.textContent = `${value}`;
                 break;
             case 'boolean':
                 container.className = '';
@@ -103,6 +103,26 @@ function getAggrandizements(aggrandizements: Aggrandizement[]): string {
     return varRef
 }
 
+function getAttachmentPosition(position: string): number {
+    const matches = position.match(/{(\d+), (\d+)}/)
+    if (matches && matches.length) {
+        return Number(matches[1]);
+    }
+
+    return 0
+}
+
+function renderQuantityPart(part?: string | number | object): HTMLElement {
+    const element = renderElement('span');
+    if (typeof part === 'object') {
+        renderObjectValue(element, part);
+        return element;
+    }
+
+    element.textContent = part === undefined ? '' : String(part);
+    return element;
+}
+
 function renderObjectValue(container: HTMLElement, value?: any) {
     if (!value) {
         container.innerText = '';
@@ -174,6 +194,15 @@ function renderObjectValue(container: HTMLElement, value?: any) {
             return;
         }
 
+        if (value.WFSerializationType === 'WFQuantityFieldValue') {
+            container.append(
+                renderQuantityPart(value.Value.Magnitude),
+                ' ',
+                renderQuantityPart(value.Value.Unit),
+            );
+            return;
+        }
+
         varName = value.Value.VariableName ?? value.Value.Variable ?? value.Value.OutputName ?? value.Value.PropertyName;
         varType = value.Value.Type;
         varUUID = value.Value.OutputUUID ?? value.Value.UUID;
@@ -227,6 +256,11 @@ function renderObjectValue(container: HTMLElement, value?: any) {
 function renderRawValue(container: HTMLElement, value: unknown) {
     container.classList.add('sp-raw-value');
     container.textContent = JSON.stringify(value, null, 2);
+}
+
+export function escapeHTML(unsafe: string): string {
+    return unsafe.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;").replace(/'/g, "&#039;")
 }
 
 function globalIcon(valueType: string) {
@@ -302,6 +336,7 @@ export function renderInlineRef(aggrandizements: Aggrandizement[], varName: stri
                     }
                     if (attachmentAction?.background) {
                         icon.style.backgroundColor = attachmentAction?.background;
+                        icon.style.color = 'white';
                     }
                 }
                 break;

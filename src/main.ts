@@ -1,10 +1,10 @@
 import 'framework7/css/bundle';
-import 'framework7-icons';
+import 'framework7-icons/css/framework7-icons.css';
 
 import './style.css';
 
 import {
-    container,
+    renderAutomations,
     renderDetails,
     createReferenceInventory,
     renderInputs,
@@ -56,6 +56,7 @@ export interface PreviewOptions {
     data: ShortcutInput
     header: boolean
     meta: boolean
+    automations: boolean
     variables: boolean
     framework7: Framework7
 }
@@ -76,6 +77,13 @@ export interface ShortcutData {
     WFWorkflowTypes?: Array<String>
     WFWorkflowImportQuestions?: Array<WFWorkflowImportQuestion>
     WFWorkflowNoInputBehavior?: WFWorkflowNoInputBehavior
+    WFWorkflowTriggers?: Array<WFWorkflowTrigger>
+}
+
+export interface WFWorkflowTrigger {
+    WFTriggerIdentifier: string
+    WFTriggerSerializedParameters: object
+    WFTriggerUUID: string
 }
 
 interface WFWorkflowImportQuestion {
@@ -139,6 +147,7 @@ export class ShortcutPreview {
     diagnostics: PresentationDiagnostic[] = [];
     header: boolean
     meta: boolean
+    automations: boolean
     variables: boolean
     framework7: Framework7
     private loadRevision = 0;
@@ -154,6 +163,7 @@ export class ShortcutPreview {
         this.url = options.url ?? null;
         this.header = options.header ?? true;
         this.meta = options.meta ?? true;
+        this.automations = options.automations ?? true;
         this.variables = options.variables ?? false;
 
         // A malformed new document must not revoke a valid existing owner.
@@ -260,7 +270,8 @@ export class ShortcutPreview {
         try {
             preview.innerHTML = '';
 
-            setContainer(renderClass('sp-container ios'))
+            const container = renderClass('sp-container ios');
+            setContainer(container);
 
             resetContainers()
             this.diagnostics = [];
@@ -271,6 +282,9 @@ export class ShortcutPreview {
             }
             if (this.meta) {
                 renderDetails(this.data, references)
+                const tabbar = container.querySelector<HTMLElement>(':scope > .sp-modal .tabbar');
+                const toolbar = this.framework7.toolbar as {init?: (element: HTMLElement) => void} | undefined;
+                if (tabbar) toolbar?.init?.(tabbar);
             }
 
             if (this.header) {
@@ -304,6 +318,7 @@ export class ShortcutPreview {
             if (this.meta) {
                 renderInputs(this.data);
             }
+            if (this.automations) renderAutomations(this.data);
 
             if (this.data.WFWorkflowActions && this.data.WFWorkflowActions.length !== 0) {
                 this.diagnostics = renderShortcut(this.data.WFWorkflowActions);

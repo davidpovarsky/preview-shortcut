@@ -1,5 +1,6 @@
 import {dev} from "~/main";
-import type {ActionData, ShortcutData} from "~/main";
+import {automations, humanizeTriggerIdentifier, missingFormalAutomationDefinition} from "~/automations";
+import type {ActionData, ShortcutData, WFWorkflowTrigger} from "~/main";
 import {actions, actionText, missingFormalDefinition} from "~/actions";
 import type {ActionDefinition} from "~/actions";
 import {hasExternalMetadata, metadataFor, isRegisteredAppIntentDescriptor} from "~/metadata";
@@ -289,7 +290,6 @@ export function renderActionHeader(actionData: ActionDefinition, ...content: HTM
         const flexbox = document.createElement('div');
         flexbox.style.display = 'flex';
         flexbox.style.gap = '0.3rem 0.5rem';
-        flexbox.style.alignItems = 'center';
         flexbox.style.flexWrap = 'wrap';
 
         if (actionData.title) {
@@ -319,7 +319,6 @@ export function renderContainer(...content: HTMLElement[]) {
         const flexbox = document.createElement('div');
         flexbox.style.display = 'flex';
         flexbox.style.gap = '0.3rem 0.5rem';
-        flexbox.style.alignItems = 'center';
         flexbox.style.flexWrap = 'wrap';
 
         flexbox.append(...content);
@@ -439,6 +438,7 @@ export function renderParameters(actionData: ActionDefinition | null, parameters
 
 export const contentItemTypes = {
     "WFAppStoreAppContentItem": "App store app",
+    "WFAppContentItem": "Installed app",
     "WFArticleContentItem": "Article",
     "WFContactContentItem": "Contact",
     "WFDateContentItem": "Date",
@@ -519,7 +519,7 @@ export function renderInputs(shortcut: ShortcutData) {
 
     let workflows = [];
     if (shortcut.WFWorkflowTypes) {
-        for (const workflow of shortcut.WFWorkflowTypes) {
+        for (const workflow of shortcut.WFWorkflowTypes.filter(wt => wt !== 'Watch' && wt !== 'WFWorkflowTypeShowInSearch')) {
             workflows.push(labelFor(workflow, workflowTypes));
         }
     }
@@ -633,7 +633,7 @@ export function renderDetails(shortcut: ShortcutData, inventory = createReferenc
                         renderInlineIcon('xmark'),
                     ),
                 ),
-                renderSegmentedControl([
+                renderTabbar([
                     {
                         text: 'Details',
                         target: detailsTabID,
@@ -685,7 +685,7 @@ function renderDetailsTab(shortcut: ShortcutData): HTMLElement[] {
                     shortcut.WFWorkflowTypes.includes(workflows.ShowInSearch) : false)
             ),
         ),
-        renderBlockHeader('Mac'),
+        renderBlockTitle('Mac'),
         renderInsetList(
             renderListItem(renderActionIcon('macwindow', 'white', Colors.Gray), 'Pin in Menu Bar',
                 renderValue(shortcut.WFWorkflowTypes ?
@@ -714,7 +714,7 @@ function renderDetailsTab(shortcut: ShortcutData): HTMLElement[] {
                     shortcut.WFWorkflowTypes.includes(workflows.ReceivesInputFromSearch) : false)
             ),
         ),
-        renderBlockHeader('Apple Watch'),
+        renderBlockTitle('Apple Watch'),
         renderInsetList(
             renderListItem(null, 'Show on Apple Watch',
                 renderValue(shortcut.WFWorkflowTypes ?
@@ -724,11 +724,11 @@ function renderDetailsTab(shortcut: ShortcutData): HTMLElement[] {
     ];
 }
 
-export function renderBlockHeader(header: string): HTMLElement {
+export function renderBlockTitle(title: string): HTMLElement {
     return renderElement('div', {
-        className: 'block-header',
-        innerText: header.toUpperCase(),
-        style: 'text-align:left'
+        className: 'block-title',
+        innerText: title,
+        style: 'text-align:left',
     })
 }
 
@@ -827,8 +827,68 @@ function renderSetupTab(shortcut: ShortcutData): HTMLElement[] {
     ];
 }
 
+export function renderAutomations(shortcut: ShortcutData) {
+    if (!shortcut.WFWorkflowTriggers || !shortcut.WFWorkflowTriggers.length) {
+        return;
+    }
+    let t = 0;
+    for (const trigger of shortcut.WFWorkflowTriggers) {
+        const card = document.createElement('div');
+        card.className = 'card';
+        if (t === 0 && !shortcut.WFWorkflowHasShortcutInputVariables) {
+            card.classList.add('sp-linked-action');
+        }
+
+        card.innerHTML = renderCardContent(renderAutomation(card, trigger)).outerHTML;
+
+        container.appendChild(card);
+
+        t++
+        if (t >= 1 && t !== shortcut.WFWorkflowTriggers.length) {
+            // @ts-ignore
+            container.appendChild(renderElement('div', {className: 'sp-automation-or'}, renderText('or')))
+        }
+    }
+}
+
+function renderAutomation(card: HTMLElement, trigger: WFWorkflowTrigger): HTMLElement {
+    const parameters: ActionParameters = trigger.WFTriggerSerializedParameters ?? {};
+
+    const definition = automations[trigger.WFTriggerIdentifier];
+    if (definition && definition.render) {
+        return definition.render(card, parameters);
+    }
+
+    missingFormalAutomationDefinition(trigger.WFTriggerIdentifier);
+
+    const auto = document.createElement('div');
+    auto.appendChild(renderHeader(
+        renderActionIcon('gear', 'white', 'darkgray'),
+        humanizeTriggerIdentifier(trigger.WFTriggerIdentifier)
+    ));
+    if (Object.keys(parameters).length) {
+        auto.appendChild(renderParameters(null, parameters));
+    }
+
+    return auto;
+}
+
 export function renderScrollableContent(...content: HTMLElement[]) {
     return renderClass('sp-scrollable-action-content', ...content)
+}
+
+export function renderTabbar(tabNames: Array<string | SegmentedButton>): HTMLElement {
+    const tabLinks = tabNames.map((tabName, index) => renderElement('a', {
+        href: '#' + (typeof tabName === 'string' ? 'tab-' + tabName.toLowerCase() : tabName.target),
+        className: index === 0 ? 'tab-link tab-link-active' : 'tab-link',
+        innerText: typeof tabName === 'string' ? tabName : tabName.text,
+    }));
+
+    return renderClass('toolbar tabbar',
+        renderClass('toolbar-inner',
+            renderClass('toolbar-pane segmented', ...tabLinks),
+        ),
+    );
 }
 
 interface SegmentedButton {
@@ -867,8 +927,8 @@ export function renderDictionary(data: unknown[]) {
 
     const footer = document.createElement('div');
     footer.className = 'sp-action-list-footer';
-    const itemsSize = data.length;
-    footer.innerText = itemsSize + ' item' + (itemsSize ? 's' : '');
+    const itemsSize = data ? data.length : 0;
+    footer.innerText = itemsSize + ' item' + (itemsSize != 1 ? 's' : '');
 
     return renderElement('div', {},
         table,

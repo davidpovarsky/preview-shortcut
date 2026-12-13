@@ -4,6 +4,26 @@ import type {ShortcutData} from '~/main';
 /** Serialized UTF-8 JSON/plist, plist bytes, or an already decoded document. */
 export type ShortcutInput = string | ShortcutData | ArrayBuffer | ArrayBufferView;
 
+const numericCharacterReference = /&#(?:x([0-9a-fA-F]+)|([0-9]+));/g;
+
+// @plist/xml.parse leaves numeric character references such as &#xA; undecoded.
+function decodeCharacterReferences(value: unknown): unknown {
+    if (typeof value === 'string') {
+        return value.replace(numericCharacterReference, (_reference: string, hexCode?: string, decimalCode?: string): string =>
+            String.fromCodePoint(hexCode ? parseInt(hexCode, 16) : Number(decimalCode))
+        );
+    }
+    if (Array.isArray(value)) {
+        return value.map(decodeCharacterReferences);
+    }
+    if (value !== null && Object.getPrototypeOf(value) === Object.prototype) {
+        return Object.fromEntries(
+            Object.entries(value as Record<string, unknown>).map(([key, entry]) => [key, decodeCharacterReferences(entry)])
+        );
+    }
+    return value;
+}
+
 const decoder = new TextDecoder('utf-8');
 const bufferLength = Object.getOwnPropertyDescriptor(ArrayBuffer.prototype, 'byteLength')!.get!;
 
@@ -34,7 +54,7 @@ function deserialize(input: string | ArrayBuffer): unknown {
         return JSON.parse(typeof input === 'string' ? input : decoder.decode(input));
     } catch {
         // Preserve the original plist parser, its supported formats and errors.
-        return parse(input);
+        return decodeCharacterReferences(parse(input));
     }
 }
 

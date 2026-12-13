@@ -145,6 +145,27 @@ try {
         return values.every(value => window.valueModule.renderValue(value).textContent === JSON.stringify(value, null, 2));
     }, true);
 
+    await check('date, otherwise-if, quantity and zero upper bound survive conditional rendering', () => {
+        const show = params => window.actionDefinitions.conditional.render(document.createElement('div'), params).textContent;
+        return [
+            show({WFCondition: 0, WFDate: '2027-01-01'}).includes('is before'),
+            show({WFCondition: 2, WFDate: '2027-01-01', WFControlFlowMode: 1}).includes('Otherwise if'),
+            show({WFCondition: 1003, WFNumberValue: -1, WFAnotherNumber: 0}).includes('and0'),
+            show({WFCondition: 1001, WFDuration: {WFSerializationType: 'WFQuantityFieldValue',
+                Value: {Magnitude: 3, Unit: 'weeks'}}}).includes('3 weeks'),
+        ];
+    }, [true, true, true, true]);
+
+    await check('automation triggers render beside the original action list', () => {
+        window.previewInstance.load({
+            WFWorkflowActions: [window.makeAction('nothing')],
+            WFWorkflowTriggers: [{WFTriggerIdentifier: 'WFBatteryLevelTrigger',
+                WFTriggerSerializedParameters: {WFBatteryLevel: 49.99}, WFTriggerUUID: 'example'}],
+        });
+        const text = document.querySelector('#shortcut-preview').textContent;
+        return [text.includes('When battery level'), text.includes('50%'), text.includes('Nothing')];
+    }, [true, true, true]);
+
     await check('rendering conditional variants does not mutate shared catalog metadata', () => {
         const definition = window.actionDefinitions.conditional;
         const before = JSON.stringify(definition);

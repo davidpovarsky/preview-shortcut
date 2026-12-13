@@ -75,6 +75,18 @@ import SetFocusMode from "~/actions/set-focus-mode";
 import SelectFile from "~/actions/file-select";
 import SelectPhoto from "~/actions/select-photo";
 import AskLLM from "~/actions/ask-llm";
+import SetStoredContent from "~/actions/set-stored-content";
+import GetStoredContent from "~/actions/get-stored-content";
+import DeleteStoredContent from "~/actions/delete-stored-content";
+import Hash from "~/actions/hash";
+import GetClipboard from "~/actions/get-clipboard";
+import GetCurrentLocation from "~/actions/get-current-location";
+import AdjustDate from "~/actions/adjust-date";
+import DeletePhotos from "~/actions/delete-photos";
+import GetWeatherConditions from "~/actions/get-weather-conditions";
+import GetWeatherDetail from "~/actions/get-weather-detail";
+import GetWeatherForecast from "~/actions/get-weather-forecast";
+import GetNetworkDetails from "~/actions/get-network-details";
 
 import type {ActionPresentation} from "~/presentation";
 
@@ -161,8 +173,20 @@ const definitions: ActionDefinitions = {
     'dnd.set': SetFocusMode,
     'file.select': SelectFile,
     'selectphoto': SelectPhoto,
+    'deletephotos': DeletePhotos,
     'askllm': AskLLM,
-};
+    'setstoredcontent': SetStoredContent,
+    'getstoredcontent': GetStoredContent,
+    'deletestoredcontent': DeleteStoredContent,
+    'hash': Hash,
+    'getclipboard': GetClipboard,
+    'getcurrentlocation': GetCurrentLocation,
+    'adjustdate': AdjustDate,
+    'weather.currentconditions': GetWeatherConditions,
+    'properties.weather.conditions': GetWeatherDetail,
+    'weather.forecast': GetWeatherForecast,
+    'getwifi': GetNetworkDetails,
+}
 
 export let actions: ActionDefinitions = Object.assign(Object.create(null), definitions);
 

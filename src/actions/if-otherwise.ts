@@ -9,7 +9,10 @@ interface IfOtherwiseParameters {
     WFInput: string | object
     WFConditionalActionString: string | object
     WFNumberValue: number | string | object
-    WFAnotherNumber?: number | string | object
+    WFAnotherNumber: number | string | object
+    WFDate: string | object
+    WFAnotherDate: string | object
+    WFDuration: object
     WFControlFlowMode: number
     WFCondition: number
     WFConditions: WFConditions
@@ -30,6 +33,17 @@ enum ParameterFilterPrefix {
     All = 1
 }
 
+// Dates reuse the less than (0) and greater than (2) codes
+const dateConditionTypes: Record<number, string> = {
+    0: 'is before',
+    2: 'is after',
+};
+
+interface RenderedConditions {
+    header: HTMLElement[]
+    conditionals: HTMLElement[]
+}
+
 const presentation = {kind: 'group', start: 'If', middle: 'Otherwise', end: 'End If'} as const;
 
 export default {
@@ -38,45 +52,27 @@ export default {
     background: Colors.Gray,
     render: (container: HTMLElement, params: IfOtherwiseParameters) => {
         const actionData = {...actions['conditional']};
-        let header: HTMLElement[] = [];
-        let conditionals: HTMLElement[] = [];
+        let rendered: RenderedConditions = {header: [], conditionals: []};
 
         switch (params.WFControlFlowMode) {
             case 2:
                 actionData.title = presentation.end;
                 break;
             case 1:
-                actionData.title = presentation.middle;
+                if (!hasConditions(params)) {
+                    actionData.title = presentation.middle;
+                    break;
+                }
+
+                actionData.title = 'Otherwise if';
+                rendered = renderConditions(params);
                 break;
             default:
                 actionData.title = presentation.start;
-
-                if (params.WFConditions) {
-                    if (params.WFConditions.Value.WFActionParameterFilterPrefix !== ParameterFilterPrefix.None) {
-                        switch (params.WFConditions.Value.WFActionParameterFilterPrefix) {
-                            case ParameterFilterPrefix.Any:
-                                header.push(renderValue("Any"))
-                                break;
-                            case ParameterFilterPrefix.All:
-                                header.push(renderValue("All"))
-                                break;
-                        }
-                        header.push(actionText("are true"))
-                    }
-                    if (params.WFConditions.Value.WFActionParameterFilterTemplates) {
-                        if (params.WFConditions.Value.WFActionParameterFilterTemplates.length === 1) {
-                            header.push(...renderConditional(params.WFConditions.Value.WFActionParameterFilterTemplates[0]))
-                        } else {
-                            for (const condition of params.WFConditions.Value.WFActionParameterFilterTemplates) {
-                                conditionals.push(renderClass('sp-condition', renderContainer(...renderConditional(condition))))
-                            }
-                        }
-                    }
-                } else {
-                    header.push(...renderConditional(params));
-                }
+                rendered = renderConditions(params);
         }
 
+        const {header, conditionals} = rendered;
         const root = renderElement('div', {}, renderActionHeader(actionData, ...header));
         if (conditionals.length !== 0) {
             root.append(renderActionContent(
@@ -86,6 +82,47 @@ export default {
 
         return root;
     }
+}
+
+// A single condition is stored as flat parameters, more than one as WFConditions
+function hasConditions(params: IfOtherwiseParameters): boolean {
+    return params.WFConditions !== undefined || params.WFCondition !== undefined;
+}
+
+function renderConditions(params: IfOtherwiseParameters): RenderedConditions {
+    if (!params.WFConditions) {
+        return {header: renderConditional(params), conditionals: []};
+    }
+
+    const header: HTMLElement[] = [];
+    const conditionals: HTMLElement[] = [];
+    const {WFActionParameterFilterPrefix, WFActionParameterFilterTemplates} = params.WFConditions.Value;
+
+    if (WFActionParameterFilterPrefix !== ParameterFilterPrefix.None) {
+        switch (WFActionParameterFilterPrefix) {
+            case ParameterFilterPrefix.Any:
+                header.push(renderValue("Any"))
+                break;
+            case ParameterFilterPrefix.All:
+                header.push(renderValue("All"))
+                break;
+        }
+        header.push(actionText("are true"))
+    }
+
+    if (!WFActionParameterFilterTemplates) {
+        return {header, conditionals};
+    }
+
+    if (WFActionParameterFilterTemplates.length === 1) {
+        header.push(...renderConditional(WFActionParameterFilterTemplates[0]))
+    } else {
+        for (const condition of WFActionParameterFilterTemplates) {
+            conditionals.push(renderClass('sp-condition', renderContainer(...renderConditional(condition))))
+        }
+    }
+
+    return {header, conditionals};
 }
 
 function renderConditional(params: IfOtherwiseParameters): HTMLElement[] {
@@ -133,17 +170,38 @@ function renderConditional(params: IfOtherwiseParameters): HTMLElement[] {
         case 1003:
             conditionType = 'between';
             break;
+        case 1000:
+            conditionType = 'is in the next';
+            break;
+        case 1001:
+            conditionType = 'is in the last';
+            break;
+        case 1002:
+            conditionType = 'is today';
+            break;
+    }
+    if (params.WFDate !== undefined && params.WFCondition in dateConditionTypes) {
+        conditionType = dateConditionTypes[params.WFCondition];
     }
     conditional.push(renderValue(conditionType, 'Condition'));
 
     if (params.WFConditionalActionString && (params.WFCondition !== 100 && params.WFCondition !== 101)) {
         conditional.push(renderValue(params.WFConditionalActionString, 'Text'));
     }
-    if (params.WFNumberValue || params.WFNumberValue === 0) {
-        conditional.push(renderValue(params.WFNumberValue ?? null, 'Number'));
+    if (params.WFNumberValue !== undefined) {
+        conditional.push(renderValue(params.WFNumberValue, 'Number'));
     }
-    if (params.WFCondition === 1003 && (params.WFAnotherNumber || params.WFAnotherNumber === 0)) {
+    if (params.WFCondition === 1003 && params.WFAnotherNumber !== undefined) {
         conditional.push(actionText('and'), renderValue(params.WFAnotherNumber, 'Number'));
+    }
+    if (params.WFDate) {
+        conditional.push(renderValue(params.WFDate, 'Date'));
+    }
+    if (params.WFAnotherDate) {
+        conditional.push(actionText('and'), renderValue(params.WFAnotherDate, 'Date'));
+    }
+    if (params.WFDuration) {
+        conditional.push(renderValue(params.WFDuration, 'Duration'));
     }
 
     return conditional;
