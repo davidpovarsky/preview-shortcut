@@ -1,0 +1,523 @@
+path	category	comparison	object	mode	bytes
+.github/FUNDING.yml	בנייה וכלים	זהה למקור	3c9c49630d175b6131fd74f2b1fe8bd85b74d427	100644	864
+.github/preview-ci/owned_source_process.py	בנייה וכלים	ללא התאמה במקור	1b9eb163cbf01bedf7087a896ebaf37a6568249c	100644	13465
+.github/preview-qualification-inputs.json	בנייה וכלים	ללא התאמה במקור	368a3b889eac256f6961c36c5733231ef06e54e4	100644	90503
+.github/workflows/live-activity-bridge.yml	בנייה וכלים	ללא התאמה במקור	dfe26d230d07f1b406fed22843745ca536d630d7	100644	1222
+.github/workflows/qualify-combined-preview.yml	בנייה וכלים	ללא התאמה במקור	cb074a11bd4689908a99367ae4367bf687a9b81e	100644	1202
+.github/workflows/vite.yml	בנייה וכלים	נתיב משותף שהשתנה	dd0172011ab7a12db9ce20a96b76ae7837b189cc	100644	1501
+.gitignore	אחר	זהה למקור	0dfab6bc366e4c6545f6a67c81ef13d45aa9cb2a	100644	236
+AGENTS.md	תיעוד וראיות	ללא התאמה במקור	5bd7037949596a7714fcd332ef40015aa8e6a16f	100644	1368
+LICENSE	אחר	זהה למקור	6b254b885f4b12f0d7485bc2ff3e0e8d5670b10f	100644	1070
+PROJECT_BOARD.md	תיעוד וראיות	ללא התאמה במקור	4b271f224e55558fe03edce7313d9deeeb55e483	100644	11394
+README.md	תיעוד וראיות	נתיב משותף שהשתנה	71b686eb84f872989790cf12fe1965344d66caf8	100644	16400
+docs/evidence/action-outline-20261205/README.md	תיעוד וראיות	ללא התאמה במקור	58f5a1ba7663de5a7b1a8a854673c210b05681ea	100644	4839
+docs/evidence/action-outline-20261205/verification.json	תיעוד וראיות	ללא התאמה במקור	158fe8aea2746f282e6d73ff0ad742ceb33b342a	100644	18635
+docs/evidence/action-parameters-20261205/README.md	תיעוד וראיות	ללא התאמה במקור	1415f089163c1df4abe3d9421bb79821aaec43c8	100644	5763
+docs/evidence/action-parameters-20261205/verification.json	תיעוד וראיות	ללא התאמה במקור	84b48351fe1a64b080942baeeacb2494797eb122	100644	14351
+docs/evidence/action-title-text-20261204/README.md	תיעוד וראיות	ללא התאמה במקור	53dff1b610321151920fe5bf07914cced1f88e27	100644	5364
+docs/evidence/action-title-text-20261204/qualification.json	תיעוד וראיות	ללא התאמה במקור	8dee3d2da81b7ed2681cbc358ff004cb45020d17	100644	6730
+docs/evidence/aggrandizement-types-20261204/README.md	תיעוד וראיות	ללא התאמה במקור	c39d38d88a947236a5438bc60758415b97e2607a	100644	5080
+docs/evidence/aggrandizement-types-20261204/qualification.json	תיעוד וראיות	ללא התאמה במקור	d8429ad2740a4fa85ee7066ab32eb6d8be8dc165	100644	6871
+docs/evidence/ask-input-type-20261204/README.md	תיעוד וראיות	ללא התאמה במקור	b4669a550cece670fec8f861b6287da716ba80a8	100644	4725
+docs/evidence/ask-input-type-20261204/qualification.json	תיעוד וראיות	ללא התאמה במקור	a597b8647926cbbae5bed58f2203967a57711411	100644	6771
+docs/evidence/boolean-accessibility-20261204/README.md	תיעוד וראיות	ללא התאמה במקור	5f1b6a656f45eb5d1ad4f3dead6631dc351a6234	100644	4100
+docs/evidence/boolean-accessibility-20261204/originals-manifest.json	תיעוד וראיות	ללא התאמה במקור	c496c2cdbb56326070f091e0c3508b8249852358	100644	3688
+docs/evidence/boolean-accessibility-20261204/originals/intake-probe.mjs	תיעוד וראיות	ללא התאמה במקור	34382fc972adea306ad80ad394e26d6f6c981f59	100644	6230
+docs/evidence/boolean-accessibility-20261204/originals/intake-probe.original.json	תיעוד וראיות	ללא התאמה במקור	0ddef56a7335e37e56c90b9d4f93c993dae25d04	100644	50120
+docs/evidence/boolean-accessibility-20261204/originals/qualification01/baseline-browser.stderr.original.txt	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/evidence/boolean-accessibility-20261204/originals/qualification01/baseline-browser.stdout.original.txt	תיעוד וראיות	ללא התאמה במקור	4b9c8172255e857f4b4ed1bbdf7da752bb8bdf50	100644	1998
+docs/evidence/boolean-accessibility-20261204/originals/qualification01/baseline-browser/result.original.json	תיעוד וראיות	ללא התאמה במקור	8a60cc73d350505409c37e4c272df7bd252be240	100644	62256
+docs/evidence/boolean-accessibility-20261204/originals/qualification01/candidate-browser.stderr.original.txt	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/evidence/boolean-accessibility-20261204/originals/qualification01/candidate-browser.stdout.original.txt	תיעוד וראיות	ללא התאמה במקור	d1c80b043b4a39a66d563d43818d887868bff86a	100644	586
+docs/evidence/boolean-accessibility-20261204/originals/qualification01/candidate-browser/result.original.json	תיעוד וראיות	ללא התאמה במקור	6852aa97c215fe7605e9a6a3c62e82a7c6355101	100644	61473
+docs/evidence/boolean-accessibility-20261204/originals/qualification01/production-build.stderr.original.txt	תיעוד וראיות	ללא התאמה במקור	a46e3dfbb4e5e78a03056db3ee6e41f12e70bf4a	100644	395
+docs/evidence/boolean-accessibility-20261204/originals/qualification01/production-build.stdout.original.txt	תיעוד וראיות	ללא התאמה במקור	7007cc7ba8cb0b37442aad884c7080d4260c0018	100644	10186
+docs/evidence/boolean-accessibility-20261204/originals/qualification01/result.original.json	תיעוד וראיות	ללא התאמה במקור	5204528da326b88aa6d111350c4dd5f27174bad0	100644	8137
+docs/evidence/boolean-accessibility-20261204/originals/qualification01/shared-presentation.stderr.original.txt	תיעוד וראיות	ללא התאמה במקור	90b32d4b913dc69ec5f7bdb57e08993231c56e7d	100644	180
+docs/evidence/boolean-accessibility-20261204/originals/qualification01/shared-presentation.stdout.original.txt	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/evidence/boolean-accessibility-20261204/originals/qualification01/typescript.stderr.original.txt	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/evidence/boolean-accessibility-20261204/originals/qualification01/typescript.stdout.original.txt	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/evidence/boolean-accessibility-20261204/originals/run-qualification.py	תיעוד וראיות	ללא התאמה במקור	1bd461ae68545a6d572dd6d1cedd18b3c0a4a9ad	100644	6415
+docs/evidence/boolean-accessibility-20261204/originals/source-publication-check.original.json	תיעוד וראיות	ללא התאמה במקור	c45229ca88ff9b9d694d5e730eedc0949ee88b8c	100644	936
+docs/evidence/boolean-accessibility-20261204/preview-boolean-accessibility-execution-review.json	תיעוד וראיות	ללא התאמה במקור	285d4f7e0d30fd9ebc6932cb6983b68057015ebf	100644	6808
+docs/evidence/boolean-accessibility-20261204/preview-boolean-accessibility-source-review.json	תיעוד וראיות	ללא התאמה במקור	faebf7e5228b2549114079e16ae7009f5b846774	100644	4419
+docs/evidence/boolean-accessibility-20261204/qualification.json	תיעוד וראיות	ללא התאמה במקור	5ecb9d9eccf3e51f7eeb5269617956464eeb0ae8	100644	2388
+docs/evidence/boolean-accessibility-20261204/screenshot-custody.json	תיעוד וראיות	ללא התאמה במקור	46f6813583aa8ecefa0aec3bc7a6cb6d778c325e	100644	820
+docs/evidence/byte-input-20261205/README.md	תיעוד וראיות	ללא התאמה במקור	4887c72fe5b991e131eec879a5b1e8e21ef559df	100644	7296
+docs/evidence/byte-input-20261205/verification.json	תיעוד וראיות	ללא התאמה במקור	0138b87c4f192e38dd0136d83c5227295a52aaaa	100644	7280
+docs/evidence/canonical-catalog-20261206/README.md	תיעוד וראיות	ללא התאמה במקור	2025ef1235f485e21ab7536d5008f66e3456f7c1	100644	2942
+docs/evidence/canonical-catalog-20261206/qualification.json	תיעוד וראיות	ללא התאמה במקור	d98a3ee427099f8a5f9a81efb4e3b9eb9284d1a4	100644	4516
+docs/evidence/coercion-labels-20261204/README.md	תיעוד וראיות	ללא התאמה במקור	f24b381800ac9094a460f1bdc90dd3d7e1cf0ee5	100644	4626
+docs/evidence/coercion-labels-20261204/qualification.json	תיעוד וראיות	ללא התאמה במקור	9010a6b21db659930f1bec29024587f1d206c227	100644	6483
+docs/evidence/conditional-between-20261204/README.md	תיעוד וראיות	ללא התאמה במקור	8fc00de9d074d077d2348ae3050e4191d2663da9	100644	5236
+docs/evidence/conditional-between-20261204/qualification.json	תיעוד וראיות	ללא התאמה במקור	762f9161b6d22ead3b107190730618ca661171a5	100644	9670
+docs/evidence/conditional-zero-20261204/README.md	תיעוד וראיות	ללא התאמה במקור	7b4136efbd67342ee700b27d04afcb36a2ef439a	100644	4793
+docs/evidence/conditional-zero-20261204/qualification.json	תיעוד וראיות	ללא התאמה במקור	64ca111daaae5cf7987536414d6e5819d60989ad	100644	9417
+docs/evidence/details-dialog-20261204/README.md	תיעוד וראיות	ללא התאמה במקור	3ec6800ea6d100f2946aa353bc0cbaac183b10fb	100644	5729
+docs/evidence/details-dialog-20261204/summary.json	תיעוד וראיות	ללא התאמה במקור	78421c0a7c7d906b7888d1b464c75c54ea30a1f5	100644	7797
+docs/evidence/details-tabs-20261204/README.md	תיעוד וראיות	ללא התאמה במקור	b011d1ac500d593966cd68dec1f2bad510d8c04d	100644	4566
+docs/evidence/details-tabs-20261204/summary.json	תיעוד וראיות	ללא התאמה במקור	21bda7317754576e840828c526a8e78a5d336c58	100644	8865
+docs/evidence/dictionary-values-20261204/README.md	תיעוד וראיות	ללא התאמה במקור	6700f3a04567a1cd3fba31ea3a008c5c1768f87e	100644	7770
+docs/evidence/dictionary-values-20261204/build-output-inventory.json	תיעוד וראיות	ללא התאמה במקור	1605114b867e2109c488398e6faabfda1bef6e2c	100644	14966
+docs/evidence/dictionary-values-20261204/canonical-source-binding.json	תיעוד וראיות	ללא התאמה במקור	db42587f8471c63ef56893d1e4952a24ee408f76	100644	1766
+docs/evidence/dictionary-values-20261204/original-inventory.json	תיעוד וראיות	ללא התאמה במקור	6d2ac7545918626422c740c685e4801c6b937d6d	100644	13548
+docs/evidence/dictionary-values-20261204/originals/dependency-identity.json	תיעוד וראיות	ללא התאמה במקור	f567f249cb4cb5f0192e5824c08adfdd97023303	100644	1407
+docs/evidence/dictionary-values-20261204/originals/encoder-source-binding.json	תיעוד וראיות	ללא התאמה במקור	8c0df4714df3ec940c41fb363111c769ceb98ef1	100644	2092
+docs/evidence/dictionary-values-20261204/originals/execution-inputs.final.json	תיעוד וראיות	ללא התאמה במקור	41a5e316e0fac68112f50b710a7730a67f4b01ab	100644	2021
+docs/evidence/dictionary-values-20261204/originals/execution-inputs.final02.json	תיעוד וראיות	ללא התאמה במקור	b78c4f18cdbad792029d522735c89ee7e3c6af15	100644	2197
+docs/evidence/dictionary-values-20261204/originals/intake-findings.json	תיעוד וראיות	ללא התאמה במקור	b89f1e544d488daebaa14dea34180fecad6bffe4	100644	1680
+docs/evidence/dictionary-values-20261204/originals/intake-probe.mjs	תיעוד וראיות	ללא התאמה במקור	39e2876ea4c150881b15c35c35cd2cf53a5d25b9	100644	6550
+docs/evidence/dictionary-values-20261204/originals/intake-probe.original.json	תיעוד וראיות	ללא התאמה במקור	7309f654096cc2a114d87a1b71ff50ff9a76b0e3	100644	24965
+docs/evidence/dictionary-values-20261204/originals/intake-probe02.mjs	תיעוד וראיות	ללא התאמה במקור	56376ec0c03089e7942746dee59b8a0ae2e442d2	100644	6657
+docs/evidence/dictionary-values-20261204/originals/intake-probe02.original.json	תיעוד וראיות	ללא התאמה במקור	fd745d3a0587abb63120f7a78919b8b5f8559ba9	100644	46338
+docs/evidence/dictionary-values-20261204/originals/media-custody.original.json	תיעוד וראיות	ללא התאמה במקור	5d7b4126f95261988eae9e8a139c65279a2b0ea8	100644	1273
+docs/evidence/dictionary-values-20261204/originals/ownership-summary.json	תיעוד וראיות	ללא התאמה במקור	65d245bdca81cbec56c25cba8949512990915e0d	100644	1204
+docs/evidence/dictionary-values-20261204/originals/qualification01/result.original.json	תיעוד וראיות	ללא התאמה במקור	e1fc97cdce3ba050cc9a0e4b9bedee4fbaa14937	100644	2245
+docs/evidence/dictionary-values-20261204/originals/qualification01/typescript.stderr.original.txt	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/evidence/dictionary-values-20261204/originals/qualification01/typescript.stdout.original.txt	תיעוד וראיות	ללא התאמה במקור	a33b1c59805e1cf6df18bebafd1653061b1e85ce	100644	115
+docs/evidence/dictionary-values-20261204/originals/qualification02/baseline-browser.stderr.original.txt	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/evidence/dictionary-values-20261204/originals/qualification02/baseline-browser.stdout.original.txt	תיעוד וראיות	ללא התאמה במקור	63fc26aa3c71b620f3fb549be2e29240862bf404	100644	4258
+docs/evidence/dictionary-values-20261204/originals/qualification02/baseline-browser/result.original.json	תיעוד וראיות	ללא התאמה במקור	57eee822fe3196bbf9ebbb2d73256d32c456affd	100644	106684
+docs/evidence/dictionary-values-20261204/originals/qualification02/candidate-browser.stderr.original.txt	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/evidence/dictionary-values-20261204/originals/qualification02/candidate-browser.stdout.original.txt	תיעוד וראיות	ללא התאמה במקור	338a7e2e96c0ecba8b765910fb9362b9a4fafcfe	100644	885
+docs/evidence/dictionary-values-20261204/originals/qualification02/candidate-browser/result.original.json	תיעוד וראיות	ללא התאמה במקור	17e453d89ce5200bfe58f67b9b940dd32360a9d9	100644	98473
+docs/evidence/dictionary-values-20261204/originals/qualification02/presentation/presentation-receipt.json	תיעוד וראיות	ללא התאמה במקור	578b5a42ad92afbef19684f27380cfbfbe2c955b	100644	155
+docs/evidence/dictionary-values-20261204/originals/qualification02/presentation/presentation.json	תיעוד וראיות	ללא התאמה במקור	9967249fd8ffc0b1124e9542e988149e5346c2aa	100644	10813
+docs/evidence/dictionary-values-20261204/originals/qualification02/production-build.stderr.original.txt	תיעוד וראיות	ללא התאמה במקור	6480dd0234dccf7da4a9b077105785f3d384121c	100644	191
+docs/evidence/dictionary-values-20261204/originals/qualification02/production-build.stdout.original.txt	תיעוד וראיות	ללא התאמה במקור	5b2e1ffbcf592873c6baa8ae787b991dd7af4308	100644	10186
+docs/evidence/dictionary-values-20261204/originals/qualification02/result.original.json	תיעוד וראיות	ללא התאמה במקור	d06267429e4c8d208dc1715f3d4c473149f9eebf	100644	7909
+docs/evidence/dictionary-values-20261204/originals/qualification02/shared-presentation.stderr.original.txt	תיעוד וראיות	ללא התאמה במקור	7c16422ee5fe558160c1705c0b82803966cf148d	100644	180
+docs/evidence/dictionary-values-20261204/originals/qualification02/shared-presentation.stdout.original.txt	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/evidence/dictionary-values-20261204/originals/qualification02/typescript.stderr.original.txt	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/evidence/dictionary-values-20261204/originals/qualification02/typescript.stdout.original.txt	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/evidence/dictionary-values-20261204/originals/run-qualification.py	תיעוד וראיות	ללא התאמה במקור	688ec3bb65d69c4ec7e4dcc7793f50139861ca57	100644	5746
+docs/evidence/dictionary-values-20261204/originals/run-qualification02.py	תיעוד וראיות	ללא התאמה במקור	8a9e6247b9d3c99d54284a117b2ded8df18ba62b	100644	5746
+docs/evidence/dictionary-values-20261204/originals/test-identities.json	תיעוד וראיות	ללא התאמה במקור	c997a0028761e7ac93de4940c49ef6be5acdfc84	100644	1238
+docs/evidence/dictionary-values-20261204/originals/windows-live.original.txt	תיעוד וראיות	ללא התאמה במקור	74182191d1ef77abd084968f176b56fdb57e8277	100644	1429
+docs/evidence/dictionary-values-20261204/publication-preflight.json	תיעוד וראיות	ללא התאמה במקור	36d8df208940b48811c610c0685f91fcc2443a78	100644	6870
+docs/evidence/dictionary-values-20261204/reviews/preview-dictionary-values-execution-review.json	תיעוד וראיות	ללא התאמה במקור	dba591e54ead93bf7d2df6992154a08034bf1ba5	100644	13245
+docs/evidence/dictionary-values-20261204/reviews/preview-dictionary-values-source-review.json	תיעוד וראיות	ללא התאמה במקור	6e3d2cbd143699f78ee826fc982c56fbcdc33e90	100644	2403
+docs/evidence/empty-text-catalog-20261206/README.md	תיעוד וראיות	ללא התאמה במקור	ffcb5247863e2343ccccb021952bd4eba1a1a84a	100644	2880
+docs/evidence/empty-text-catalog-20261206/qualification.json	תיעוד וראיות	ללא התאמה במקור	2e28964352b1a2888e60d07bd62345c3004894f6	100644	7644
+docs/evidence/exact-app-intent-descriptors-20261207/README.md	תיעוד וראיות	ללא התאמה במקור	1eaf1f63ceb0675a7fbb8b4b12507931f190f434	100644	2770
+docs/evidence/exact-app-intent-descriptors-20261207/compact-shortcuts-rtl.png	תיעוד וראיות	ללא התאמה במקור	10497c6ff418b9e69943f1c959e7cc9f6b4706ed	100644	96519
+docs/evidence/exact-app-intent-descriptors-20261207/unknown-descriptors-expanded.png	תיעוד וראיות	ללא התאמה במקור	a20b2937d70cfbb76e126c279dd021fc822ff494	100644	128454
+docs/evidence/exact-app-intent-descriptors-20261207/verification.json	תיעוד וראיות	ללא התאמה במקור	9343ab4762bedae45fd902af2b96c75c0368790b	100644	26408
+docs/evidence/generic-values-20261204/README.md	תיעוד וראיות	ללא התאמה במקור	ac1606d45657fa6fa3a7536bb4af9b2c7e858b39	100644	6611
+docs/evidence/generic-values-20261204/summary.json	תיעוד וראיות	ללא התאמה במקור	431c9478ce664068100af5a1c9ed1ef952751d37	100644	8411
+docs/evidence/header-wrap-20261207/README.md	תיעוד וראיות	ללא התאמה במקור	468d5aa79cee79c174507fcce51d3464325b29d2	100644	4200
+docs/evidence/header-wrap-20261207/baseline01/header-320-ltr.png	תיעוד וראיות	ללא התאמה במקור	a15eab828cac61a2c10ed1b948413d9f8fceeea2	100644	42272
+docs/evidence/header-wrap-20261207/baseline01/header-320-rtl-opaque.png	תיעוד וראיות	ללא התאמה במקור	59be881e5fa410a437367d78b3fe82ba219666c3	100644	42571
+docs/evidence/header-wrap-20261207/baseline01/header-390-rtl.png	תיעוד וראיות	ללא התאמה במקור	1257f10d918b5d57717f2d8879eb35e94953fa1a	100644	43445
+docs/evidence/header-wrap-20261207/baseline01/result.original.json	תיעוד וראיות	ללא התאמה במקור	b1b2515e64b8f27d2823ad69fabf5c330881d1cf	100644	33334
+docs/evidence/header-wrap-20261207/build-dispatch-error.original.json	תיעוד וראיות	ללא התאמה במקור	4f4923a2f4cd1c64e454bb1ea11a4304c8dab3da	100644	647
+docs/evidence/header-wrap-20261207/buildpack01/artifact.original.json	תיעוד וראיות	ללא התאמה במקור	20daa7ab98b90a8dd8c9675cffb471b9d792abc0	100644	16307
+docs/evidence/header-wrap-20261207/buildpack01/process.original.json	תיעוד וראיות	ללא התאמה במקור	de48d40a612df0b0458af7570c08e0d2a2951ebf	100644	1102
+docs/evidence/header-wrap-20261207/buildpack01/producer.original.py	תיעוד וראיות	ללא התאמה במקור	9e6fd1add093c86c8ae13a186e1f9b78a1de886f	100644	5928
+docs/evidence/header-wrap-20261207/buildpack01/source-pins.original.json	תיעוד וראיות	ללא התאמה במקור	94c77ff8da264c6eca84c2e5c905aa96db2c8fac	100644	50080
+docs/evidence/header-wrap-20261207/buildpack01/stderr.original.log	תיעוד וראיות	ללא התאמה במקור	54be4d31320dd2a668b37868ba34327a9e2ad352	100644	500
+docs/evidence/header-wrap-20261207/buildpack01/stdout.original.log	תיעוד וראיות	ללא התאמה במקור	01c04ef594a2d924d813b495b7b64f9227e6ccaa	100644	22337
+docs/evidence/header-wrap-20261207/candidate01/header-320-ltr.png	תיעוד וראיות	ללא התאמה במקור	3f4f701f8c33acaaa6a52bf04aff1c27d14ed67d	100644	44769
+docs/evidence/header-wrap-20261207/candidate01/header-320-rtl-opaque.png	תיעוד וראיות	ללא התאמה במקור	70770bfd822aa8b2de3f5f0b417a5964739faee3	100644	46173
+docs/evidence/header-wrap-20261207/candidate01/header-390-rtl.png	תיעוד וראיות	ללא התאמה במקור	f3e4dba89672ecaccbdc51962eeab7728ffb01a5	100644	49950
+docs/evidence/header-wrap-20261207/candidate01/result.original.json	תיעוד וראיות	ללא התאמה במקור	ce6a56f1158b7176c10b04966d21d3701d6aa909	100644	32596
+docs/evidence/header-wrap-20261207/processes/baseline01-admission.original.json	תיעוד וראיות	ללא התאמה במקור	59c92804c89528dca1b67123b47549ec97493bca	100644	154
+docs/evidence/header-wrap-20261207/processes/baseline01-process.original.json	תיעוד וראיות	ללא התאמה במקור	15173afa461541358a301e6d660c871210d41880	100644	682
+docs/evidence/header-wrap-20261207/processes/baseline01.stderr.original.log	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/evidence/header-wrap-20261207/processes/baseline01.stdout.original.log	תיעוד וראיות	ללא התאמה במקור	dd3e56c4c84e2c287b379de5cc068d4f9c7e1267	100644	401
+docs/evidence/header-wrap-20261207/processes/candidate01-admission.original.json	תיעוד וראיות	ללא התאמה במקור	dcc16351819d4cf427a38754119af8f57194f1e2	100644	154
+docs/evidence/header-wrap-20261207/processes/candidate01-process.original.json	תיעוד וראיות	ללא התאמה במקור	c9d6fd9e8d4271a855f58522cbe6b60e0fdfcc9c	100644	682
+docs/evidence/header-wrap-20261207/processes/candidate01.stderr.original.log	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/evidence/header-wrap-20261207/processes/candidate01.stdout.original.log	תיעוד וראיות	ללא התאמה במקור	0294c55528e189878a3c45e7042fb5dc3d515170	100644	402
+docs/evidence/header-wrap-20261207/verification.json	תיעוד וראיות	ללא התאמה במקור	eaf8b087411990a77e20a8ecd6489e2478d9be33	100644	13989
+docs/evidence/input-labels-20261204/README.md	תיעוד וראיות	ללא התאמה במקור	4c61f8197c6360d1b49fcd2cef7694b0230f47e9	100644	6166
+docs/evidence/input-labels-20261204/qualification.json	תיעוד וראיות	ללא התאמה במקור	ea6b827c99c71cb9a99ee7054ea1d923a7ce2e98	100644	7939
+docs/evidence/list-values-20261204/README.md	תיעוד וראיות	ללא התאמה במקור	3928ea2bb494d3a80606964e258f1dc6d84fb364	100644	5666
+docs/evidence/list-values-20261204/build-output-inventory.json	תיעוד וראיות	ללא התאמה במקור	32673cd889830da5fd6db3eed1ca2601c51d34f1	100644	14318
+docs/evidence/list-values-20261204/canonical-source-binding.json	תיעוד וראיות	ללא התאמה במקור	c79a4beb19ed107a169646b496c8dd0a987ec6bc	100644	1620
+docs/evidence/list-values-20261204/original-inventory.json	תיעוד וראיות	ללא התאמה במקור	dac3dd7248bc41a6fc89175c8682a34e8562c5eb	100644	8992
+docs/evidence/list-values-20261204/originals/dependency-identity.json	תיעוד וראיות	ללא התאמה במקור	064194b95ee59abdf987f0d18f97fc4f5a0d9305	100644	1576
+docs/evidence/list-values-20261204/originals/encoder-source-binding.json	תיעוד וראיות	ללא התאמה במקור	f20eb597f213a8821afb91b5be720711d1327684	100644	2519
+docs/evidence/list-values-20261204/originals/execution-inputs.final.json	תיעוד וראיות	ללא התאמה במקור	4d39ab3855315c3e28e1fdb054f24434ef0714d7	100644	2180
+docs/evidence/list-values-20261204/originals/intake-findings.json	תיעוד וראיות	ללא התאמה במקור	999918ba92089c8749d808da7cb3ea001ac0e368	100644	1284
+docs/evidence/list-values-20261204/originals/intake-probe.mjs	תיעוד וראיות	ללא התאמה במקור	62ca5c05cba5af99cfbd8991585fe10f726d5560	100644	6837
+docs/evidence/list-values-20261204/originals/intake-probe.original.json	תיעוד וראיות	ללא התאמה במקור	4758f95d052ce540fa493e333a4998409fc1ef3e	100644	58943
+docs/evidence/list-values-20261204/originals/local-admission.original.json	תיעוד וראיות	ללא התאמה במקור	1784fc89554a1ae7c1dcab0894baf7dbbd02e597	100644	615
+docs/evidence/list-values-20261204/originals/media-custody.original.json	תיעוד וראיות	ללא התאמה במקור	457164ba3e5e745559b584718baec2ed5a2633f5	100644	1330
+docs/evidence/list-values-20261204/originals/ownership-summary.json	תיעוד וראיות	ללא התאמה במקור	dc2f056fbdb51b2dbf72c71ea712df3cba920041	100644	2472
+docs/evidence/list-values-20261204/originals/qualification01/baseline-browser.stderr.original.txt	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/evidence/list-values-20261204/originals/qualification01/baseline-browser.stdout.original.txt	תיעוד וראיות	ללא התאמה במקור	3142ace9fa730a1e90a41808889987c1f4abeed9	100644	17598
+docs/evidence/list-values-20261204/originals/qualification01/baseline-browser/result.original.json	תיעוד וראיות	ללא התאמה במקור	0ef9588b9983d671e9c956974b68168b27c9bf0d	100644	109442
+docs/evidence/list-values-20261204/originals/qualification01/candidate-browser.stderr.original.txt	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/evidence/list-values-20261204/originals/qualification01/candidate-browser.stdout.original.txt	תיעוד וראיות	ללא התאמה במקור	a1dab62ffd958ea52ae1e9b5cdf8f0653ff1257c	100644	859
+docs/evidence/list-values-20261204/originals/qualification01/candidate-browser/result.original.json	תיעוד וראיות	ללא התאמה במקור	db037a47eb48fe8bf5f834ad0de277dd97aab32c	100644	95226
+docs/evidence/list-values-20261204/originals/qualification01/presentation/presentation-receipt.json	תיעוד וראיות	ללא התאמה במקור	578b5a42ad92afbef19684f27380cfbfbe2c955b	100644	155
+docs/evidence/list-values-20261204/originals/qualification01/presentation/presentation.json	תיעוד וראיות	ללא התאמה במקור	9967249fd8ffc0b1124e9542e988149e5346c2aa	100644	10813
+docs/evidence/list-values-20261204/originals/qualification01/production-build.stderr.original.txt	תיעוד וראיות	ללא התאמה במקור	6480dd0234dccf7da4a9b077105785f3d384121c	100644	191
+docs/evidence/list-values-20261204/originals/qualification01/production-build.stdout.original.txt	תיעוד וראיות	ללא התאמה במקור	573139341755de80da5ec18de469d86f17591f28	100644	10186
+docs/evidence/list-values-20261204/originals/qualification01/result.original.json	תיעוד וראיות	ללא התאמה במקור	467712b0fe2451e0d2438a1bf2845a298573f7ea	100644	8311
+docs/evidence/list-values-20261204/originals/qualification01/shared-presentation.stderr.original.txt	תיעוד וראיות	ללא התאמה במקור	7c16422ee5fe558160c1705c0b82803966cf148d	100644	180
+docs/evidence/list-values-20261204/originals/qualification01/shared-presentation.stdout.original.txt	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/evidence/list-values-20261204/originals/qualification01/typescript.stderr.original.txt	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/evidence/list-values-20261204/originals/qualification01/typescript.stdout.original.txt	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/evidence/list-values-20261204/originals/run-qualification.py	תיעוד וראיות	ללא התאמה במקור	892e198514c982c254ce1ff9ed4768ea8ac30c21	100644	5966
+docs/evidence/list-values-20261204/originals/test-identities.json	תיעוד וראיות	ללא התאמה במקור	e40995461080a23e3b0ccadd27ce3e913fa27ee5	100644	746
+docs/evidence/list-values-20261204/publication-preflight.json	תיעוד וראיות	ללא התאמה במקור	ef3af456cc1238c2ac041cac424f5fdba7c97916	100644	5763
+docs/evidence/list-values-20261204/reviews/preview-list-values-execution-review.json	תיעוד וראיות	ללא התאמה במקור	3dd4c26648a0cd0d2cfa273d2db8d9c0cf754cfc	100644	10709
+docs/evidence/list-values-20261204/reviews/preview-list-values-source-review.json	תיעוד וראיות	ללא התאמה במקור	eae52cee8f5ae071d5b9b4cc04d50d2d0f287ff9	100644	4131
+docs/evidence/metadata-registry-20261204/README.md	תיעוד וראיות	ללא התאמה במקור	e86c402c98d816c46769ae3694f72085cf0bbc7f	100644	5110
+docs/evidence/metadata-registry-20261204/qualification.json	תיעוד וראיות	ללא התאמה במקור	11e14a109392cb21b1ef62c4dcc3ae3b3f676e96	100644	5876
+docs/evidence/no-input-behavior-20261204/README.md	תיעוד וראיות	ללא התאמה במקור	d29af8a258b91b9639b8b2ffc8f7c869d8fb623b	100644	6159
+docs/evidence/no-input-behavior-20261204/qualification.json	תיעוד וראיות	ללא התאמה במקור	e08c57b7a12f5dd557d12e6bc05091c98e38ef80	100644	7105
+docs/evidence/opaque-envelopes-20261204/README.md	תיעוד וראיות	ללא התאמה במקור	dbf4f3cadfa5a1162c8ec25f958b1f5553d9d463	100644	4691
+docs/evidence/opaque-envelopes-20261204/qualification.json	תיעוד וראיות	ללא התאמה במקור	cb46cfe748ff89345490277ea1d2995a2b52c751	100644	4075
+docs/evidence/panel-navigation-20261206/acceptance.json	תיעוד וראיות	ללא התאמה במקור	61604ac3d5c591e4a84b9b492df6e3eb11c89870	100644	1228
+docs/evidence/panel-navigation-20261206/independent-review-audit.json	תיעוד וראיות	ללא התאמה במקור	1c93338081662a34193af4bbfbe9e393af6d67be	100644	20619
+docs/evidence/panel-navigation-20261206/independent-review.json	תיעוד וראיות	ללא התאמה במקור	5d3962147ffa9bf01e49644e782ce0dd0300219c	100644	14427
+docs/evidence/panel-navigation-20261206/manifest.json	תיעוד וראיות	ללא התאמה במקור	be9b471fd139e4feec79dd78b83c4decea4a21c3	100644	1532
+docs/evidence/panel-navigation-20261206/original-file-map.json	תיעוד וראיות	ללא התאמה במקור	0649b2c9bcfe96d4223ab3ea34ceed44a04be3ff	100644	19346
+docs/evidence/panel-navigation-20261206/originals.tar.gz	תיעוד וראיות	ללא התאמה במקור	700386d8a78cd774dba6150d0d4c6f440be89900	100644	3167107
+docs/evidence/panel-navigation-20261206/qualification.json	תיעוד וראיות	ללא התאמה במקור	f5318a733fd837903c1565e2ebe3214895856126	100644	6517
+docs/evidence/panel-navigation-20261206/source-manifest.json	תיעוד וראיות	ללא התאמה במקור	9439dd433cc095715a8155e94f4202af0e550430	100644	4098
+docs/evidence/parameter-label-text-20261204/README.md	תיעוד וראיות	ללא התאמה במקור	78ea0208f9e76b9cc5b70041f7a188bb058b4d03	100644	5254
+docs/evidence/parameter-label-text-20261204/qualification.json	תיעוד וראיות	ללא התאמה במקור	5609c843b2d8cc96393ee52e922d28f1078db6c9	100644	5809
+docs/evidence/parameter-labels-20261204/README.md	תיעוד וראיות	ללא התאמה במקור	434f6c7aeece185b3a581d1c6bf789028465c050	100644	4708
+docs/evidence/parameter-labels-20261204/qualification.json	תיעוד וראיות	ללא התאמה במקור	2e7a26c47ee99ba7c0fda5d7f7c8ad600d7dd92f	100644	2479
+docs/evidence/preview-lifecycle-20261205/README.md	תיעוד וראיות	ללא התאמה במקור	9ec7ad7c7ae802eb19f22444f4204b25e3cb00f4	100644	4056
+docs/evidence/preview-lifecycle-20261205/verification.json	תיעוד וראיות	ללא התאמה במקור	e12c4e3abd7dbc07d46abcd31831042e63ac5d0b	100644	5145
+docs/evidence/reference-connections-20261204/README.md	תיעוד וראיות	ללא התאמה במקור	3b93d23ea8773757061ea4165c0f3a4a24077dcd	100644	5207
+docs/evidence/reference-connections-20261204/qualification.json	תיעוד וראיות	ללא התאמה במקור	64725a157ad5877702b6038d76cae822c01dc9fd	100644	7034
+docs/evidence/reference-inventory-20261205/README.md	תיעוד וראיות	ללא התאמה במקור	3f3f2b539cfc68394c625053ccadd8cdb7116390	100644	5967
+docs/evidence/reference-inventory-20261205/package-consumer.json	תיעוד וראיות	ללא התאמה במקור	d84f33db32ae39fe36cc16d9183e69a5f9d0c683	100644	5291
+docs/evidence/reference-inventory-20261205/verification.json	תיעוד וראיות	ללא התאמה במקור	353216d20454c55409bd9e38a6f77e2a442fb2ed	100644	16189
+docs/evidence/reference-names-20261204/README.md	תיעוד וראיות	ללא התאמה במקור	38baa3b297ae6f15c8cbded00e8d58ace771bf13	100644	5352
+docs/evidence/reference-names-20261204/summary.json	תיעוד וראיות	ללא התאמה במקור	3ec3aecf52c14cda3aa8f518c7dc80b5a85946f4	100644	5709
+docs/evidence/reference-navigation-20261204/README.md	תיעוד וראיות	ללא התאמה במקור	4c9b3103ca3d6ff5ee13520f070fd81aa5b1bf9c	100644	3352
+docs/evidence/reference-navigation-20261204/qualification.json	תיעוד וראיות	ללא התאמה במקור	d7216170a2d10295abbcdb97f36ed499da378e57	100644	3288
+docs/evidence/setup-questions-20261204/README.md	תיעוד וראיות	ללא התאמה במקור	cbea637598d8944d0855397614c30b388f8a5758	100644	5261
+docs/evidence/setup-questions-20261204/summary.json	תיעוד וראיות	ללא התאמה במקור	364633b01185c63eb902d135108fa3da9a3559a6	100644	9200
+docs/evidence/title-label-wrap-20261207/README.md	תיעוד וראיות	ללא התאמה במקור	ddc2dc4e436207fc30463074ab5fb8effa976af6	100644	5848
+docs/evidence/title-label-wrap-20261207/originals/baseline01-process/admission.original.json	תיעוד וראיות	ללא התאמה במקור	223e30ba594aa4724515fb4447dc468d7ed4740a	100644	503
+docs/evidence/title-label-wrap-20261207/originals/baseline01-process/browser.process.original.json	תיעוד וראיות	ללא התאמה במקור	e82f4e8814b4d7cb795651014272e4c5616a8272	100644	1508
+docs/evidence/title-label-wrap-20261207/originals/baseline01-process/browser.start.original.json	תיעוד וראיות	ללא התאמה במקור	98d764d3d897b81899f806681bba3de354792986	100644	547
+docs/evidence/title-label-wrap-20261207/originals/baseline01-process/browser.stderr.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/evidence/title-label-wrap-20261207/originals/baseline01-process/browser.stdout.original	תיעוד וראיות	ללא התאמה במקור	5a6f790dfe01c04a77b7edda3702586ef2703741	100644	422
+docs/evidence/title-label-wrap-20261207/originals/baseline01-process/producer.original.py	תיעוד וראיות	ללא התאמה במקור	7ae9ecc294da31f221f6265906ae657cfe535e90	100644	7315
+docs/evidence/title-label-wrap-20261207/originals/baseline01-process/receipt.original.json	תיעוד וראיות	ללא התאמה במקור	554dd2c57ccb13553498bb1d04e25020e93b837d	100644	6420
+docs/evidence/title-label-wrap-20261207/originals/baseline01-process/source-after.original.json	תיעוד וראיות	ללא התאמה במקור	cce38418f582af3d58de227d6fb70dacec1a979b	100644	53653
+docs/evidence/title-label-wrap-20261207/originals/baseline01-process/source-before.original.json	תיעוד וראיות	ללא התאמה במקור	cce38418f582af3d58de227d6fb70dacec1a979b	100644	53653
+docs/evidence/title-label-wrap-20261207/originals/baseline01/result.original.json	תיעוד וראיות	ללא התאמה במקור	557d842b8dbe6364083e77deea6ba20d8f7663f2	100644	147533
+docs/evidence/title-label-wrap-20261207/originals/baseline01/title-label-320-ltr.png	תיעוד וראיות	ללא התאמה במקור	e8e6259c25282b973981db7cfd6c229f8f78da18	100644	111268
+docs/evidence/title-label-wrap-20261207/originals/baseline01/title-label-320-rtl.png	תיעוד וראיות	ללא התאמה במקור	808c7ffc840b4da38ca3b087282ab2a1011f69a7	100644	110533
+docs/evidence/title-label-wrap-20261207/originals/baseline01/title-label-390-rtl.png	תיעוד וראיות	ללא התאמה במקור	deb4a71afb46274b7d6fab097ff7b5a48f6f7571	100644	111081
+docs/evidence/title-label-wrap-20261207/originals/baseline02-process/admission.original.json	תיעוד וראיות	ללא התאמה במקור	53d2a58a40d2fc55442a5eea1205a43c03a94349	100644	503
+docs/evidence/title-label-wrap-20261207/originals/baseline02-process/browser.process.original.json	תיעוד וראיות	ללא התאמה במקור	4cf341c3b1a769e16c9fff931cf0375621f79212	100644	1509
+docs/evidence/title-label-wrap-20261207/originals/baseline02-process/browser.start.original.json	תיעוד וראיות	ללא התאמה במקור	8ed06afeeb7377ccfaaa68257ae1b2b508bf7521	100644	549
+docs/evidence/title-label-wrap-20261207/originals/baseline02-process/browser.stderr.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/evidence/title-label-wrap-20261207/originals/baseline02-process/browser.stdout.original	תיעוד וראיות	ללא התאמה במקור	dc3a5028919ff0b02fc94fe2b9d9a90f915de769	100644	422
+docs/evidence/title-label-wrap-20261207/originals/baseline02-process/producer.original.py	תיעוד וראיות	ללא התאמה במקור	f98a104328a96066c5ebefa9677108175389c2ac	100644	7317
+docs/evidence/title-label-wrap-20261207/originals/baseline02-process/receipt.original.json	תיעוד וראיות	ללא התאמה במקור	6702652ad7454dd099c68acaeb48197a675803a5	100644	4790
+docs/evidence/title-label-wrap-20261207/originals/baseline02-process/source-after.original.json	תיעוד וראיות	ללא התאמה במקור	cce38418f582af3d58de227d6fb70dacec1a979b	100644	53653
+docs/evidence/title-label-wrap-20261207/originals/baseline02-process/source-before.original.json	תיעוד וראיות	ללא התאמה במקור	cce38418f582af3d58de227d6fb70dacec1a979b	100644	53653
+docs/evidence/title-label-wrap-20261207/originals/baseline02/result.original.json	תיעוד וראיות	ללא התאמה במקור	231a181d3c4c15cfe0eb2ca27fa0254bd4fb126a	100644	100752
+docs/evidence/title-label-wrap-20261207/originals/baseline02/title-label-320-ltr.png	תיעוד וראיות	ללא התאמה במקור	e8e6259c25282b973981db7cfd6c229f8f78da18	100644	111268
+docs/evidence/title-label-wrap-20261207/originals/baseline02/title-label-320-rtl.png	תיעוד וראיות	ללא התאמה במקור	808c7ffc840b4da38ca3b087282ab2a1011f69a7	100644	110533
+docs/evidence/title-label-wrap-20261207/originals/baseline02/title-label-390-rtl.png	תיעוד וראיות	ללא התאמה במקור	deb4a71afb46274b7d6fab097ff7b5a48f6f7571	100644	111081
+docs/evidence/title-label-wrap-20261207/originals/buildpack01/admission.original.json	תיעוד וראיות	ללא התאמה במקור	bdacc5839493b379f46f08fa5cdfc3c878b76cc4	100644	885
+docs/evidence/title-label-wrap-20261207/originals/buildpack01/artifact.original.json	תיעוד וראיות	ללא התאמה במקור	490de8a572cfe708250110f17048f11a5b9042b3	100644	16332
+docs/evidence/title-label-wrap-20261207/originals/buildpack01/dependency-link.original.json	תיעוד וראיות	ללא התאמה במקור	6998b5477b72226e5ef6d210a12da73e5bdf451f	100644	306
+docs/evidence/title-label-wrap-20261207/originals/buildpack01/dependency-pins.after.original.json	תיעוד וראיות	ללא התאמה במקור	f2bf89168bc35cf4281a83aeb26a5390ce84697d	100644	872
+docs/evidence/title-label-wrap-20261207/originals/buildpack01/dependency-pins.before.original.json	תיעוד וראיות	ללא התאמה במקור	f2bf89168bc35cf4281a83aeb26a5390ce84697d	100644	872
+docs/evidence/title-label-wrap-20261207/originals/buildpack01/package.process.original.json	תיעוד וראיות	ללא התאמה במקור	fd0c22998ba0db611a0d95847255ab1366766b48	100644	1542
+docs/evidence/title-label-wrap-20261207/originals/buildpack01/package.start.original.json	תיעוד וראיות	ללא התאמה במקור	4e1527dabc604b6a8323f648a2c998f2107b57bc	100644	584
+docs/evidence/title-label-wrap-20261207/originals/buildpack01/package.stderr.original	תיעוד וראיות	ללא התאמה במקור	97d2cefd0afd47ecf858735d06214dbb526e2b42	100644	499
+docs/evidence/title-label-wrap-20261207/originals/buildpack01/package.stdout.original	תיעוד וראיות	ללא התאמה במקור	3bedeffea7ed3279b7f177254cda03a6601ad658	100644	22336
+docs/evidence/title-label-wrap-20261207/originals/buildpack01/producer.original.py	תיעוד וראיות	ללא התאמה במקור	60d7303cf0c9fc6ff9e12e2087bc4577fc6f640e	100644	11505
+docs/evidence/title-label-wrap-20261207/originals/buildpack01/receipt.original.json	תיעוד וראיות	ללא התאמה במקור	dde01aa05a5726204bb0977e715c37d566fcb05d	100644	3091
+docs/evidence/title-label-wrap-20261207/originals/buildpack01/source-after.original.json	תיעוד וראיות	ללא התאמה במקור	7e67fac170a669611129c44fc232c424e1d107f1	100644	53653
+docs/evidence/title-label-wrap-20261207/originals/buildpack01/source-before.original.json	תיעוד וראיות	ללא התאמה במקור	7e67fac170a669611129c44fc232c424e1d107f1	100644	53653
+docs/evidence/title-label-wrap-20261207/originals/candidate01-process/admission.original.json	תיעוד וראיות	ללא התאמה במקור	b87f96bc1e3fdc6c7b94a849e3833739b5ff295e	100644	503
+docs/evidence/title-label-wrap-20261207/originals/candidate01-process/browser.process.original.json	תיעוד וראיות	ללא התאמה במקור	9aeed3cb290da643973b2f8bd89270df4a46cc67	100644	1502
+docs/evidence/title-label-wrap-20261207/originals/candidate01-process/browser.start.original.json	תיעוד וראיות	ללא התאמה במקור	aa190bb8fb661e4fed96a9b9c27a045c844575b5	100644	549
+docs/evidence/title-label-wrap-20261207/originals/candidate01-process/browser.stderr.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/evidence/title-label-wrap-20261207/originals/candidate01-process/browser.stdout.original	תיעוד וראיות	ללא התאמה במקור	51baeeed0019353879e307216c423b75814cf16d	100644	423
+docs/evidence/title-label-wrap-20261207/originals/candidate01-process/producer.original.py	תיעוד וראיות	ללא התאמה במקור	9145db422181956fcd55a6dc21b36828e3d524f9	100644	7419
+docs/evidence/title-label-wrap-20261207/originals/candidate01-process/receipt.original.json	תיעוד וראיות	ללא התאמה במקור	d2b7c9e913004f47b8cc9754f6d5d73f7af5b87c	100644	3952
+docs/evidence/title-label-wrap-20261207/originals/candidate01-process/source-after.original.json	תיעוד וראיות	ללא התאמה במקור	7e67fac170a669611129c44fc232c424e1d107f1	100644	53653
+docs/evidence/title-label-wrap-20261207/originals/candidate01-process/source-before.original.json	תיעוד וראיות	ללא התאמה במקור	7e67fac170a669611129c44fc232c424e1d107f1	100644	53653
+docs/evidence/title-label-wrap-20261207/originals/candidate01/result.original.json	תיעוד וראיות	ללא התאמה במקור	5a28144598556237593f1a80b553f02e7db032cf	100644	98910
+docs/evidence/title-label-wrap-20261207/originals/candidate01/title-label-320-ltr.png	תיעוד וראיות	ללא התאמה במקור	235bbf7d8cdb56fd65db2b5f72526649f97367f1	100644	111680
+docs/evidence/title-label-wrap-20261207/originals/candidate01/title-label-320-rtl.png	תיעוד וראיות	ללא התאמה במקור	7f9b0d26286a546650a07cf059142e4a82c8fa1b	100644	110936
+docs/evidence/title-label-wrap-20261207/originals/candidate01/title-label-390-rtl.png	תיעוד וראיות	ללא התאמה במקור	deb4a71afb46274b7d6fab097ff7b5a48f6f7571	100644	111081
+docs/evidence/title-label-wrap-20261207/originals/candidate01/visual-review.original.json	תיעוד וראיות	ללא התאמה במקור	3f0ec5913a1747133fc9c3937412d7c93eb5566e	100644	1941
+docs/evidence/title-label-wrap-20261207/originals/css-source-commit01/board-read-pin.json	תיעוד וראיות	ללא התאמה במקור	43cac14ec4804528d7a9f17d30cc5a252aac4df2	100644	223
+docs/evidence/title-label-wrap-20261207/originals/css-source-commit01/commit-message.txt	תיעוד וראיות	ללא התאמה במקור	83f3809a672f0c5d25e550fb01d8cdba9ed65c25	100644	524
+docs/evidence/title-label-wrap-20261207/originals/css-source-commit01/commit-process.original.json	תיעוד וראיות	ללא התאמה במקור	c1250d0bdfa62572504c045437f09bcb3eec19e0	100644	772
+docs/evidence/title-label-wrap-20261207/originals/css-source-commit01/initial-mcp-error.original.json	תיעוד וראיות	ללא התאמה במקור	a9230a82dc3332fa9c65405c1baf4870b5c56e31	100644	498
+docs/evidence/title-label-wrap-20261207/originals/css-source-commit01/receipt.json	תיעוד וראיות	ללא התאמה במקור	7c38c74b7832e5d1f32d5b230f5d796b895fd7e5	100644	785
+docs/evidence/title-label-wrap-20261207/originals/css-source-commit01/source-pins.original.json	תיעוד וראיות	ללא התאמה במקור	7e67fac170a669611129c44fc232c424e1d107f1	100644	53653
+docs/evidence/title-label-wrap-20261207/originals/css-source-commit01/source.patch	תיעוד וראיות	ללא התאמה במקור	66a798c750f86e89dea47828b3b2c65ecd782bbb	100644	463
+docs/evidence/title-label-wrap-20261207/originals/css-source-preparation01/receipt.json	תיעוד וראיות	ללא התאמה במקור	0ff5754fdaadbdd839e03c874dd23127351bff15	100644	1718
+docs/evidence/title-label-wrap-20261207/originals/css-source-preparation01/source.patch	תיעוד וראיות	ללא התאמה במקור	66a798c750f86e89dea47828b3b2c65ecd782bbb	100644	463
+docs/evidence/title-label-wrap-20261207/originals/css-source-preparation01/style.after.original.css	תיעוד וראיות	ללא התאמה במקור	7cc8e725dc9393478c8ec2e33ac7330928dba6b3	100644	24089
+docs/evidence/title-label-wrap-20261207/originals/css-source-preparation01/style.before.original.css	תיעוד וראיות	ללא התאמה במקור	9953965b55d2c0bea06ca77317bfbafcde00e4d5	100644	23907
+docs/evidence/title-label-wrap-20261207/originals/source-preparation01/receipt.json	תיעוד וראיות	ללא התאמה במקור	8b8bb67b8a92ea9b96f21c2c9a31212bbf9c42ed	100644	803
+docs/evidence/title-label-wrap-20261207/originals/source-preparation01/remote-heads.original.txt	תיעוד וראיות	ללא התאמה במקור	2cf888136888a8c791fbe241213e2415e20be631	100644	4296
+docs/evidence/title-label-wrap-20261207/prepared/browser-baseline-controller.py	תיעוד וראיות	ללא התאמה במקור	7ae9ecc294da31f221f6265906ae657cfe535e90	100644	7315
+docs/evidence/title-label-wrap-20261207/prepared/browser-baseline02-controller.py	תיעוד וראיות	ללא התאמה במקור	f98a104328a96066c5ebefa9677108175389c2ac	100644	7317
+docs/evidence/title-label-wrap-20261207/prepared/browser-candidate-controller.diff	תיעוד וראיות	ללא התאמה במקור	06045e76ff6c9a12518209aa08751633c7586d6a	100644	6142
+docs/evidence/title-label-wrap-20261207/prepared/browser-candidate-preparation.json	תיעוד וראיות	ללא התאמה במקור	5af5c31b546328306e538f1e1669f1deda2da70c	100644	773
+docs/evidence/title-label-wrap-20261207/prepared/browser-candidate01-controller.py	תיעוד וראיות	ללא התאמה במקור	9145db422181956fcd55a6dc21b36828e3d524f9	100644	7419
+docs/evidence/title-label-wrap-20261207/prepared/browser-driver-preparation.json	תיעוד וראיות	ללא התאמה במקור	e4227af96e7666453adc464396de95f34cfc4df0	100644	546
+docs/evidence/title-label-wrap-20261207/prepared/browser-title-label-wrap.mjs	תיעוד וראיות	ללא התאמה במקור	39d3735c4985e9559d5e90d5a9b84c2a1463a78f	100644	10582
+docs/evidence/title-label-wrap-20261207/prepared/browser-title-label-wrap02.mjs	תיעוד וראיות	ללא התאמה במקור	cf2335ba2365a2d26422fd49198b313d01f5ce80	100644	10620
+docs/evidence/title-label-wrap-20261207/prepared/controller-preparation-parse-failure.original.json	תיעוד וראיות	ללא התאמה במקור	0c2a356c9fe6ad34d1a1db56e7fefbde1fed394f	100644	1940
+docs/evidence/title-label-wrap-20261207/prepared/package-controller-preparation.json	תיעוד וראיות	ללא התאמה במקור	3c4a4e9b6d94524cb7e5f8abb69c86b3b7cc0948	100644	509
+docs/evidence/title-label-wrap-20261207/prepared/package-controller.py	תיעוד וראיות	ללא התאמה במקור	60d7303cf0c9fc6ff9e12e2087bc4577fc6f640e	100644	11505
+docs/evidence/title-label-wrap-20261207/prepared/visibility-measurement-correction.json	תיעוד וראיות	ללא התאמה במקור	dc9c87f6caf8ab011053bb11b72861f9abc7e0da	100644	1816
+docs/evidence/title-label-wrap-20261207/prepared/visibility-measurement.diff	תיעוד וראיות	ללא התאמה במקור	a50d5e8764b6a3762e2e0e10d34bd6e0c2cd1b4d	100644	766
+docs/evidence/title-label-wrap-20261207/root-acceptance/README.md	תיעוד וראיות	ללא התאמה במקור	ec78a91cfe3fd5b3deb90a429c1b61794f5a1325	100644	1811
+docs/evidence/title-label-wrap-20261207/root-acceptance/first-summary-pixel-analysis.original.json	תיעוד וראיות	ללא התאמה במקור	dae5774e5b54aa03af8d5648511a75a495c57dc1	100644	10908
+docs/evidence/title-label-wrap-20261207/root-acceptance/manifest.json	תיעוד וראיות	ללא התאמה במקור	62f009bc6fa34bf332510732e00df52245686ea3	100644	3919
+docs/evidence/title-label-wrap-20261207/root-acceptance/observations.original.json	תיעוד וראיות	ללא התאמה במקור	1c4ec800b256ae00451cbfffbae6a39700e8a9dd	100644	1013
+docs/evidence/title-label-wrap-20261207/root-acceptance/pixel-helper-syntax-failure.original.json	תיעוד וראיות	ללא התאמה במקור	4cc72612615130e0a5588c4d6bfa1f89e16e2243	100644	641
+docs/evidence/title-label-wrap-20261207/root-acceptance/pixel-readback.original.json	תיעוד וראיות	ללא התאמה במקור	f0f64bbb05ae6c8cb6ff3fbb5a371b8856d42f82	100644	7020
+docs/evidence/title-label-wrap-20261207/root-acceptance/png-pixel-comparison.original.py	תיעוד וראיות	ללא התאמה במקור	97799f9c3f6ed7a77464cc319711095f1f57d73e	100644	7027
+docs/evidence/title-label-wrap-20261207/root-acceptance/root-acceptance.original.json	תיעוד וראיות	ללא התאמה במקור	b64fc9df6a3ccca2e4f215eb4cd27ace787e18af	100644	1779
+docs/evidence/title-label-wrap-20261207/root-acceptance/root-visual-hold.original.json	תיעוד וראיות	ללא התאמה במקור	e6dd7db60e99bc657f999e5d81b309b7731f20e3	100644	1615
+docs/evidence/title-label-wrap-20261207/root-acceptance/seven-summary-pixels.original.json	תיעוד וראיות	ללא התאמה במקור	b89c5fac5b22e09e66ae26dbeaf7f7431725cc23	100644	27578
+docs/evidence/title-label-wrap-20261207/root-acceptance/seven-summary-pixels.stderr.original	תיעוד וראיות	ללא התאמה במקור	cef1f387f675d5ad0a5c42c84a826cfec30f8023	100644	329
+docs/evidence/title-label-wrap-20261207/root-acceptance/seven-summary-pixels.stdout.original	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/evidence/title-label-wrap-20261207/verification.json	תיעוד וראיות	ללא התאמה במקור	fb0dff1d78d20de22e2086c06051ccdbabf82d76	100644	52746
+docs/evidence/url-load-order-20261204/README.md	תיעוד וראיות	ללא התאמה במקור	a42a1889dadb436c48ee859791bee73f32a1b788	100644	3499
+docs/evidence/url-load-order-20261204/qualification.json	תיעוד וראיות	ללא התאמה במקור	0f58601af7cc9cbf0720f8b1049609b71a3e3257	100644	6098
+docs/evidence/uuid-lookup-20261204/README.md	תיעוד וראיות	ללא התאמה במקור	747cd6cdb35feb221730af65e3f59a3104a05b95	100644	5406
+docs/evidence/uuid-lookup-20261204/summary.json	תיעוד וראיות	ללא התאמה במקור	73001a9993a004ef5093cbe66fbc2a06fa81ae1d	100644	6660
+docs/evidence/v2-carriers-20261206/README.md	תיעוד וראיות	ללא התאמה במקור	6ea3ddbafd0a8ef8f259defc2348c8c718b5814e	100644	2524
+docs/evidence/v2-carriers-20261206/package-files.json	תיעוד וראיות	ללא התאמה במקור	f471f89dc340eb23052844a98e5daf4a8b886181	100644	15010
+docs/evidence/v2-carriers-20261206/preview-shortcut-1.3.4.tgz	תיעוד וראיות	ללא התאמה במקור	0c694f6b122ce73f1055e1d43affa1b9265461e5	100644	2391018
+docs/evidence/v2-carriers-20261206/qualification.json	תיעוד וראיות	ללא התאמה במקור	106c08b62abfe5970099ac1206c214ea8e94593f	100644	3267
+docs/evidence/variable-flow-20261206/README.md	תיעוד וראיות	ללא התאמה במקור	27ddb6a50ccdd61710b0d694bd9e19351d86e0d9	100644	4809
+docs/evidence/variable-flow-20261206/manifest.json	תיעוד וראיות	ללא התאמה במקור	d288328e4bd517ed5bbeceddcf67575bea722c4a	100644	11822
+docs/evidence/variable-flow-20261206/originals/baseline-01/browser/result.original.json	תיעוד וראיות	ללא התאמה במקור	7497eb894b14c5997661ce8512826a7b19c2e9a0	100644	3006
+docs/evidence/variable-flow-20261206/originals/baseline-01/controller.original.py	תיעוד וראיות	ללא התאמה במקור	43fc2313eaca40a46186e0f5c09aa1fe484c2e84	100644	1731
+docs/evidence/variable-flow-20261206/originals/baseline-01/result.original.json	תיעוד וראיות	ללא התאמה במקור	b75a16156690dea41dc1c863fa73249d483c2ab5	100644	643
+docs/evidence/variable-flow-20261206/originals/baseline-01/stderr.original.log	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/evidence/variable-flow-20261206/originals/baseline-01/stdout.original.log	תיעוד וראיות	ללא התאמה במקור	853f07a563065196c0a4e6650dee72e5cbad1b3e	100644	274
+docs/evidence/variable-flow-20261206/originals/baseline-01/test.original.mjs	תיעוד וראיות	ללא התאמה במקור	f65693be437828276fd1babf1bb083e553cca7cb	100644	20563
+docs/evidence/variable-flow-20261206/originals/candidate-01-source.json	תיעוד וראיות	ללא התאמה במקור	634e897348b8d6b19396f94a018cdb0c4ad35b44	100644	674
+docs/evidence/variable-flow-20261206/originals/candidate-01/browser.stderr.original.log	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/evidence/variable-flow-20261206/originals/candidate-01/browser.stdout.original.log	תיעוד וראיות	ללא התאמה במקור	c2f4c22d1f29450bbd79e17a8c778364b97c5d03	100644	1207
+docs/evidence/variable-flow-20261206/originals/candidate-01/browser/result.original.json	תיעוד וראיות	ללא התאמה במקור	0a2ab5e6768a0cb21efcdb6109e5660ee5a11ba3	100644	11709
+docs/evidence/variable-flow-20261206/originals/candidate-01/build.stderr.original.log	תיעוד וראיות	ללא התאמה במקור	6480dd0234dccf7da4a9b077105785f3d384121c	100644	191
+docs/evidence/variable-flow-20261206/originals/candidate-01/build.stdout.original.log	תיעוד וראיות	ללא התאמה במקור	938853590f32c26268dad17901ec649986567711	100644	11119
+docs/evidence/variable-flow-20261206/originals/candidate-01/controller.original.py	תיעוד וראיות	ללא התאמה במקור	ad375244327fc7e4c4d423ced6f4a7a5cf217203	100644	1633
+docs/evidence/variable-flow-20261206/originals/candidate-01/result.original.json	תיעוד וראיות	ללא התאמה במקור	07b07797e2e57e643b24b40fb22c725741f84afe	100644	924
+docs/evidence/variable-flow-20261206/originals/candidate-01/test.original.mjs	תיעוד וראיות	ללא התאמה במקור	47994fb3bd3f448991b5df3b09d8491101b82244	100644	20739
+docs/evidence/variable-flow-20261206/originals/candidate-02-delta/browser.stderr.original.log	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/evidence/variable-flow-20261206/originals/candidate-02-delta/browser.stdout.original.log	תיעוד וראיות	ללא התאמה במקור	b791a36924437531596a8d5001981460ad24528f	100644	266
+docs/evidence/variable-flow-20261206/originals/candidate-02-delta/browser/result.original.json	תיעוד וראיות	ללא התאמה במקור	34c64b9486fb97702db9543746bd8afed9765da3	100644	3677
+docs/evidence/variable-flow-20261206/originals/candidate-02-delta/controller.original.py	תיעוד וראיות	ללא התאמה במקור	e8509cb5789b86f00277d956cdc9b3d198cc2894	100644	1751
+docs/evidence/variable-flow-20261206/originals/candidate-02-delta/result.original.json	תיעוד וראיות	ללא התאמה במקור	a2d5c488dc18773fab8472200c7d65ed64ecca12	100644	596
+docs/evidence/variable-flow-20261206/originals/candidate-02-test-change.original.json	תיעוד וראיות	ללא התאמה במקור	c75a296cc29c5b40f0b0704f9908eee334c13e82	100644	694
+docs/evidence/variable-flow-20261206/originals/packed-01/consumer.stderr.original.log	תיעוד וראיות	ללא התאמה במקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/evidence/variable-flow-20261206/originals/packed-01/consumer.stdout.original.log	תיעוד וראיות	ללא התאמה במקור	334107267cecd893eddfa94a1a5570a0844451be	100644	439
+docs/evidence/variable-flow-20261206/originals/packed-01/consumer/result.original.json	תיעוד וראיות	ללא התאמה במקור	ba8628caa1ca699347a5e9a58a9b8d0ed1ea26b8	100644	2968
+docs/evidence/variable-flow-20261206/originals/packed-01/controller-failure.original.json	תיעוד וראיות	ללא התאמה במקור	de46d3a16994c611f0751bafaa6eec6610b7a1c9	100644	1581
+docs/evidence/variable-flow-20261206/originals/packed-01/controller.original.py	תיעוד וראיות	ללא התאמה במקור	d735104e039907e714de2d7913df6ebf561751b1	100644	3715
+docs/evidence/variable-flow-20261206/originals/packed-01/pack.stderr.original.log	תיעוד וראיות	ללא התאמה במקור	f9035a1c41f844663d2fb7ea3ac00941b9672437	100644	295
+docs/evidence/variable-flow-20261206/originals/packed-01/pack.stdout.original.log	תיעוד וראיות	ללא התאמה במקור	59a0a7853251b7d09c42ea8506b382f8e16285ba	100644	22121
+docs/evidence/variable-flow-20261206/originals/packed-01/package.original.json	תיעוד וראיות	ללא התאמה במקור	89361e6f0c28c93790edac11e7ad537be20c8157	100644	3168
+docs/evidence/variable-flow-20261206/originals/packed-01/preview-shortcut-1.3.4.tgz	תיעוד וראיות	ללא התאמה במקור	83ee960881d0a75654ed0d697c89b4052f35f126	100644	2400069
+docs/evidence/variable-flow-20261206/originals/packed-01/recovery-controller.original.py	תיעוד וראיות	ללא התאמה במקור	7e47e61b9669def848ef9b1e18d4de86d8aae29b	100644	4636
+docs/evidence/variable-flow-20261206/originals/packed-01/result.original.json	תיעוד וראיות	ללא התאמה במקור	564918ff8e4c7bb0014e61333bf30e776edf51d1	100644	651
+docs/evidence/variable-flow-20261206/originals/root-independent-packed-review.original.json	תיעוד וראיות	ללא התאמה במקור	6c3b113f442f3649cb28c8df1b2e5af59e2ca15c	100644	3613
+docs/evidence/variable-flow-20261206/originals/root-independent-source-review.original.json	תיעוד וראיות	ללא התאמה במקור	a43f044f1c49b9c9cf7395eecd641bdbdc05269f	100644	5548
+docs/evidence/variable-flow-20261206/originals/source-commit.original.json	תיעוד וראיות	ללא התאמה במקור	d847f27ae652a8c48dc4e44245e5fa9735b3b9ef	100644	4204
+docs/evidence/variable-flow-20261206/producers/packed-consumer.mjs	תיעוד וראיות	ללא התאמה במקור	cb2147b0b47cbb86b7d5e99ca1877bcf4e9dcf3c	100644	10270
+docs/evidence/variables-panel-20261204/README.md	תיעוד וראיות	ללא התאמה במקור	6b847e28e3ac8b7bf83149d51499bd3e6e8836c8	100644	4868
+docs/evidence/variables-panel-20261204/qualification.json	תיעוד וראיות	ללא התאמה במקור	eedcf3d87c22ebfd1b6b6ea064fa3beff3334051	100644	6040
+docs/exact-app-intent-descriptors.md	תיעוד וראיות	ללא התאמה במקור	4ce89568bc08424bc6c27eade804eb6d96288025	100644	1099
+docs/panel-navigation-20261206.md	תיעוד וראיות	ללא התאמה במקור	286bd99d3e53321a5a73514e2860051d5dad489d	100644	8135
+docs/supplementary/builtin-action-registry-verification.json	תיעוד וראיות	ללא התאמה במקור	b904d2ed0f0cabb0df34ee1f40efe47c150ddf8f	100644	2772
+docs/supplementary/builtin-action-registry.md	תיעוד וראיות	ללא התאמה במקור	8421064a8c25895029e05f4e32681f09e4c3dc57	100644	4655
+docs/variable-flow.md	תיעוד וראיות	ללא התאמה במקור	21e324428cb18b9f9dcb6d149e4d36b315455e14	100644	5976
+package.json	בנייה וכלים	נתיב משותף שהשתנה	194e34526c5f8459913cdaae76c25253984515d3	100644	1749
+presentation/presentation-receipt.json	אחר	ללא התאמה במקור	578b5a42ad92afbef19684f27380cfbfbe2c955b	100644	155
+presentation/presentation.json	אחר	ללא התאמה במקור	9967249fd8ffc0b1124e9542e988149e5346c2aa	100644	10813
+scripts/export-presentation.mjs	בנייה וכלים	ללא התאמה במקור	888d9a5f98055de3ffd0021483aef9d2760cd5c1	100644	2768
+scripts/qualify-built-preview.mjs	בנייה וכלים	ללא התאמה במקור	9411e27d61fdca9d9697f1a01a5733621dd1d36b	100644	8977
+scripts/qualify-combined-preview.py	בנייה וכלים	ללא התאמה במקור	7e555075f8f26ad90cdd22daa438cd48f3e9655c	100644	19448
+scripts/validate-project-board.sh	בנייה וכלים	ללא התאמה במקור	830231a8479d23b1b6cc86c17317d73b11289f81	100755	500
+src/action-icons.css	מימוש נוסף	נתיב משותף שהשתנה	f9aad22674b35968a43ea7e3b6c264bf19f5112c	100644	1011909
+src/action-layout.ts	מסכים ותצוגה	ללא התאמה במקור	5125734c65232e7af59f2255ba43ff1c64167dd4	100644	3333
+src/action-outline.ts	מימוש נוסף	ללא התאמה במקור	182f03e89e1ff77597ba64297d0a0e388fbd620c	100644	13660
+src/action-parameters.ts	מימוש נוסף	ללא התאמה במקור	733e162b83499a83c0aa3c186e7a69059372ba1f	100644	17506
+src/actions.ts	מימוש נוסף	נתיב משותף שהשתנה	5f638dad3dffa0fdd63e5a67fceae15326ded28a	100644	8189
+src/actions/add-to-variable.ts	מימוש נוסף	נתיב משותף שהשתנה	3297757d8761d2eb1fd220b52cd945cdafc5a12a	100644	614
+src/actions/ask-for-input.ts	מימוש נוסף	זהה למקור	81a81edbf6a19c321e58af7b13632d37b372c8a3	100644	1023
+src/actions/ask-llm.ts	מימוש נוסף	נתיב משותף שהשתנה	a0203d34755967ac6311631c195647d3982aa70a	100644	1515
+src/actions/base64-encode.ts	מימוש נוסף	נתיב משותף שהשתנה	e621ee9bb7d7b5ea5a5f8d13b39ae349212313af	100644	764
+src/actions/calculate-expression.ts	מימוש נוסף	זהה למקור	ce16ff2b55cacb66bcd559459ef2961119f3a394	100644	552
+src/actions/choose-from-list.ts	מימוש נוסף	זהה למקור	34299577de1a95d7c7333d4813c898ca5cd5fb2b	100644	1023
+src/actions/choose-from-menu.ts	מימוש נוסף	נתיב משותף שהשתנה	9aa55484f2012d5ae89ce65d51d7dcc7dc45b7c8	100644	2588
+src/actions/combine-text.ts	מימוש נוסף	זהה למקור	686c7b9066ecd2735f758b9e470aa134cb544e91	100644	778
+src/actions/comment.ts	מימוש נוסף	זהה למקור	4d5d14809c7f2997654e07e42256701321100a3a	100644	1001
+src/actions/copy-to-clipboard.ts	מימוש נוסף	זהה למקור	2db13338aaef61430cc98a1eef190cfe25572944	100644	873
+src/actions/count.ts	מימוש נוסף	זהה למקור	0a2cf985ef1499391c326613632f36f20f89f4e5	100644	621
+src/actions/create-folder.ts	מימוש נוסף	זהה למקור	454478d515cf562cad29c014a24d4e36656fccb9	100644	569
+src/actions/date.ts	מימוש נוסף	זהה למקור	cee19f37193b9ec3dcecaa324c1a83a8ad153482	100644	568
+src/actions/delete-files.ts	מימוש נוסף	זהה למקור	e86183fce75259803ce02e4e319ed63731384af7	100644	756
+src/actions/detect-language.ts	מימוש נוסף	זהה למקור	8bf110fa6310dd8e78b5ce5ce36c1f77710276d8	100644	477
+src/actions/detect-text.ts	מימוש נוסף	זהה למקור	527497150ee1765097aea1a04a1fe1fc0121a825	100644	504
+src/actions/dictionary.ts	מימוש נוסף	נתיב משותף שהשתנה	d83423d652ac7dc26cc6a4131500a904e9824812	100644	1230
+src/actions/download-url.ts	מימוש נוסף	נתיב משותף שהשתנה	107402667705ce6cac60f0aa486379f5ca2645e1	100644	2607
+src/actions/email-address.ts	מימוש נוסף	נתיב משותף שהשתנה	0dcaa76f47a3cee6665b88109b53225a7f325c5a	100644	1026
+src/actions/file-select.ts	מימוש נוסף	זהה למקור	5cf05677f4b59e07623e10622dae80cf872ecf69	100644	717
+src/actions/file.ts	מימוש נוסף	זהה למקור	aabcb0c251760de3c452504f0dfa6b5ee0bbc341	100644	811
+src/actions/get-battery-level.ts	מימוש נוסף	זהה למקור	fae2fc32fc41e540276e25aa5645436e48aca945	100644	522
+src/actions/get-contents-of-webpage.ts	מסכים ותצוגה	זהה למקור	67ea76652c0c69274f6012fbeb445d18812222d7	100644	517
+src/actions/get-device-details.ts	מימוש נוסף	זהה למקור	4d5cc6f7f4fce3a2357e6a76e900e20fd3e77255	100644	506
+src/actions/get-dictionary-value.ts	מימוש נוסף	זהה למקור	be5f02679a1a6061d1674ca653c94b4aca69a1c6	100644	878
+src/actions/get-dictionary.ts	מימוש נוסף	זהה למקור	7d5cec7ffa7dd6b50d0642c29af1ae64f943e5f9	100644	536
+src/actions/get-file-from-folder.ts	מימוש נוסף	זהה למקור	8eece64160f379426872a77981a06263da0137b4	100644	968
+src/actions/get-ip-address.ts	מימוש נוסף	זהה למקור	c4ab6c52505de8162b85fb634162532318210178	100644	727
+src/actions/get-item-from-list.ts	מימוש נוסף	זהה למקור	e00a0652499bfc4985c6cf44d133b3f5315dad67	100644	1323
+src/actions/get-location.ts	מימוש נוסף	זהה למקור	3d455555df6834dc930786648011c7889cd4a335	100644	752
+src/actions/get-numbers.ts	מימוש נוסף	זהה למקור	49c21a5039aacf9afe4b329ebfcc26600f8cf55d	100644	538
+src/actions/get-shortcuts.ts	מימוש נוסף	זהה למקור	4c0d9a46e6f596227ef261d47b7366aef137901b	100644	450
+src/actions/get-type.ts	מודלים וחוזים	זהה למקור	794ac2cefb63409e31f72b768c77138ec0a294e2	100644	573
+src/actions/get-variable.ts	מימוש נוסף	זהה למקור	f0076fadce5a9e7474d120835638077c5bc4839d	100644	480
+src/actions/if-otherwise.ts	מימוש נוסף	נתיב משותף שהשתנה	f24f2a280edd3a0a186bb809638fe8d530f5dbf8	100644	5180
+src/actions/list.ts	מימוש נוסף	נתיב משותף שהשתנה	8036b79c760f7db799e0e87f300375218064aaef	100644	2896
+src/actions/math.ts	מימוש נוסף	זהה למקור	3a2d48a46630eaab8abf5b1f29f5355d72e81794	100644	681
+src/actions/nothing.ts	מימוש נוסף	זהה למקור	1b628756f875e890dd75d53b0539d69d252b89a3	100644	354
+src/actions/number.ts	מימוש נוסף	זהה למקור	e491a1e8d336affa32ac17fd52195e593deaad9a	100644	477
+src/actions/open-app.ts	מימוש נוסף	זהה למקור	de0f7935158d5106fa29db4a62c13efb1f1b881c	100644	479
+src/actions/open-url.ts	מימוש נוסף	זהה למקור	aa412860725d04f9e5aa20a5ca2796794fd5d121	100644	467
+src/actions/output.ts	מימוש נוסף	נתיב משותף שהשתנה	2fb2a16fa3ea3b03d9b5847ad221c7213435f5bc	100644	784
+src/actions/phone-number.ts	מימוש נוסף	נתיב משותף שהשתנה	aabf562f7169f94789b8ca132eaeeb42940a34b5	100644	1016
+src/actions/quicklook.ts	מימוש נוסף	זהה למקור	57a7a01ce0fc4d6ac01c5f1198739ec29795c60f	100644	534
+src/actions/repeat-with-each.ts	מימוש נוסף	נתיב משותף שהשתנה	5bf15676567c2ee7a5a61bafcef29dff82c66799	100644	1033
+src/actions/repeat.ts	מימוש נוסף	נתיב משותף שהשתנה	35cd6797a357ccfbd65e6054b96502db48f4d73a	100644	1017
+src/actions/replace-text.ts	מימוש נוסף	זהה למקור	3dcf51e4fa319f6e7af0c2cb7f42b0cc7de7fa05	100644	1156
+src/actions/run-shortcut.ts	מימוש נוסף	זהה למקור	a7b4de7376987021ea42b56cfee336f51718c8b7	100644	877
+src/actions/save-file.ts	מימוש נוסף	נתיב משותף שהשתנה	b04618b3613139423c881f8a60e5303eeb60f7d4	100644	1178
+src/actions/save-to-camera-roll.ts	מימוש נוסף	זהה למקור	d266663c2536db35a1cb6abbd19f5d624a2ce1ca	100644	645
+src/actions/select-photo.ts	מימוש נוסף	זהה למקור	603db783506556e4f6087c8b85bb045869c9c112	100644	604
+src/actions/set-airplane-mode.ts	מימוש נוסף	נתיב משותף שהשתנה	80a96ebe3739deef00fb4b204012f16fc5742eab	100644	379
+src/actions/set-appearance.ts	מימוש נוסף	נתיב משותף שהשתנה	9b11e7518fbb77141c358a9505ce97d03e15a87e	100644	725
+src/actions/set-bluetooth.ts	מימוש נוסף	נתיב משותף שהשתנה	0638d994e83a9fe91e8141877e302754a3a6890c	100644	418
+src/actions/set-brightness.ts	מימוש נוסף	זהה למקור	cab17229d96d9fb06d4823ad5d5c994b99e9a756	100644	691
+src/actions/set-cellulardata.ts	מימוש נוסף	נתיב משותף שהשתנה	ddadf10dc223bfb6a4fefb9e9696996999cff146	100644	398
+src/actions/set-dictionary-value.ts	מימוש נוסף	זהה למקור	a57b7ea59dd9563dcfb4dd8a9ff9006086763f5c	100644	812
+src/actions/set-focus-mode.ts	מימוש נוסף	זהה למקור	7a84e116606fa1974a5e8d5c55ea6d139e5d72cc	100644	1614
+src/actions/set-lower-power-mode.ts	מימוש נוסף	נתיב משותף שהשתנה	980f152d50f90bdde5f65dff8afdfa74cd1751d1	100644	382
+src/actions/set-name.ts	מימוש נוסף	זהה למקור	86564a249c08baac5aba50629290cec6b8512912	100644	877
+src/actions/set-variable.ts	מימוש נוסף	זהה למקור	15b860db0f2490d7ee905a81ef8d7c461a8c43b0	100644	680
+src/actions/set-volume.ts	מימוש נוסף	זהה למקור	b76d8ded04b7322830bb1f054e586804fe08eb02	100644	661
+src/actions/set-wifi.ts	מימוש נוסף	נתיב משותף שהשתנה	c72e8dea88cdb2f2ac49eb7a4fc92c437af0045e	100644	357
+src/actions/show-alert.ts	מימוש נוסף	זהה למקור	b044bb10b7b1a953db16ec265fc8d8621bb0488f	100644	872
+src/actions/show-notification.ts	מימוש נוסף	זהה למקור	60e00f2909649be8737bdc3db598a1299af41aba	100644	981
+src/actions/show-result.ts	מימוש נוסף	זהה למקור	8f82a8c7b383c007db0462396d55b91c243a64ae	100644	495
+src/actions/show-webpage.ts	מסכים ותצוגה	זהה למקור	ec40591fd61e11ee91631ce11a0d48158e02a062	100644	477
+src/actions/split-text.ts	מימוש נוסף	זהה למקור	b2a8477fe5be7e3c9fa0594c312888cd7c7ab90c	100644	894
+src/actions/stop.ts	מימוש נוסף	זהה למקור	a87725de6d3d3b8a3e1d346a902913ee29b51cde	100644	138
+src/actions/text.ts	מימוש נוסף	זהה למקור	9308351654fa7265cdb4a3ee1021af03872366f9	100644	1009
+src/actions/translate.ts	מימוש נוסף	זהה למקור	971da79922fbabdd4202ba340e238163ed3e011a	100644	1573
+src/actions/url-encode.ts	מימוש נוסף	זהה למקור	82f232e971f3978690d748e3823ea956c5e90023	100644	513
+src/actions/url.ts	מימוש נוסף	זהה למקור	0e3135ed8f8db9617e2f4b39f8d1e126f69971cc	100644	943
+src/actions/wait.ts	מימוש נוסף	זהה למקור	ed57e779b1c99dac4aff937e8c99f494c1f60d11	100644	740
+src/colors.ts	מימוש נוסף	זהה למקור	8bab4d5784e33642ad2509b7826079ae0d12e383	100644	203
+src/dictionary-value.ts	מימוש נוסף	ללא התאמה במקור	6fc5210b810db507a89c7156948712da3b98fbe4	100644	3875
+src/element.ts	מימוש נוסף	זהה למקור	960b52d1974469e0ee50d8bfc318c688ade6566b	100644	1052
+src/generic-card.ts	רכיבי ממשק	ללא התאמה במקור	2321820ced56be1c3f9d15d1f790c15e2a0b9124	100644	1893
+src/main.ts	מימוש נוסף	נתיב משותף שהשתנה	3517d6b65341d3e5dcd543a6e0c821c739bd514b	100644	10836
+src/metadata.ts	מימוש נוסף	ללא התאמה במקור	4802802e35937199f02d22c7eb65a3db38968b44	100644	12845
+src/panel-navigation.ts	ניווט ופעולות	ללא התאמה במקור	f3bc30af5363ac49814650701c2ccd2356be9fea	100644	5054
+src/presentation.ts	מסכים ותצוגה	ללא התאמה במקור	e8370982a2fbc573ac70dbe8c5c5ddd3485f7846	100644	599
+src/preview-lifecycle.ts	מימוש נוסף	ללא התאמה במקור	7969e453d72eaf64256ab0e603039bd781af7a97	100644	2385
+src/reference-index.ts	מימוש נוסף	ללא התאמה במקור	09838b927ce80bbf7077f6200c61b7c920ac322f	100644	11207
+src/reference-panel.ts	מסכים ותצוגה	ללא התאמה במקור	c2e84b363eb8cd47c7c885687b24c2ad689ebb45	100644	7012
+src/render.ts	מימוש נוסף	נתיב משותף שהשתנה	c3e3f2f69e6c644e65076186b0e17b18e8468efd	100644	40677
+src/shortcut-icons/LICENSE	אחר	ללא התאמה במקור	40ad24793db5e8b75f1c0be55486ceb49aa6c50f	100644	1258
+src/shortcut-icons/README.md	תיעוד וראיות	ללא התאמה במקור	1ca75c47afc88ceb31225ab187cf40e985b3d381	100644	3584
+src/shortcut-icons/VENDORED.md	תיעוד וראיות	ללא התאמה במקור	6c4febe66116983016525dbc39f53be72c8d6ac7	100644	354
+src/shortcut-icons/demo.html	מימוש נוסף	ללא התאמה במקור	702bb02cc861ae29df1a30d139fceae1a5bc80fe	100644	29165
+src/shortcut-icons/ios12-glyphs.png	משאבים ותרגום	ללא התאמה במקור	341a65dc071ae5d4e142e4f99d826c2e0f8997a0	100644	234602
+src/shortcut-icons/ios13-glyphs.png	משאבים ותרגום	ללא התאמה במקור	75e76b4d59fbcba469b2bf346a8ecb5a53b71cdb	100644	228291
+src/shortcut-icons/ios14-glyphs.png	משאבים ותרגום	ללא התאמה במקור	2049dd87715c1b33448a3229450039edf21d8e16	100644	315170
+src/shortcut-icons/ios15-glyphs.png	משאבים ותרגום	ללא התאמה במקור	cae136778a3fae66e3efdd5a53a8bfdf8b9da66a	100644	394303
+src/shortcut-icons/ios16-glyphs.png	משאבים ותרגום	ללא התאמה במקור	f5a2b80f042ae83e11a2b427313d1a5a3ecb72d1	100644	395333
+src/shortcut-icons/ios17-glyphs.png	משאבים ותרגום	ללא התאמה במקור	65a22d9707c65b4a0482167a0a556e103616c2be	100644	394887
+src/shortcut-icons/ios18-glyphs.png	משאבים ותרגום	ללא התאמה במקור	134fc53276abe7c5e49cb1ca4b6bfb77516c380b	100644	572005
+src/shortcut-icons/ios26-glyphs.png	משאבים ותרגום	ללא התאמה במקור	fe2e7a09e4ef57da7e3f1907a4fd84467d20e113	100644	670876
+src/shortcut-icons/shortcut-icons.css	מימוש נוסף	ללא התאמה במקור	16c2199482b96fb103d7d1500ab496878ac5b68d	100644	39168
+src/shortcut-input.ts	מימוש נוסף	ללא התאמה במקור	97c284a88cf35c110fd83dbf45e9beb9cbe661b6	100644	3256
+src/style.css	רכיבי ממשק	נתיב משותף שהשתנה	7cc8e725dc9393478c8ec2e33ac7330928dba6b3	100644	24089
+src/token-string.ts	מימוש נוסף	ללא התאמה במקור	b0b694b672a259383f144e2921386d1e8ef631a4	100644	4291
+src/value.ts	מימוש נוסף	נתיב משותף שהשתנה	0aceee2038b43c18000cf697baa9b9c3b2875333	100644	13913
+src/variable-flow-panel.ts	מסכים ותצוגה	ללא התאמה במקור	7c37ff697574f1825106fbbfc442024c5d0b9664	100644	8415
+src/variable-flow.ts	מימוש נוסף	ללא התאמה במקור	6456a15af880d1843fc3073eed939dc031e76e09	100644	13071
+test/action-layout.test.ts	בדיקות	ללא התאמה במקור	d1d289dc2a613d07d80a6d0469f7f52b07109011	100644	3657
+test/app-intent-descriptor.test.ts	בדיקות	ללא התאמה במקור	bf974c4b51a35275c8c8db9bdbe0b395d3de4e0c	100644	7886
+test/browser-action-outline.mjs	בדיקות	ללא התאמה במקור	c48d2da9a651b4ee0d8c084fd66062bdb4ed1bf9	100644	19833
+test/browser-action-parameters.mjs	בדיקות	ללא התאמה במקור	14705b2d8b5e5618a9a2e9ffe9a39cb7c0934c12	100644	25925
+test/browser-action-title-text.mjs	בדיקות	ללא התאמה במקור	374f15133d119deece447dd2e29b50f06b27baf8	100644	14988
+test/browser-aggrandizement-types.mjs	בדיקות	ללא התאמה במקור	2b99c02fdb54e3f5bb156d5e2e837c515a212f45	100644	15165
+test/browser-app-intent-descriptor.mjs	בדיקות	ללא התאמה במקור	2ea18db1311237d1ff46d22f7e8620b75bc687de	100644	16134
+test/browser-ask-input-type.mjs	בדיקות	ללא התאמה במקור	e29af03ebd3c6016df359d0acc3b87471de3b9f3	100644	15926
+test/browser-boolean-accessibility.mjs	בדיקות	ללא התאמה במקור	e1641e7b7e2493f5d2fdcec389c09865cf8e7427	100644	10703
+test/browser-builtin-registry.mjs	בדיקות	ללא התאמה במקור	bfb21c138f387c9b59364888e3826ba17e5d8ff2	100644	15834
+test/browser-byte-input.mjs	בדיקות	ללא התאמה במקור	4509c8a4dedbaadec2084680059266c090a5b6c1	100644	20984
+test/browser-catalog-metadata.mjs	בדיקות	ללא התאמה במקור	50a5c8e4d12f1d7e027b7a8103de6267e2c3d34f	100644	15111
+test/browser-coercion-labels.mjs	בדיקות	ללא התאמה במקור	1ca43b97b8b3a18eb641cce7ca56767428f3f521	100644	14855
+test/browser-conditional-between.mjs	בדיקות	ללא התאמה במקור	c808a248ef756a239289775f30a8aef0343b81d2	100644	35700
+test/browser-conditional-zero.mjs	בדיקות	ללא התאמה במקור	e3cccaadda9e723963cacc11797fe2dafb99d977	100644	14000
+test/browser-details-dialog.mjs	בדיקות	ללא התאמה במקור	c59a2c625e5a83c8e6af7936aae145fd7b379701	100644	20189
+test/browser-details-tabs.mjs	בדיקות	ללא התאמה במקור	dd968b48e43772ff8f540cc02cc7d9af9b054eef	100644	20385
+test/browser-dictionary-values.mjs	בדיקות	ללא התאמה במקור	845223146274726bafcd327fbe5703d0f9f799c5	100644	17299
+test/browser-empty-text-catalog.mjs	בדיקות	ללא התאמה במקור	8b764a7e98b24cdfd70c26c966de68b1a5afadbb	100644	13421
+test/browser-generic-values.mjs	בדיקות	ללא התאמה במקור	e5bb5f13325a1baaf3f5499cb63f6ef3653fd207	100644	17648
+test/browser-header-wrap.mjs	בדיקות	ללא התאמה במקור	7a23bb37084901b44ff2815b5a55d082ada5da77	100644	9689
+test/browser-input-labels.mjs	בדיקות	ללא התאמה במקור	64c422a9a94d430adaedd7c478244067d2403017	100644	15147
+test/browser-list-values.mjs	בדיקות	ללא התאמה במקור	0e484c3a1ef7fa4f76c15635b95dd51aac864b56	100644	17312
+test/browser-metadata-registry.mjs	בדיקות	ללא התאמה במקור	83cf6e896ff1b039d87dcc6ff4119d1064de235d	100644	13708
+test/browser-no-input-behavior.mjs	בדיקות	ללא התאמה במקור	d8eb88f93dd31fe4c3b95828ac9efee409f69476	100644	14247
+test/browser-opaque-envelopes.mjs	בדיקות	ללא התאמה במקור	6cc2188b7e97a11286391a5d958cb36bf335c13e	100644	12963
+test/browser-panel-navigation.mjs	בדיקות	ללא התאמה במקור	e03307e19be2500dd5523f974d5063a673fc2467	100644	21498
+test/browser-parameter-label-text.mjs	בדיקות	ללא התאמה במקור	b52c5eb6233895bc26cd40e2a61609912229159b	100644	13982
+test/browser-parameter-labels.mjs	בדיקות	ללא התאמה במקור	37f12194140d63d54f6c6866be6e2e3aaf23afe1	100644	13172
+test/browser-preview-lifecycle.mjs	בדיקות	ללא התאמה במקור	3396871494424a473614da08e1cc609fb4defeab	100644	19455
+test/browser-preview-regression.mjs	בדיקות	ללא התאמה במקור	5feaef492141b6c87bee70f98f88c66b4756318d	100644	9822
+test/browser-reference-connections.mjs	בדיקות	ללא התאמה במקור	88a0cb6a778f1b15d15f450bd1871bea06b920cf	100644	14940
+test/browser-reference-inventory.mjs	בדיקות	ללא התאמה במקור	71b03d66109ca592ab8bb93d9a04d24486f83378	100644	23419
+test/browser-reference-names.mjs	בדיקות	ללא התאמה במקור	e33e41cfe18b1288cbeb2a0df20343cb9ab8d397	100644	12666
+test/browser-reference-navigation.mjs	בדיקות	ללא התאמה במקור	c2b45ebfc67004370cae01d8ebfbf3961471a33c	100644	16669
+test/browser-setup-questions.mjs	בדיקות	ללא התאמה במקור	913bbf17691967ccc50b5de1af9efdae56e2a4fe	100644	18252
+test/browser-title-label-wrap.mjs	בדיקות	ללא התאמה במקור	cf2335ba2365a2d26422fd49198b313d01f5ce80	100644	10620
+test/browser-url-load-order.mjs	בדיקות	ללא התאמה במקור	88240647f9e9d9540f3cbc3d42f6d4bacd078f2b	100644	13551
+test/browser-uuid-lookup.mjs	בדיקות	ללא התאמה במקור	0ce75491614fc3f51a832c2077276cb4d03213e6	100644	13188
+test/browser-v2-carriers.mjs	בדיקות	ללא התאמה במקור	1777df9037c6f94f492ec339a047f2370e3ba0dc	100644	10227
+test/browser-variable-flow.mjs	בדיקות	ללא התאמה במקור	a29814cb9cbb22a6af8fa71c0d1a4ca8933e2acd	100644	23330
+test/browser-variables-panel.mjs	בדיקות	ללא התאמה במקור	6339d40309411d57089d01c6f643e660bc95ab64	100644	14716
+test/catalog-metadata.test.ts	בדיקות	ללא התאמה במקור	fee6478b2f81018707e474479e2b59a23b4509db	100644	8065
+test/fixtures/byte-input.binary.plist	בדיקות	ללא התאמה במקור	ac13562f310206860ce79fc0d58db88be6a41c55	100644	629
+test/fixtures/byte-input.xml.plist	בדיקות	ללא התאמה במקור	773dcb31b2785304e7560c0b1bc93003bde91d7c	100644	1299
+test/fixtures/catalog-empty-values-20261206/freeform.shortcut	בדיקות	ללא התאמה במקור	6e544d374e6f1152d95ca99dd19863413319b769	100644	15187
+test/fixtures/catalog-empty-values-20261206/manifest.json	בדיקות	ללא התאמה במקור	5dc566182ef976c7a914fadfb6c51a06dc5d2c9c	100644	34668
+test/fixtures/catalog-empty-values-20261206/preview.shortcut	בדיקות	ללא התאמה במקור	42555c71c137e58c41595199d5ab9fd09764b278	100644	16032
+test/fixtures/catalog-empty-values-20261206/shortcuts.shortcut	בדיקות	ללא התאמה במקור	c527f91e65b18b893d97df962821771b6319edb1	100644	8075
+test/fixtures/cherri-catalog-674-20261206/catalog.original.json	בדיקות	ללא התאמה במקור	d6d13c61f9b978fa827555a5e5643fc9634a37eb	100644	396365
+test/fixtures/cherri-catalog-674-20261206/manifest.json	בדיקות	ללא התאמה במקור	20451d2ea660065d2c50b4b86e41aeb327d0140c	100644	806
+test/fixtures/current-v2-carriers.cherri	בדיקות	ללא התאמה במקור	f309749c302ed56ba52d6e42d1a8c89332a4b4e3	100644	160
+test/fixtures/current-v2-carriers.json	בדיקות	ללא התאמה במקור	9b7eaa58a3ef979253f6cf85fc4e31501239dc0e	100644	507
+test/fixtures/current-v2-carriers.shortcut	בדיקות	ללא התאמה במקור	8c92ff9bf3ea0ddc80566baf552e94616a5420cd	100644	7438
+test/generic-card.test.ts	בדיקות	ללא התאמה במקור	6215bc74f78fbf495bc212d6a651ac27d2014757	100644	4115
+test/helpers/browser-test-host.mjs	בדיקות	ללא התאמה במקור	0732726b1a0396d0bf41faf1e0be543b1e344e6d	100644	638
+test/metadata.test.ts	בדיקות	ללא התאמה במקור	5a815c2192f36db168487d0766c0b64eb6d8935f	100644	2073
+test/presentation.test.ts	בדיקות	ללא התאמה במקור	64ddf9a650468e82a13108b25985e935110e63b1	100644	1578
+test/token-string.test.ts	בדיקות	ללא התאמה במקור	db5ec1b48ce06845c20c035a76702316e9ed9dd1	100644	4846
+tsconfig.json	אחר	נתיב משותף שהשתנה	0f505f8317b6d361e3406dca281eaa1d87bec150	100644	602
+vite.config.ts	מימוש נוסף	נתיב משותף שהשתנה	6c386775463439da155daafe756d169db30cba90	100644	1497
+yarn.lock	בנייה וכלים	נתיב משותף שהשתנה	f988e455e569d2135fbc186432561dd0cc4d9930	100644	44917

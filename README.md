@@ -346,3 +346,6 @@ The retained full674 catalog and three original workflow fixtures support new
 focused consumer controls in `test/catalog-metadata.test.ts` and
 `test/browser-catalog-metadata.mjs`. These are presentation checks; they do not
 establish Apple device, App Intent enum or Inspector AX acceptance.
+
+
+[מפת הקוד · Project code atlas](CODE_ATLAS.md)
