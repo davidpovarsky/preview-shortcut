@@ -23,7 +23,7 @@ const result={schema:'preview-lifecycle-browser/1',startedUTC:new Date().toISOSt
     testSHA256:sha(readFileSync(fileURLToPath(import.meta.url))),inputsBefore:hashes(),cases:[],pageErrors:[],requests:[],status:'INCOMPLETE'};
 const pending=new Map(),arrivals=new Map();
 const cacheDir=await mkdtemp(resolve(tmpdir(),'preview-lifecycle-'));
-const server=await createServer({root,cacheDir,configFile:false,logLevel:'error',resolve:{alias:{'~':resolve(root,'src')}},
+const server=await createServer({root,cacheDir,optimizeDeps:{entries:['src/main.ts']},configFile:false,logLevel:'error',resolve:{alias:{'~':resolve(root,'src')}},
     plugins:[{name:'lifecycle-http',configureServer(server){server.middlewares.use((req,res,next)=>{
         if(req.url==='/__lifecycle_host'){
             res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});

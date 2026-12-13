@@ -284,7 +284,12 @@ export class ShortcutPreview {
                 renderDetails(this.data, references)
                 const tabbar = container.querySelector<HTMLElement>(':scope > .sp-modal .tabbar');
                 const toolbar = this.framework7.toolbar as {init?: (element: HTMLElement) => void} | undefined;
-                if (tabbar) toolbar?.init?.(tabbar);
+                // Framework7 schedules highlight writes on the next frame. Initialize
+                // only when Details becomes visible, never during a pending file read.
+                if (tabbar && toolbar?.init) {
+                    container.querySelector(':scope > .sp-open-details')?.addEventListener('click',
+                        () => toolbar.init?.(tabbar), {once: true});
+                }
             }
 
             if (this.header) {
