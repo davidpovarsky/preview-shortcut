@@ -19,6 +19,7 @@ import {renderReferenceInventory} from "~/reference-panel";
 import {renderActionOutline} from "~/action-outline";
 import {renderActionParameters} from "~/action-parameters";
 import {renderVariableFlow} from "~/variable-flow-panel";
+import {registerPreviewPanel, togglePreviewPanel} from "~/panel-navigation";
 
 export let container: HTMLElement;
 export let containers: HTMLElement[] = [];
@@ -523,29 +524,11 @@ export function renderInputs(shortcut: ShortcutData) {
 }
 
 function toggleModal(event: Event) {
-    const trigger = event.currentTarget;
-    if (!(trigger instanceof HTMLElement)) return;
-    const owner = trigger.closest('.sp-container');
-    if (!owner?.isConnected) return;
-    const modal = owner.querySelector<HTMLElement>(':scope > .sp-modal');
-    const opener = owner.querySelector<HTMLButtonElement>(':scope > .sp-open-details');
-    const closer = modal?.querySelector<HTMLButtonElement>('.sp-close-details');
-    if (!modal || !opener || !closer) return;
-    const expanded = getComputedStyle(modal).display === 'none';
-    modal.style.display = expanded ? 'flex' : 'none';
-    opener.setAttribute('aria-expanded', String(expanded));
-    (expanded ? closer : opener).focus({preventScroll: true});
+    togglePreviewPanel(event, "details");
 }
 
 function toggleVariables(event: Event) {
-    const trigger = event.currentTarget;
-    if (!(trigger instanceof HTMLElement)) return;
-    const modal = trigger.parentElement?.querySelector<HTMLElement>('.sp-variables-container');
-    if (modal) {
-        const expanded = getComputedStyle(modal).display === 'none';
-        modal.style.display = expanded ? 'flex' : 'none';
-        trigger.setAttribute('aria-expanded', String(expanded));
-    }
+    togglePreviewPanel(event, "variables");
 }
 
 export function createReferenceInventory(actionData: Array<ActionData>): ReferenceInventory {
@@ -575,8 +558,7 @@ export function renderVariables(actionData: Array<ActionData>, inventory = creat
         }
     }
 
-    container.prepend(
-        renderElement('div', {},
+    const controls = renderElement('div', {},
             renderElement('button', {
                     type: 'button',
                     className: 'link text-color-blue sp-show-variables',
@@ -586,9 +568,19 @@ export function renderVariables(actionData: Array<ActionData>, inventory = creat
                     title: 'Variables',
                 },
                 renderInlineIcon('f_cursive'),
-            ), renderElement('div', {className: 'sp-variables-container'}, ...variables, renderVariableFlow(actionData, inventory, layoutActions(actionData, actions)), renderReferenceInventory(inventory, contentItemTypes))
-        )
-    )
+            ), renderElement('div', {className: 'sp-variables-container', role: 'dialog', ariaLabel: 'Shortcut Variables'},
+                renderElement('div', {className: 'sp-panel-controls'},
+                    renderElement('button', {
+                        type: 'button', className: 'link text-color-blue sp-close-variables',
+                        onclick: toggleVariables, ariaLabel: 'Close Shortcut Variables', title: 'Close Shortcut Variables',
+                    }, renderInlineIcon('xmark')),
+                ),
+                ...variables, renderVariableFlow(actionData, inventory, layoutActions(actionData, actions)), renderReferenceInventory(inventory, contentItemTypes))
+    );
+    container.prepend(controls);
+    registerPreviewPanel(container, controls.querySelector<HTMLElement>('.sp-variables-container')!,
+        controls.querySelector<HTMLButtonElement>('.sp-show-variables')!,
+        controls.querySelector<HTMLButtonElement>('.sp-close-variables')!, "variables");
 }
 
 export function renderDetails(shortcut: ShortcutData, inventory = createReferenceInventory(shortcut.WFWorkflowActions ?? [])): void {
@@ -608,13 +600,6 @@ export function renderDetails(shortcut: ShortcutData, inventory = createReferenc
             className: 'sp-modal',
             role: 'dialog',
             ariaLabel: 'Shortcut Details',
-            onkeydown: (event: KeyboardEvent) => {
-                if (event.key === 'Escape' && !event.defaultPrevented) {
-                    event.preventDefault();
-                    event.stopPropagation();
-                    toggleModal(event);
-                }
-            },
         },
         renderClass('sp-modal-content',
             renderElement('div', {style: 'margin:1rem'},
@@ -664,6 +649,9 @@ export function renderDetails(shortcut: ShortcutData, inventory = createReferenc
         },
         renderInlineIcon('info_circle'),
     ));
+    registerPreviewPanel(container, container.querySelector<HTMLElement>(':scope > .sp-modal')!,
+        container.querySelector<HTMLButtonElement>(':scope > .sp-open-details')!,
+        container.querySelector<HTMLButtonElement>(':scope > .sp-modal .sp-close-details')!, "details");
 }
 
 function renderDetailsTab(shortcut: ShortcutData): HTMLElement[] {

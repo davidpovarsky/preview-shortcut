@@ -1,4 +1,5 @@
 import {renderElement} from "~/element";
+import {closePanelForNavigation} from "~/panel-navigation";
 import {referenceTypeLabel} from "~/reference-index";
 import type {ReferenceInventory, ReferenceOccurrence} from "~/reference-index";
 
@@ -10,18 +11,7 @@ export function navigateOccurrence(event: MouseEvent, actionIndex: number) {
     const candidates = [...root.querySelectorAll<HTMLElement>(".card[data-action-index]")].filter(card =>
         card.closest(".sp-container") === root && card.dataset.actionIndex === String(actionIndex));
     if (candidates.length !== 1) return;
-    const dialog = trigger.closest<HTMLElement>(".sp-modal");
-    const ownControl = (selector: string) => [...root.querySelectorAll<HTMLElement>(selector)].find(control =>
-        control.closest(".sp-container") === root);
-    if (dialog?.closest(".sp-container") === root) {
-        dialog.style.display = "none";
-        ownControl(".sp-open-details")?.setAttribute("aria-expanded", "false");
-    }
-    const variables = trigger.closest<HTMLElement>(".sp-variables-container");
-    if (variables?.closest(".sp-container") === root) {
-        variables.style.display = "none";
-        ownControl(".sp-show-variables")?.setAttribute("aria-expanded", "false");
-    }
+    closePanelForNavigation(trigger);
     const target = candidates[0];
     if (!target.hasAttribute("tabindex")) target.tabIndex = -1;
     target.focus({preventScroll: true});
