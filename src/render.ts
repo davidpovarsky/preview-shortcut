@@ -2,7 +2,7 @@ import {dev} from "~/main";
 import type {ActionData, ShortcutData} from "~/main";
 import {actions, actionText, missingFormalDefinition} from "~/actions";
 import type {ActionDefinition} from "~/actions";
-import {hasExternalMetadata, metadataFor} from "~/metadata";
+import {hasExternalMetadata, metadataFor, isRegisteredAppIntentDescriptor} from "~/metadata";
 import {genericParameterEntries, resolveCardSource} from "~/generic-card";
 import {renderInlineRef, renderUnstyledValue, renderValue} from "~/value";
 import type {DictionaryItem} from "~/actions/dictionary";
@@ -201,7 +201,7 @@ function renderAction(identifier: string, action: ActionData, diagnostics: Prese
     const header = actionData ? renderActionHeader(actionData) : renderHeader(renderActionIcon('gear', 'white', 'darkgray'), identifier);
     auto.appendChild(header);
     if (action.WFWorkflowActionParameters) {
-        auto.appendChild(renderParameters(actionData, action.WFWorkflowActionParameters));
+        auto.appendChild(renderParameters(actionData, action.WFWorkflowActionParameters, action.WFWorkflowActionIdentifier));
     }
     card.appendChild(renderCardContent(auto));
 
@@ -402,7 +402,7 @@ export function renderListItem(image?: HTMLElement | string | null, title?: HTML
 }
 
 // Implementation-only keys are centralized in generic-card.ts.
-export function renderParameters(actionData: ActionDefinition | null, parameters: ActionParameters): HTMLElement {
+export function renderParameters(actionData: ActionDefinition | null, parameters: ActionParameters, identifier?: string): HTMLElement {
     const li = document.createElement('li');
     const ul = document.createElement('ul');
     for (const entry of genericParameterEntries(parameters as Record<string, unknown>, actionData?.params)) {
@@ -415,7 +415,22 @@ export function renderParameters(actionData: ActionDefinition | null, parameters
             label.textContent = entry.label;
         }
         // @ts-ignore
-        ul.appendChild(renderListItem(null, label, renderValue(entry.value, entry.key)));
+        const row = renderListItem(null, label, renderValue(entry.value, entry.key));
+        if (entry.key === 'AppIntentDescriptor' && identifier &&
+            isRegisteredAppIntentDescriptor(identifier, entry.value)) {
+            // Keep the original value node intact. A browser-native disclosure
+            // provides keyboard access without changing the full Details model.
+            const details = renderElement('details', {className: 'sp-app-intent-disclosure'},
+                renderElement('summary', {
+                    textContent: 'Action details', dir: 'auto',
+                    style: 'padding:12px 16px;text-align:start;cursor:pointer',
+                }),
+                renderElement('ul', {}, row),
+            );
+            ul.appendChild(renderElement('li', {}, details));
+        } else {
+            ul.appendChild(row);
+        }
     }
     li.appendChild(ul);
 
