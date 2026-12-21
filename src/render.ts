@@ -690,40 +690,86 @@ export function renderBlockHeader(header: string): HTMLElement {
 }
 
 function renderSetupTab(shortcut: ShortcutData): HTMLElement[] {
-    let questions: HTMLElement[] = [];
-    if (shortcut.WFWorkflowActions && shortcut.WFWorkflowImportQuestions) {
-        for (let question of shortcut.WFWorkflowImportQuestions) {
-            const shortcutAction = shortcut.WFWorkflowActions[question.ActionIndex]
-            if (shortcutAction) {
-                const identifier = shortcutAction.WFWorkflowActionIdentifier.replace('is.workflow.actions.', '');
-                const action = actions[identifier]
+    const questions: HTMLElement[] = [];
+    const source: unknown = shortcut.WFWorkflowImportQuestions;
+    const workflowActions = Array.isArray(shortcut.WFWorkflowActions) ? shortcut.WFWorkflowActions : [];
+    const rawQuestion = (value: unknown, message: string, index?: number): HTMLElement => {
+        const row = renderListItem(null, renderElement('div', {style: 'text-align: left'},
+            renderElement('div', {className: 'item-title-row'},
+                renderElement('div', {className: 'item-title'},
+                    renderElement('strong', {textContent: index === undefined ? 'Import questions' : `Import question ${index + 1}`}),
+                ),
+            ),
+            renderElement('div', {className: 'sp-presentation-diagnostic', role: 'note', textContent: message}),
+            renderScrollableContent(renderElement('pre', {
+                className: 'sp-raw-value',
+                textContent: JSON.stringify(value, null, 2) ?? String(value),
+            })),
+        ));
+        // This is the actual import-question array position, not an inferred
+        // action identity or compiler source mapping.
+        if (index !== undefined) row.setAttribute('data-import-question-index', String(index));
+        return row;
+    };
 
-                questions.push(renderListItem(
-                    renderActionIcon(action.icon ?? 'gear', action.color ?? 'white', action.background ?? Colors.Gray),
+    if (source !== undefined && !Array.isArray(source)) {
+        questions.push(rawQuestion(source, 'The original import-question data is shown because it is not a question list.'));
+    } else if (Array.isArray(source)) {
+        for (let index = 0; index < source.length; index++) {
+            const question = source[index];
+            const fields = ['ActionIndex', 'Category', 'DefaultValue', 'ParameterKey', 'Text'];
+            if (!question || typeof question !== 'object' || Array.isArray(question) ||
+                Object.keys(question).some(key => !fields.includes(key)) ||
+                !Object.prototype.hasOwnProperty.call(question, 'Text') ||
+                !Object.prototype.hasOwnProperty.call(question, 'DefaultValue') ||
+                (question.Category !== undefined && typeof question.Category !== 'string') ||
+                (question.ParameterKey !== undefined && typeof question.ParameterKey !== 'string')) {
+                questions.push(rawQuestion(question, 'The original question is shown because its fields could not be verified.', index));
+                continue;
+            }
+            const target = question.ActionIndex;
+            const shortcutAction = typeof target === 'number' && Number.isInteger(target) && target >= 0 && target < workflowActions.length
+                ? workflowActions[target] : undefined;
+            if (!shortcutAction || typeof shortcutAction.WFWorkflowActionIdentifier !== 'string') {
+                questions.push(rawQuestion(question, 'The original question is shown because its action could not be found.', index));
+                continue;
+            }
+
+            try {
+                const rawIdentifier = shortcutAction.WFWorkflowActionIdentifier;
+                const identifier = rawIdentifier.replace(/^is\.workflow\.actions\./, '');
+                const cardSource = resolveCardSource(
+                    Object.prototype.hasOwnProperty.call(actions, identifier),
+                    hasExternalMetadata(rawIdentifier) || hasExternalMetadata(identifier),
+                );
+                const action = cardSource === 'definition' ? actions[identifier] : cardSource === 'metadata'
+                    ? metadataFor(rawIdentifier) ?? metadataFor(identifier) : null;
+                const row = renderListItem(
+                    renderActionIcon(action?.icon ?? 'gear', action?.color ?? 'white', action?.background ?? Colors.Gray),
                     renderElement('div', {style: 'text-align: left'},
                         renderElement('div', {className: 'item-title-row'},
-                            renderElement('div', {
-                                className: 'item-title',
-                                innerHTML: `<strong>${action.title}</strong>`
-                            })
+                            renderElement('div', {className: 'item-title'},
+                                renderElement('strong', {textContent: action?.title ?? identifier}),
+                            ),
                         ),
                         actionText('Question:'),
-                        renderScrollableContent(
-                            renderUnstyledValue(question.Text, 'Question')
-                        ),
+                        renderScrollableContent(renderUnstyledValue(question.Text, 'Question')),
                         actionText('Default Answer:'),
-                        renderScrollableContent(
-                            renderUnstyledValue(question.DefaultValue, 'Default Value')
-                        )
-                    )
-                ))
+                        renderScrollableContent(renderUnstyledValue(question.DefaultValue, 'Default Value')),
+                    ),
+                );
+                row.setAttribute('data-import-question-index', String(index));
+                questions.push(row);
+            } catch {
+                // An unsupported rich value must not discard this question,
+                // its neighbours, or the rest of the shortcut.
+                questions.push(rawQuestion(question, 'The original question is shown because its value preview could not be displayed.', index));
             }
         }
-        if (!shortcut.WFWorkflowImportQuestions.length) {
+        if (!source.length) {
             questions.push(renderListItem(null,
-                // @ts-ignore
-                renderElement('div', {}, renderText('No import questions')),
-            ))
+                renderElement('div', {textContent: 'No import questions'}),
+            ));
         }
     }
 
