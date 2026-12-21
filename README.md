@@ -188,6 +188,51 @@ Clicking on the info circle will pop a modal containing Details and Setup tabs s
 
 <img width="479" alt="Screenshot 2025-05-04 at 19 19 22" src="https://github.com/user-attachments/assets/9e1ed15f-74a8-45aa-a65a-bd39fef59dba" />
 
+### Inspect every stored action parameter
+
+Open **Details**, find an action in the action outline and choose **Parameters**.
+The explorer keeps the original action index, action identifier and control-group
+context. It shows stored parameter keys even when the compact action card only
+renders a selected subset. The original key and escaped JSON Pointer path remain
+visible alongside an available catalog label.
+
+Expand objects and lists to inspect their actual stored fields. Empty text,
+`false`, `0`, negative zero, `null`, absent fields and empty collections remain
+distinct. Genuine date and binary values have explicit types; binary views show
+only their own byte offset and length. Unknown serialization envelopes remain
+inspectable as stored fields, with their declared serializer name shown without
+inventing a decoded value.
+
+The action's dynamic references reuse the shared reference inventory. A unique
+producer can be reached with its keyboard-accessible navigation control;
+conflicting or unresolved identities stay explicit. **Go to original action**
+returns to the exact source-index card in this preview. **Back to action list**
+returns focus to the selected action, or to the outline search if that row is
+filtered out. Selecting another action or reopening Details preserves the
+selected action's collection expansion state until the preview is rendered again.
+
+Keys, labels and values are rendered as text. Hebrew, other right-to-left labels,
+quotes and unusual Unicode keys keep their original spelling; paths are displayed
+left to right. The explorer does not edit the document or reconstruct source.
+Its displayed types describe the stored values, not values observed at runtime.
+
+Large or in-memory documents have explicit display limits:
+
+| Content | Display behavior |
+| --- | --- |
+| Collection fields | 100 fields per page; at most 2,000 displayed fields per action. |
+| Nested collections | At most 32 levels; an explicit note marks deeper data. |
+| Text | 4,096 UTF-16 code units per page, up to a 65,536-unit boundary; the final prefix may be one unit shorter to keep a surrogate pair intact. |
+| Binary data | 64 bytes per page, up to 4,096 bytes. |
+| Cycles | The original ancestor path is shown; the cycle is not expanded. Repeated non-cyclic objects remain independently inspectable. |
+| Accessors and unsupported in-memory values | A diagnostic is shown without evaluating an accessor or calling a function. |
+
+The displayed count and limit notes identify data that has not been displayed;
+the original input is retained. With multiple previews on one host page, give each
+host its own positioning context (for example, `position: relative`) for the
+existing absolute-positioned Details/Variables controls, and close one Details
+dialog before opening another.
+
 ### Dark Mode Support
 
 <img width="449" alt="Dark Mode" src="https://github.com/electrikmilk/preview-shortcut/assets/4368524/9cac0dc7-945c-4ada-804e-5c3e447f0fc3" />

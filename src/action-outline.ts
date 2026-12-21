@@ -71,7 +71,7 @@ function outlineActions(workflow: readonly ActionData[], inventory: ReferenceInv
 }
 
 /** Read-only navigation of the original actions, scoped to one Details dialog. */
-export function renderActionOutline(workflow: readonly ActionData[], inventory: ReferenceInventory): HTMLElement {
+export function renderActionOutline(workflow: readonly ActionData[], inventory: ReferenceInventory, inspect?: (index: number) => void): HTMLElement {
     const entries = outlineActions(workflow, inventory);
     const root = renderElement("section", {className: "sp-action-outline", ariaLabel: "Actions and groups"});
     root.appendChild(renderElement("h3", {textContent: "Actions and groups"}));
@@ -94,6 +94,7 @@ export function renderActionOutline(workflow: readonly ActionData[], inventory: 
     const rowByIndex: HTMLElement[] = [];
     const sourceByIndex: HTMLButtonElement[] = [];
     const toggleByIndex = new Map<number, HTMLButtonElement>();
+    const inspectByIndex = new Map<number, HTMLButtonElement>();
     for (const entry of entries) {
         const row = renderElement("li", {className: "sp-outline-row", value: entry.index + 1,
             "data-outline-index": String(entry.index), "data-outline-role": entry.placement.role,
@@ -134,6 +135,18 @@ export function renderActionOutline(workflow: readonly ActionData[], inventory: 
             row.appendChild(renderElement("span", {className: "sp-outline-toggle-space", ariaHidden: "true"}));
         }
         row.appendChild(source);
+        if (inspect) {
+            const parameters = renderElement("button", {type: "button", className: "sp-outline-inspect",
+                "data-outline-inspect": String(entry.index), textContent: "Parameters", ariaPressed: "false",
+                ariaLabel: "Inspect parameters of action " + (entry.index + 1) + ": " + entry.title,
+                onclick: () => {
+                    for (const [index, button] of inspectByIndex) button.setAttribute("aria-pressed", String(index === entry.index));
+                    inspect(entry.index);
+                },
+            }) as HTMLButtonElement;
+            inspectByIndex.set(entry.index, parameters);
+            row.appendChild(parameters);
+        }
         if (entry.warnings.length) {
             row.appendChild(renderElement("div", {className: "sp-outline-warning", role: "note", dir: "auto",
                 textContent: "Needs review: " + entry.warnings.join(" ")}));

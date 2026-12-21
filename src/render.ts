@@ -17,6 +17,7 @@ import {referenceInventory} from "~/reference-index";
 import type {ReferenceInventory} from "~/reference-index";
 import {renderReferenceInventory} from "~/reference-panel";
 import {renderActionOutline} from "~/action-outline";
+import {renderActionParameters} from "~/action-parameters";
 
 export let container: HTMLElement;
 export let containers: HTMLElement[] = [];
@@ -590,6 +591,7 @@ export function renderVariables(actionData: Array<ActionData>, inventory = creat
 }
 
 export function renderDetails(shortcut: ShortcutData, inventory = createReferenceInventory(shortcut.WFWorkflowActions ?? [])): void {
+    const parameters = renderActionParameters(shortcut.WFWorkflowActions ?? [], inventory, contentItemTypes);
     // Framework7 resolves tab links in the whole document. Keep each dialog's
     // targets unique, retaining the original IDs whenever they are available.
     let tabSuffix = '';
@@ -641,7 +643,7 @@ export function renderDetails(shortcut: ShortcutData, inventory = createReferenc
                 renderElement('div', {
                     className: 'tab tab-active',
                     id: detailsTabID
-                }, ...renderDetailsTab(shortcut), renderActionOutline(shortcut.WFWorkflowActions ?? [], inventory), renderReferenceInventory(inventory, contentItemTypes)),
+                }, ...renderDetailsTab(shortcut), renderActionOutline(shortcut.WFWorkflowActions ?? [], inventory, parameters.select), parameters.element, renderReferenceInventory(inventory, contentItemTypes)),
                 renderElement('div', {
                     className: 'tab',
                     id: setupTabID,
