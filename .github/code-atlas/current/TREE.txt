@@ -1,0 +1,20 @@
+# preview-shortcut · supplementary/preview-aggrandizement-types-67096aab · d5694a841b · 133 tracked paths (synced 2026-12-21)
+
+.github/  (3)
+  .github/workflows/  (2)
+.gitignore
+AGENTS.md
+CLAUDE.md
+EVIDENCE_ARCHIVE.md
+LICENSE
+README.md
+package.json
+presentation/  (2)
+scripts/  (1)
+src/  (101)
+  src/actions/  (74)
+  src/shortcut-icons/  (13)
+test/  (16)
+tsconfig.json
+vite.config.ts
+yarn.lock
