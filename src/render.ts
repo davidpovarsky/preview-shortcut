@@ -16,6 +16,7 @@ import {isReferenceEnvelope, tokenStringSegments} from "~/token-string";
 import {referenceInventory} from "~/reference-index";
 import type {ReferenceInventory} from "~/reference-index";
 import {renderReferenceInventory} from "~/reference-panel";
+import {renderActionOutline} from "~/action-outline";
 
 export let container: HTMLElement;
 export let containers: HTMLElement[] = [];
@@ -640,7 +641,7 @@ export function renderDetails(shortcut: ShortcutData, inventory = createReferenc
                 renderElement('div', {
                     className: 'tab tab-active',
                     id: detailsTabID
-                }, ...renderDetailsTab(shortcut), renderReferenceInventory(inventory, contentItemTypes)),
+                }, ...renderDetailsTab(shortcut), renderActionOutline(shortcut.WFWorkflowActions ?? [], inventory), renderReferenceInventory(inventory, contentItemTypes)),
                 renderElement('div', {
                     className: 'tab',
                     id: setupTabID,

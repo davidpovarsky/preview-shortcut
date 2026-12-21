@@ -670,3 +670,142 @@
 .sp-reference-operation { font-size: 0.85rem; margin-inline-end: 0.35rem; }
 .sp-reference-path { display: block; font-size: 0.75rem; overflow-wrap: anywhere; white-space: normal; }
 .sp-reference-context { margin-block-start: 0.25rem; font-size: 0.8rem; }
+
+
+/* Read-only action navigation in Shortcut Details. */
+.sp-action-outline {
+    margin: 1rem;
+    min-width: 0;
+    max-width: calc(100% - 2rem);
+}
+.sp-action-outline .sp-outline-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem;
+    align-items: flex-end;
+}
+.sp-action-outline .sp-outline-label {
+    display: flex;
+    flex: 1 1 14rem;
+    flex-direction: column;
+    gap: .3rem;
+    min-width: 0;
+}
+.sp-action-outline .sp-outline-search {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    padding: .55rem;
+    border: 1px solid currentColor;
+    border-radius: .4rem;
+    color: inherit;
+    background: transparent;
+    font: inherit;
+}
+.sp-action-outline .sp-outline-group-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem;
+}
+.sp-action-outline .sp-outline-group-controls button,
+.sp-action-outline .sp-outline-toggle {
+    min-height: 2.75rem;
+    padding: .4rem;
+    color: inherit;
+    background: transparent;
+    border: 1px solid currentColor;
+    border-radius: .35rem;
+    font: inherit;
+}
+.sp-action-outline button:disabled {
+    opacity: .5;
+}
+.sp-action-outline .sp-outline-help,
+.sp-action-outline .sp-outline-status {
+    overflow-wrap: anywhere;
+    font-size: .85rem;
+}
+.sp-action-outline .sp-outline-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    max-height: 55vh;
+    max-height: 55dvh;
+    overflow: auto;
+    overscroll-behavior: contain;
+}
+.sp-action-outline .sp-outline-row {
+    display: grid;
+    grid-template-columns: 2rem minmax(0, 1fr);
+    align-items: start;
+    gap: .25rem;
+    box-sizing: border-box;
+    min-width: 0;
+    padding-block: .25rem;
+    padding-inline-start: calc(var(--sp-outline-depth, 0) * .55rem);
+    border-block-end: 1px solid rgba(128, 128, 128, .25);
+}
+.sp-action-outline .sp-outline-row[hidden] {
+    display: none;
+}
+.sp-action-outline .sp-outline-toggle,
+.sp-action-outline .sp-outline-toggle-space {
+    box-sizing: border-box;
+    width: 2rem;
+}
+.sp-action-outline .sp-outline-source {
+    display: flex;
+    gap: .4rem;
+    align-items: flex-start;
+    box-sizing: border-box;
+    min-width: 0;
+    width: 100%;
+    min-height: 2.75rem;
+    padding: .35rem;
+    color: inherit;
+    background: transparent;
+    border: 0;
+    border-radius: .35rem;
+    text-align: start;
+    font: inherit;
+    cursor: pointer;
+}
+.sp-action-outline .sp-outline-number {
+    flex: 0 0 auto;
+    font-variant-numeric: tabular-nums;
+}
+.sp-action-outline .sp-outline-icon {
+    flex: 0 0 1.1rem;
+    width: 1.1rem;
+    overflow: hidden;
+    font-size: 1rem;
+}
+.sp-action-outline .sp-outline-names,
+.sp-action-outline .sp-outline-title,
+.sp-action-outline .sp-outline-output,
+.sp-action-outline .sp-outline-identifier {
+    display: block;
+    min-width: 0;
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+.sp-action-outline .sp-outline-output,
+.sp-action-outline .sp-outline-identifier {
+    font-size: .8rem;
+}
+.sp-action-outline .sp-outline-context-only .sp-outline-title::after {
+    content: " · context";
+    font-size: .75rem;
+}
+.sp-action-outline .sp-outline-warning {
+    grid-column: 2;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    font-size: .85rem;
+}
+.sp-action-outline button:focus-visible,
+.sp-action-outline input:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 1px;
+}

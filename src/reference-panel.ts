@@ -2,7 +2,7 @@ import {renderElement} from "~/element";
 import {referenceTypeLabel} from "~/reference-index";
 import type {ReferenceInventory, ReferenceOccurrence} from "~/reference-index";
 
-function navigateOccurrence(event: MouseEvent, actionIndex: number) {
+export function navigateOccurrence(event: MouseEvent, actionIndex: number) {
     const trigger = event.currentTarget;
     if (!(trigger instanceof HTMLElement)) return;
     const root = trigger.closest<HTMLElement>(".sp-container");
