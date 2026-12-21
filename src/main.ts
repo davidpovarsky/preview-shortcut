@@ -16,6 +16,7 @@ import {
 } from "~/render";
 
 import {decodeShortcutInput} from "~/shortcut-input";
+import {PreviewMount, resolvePreviewTarget} from "~/preview-lifecycle";
 import type {ShortcutInput} from "~/shortcut-input";
 export type {ShortcutInput} from "~/shortcut-input";
 
@@ -43,8 +44,6 @@ declare global {
 
 window.registerPreviewActionMetadata = registerActionMetadata;
 window.clearPreviewActionMetadata = clearActionMetadata;
-
-let preview: HTMLDivElement | null;
 
 export const dev = import.meta.env.DEV ?? false;
 
@@ -141,6 +140,7 @@ export class ShortcutPreview {
     variables: boolean
     framework7: Framework7
     private loadRevision = 0;
+    private mount: PreviewMount;
 
     constructor(options: Partial<PreviewOptions>) {
         if (dev) {
@@ -153,45 +153,71 @@ export class ShortcutPreview {
         this.header = options.header ?? true;
         this.meta = options.meta ?? true;
         this.variables = options.variables ?? false;
-        this.framework7 = options.framework7 ?? new Framework7({
-            theme: 'ios',
-        });
 
+        // A malformed new document must not revoke a valid existing owner.
+        const input = options.data;
+        const initial = input !== undefined && input !== null ? decodeShortcutInput(input) : undefined;
+        if (initial === undefined && !this.url) {
+            throw new Error('[preview-shortcut] Missing `data` or `url` option.');
+        }
+        const target = resolvePreviewTarget(this.selector);
+        // Framework7 is an application singleton. Reuse the actual instance;
+        // preview teardown never resets or destroys an application resource.
+        const existing: unknown = Reflect.get(Framework7, 'instance');
+        this.framework7 = options.framework7 ?? (existing instanceof Framework7 ? existing : new Framework7({
+            theme: 'ios',
+        }));
         if (options.framework7) {
             Log.debug('Inherited Framework7 instance.');
         }
+        this.mount = new PreviewMount(target, () => { this.loadRevision++; });
 
-        if (options.data !== undefined && options.data !== null) {
-            this.load(options.data);
+        if (initial !== undefined) {
+            this.loadRevision++;
+            this.data = initial;
+            this.preview();
             return;
         }
-        if (this.url) {
-            this.loadURL();
-            return;
-        }
-        Log.fail('Missing `data` or `url` option.');
+        this.loadURL();
+    }
+
+    /** Ignore pending reads without changing the current data or view. */
+    cancelLoad(): void {
+        this.loadRevision++;
+    }
+
+    /** Terminal and idempotent; remove only this current owner's rendered nodes. */
+    destroy(): void {
+        this.mount.destroy();
+    }
+
+    private requestIsCurrent(revision: number): boolean {
+        return revision === this.loadRevision && this.mount.isCurrent();
     }
 
     load(data: ShortcutInput): void {
+        this.mount.assertActive();
         // A newly opened document supersedes outstanding URL and file reads,
         // including when the new input is invalid. Decode before replacement.
         this.loadRevision++;
         const document = decodeShortcutInput(data);
+        this.mount.assertActive();
         this.data = document;
         this.preview();
     }
 
     /** True if applied, false if superseded; current read/decode errors reject. */
     async loadFile(file: Blob): Promise<boolean> {
+        this.mount.assertActive();
         const revision = ++this.loadRevision;
         let bytes: ArrayBuffer;
         try {
             bytes = await file.arrayBuffer();
         } catch (error) {
-            if (revision !== this.loadRevision) return false;
+            if (!this.requestIsCurrent(revision)) return false;
             throw error;
         }
-        if (revision !== this.loadRevision) return false;
+        if (!this.requestIsCurrent(revision)) return false;
         // Keep decode errors outside the read catch: load() advances revision,
         // so a current parser failure must not be mistaken for a stale read.
         this.load(bytes);
@@ -199,94 +225,96 @@ export class ShortcutPreview {
     }
 
     loadURL(url?: string): void {
+        this.mount.assertActive();
         if (url) {
             this.url = url;
         }
         const revision = ++this.loadRevision;
         fetch(String(this.url)).then(response => {
-            if (revision !== this.loadRevision) return;
+            if (!this.requestIsCurrent(revision)) return;
             if (response.status !== 200) {
                 Log.fail(`Unable to load shortcut (${response.status}): ${this.url}`);
             }
 
             return response.arrayBuffer();
         }).then(response => {
-            if (revision !== this.loadRevision || response === undefined) return;
+            if (!this.requestIsCurrent(revision) || response === undefined) return;
             // load() advances the revision itself. Preserve its current parse
             // errors without letting stale request failures report as current.
             try {
                 this.load(response);
             } catch (error) {
-                Log.error(error);
+                if (this.mount.isCurrent()) Log.error(error);
             }
         }).catch(error => {
-            if (revision === this.loadRevision) Log.error(error);
+            if (this.requestIsCurrent(revision)) Log.error(error);
         });
     }
 
     preview() {
-        preview = document.querySelector<HTMLDivElement>(this.selector);
-        preview?.classList.add('sp-preview');
-        if (!preview) {
-            Log.fail(`Selector '${this.selector}' selects nothing.`);
-            return;
-        }
-        preview.innerHTML = '';
+        this.mount.assertActive();
+        const preview = this.mount.element;
+        preview.classList.add('sp-preview');
+        try {
+            preview.innerHTML = '';
 
-        setContainer(renderClass('sp-container ios'))
+            setContainer(renderClass('sp-container ios'))
 
-        resetContainers()
-        this.diagnostics = [];
+            resetContainers()
+            this.diagnostics = [];
 
-        const references = this.variables || this.meta ? createReferenceInventory(this.data.WFWorkflowActions ?? []) : undefined;
-        if (this.variables && this.data.WFWorkflowActions && this.data.WFWorkflowActions.length !== 0) {
-            renderVariables(this.data.WFWorkflowActions, references)
-        }
-        if (this.meta) {
-            renderDetails(this.data, references)
-        }
-
-        if (this.header) {
-            const header = renderClass('sp-header');
-
-            const icon = renderClass('shortcut-icon s64');
-            if (this.data.WFWorkflowIcon) {
-                const iconColor: number = this.data.WFWorkflowIcon.WFWorkflowIconStartColor;
-                const iconGlyph: number = this.data.WFWorkflowIcon.WFWorkflowIconGlyphNumber;
-                icon.classList.add('c' + iconColor)
-                icon.classList.add('g' + iconGlyph)
+            const references = this.variables || this.meta ? createReferenceInventory(this.data.WFWorkflowActions ?? []) : undefined;
+            if (this.variables && this.data.WFWorkflowActions && this.data.WFWorkflowActions.length !== 0) {
+                renderVariables(this.data.WFWorkflowActions, references)
             }
-            header.appendChild(icon);
+            if (this.meta) {
+                renderDetails(this.data, references)
+            }
 
-            const title = renderElement('div', {
-                className: 'sp-header-title',
-                innerText: this.name ?? this.data.WFWorkflowName ?? 'Shortcut',
-            });
-            header.appendChild(title);
+            if (this.header) {
+                const header = renderClass('sp-header');
 
-            const count = renderElement('div', {
-                className: 'sp-header-action-count',
-                innerText: (this.data?.WFWorkflowActions?.length ?? 0) + ' actions'
-            });
-            header.appendChild(count);
+                const icon = renderClass('shortcut-icon s64');
+                if (this.data.WFWorkflowIcon) {
+                    const iconColor: number = this.data.WFWorkflowIcon.WFWorkflowIconStartColor;
+                    const iconGlyph: number = this.data.WFWorkflowIcon.WFWorkflowIconGlyphNumber;
+                    icon.classList.add('c' + iconColor)
+                    icon.classList.add('g' + iconGlyph)
+                }
+                header.appendChild(icon);
 
-            preview.appendChild(header);
+                const title = renderElement('div', {
+                    className: 'sp-header-title',
+                    innerText: this.name ?? this.data.WFWorkflowName ?? 'Shortcut',
+                });
+                header.appendChild(title);
+
+                const count = renderElement('div', {
+                    className: 'sp-header-action-count',
+                    innerText: (this.data?.WFWorkflowActions?.length ?? 0) + ' actions'
+                });
+                header.appendChild(count);
+
+                preview.appendChild(header);
+            }
+
+            if (this.meta) {
+                renderInputs(this.data);
+            }
+
+            if (this.data.WFWorkflowActions && this.data.WFWorkflowActions.length !== 0) {
+                this.diagnostics = renderShortcut(this.data.WFWorkflowActions);
+            } else {
+                const empty = renderElement('div', {
+                    className: 'sp-actions-empty',
+                    innerText: 'This Shortcut contains 0 actions.'
+                });
+                container.appendChild(empty);
+            }
+
+            preview.appendChild(container);
+        } finally {
+            this.mount.captureRenderedNodes();
         }
-
-        if (this.meta) {
-            renderInputs(this.data);
-        }
-
-        if (this.data.WFWorkflowActions && this.data.WFWorkflowActions.length !== 0) {
-            this.diagnostics = renderShortcut(this.data.WFWorkflowActions);
-        } else {
-            const empty = renderElement('div', {
-                className: 'sp-actions-empty',
-                innerText: 'This Shortcut contains 0 actions.'
-            });
-            container.appendChild(empty);
-        }
-
-        preview.appendChild(container);
     }
 }
