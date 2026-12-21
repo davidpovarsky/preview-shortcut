@@ -19,7 +19,8 @@ interface ExternalMetadataMap {
     [identifier: string]: ExternalActionMetadata
 }
 
-let externalMetadata: ExternalMetadataMap = {};
+// Action identifiers are data, including names such as __proto__.
+let externalMetadata: ExternalMetadataMap = Object.create(null);
 
 function normalizeIdentifier(identifier: string): string {
     return identifier.toLowerCase().replace(/^is\.workflow\.actions\./, '');
@@ -38,7 +39,7 @@ export function registerActionMetadata(entries: ExternalMetadataMap | Array<[str
 }
 
 export function clearActionMetadata() {
-    externalMetadata = {};
+    externalMetadata = Object.create(null);
 }
 
 export function hasExternalMetadata(identifier: string): boolean {
