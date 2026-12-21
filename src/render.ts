@@ -11,6 +11,7 @@ import {Colors} from "~/colors";
 import {actionHeaderPresentation} from "~/presentation";
 import {layoutActions} from "~/action-layout";
 import type {PresentationDiagnostic} from "~/action-layout";
+import {dictionaryRowPresentation} from "~/dictionary-value";
 
 export let container: HTMLElement;
 export let containers: HTMLElement[] = [];
@@ -724,14 +725,6 @@ export function renderSegmentedControl(buttons: Array<SegmentedButton>) {
     return segmented
 }
 
-enum ItemType {
-    Text = 0,
-    Number = 3,
-    Array = 2,
-    Dictionary = 1,
-    Boolean = 4
-}
-
 export function renderDictionary(data: Array<DictionaryItem>) {
     const table = document.createElement('table');
     const thead = document.createElement('thead');
@@ -750,77 +743,36 @@ export function renderDictionary(data: Array<DictionaryItem>) {
     )
 }
 
-export function renderTreeItems(data: Array<DictionaryItem>) {
+export function renderTreeItems(data: unknown[]) {
     let items: HTMLElement[] = [];
     let idx = 0;
     for (let item of data) {
         idx++;
+        const row = dictionaryRowPresentation(item);
 
         let children: HTMLElement[] = [];
 
         let key = null;
-        if (item.WFKey) {
-            key = renderUnstyledValue(item.WFKey, 'Key')
+        if (row.hasKey) {
+            key = renderUnstyledValue(row.key, 'Key')
         } else {
             // @ts-ignore
             key = renderElement('div', {className: 'fade'}, renderText(`Item ${idx}`));
         }
 
-        let values = renderUnstyledValue(item.WFValue, 'Value');
-        if (item.WFValue) {
-            if (typeof item.WFValue.Value !== 'object') {
-                values = renderUnstyledValue(item.WFValue.Value, 'Value');
-            }
-        }
-
-        if (item.WFItemType === ItemType.Dictionary || item.WFItemType === ItemType.Array) {
-            let items: DictionaryItem[] = [];
-
-            if (item.WFItemType === ItemType.Dictionary) {
-                // @ts-ignore
-                items = item.WFValue.Value.Value["WFDictionaryFieldValueItems"];
-            }
-            if (item.WFItemType === ItemType.Array) {
-                // @ts-ignore
-                items = item.WFValue.Value;
-            }
-
-            // @ts-ignore
-            children.push(...renderTreeItems(items));
-            // @ts-ignore
-            values = renderElement('div', {className: 'fade'}, renderText(`${items.length} items`));
-        }
-
-        let itemType;
-        switch (item.WFItemType) {
-            case ItemType.Number:
-                itemType = 'Number';
-                break;
-            case ItemType.Dictionary:
-                itemType = 'Dictionary';
-                break;
-            case ItemType.Boolean:
-                itemType = 'Boolean';
-                break;
-            case ItemType.Array:
-                itemType = 'Array';
-                break;
-            case ItemType.Text:
-                itemType = 'Text';
-                break;
-        }
-
-
-        if (!itemType) {
-            itemType = typeof item;
-            values = renderUnstyledValue(item);
+        let values = row.raw
+            ? renderElement('div', {className: 'sp-value sp-unstyled-value sp-raw-value', textContent: JSON.stringify(row.value, null, 2) ?? String(row.value)})
+            : renderUnstyledValue(row.value, 'Value');
+        if (row.children !== undefined) {
+            children.push(...renderTreeItems(row.children));
+            values = renderElement('div', {className: 'fade', textContent: `${row.children.length} items`});
         }
 
         items.push(renderTreeItem([
             renderElement('div', {className: 'tree-row'},
                 key,
                 // @ts-ignore
-                renderElement('div', {}, renderText(itemType)),
+                renderElement('div', {}, renderText(row.type)),
                 values,
             ),
         ], ...children));
