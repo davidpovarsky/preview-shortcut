@@ -1,0 +1,25 @@
+# preview-shortcut · next/preview-panel-navigation-4343abda · b2158292c0 · 176 tracked paths (synced 2026-12-21)
+
+.github/  (7)
+  .github/preview-ci/  (1)
+  .github/workflows/  (4)
+.gitignore
+AGENTS.md
+CLAUDE.md
+EVIDENCE_ARCHIVE.md
+LICENSE
+PROJECT_BOARD.md
+README.md
+docs/  (2)
+package.json
+presentation/  (2)
+scripts/  (4)
+src/  (110)
+  src/actions/  (74)
+  src/shortcut-icons/  (13)
+test/  (40)
+  test/fixtures/  (2)
+  test/helpers/  (1)
+tsconfig.json
+vite.config.ts
+yarn.lock
