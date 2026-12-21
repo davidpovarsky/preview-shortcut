@@ -18,6 +18,7 @@ import type {ReferenceInventory} from "~/reference-index";
 import {renderReferenceInventory} from "~/reference-panel";
 import {renderActionOutline} from "~/action-outline";
 import {renderActionParameters} from "~/action-parameters";
+import {renderVariableFlow} from "~/variable-flow-panel";
 
 export let container: HTMLElement;
 export let containers: HTMLElement[] = [];
@@ -585,7 +586,7 @@ export function renderVariables(actionData: Array<ActionData>, inventory = creat
                     title: 'Variables',
                 },
                 renderInlineIcon('f_cursive'),
-            ), renderElement('div', {className: 'sp-variables-container'}, ...variables, renderReferenceInventory(inventory, contentItemTypes))
+            ), renderElement('div', {className: 'sp-variables-container'}, ...variables, renderVariableFlow(actionData, inventory, layoutActions(actionData, actions)), renderReferenceInventory(inventory, contentItemTypes))
         )
     )
 }
