@@ -19,6 +19,7 @@ import {parse} from '@plist/plist';
 import Framework7 from 'framework7/lite/bundle';
 import {renderClass, renderElement} from "~/element";
 import {clearActionMetadata, registerActionMetadata} from "~/metadata";
+import type {PresentationDiagnostic} from "~/action-layout";
 
 export {
     clearActionMetadata,
@@ -27,6 +28,8 @@ export {
     registerActionMetadata,
 } from "~/metadata";
 export type {ExternalActionMetadata} from "~/metadata";
+export {layoutActions} from "~/action-layout";
+export type {ActionLayout, ActionPlacement, PresentationDiagnostic} from "~/action-layout";
 
 declare global {
     interface Window {
@@ -129,6 +132,7 @@ export class ShortcutPreview {
     name: string
     url: string
     data: ShortcutData = {};
+    diagnostics: PresentationDiagnostic[] = [];
     header: boolean
     meta: boolean
     variables: boolean
@@ -214,6 +218,7 @@ export class ShortcutPreview {
         setContainer(renderClass('sp-container ios'))
 
         resetContainers()
+        this.diagnostics = [];
 
         if (this.variables && this.data.WFWorkflowActions && this.data.WFWorkflowActions.length !== 0) {
             renderVariables(this.data.WFWorkflowActions)
@@ -254,7 +259,7 @@ export class ShortcutPreview {
         }
 
         if (this.data.WFWorkflowActions && this.data.WFWorkflowActions.length !== 0) {
-            renderShortcut(this.data.WFWorkflowActions);
+            this.diagnostics = renderShortcut(this.data.WFWorkflowActions);
         } else {
             const empty = renderElement('div', {
                 className: 'sp-actions-empty',

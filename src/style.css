@@ -600,3 +600,15 @@
     box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, .3);
     border-radius: 0.5rem;
 }
+/* Malformed/unknown inputs remain readable alongside the original cards. */
+.sp-presentation-diagnostic {
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+    color: var(--f7-text-color);
+    opacity: 0.75;
+}
+
+.sp-raw-value {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
