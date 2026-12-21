@@ -557,6 +557,9 @@
 /* Variables */
 
 .sp-show-variables {
+    border: 0;
+    font: inherit;
+    width: auto;
     position: absolute;
     top: 2rem;
     left: 2rem;
