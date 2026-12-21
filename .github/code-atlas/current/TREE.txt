@@ -1,0 +1,20 @@
+# preview-shortcut · supplementary/preview-conditional-between-67096aab · e68cbaf89a · 140 tracked paths (synced 2026-12-21)
+
+.github/  (3)
+  .github/workflows/  (2)
+.gitignore
+AGENTS.md
+CLAUDE.md
+EVIDENCE_ARCHIVE.md
+LICENSE
+README.md
+package.json
+presentation/  (2)
+scripts/  (1)
+src/  (101)
+  src/actions/  (74)
+  src/shortcut-icons/  (13)
+test/  (23)
+tsconfig.json
+vite.config.ts
+yarn.lock
