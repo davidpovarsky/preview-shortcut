@@ -229,20 +229,6 @@ const globals = ['DeviceDetails', 'ExtensionInput', 'CurrentDate', 'Ask', 'Clipb
 export function renderInlineRef(aggrandizements: Aggrandizement[], varName: string, type?: string, uuid?: string, prompt?: string) {
     let char = 'f_cursive';
 
-    switch (varName) {
-        case 'ShortcutInput':
-            varName = 'Shortcut Input';
-            break;
-        case 'DeviceDetails':
-            varName = 'Device Details';
-            break;
-        case 'CurrentDate':
-            varName = 'Current Date';
-            break;
-        case 'Ask':
-            varName = 'Ask Each Time';
-    }
-
     const variable = renderElement('a', {className: 'sp-variable-value external'});
     if (uuid) {
         variable.setAttribute('href', `#action-${uuid}`)
@@ -274,6 +260,9 @@ export function renderInlineRef(aggrandizements: Aggrandizement[], varName: stri
                 break;
             case 'CurrentDate':
                 varName = 'Current Date';
+                break;
+            case 'Ask':
+                varName = 'Ask Each Time';
                 break;
             default:
                 if (!varName) {
