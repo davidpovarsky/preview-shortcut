@@ -150,6 +150,7 @@ export class ShortcutPreview {
     automations: boolean
     variables: boolean
     framework7: Framework7
+    darkColorScheme: MediaQueryList = window.matchMedia('(prefers-color-scheme: dark)')
     private loadRevision = 0;
     private mount: PreviewMount;
 
@@ -182,7 +183,10 @@ export class ShortcutPreview {
         if (options.framework7) {
             Log.debug('Inherited Framework7 instance.');
         }
-        this.mount = new PreviewMount(target, () => { this.loadRevision++; });
+        this.mount = new PreviewMount(target, () => {
+            this.loadRevision++;
+            this.darkColorScheme.onchange = null;
+        });
 
         if (initial !== undefined) {
             this.loadRevision++;
@@ -272,6 +276,10 @@ export class ShortcutPreview {
 
             const container = renderClass('sp-container ios');
             setContainer(container);
+
+            // Framework7 sets light variables on .ios, so the container needs .dark itself
+            container.classList.toggle('dark', this.darkColorScheme.matches);
+            this.darkColorScheme.onchange = ({matches}) => container.classList.toggle('dark', matches);
 
             resetContainers()
             this.diagnostics = [];
