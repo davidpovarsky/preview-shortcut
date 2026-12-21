@@ -1,0 +1,24 @@
+# preview-shortcut · next/preview-byte-input-4343abda · 4788a0a680 · 165 tracked paths (synced 2026-12-21)
+
+.github/  (7)
+  .github/preview-ci/  (1)
+  .github/workflows/  (4)
+.gitignore
+AGENTS.md
+CLAUDE.md
+EVIDENCE_ARCHIVE.md
+LICENSE
+PROJECT_BOARD.md
+README.md
+package.json
+presentation/  (2)
+scripts/  (4)
+src/  (105)
+  src/actions/  (74)
+  src/shortcut-icons/  (13)
+test/  (36)
+  test/fixtures/  (2)
+  test/helpers/  (1)
+tsconfig.json
+vite.config.ts
+yarn.lock
