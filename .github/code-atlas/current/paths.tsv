@@ -1,0 +1,137 @@
+path	size	category
+.github/FUNDING.yml	864	בנייה וכלים
+.github/workflows/evidence-hygiene-guard.yml	3799	בנייה וכלים
+.github/workflows/vite.yml	532	בנייה וכלים
+.gitignore	755	משאבים ונכסים
+AGENTS.md	2255	תיעוד
+CLAUDE.md	2255	תיעוד
+EVIDENCE_ARCHIVE.md	1642	תיעוד
+LICENSE	1070	משאבים ונכסים
+README.md	6076	תיעוד
+package.json	1749	בנייה וכלים
+presentation/presentation-receipt.json	155	משאבים ונכסים
+presentation/presentation.json	10813	משאבים ונכסים
+scripts/export-presentation.mjs	2768	מימוש
+src/action-icons.css	1011909	משאבים ונכסים
+src/action-layout.ts	3333	מימוש
+src/actions.ts	8100	מימוש
+src/actions/add-to-variable.ts	614	מימוש
+src/actions/ask-for-input.ts	1023	מימוש
+src/actions/ask-llm.ts	1515	מימוש
+src/actions/base64-encode.ts	764	מימוש
+src/actions/calculate-expression.ts	552	מימוש
+src/actions/choose-from-list.ts	1023	מימוש
+src/actions/choose-from-menu.ts	2588	מימוש
+src/actions/combine-text.ts	778	מימוש
+src/actions/comment.ts	1001	מימוש
+src/actions/copy-to-clipboard.ts	873	מימוש
+src/actions/count.ts	621	מימוש
+src/actions/create-folder.ts	569	מימוש
+src/actions/date.ts	568	מימוש
+src/actions/delete-files.ts	756	מימוש
+src/actions/detect-language.ts	477	מימוש
+src/actions/detect-text.ts	504	מימוש
+src/actions/dictionary.ts	1230	מימוש
+src/actions/download-url.ts	2607	מימוש
+src/actions/email-address.ts	1026	מימוש
+src/actions/file-select.ts	717	מימוש
+src/actions/file.ts	811	מימוש
+src/actions/get-battery-level.ts	522	מימוש
+src/actions/get-contents-of-webpage.ts	517	מימוש
+src/actions/get-device-details.ts	506	מימוש
+src/actions/get-dictionary-value.ts	878	מימוש
+src/actions/get-dictionary.ts	536	מימוש
+src/actions/get-file-from-folder.ts	968	מימוש
+src/actions/get-ip-address.ts	727	מימוש
+src/actions/get-item-from-list.ts	1323	מימוש
+src/actions/get-location.ts	752	מימוש
+src/actions/get-numbers.ts	538	מימוש
+src/actions/get-shortcuts.ts	450	מימוש
+src/actions/get-type.ts	573	מימוש
+src/actions/get-variable.ts	480	מימוש
+src/actions/if-otherwise.ts	4906	מימוש
+src/actions/list.ts	2896	מימוש
+src/actions/math.ts	681	מימוש
+src/actions/nothing.ts	354	מימוש
+src/actions/number.ts	477	מימוש
+src/actions/open-app.ts	479	מימוש
+src/actions/open-url.ts	467	מימוש
+src/actions/output.ts	784	מימוש
+src/actions/phone-number.ts	1016	מימוש
+src/actions/quicklook.ts	534	מימוש
+src/actions/repeat-with-each.ts	1033	מימוש
+src/actions/repeat.ts	1017	מימוש
+src/actions/replace-text.ts	1156	מימוש
+src/actions/run-shortcut.ts	877	מימוש
+src/actions/save-file.ts	1178	מימוש
+src/actions/save-to-camera-roll.ts	645	מימוש
+src/actions/select-photo.ts	604	מימוש
+src/actions/set-airplane-mode.ts	379	מימוש
+src/actions/set-appearance.ts	725	מימוש
+src/actions/set-bluetooth.ts	418	מימוש
+src/actions/set-brightness.ts	691	מימוש
+src/actions/set-cellulardata.ts	398	מימוש
+src/actions/set-dictionary-value.ts	812	מימוש
+src/actions/set-focus-mode.ts	1614	מימוש
+src/actions/set-lower-power-mode.ts	382	מימוש
+src/actions/set-name.ts	877	מימוש
+src/actions/set-variable.ts	680	מימוש
+src/actions/set-volume.ts	661	מימוש
+src/actions/set-wifi.ts	357	מימוש
+src/actions/show-alert.ts	872	מימוש
+src/actions/show-notification.ts	981	מימוש
+src/actions/show-result.ts	495	מימוש
+src/actions/show-webpage.ts	477	מימוש
+src/actions/split-text.ts	894	מימוש
+src/actions/stop.ts	138	מימוש
+src/actions/text.ts	1009	מימוש
+src/actions/translate.ts	1573	מימוש
+src/actions/url-encode.ts	513	מימוש
+src/actions/url.ts	943	מימוש
+src/actions/wait.ts	740	מימוש
+src/colors.ts	203	מימוש
+src/dictionary-value.ts	3931	מימוש
+src/element.ts	1052	מימוש
+src/generic-card.ts	1676	מימוש
+src/main.ts	7784	מימוש
+src/metadata.ts	2141	מימוש
+src/presentation.ts	599	מימוש
+src/render.ts	38443	מימוש
+src/shortcut-icons/LICENSE	1258	משאבים ונכסים
+src/shortcut-icons/README.md	3584	תיעוד
+src/shortcut-icons/VENDORED.md	354	תיעוד
+src/shortcut-icons/demo.html	29165	משאבים ונכסים
+src/shortcut-icons/ios12-glyphs.png	234602	משאבים ונכסים
+src/shortcut-icons/ios13-glyphs.png	228291	משאבים ונכסים
+src/shortcut-icons/ios14-glyphs.png	315170	משאבים ונכסים
+src/shortcut-icons/ios15-glyphs.png	394303	משאבים ונכסים
+src/shortcut-icons/ios16-glyphs.png	395333	משאבים ונכסים
+src/shortcut-icons/ios17-glyphs.png	394887	משאבים ונכסים
+src/shortcut-icons/ios18-glyphs.png	572005	משאבים ונכסים
+src/shortcut-icons/ios26-glyphs.png	670876	משאבים ונכסים
+src/shortcut-icons/shortcut-icons.css	39168	משאבים ונכסים
+src/style.css	13473	משאבים ונכסים
+src/token-string.ts	3655	מימוש
+src/value.ts	11374	מימוש
+test/action-layout.test.ts	3657	בדיקות
+test/browser-action-title-text.mjs	14988	בדיקות
+test/browser-boolean-accessibility.mjs	10609	בדיקות
+test/browser-details-dialog.mjs	20189	בדיקות
+test/browser-details-tabs.mjs	20385	בדיקות
+test/browser-dictionary-values.mjs	16051	בדיקות
+test/browser-generic-values.mjs	17554	בדיקות
+test/browser-input-labels.mjs	15069	בדיקות
+test/browser-list-values.mjs	17218	בדיקות
+test/browser-parameter-label-text.mjs	13982	בדיקות
+test/browser-preview-regression.mjs	9956	בדיקות
+test/browser-reference-connections.mjs	14366	בדיקות
+test/browser-setup-questions.mjs	18252	בדיקות
+test/browser-uuid-lookup.mjs	13188	בדיקות
+test/browser-variables-panel.mjs	14716	בדיקות
+test/generic-card.test.ts	4115	בדיקות
+test/metadata.test.ts	2073	בדיקות
+test/presentation.test.ts	1578	בדיקות
+test/token-string.test.ts	3195	בדיקות
+tsconfig.json	602	משאבים ונכסים
+vite.config.ts	1497	מימוש
+yarn.lock	44917	משאבים ונכסים
