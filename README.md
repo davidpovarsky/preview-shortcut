@@ -45,17 +45,79 @@ yarn add preview-shortcut
 
 ```typescript
 import 'preview-shortcut/css';
-import {ShortcutPreview} from 'preview-shortcut';
+import {ShortcutPreview, type ShortcutInput} from 'preview-shortcut';
+
+const shortcut: ShortcutInput = {
+    WFWorkflowName: 'My Shortcut',
+    WFWorkflowActions: [],
+};
 
 const preview = new ShortcutPreview({
-    data: {...} // plist data or object
-    // or...
-    url: 'https://example.com/example.plist'
-
+    data: shortcut,
     header: true,
-    meta: true
+    meta: true,
+});
+
+// A URL can be used instead of data:
+const remote = new ShortcutPreview({
+    selector: '#remote-preview',
+    url: 'https://example.com/example.plist',
 });
 ```
+
+The constructor uses the existing option defaults; provide `data` or `url`.
+The exported `ShortcutInput` type describes synchronous input:
+
+| Input | Constructor `data` / `load()` | Notes |
+| --- | --- | --- |
+| Decoded document object | Yes | Retains the same object and opaque metadata/parameter values. |
+| JSON or XML plist text | Yes | Uses JSON parsing and the original plist parser. Existing OpenStep parser support is retained. |
+| `ArrayBuffer` | Yes | Accepts binary plist, UTF-8 JSON and text plist bytes. |
+| `ArrayBufferView`, including `Uint8Array` and `DataView` | Yes | Reads only the view's byte offset and length; padding outside the view is excluded. |
+| `File` or `Blob` | Use `loadFile()` | Asynchronous API with an explicit completion result. |
+
+Genuine buffers and views from another browser window are supported. Byte
+inputs are copied for decoding without changing the caller's bytes. Binary
+plists go to the original parser as bytes, preserving its date and data values;
+they are never converted to text and then reconstructed.
+
+```typescript
+// Existing synchronous API: returns void and throws on a current input error.
+preview.load(jsonText);
+preview.load(xmlText);
+preview.load(binaryArrayBuffer);
+preview.load(bytes.subarray(start, end));
+
+// Existing URL API: returns void; current fetch/parse errors reach the logger.
+preview.loadURL('https://example.com/example.shortcut');
+
+// New API: File extends Blob, so either can be supplied.
+try {
+    const applied = await preview.loadFile(fileInput.files![0]);
+    if (applied) {
+        // This file was decoded and rendered.
+    }
+    // false means a newer load superseded this file.
+} catch (error) {
+    // A current file-read or input-decoding error.
+    console.error(error);
+}
+```
+
+All input methods share ordering **within each preview instance**. A newer
+`load()`, `loadURL()` or `loadFile()` supersedes older pending reads. Those
+reads may finish, but they cannot replace the newer document. A superseded
+`loadFile()` resolves to `false`, including when its read fails; a current
+read or decoding failure rejects. Starting an invalid direct load also
+supersedes older reads, matching the existing URL ordering behavior.
+
+Input decoding and minimum shape validation happen before document replacement.
+A malformed serialized input, non-document root, invalid action-list shape or
+non-string action identifier throws without changing the previous data or DOM.
+This check does not rewrite opaque fields or repair group markers; the existing
+renderer and its presentation diagnostics handle those values. Raw JSON and
+plist payloads are supported. Signed/encrypted Shortcut containers are not
+decoded.
 
 [Learn more on the project wiki.](https://github.com/electrikmilk/preview-shortcut/wiki)
 
