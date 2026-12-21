@@ -497,11 +497,19 @@ export function renderInputs(shortcut: ShortcutData) {
     container.appendChild(card);
 }
 
-function toggleModal() {
-    const modal = document.querySelector('.sp-modal') as HTMLElement;
-    if (modal) {
-        modal.style.display = modal.style.display === 'none' ? 'flex' : 'none';
-    }
+function toggleModal(event: Event) {
+    const trigger = event.currentTarget;
+    if (!(trigger instanceof HTMLElement)) return;
+    const owner = trigger.closest('.sp-container');
+    if (!owner?.isConnected) return;
+    const modal = owner.querySelector<HTMLElement>(':scope > .sp-modal');
+    const opener = owner.querySelector<HTMLButtonElement>(':scope > .sp-open-details');
+    const closer = modal?.querySelector<HTMLButtonElement>('.sp-close-details');
+    if (!modal || !opener || !closer) return;
+    const expanded = getComputedStyle(modal).display === 'none';
+    modal.style.display = expanded ? 'flex' : 'none';
+    opener.setAttribute('aria-expanded', String(expanded));
+    (expanded ? closer : opener).focus({preventScroll: true});
 }
 
 function toggleVariables(event: Event) {
@@ -549,13 +557,27 @@ export function renderVariables(actionData: Array<ActionData>): void {
 }
 
 export function renderDetails(shortcut: ShortcutData): void {
-    container.appendChild(renderClass('sp-modal',
+    container.appendChild(renderElement('div', {
+            className: 'sp-modal',
+            role: 'dialog',
+            ariaLabel: 'Shortcut Details',
+            onkeydown: (event: KeyboardEvent) => {
+                if (event.key === 'Escape' && !event.defaultPrevented) {
+                    event.preventDefault();
+                    event.stopPropagation();
+                    toggleModal(event);
+                }
+            },
+        },
         renderClass('sp-modal-content',
             renderElement('div', {style: 'margin:1rem'},
                 renderElement('div', {style: 'text-align:right'},
-                    renderElement('div', {
-                            className: 'link text-color-blue',
+                    renderElement('button', {
+                            type: 'button',
+                            className: 'link text-color-blue sp-close-details',
                             onclick: toggleModal,
+                            ariaLabel: 'Close Shortcut Details',
+                            title: 'Close Shortcut Details',
                         },
                         renderInlineIcon('xmark'),
                     ),
@@ -582,10 +604,13 @@ export function renderDetails(shortcut: ShortcutData): void {
         )
     ))
 
-    container.appendChild(renderElement('div', {
+    container.appendChild(renderElement('button', {
+            type: 'button',
             className: 'link text-color-blue sp-open-details',
             onclick: toggleModal,
             ariaLabel: 'View Shortcut Details',
+            ariaExpanded: 'false',
+            ariaHasPopup: 'dialog',
             title: 'Shortcut Details',
         },
         renderInlineIcon('info_circle'),
