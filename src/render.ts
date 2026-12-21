@@ -116,8 +116,7 @@ export function getActionByUUID(uuid: string): ActionDefinition | null {
     for (const action of shortcutActions) {
         const identifier = action.WFWorkflowActionIdentifier.replace('is.workflow.actions.', '')
         if (
-            // @ts-ignore
-            !action.WFWorkflowActionParameters?.hasOwnProperty("UUID") ||
+            !Object.prototype.hasOwnProperty.call(action.WFWorkflowActionParameters ?? {}, "UUID") ||
             // @ts-ignore
             action.WFWorkflowActionParameters["UUID"] !== uuid ||
             !actions[identifier]
