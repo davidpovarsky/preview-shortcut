@@ -557,6 +557,17 @@ export function renderVariables(actionData: Array<ActionData>): void {
 }
 
 export function renderDetails(shortcut: ShortcutData): void {
+    // Framework7 resolves tab links in the whole document. Keep each dialog's
+    // targets unique, retaining the original IDs whenever they are available.
+    let tabSuffix = '';
+    let tabNumber = 0;
+    const hasTabID = (id: string) => document.getElementById(id) || container.querySelector('#' + id);
+    while (hasTabID('tab-details' + tabSuffix) || hasTabID('tab-setup' + tabSuffix)) {
+        tabSuffix = '-' + ++tabNumber;
+    }
+    const detailsTabID = 'tab-details' + tabSuffix;
+    const setupTabID = 'tab-setup' + tabSuffix;
+
     container.appendChild(renderElement('div', {
             className: 'sp-modal',
             role: 'dialog',
@@ -585,20 +596,22 @@ export function renderDetails(shortcut: ShortcutData): void {
                 renderSegmentedControl([
                     {
                         text: 'Details',
+                        target: detailsTabID,
                     },
                     {
                         text: 'Setup',
+                        target: setupTabID,
                     },
                 ]),
             ),
             renderClass('tabs',
                 renderElement('div', {
                     className: 'tab tab-active',
-                    id: 'tab-details'
+                    id: detailsTabID
                 }, ...renderDetailsTab(shortcut)),
                 renderElement('div', {
                     className: 'tab',
-                    id: 'tab-setup',
+                    id: setupTabID,
                 }, ...renderSetupTab(shortcut)),
             ),
         )
@@ -731,6 +744,7 @@ export function renderScrollableContent(...content: HTMLElement[]) {
 
 interface SegmentedButton {
     text: string
+    target?: string
 }
 
 export function renderSegmentedControl(buttons: Array<SegmentedButton>) {
@@ -738,7 +752,7 @@ export function renderSegmentedControl(buttons: Array<SegmentedButton>) {
     for (const i in buttons) {
         const props = buttons[i];
         const button = renderElement('a', {
-            href: '#tab-' + props.text.toLowerCase(),
+            href: '#' + (props.target ?? 'tab-' + props.text.toLowerCase()),
             className: 'button tab-link',
             innerText: props.text
         })
