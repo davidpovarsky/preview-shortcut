@@ -71,10 +71,16 @@ function getAggrandizements(aggrandizements: Aggrandizement[]): string {
                     // @ts-ignore
                     getAs = aggr.DictionaryKey
                     break;
-                case 'WFCoercionVariableAggrandizement':
+                case 'WFCoercionVariableAggrandizement': {
+                    // Unknown class names keep their authored label, including
+                    // names inherited from Object.prototype.
                     // @ts-ignore
-                    coerce = contentItemTypes[aggr.CoercionItemClass] ?? aggr.CoercionItemClass
+                    const className: string = aggr.CoercionItemClass
+                    const label = Object.prototype.hasOwnProperty.call(contentItemTypes, className)
+                        ? contentItemTypes[className as keyof typeof contentItemTypes] : undefined
+                    coerce = label ?? className
                     break;
+                }
             }
             if (getAs.length) varRef += ` (${getAs})`;
             if (coerce.length) varRef += ` (${coerce})`;
