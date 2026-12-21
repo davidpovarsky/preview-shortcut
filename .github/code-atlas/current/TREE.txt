@@ -1,0 +1,30 @@
+# preview-shortcut · main · 692c593826 · 222 tracked paths (synced 2026-12-21)
+
+.github/  (7)
+  .github/preview-ci/  (1)
+  .github/workflows/  (4)
+.gitignore
+AGENTS.md
+CLAUDE.md
+CODE_ATLAS.md
+EVIDENCE_ARCHIVE.md
+LICENSE
+PROJECT_BOARD.md
+README.md
+docs/  (8)
+  docs/images/  (5)
+package.json
+presentation/  (2)
+scripts/  (4)
+src/  (130)
+  src/actions/  (86)
+  src/automations/  (7)
+  src/shortcut-icons/  (13)
+test/  (59)
+  test/fixtures/  (11)
+    test/fixtures/catalog-empty-values-20261206/  (4)
+    test/fixtures/cherri-catalog-674-20261206/  (2)
+  test/helpers/  (1)
+tsconfig.json
+vite.config.ts
+yarn.lock
