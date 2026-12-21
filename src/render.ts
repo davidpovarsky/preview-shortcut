@@ -13,6 +13,9 @@ import {layoutActions} from "~/action-layout";
 import type {PresentationDiagnostic} from "~/action-layout";
 import {dictionaryRowPresentation} from "~/dictionary-value";
 import {isReferenceEnvelope, tokenStringSegments} from "~/token-string";
+import {referenceInventory} from "~/reference-index";
+import type {ReferenceInventory} from "~/reference-index";
+import {renderReferenceInventory} from "~/reference-panel";
 
 export let container: HTMLElement;
 export let containers: HTMLElement[] = [];
@@ -542,7 +545,17 @@ function toggleVariables(event: Event) {
     }
 }
 
-export function renderVariables(actionData: Array<ActionData>): void {
+export function createReferenceInventory(actionData: Array<ActionData>): ReferenceInventory {
+    const definitions: Record<string, ActionDefinition> = Object.create(null);
+    for (const action of actionData) {
+        const identifier = action.WFWorkflowActionIdentifier.replace(/^is\.workflow\.actions\./, "");
+        definitions[identifier] = Object.prototype.hasOwnProperty.call(actions, identifier) ? actions[identifier] :
+            metadataFor(action.WFWorkflowActionIdentifier) ?? metadataFor(identifier) ?? {};
+    }
+    return referenceInventory(actionData, definitions);
+}
+
+export function renderVariables(actionData: Array<ActionData>, inventory = createReferenceInventory(actionData)): void {
     let variables = [];
     let variableNames: string[] = [];
     for (const action of actionData) {
@@ -570,12 +583,12 @@ export function renderVariables(actionData: Array<ActionData>): void {
                     title: 'Variables',
                 },
                 renderInlineIcon('f_cursive'),
-            ), renderElement('div', {className: 'sp-variables-container'}, ...variables)
+            ), renderElement('div', {className: 'sp-variables-container'}, ...variables, renderReferenceInventory(inventory, contentItemTypes))
         )
     )
 }
 
-export function renderDetails(shortcut: ShortcutData): void {
+export function renderDetails(shortcut: ShortcutData, inventory = createReferenceInventory(shortcut.WFWorkflowActions ?? [])): void {
     // Framework7 resolves tab links in the whole document. Keep each dialog's
     // targets unique, retaining the original IDs whenever they are available.
     let tabSuffix = '';
@@ -627,7 +640,7 @@ export function renderDetails(shortcut: ShortcutData): void {
                 renderElement('div', {
                     className: 'tab tab-active',
                     id: detailsTabID
-                }, ...renderDetailsTab(shortcut)),
+                }, ...renderDetailsTab(shortcut), renderReferenceInventory(inventory, contentItemTypes)),
                 renderElement('div', {
                     className: 'tab',
                     id: setupTabID,

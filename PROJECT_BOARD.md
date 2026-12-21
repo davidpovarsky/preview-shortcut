@@ -55,3 +55,9 @@ Older completed/superseded items that still have historical value.
 - Direct reference envelopes need one shared recognition rule for values, dictionary fields and action connectors. Accept complete Legacy, WFTextTokenAttachment and WFVariableAttachment envelopes; keep unknown markers, extra fields and malformed payloads whole. Component-specific display expectations must be reconciled when opaque rendering is integrated, and verified on the actual combined source.
 
 - Browser suites for this library must install their root test document through Vite's configureServer pre-hook. There is no product index.html, and middleware appended after createServer runs after Vite's 404 fallback. Use test/helpers/browser-test-host.mjs so page navigation reaches the real Vite module origin without changing any fixture, assertion or renderer.
+
+
+## Reference inventory — 2026-12-05
+
+- Implemented shared Details/Variables occurrence inventory on source bae5b2aa: nested typed references, source paths, canonical group context, explicit ambiguous producers, and scoped keyboard navigation. Existing named-variable controls preserved. Twelve distinct browser cases passed across four bounded executions; original failures retained. See docs/evidence/reference-inventory-20261205.
+- Packaging correction: the full original build output includes both dist/main.mjs and dist/main.js; all declared targets exist. The earlier missing-file diagnosis used a truncated log and is withdrawn. Qualify the actual packed-package consumer separately; no configuration repair is justified by that report.

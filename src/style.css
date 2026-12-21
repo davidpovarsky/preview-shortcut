@@ -627,3 +627,46 @@
     white-space: pre-wrap;
     overflow-wrap: anywhere;
 }
+
+
+/* Reference inventories share source indices across Details and Variables. */
+.sp-variables-container {
+    width: min(34rem, calc(100% - 2rem));
+    max-height: min(70vh, 40rem);
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+.sp-reference-inventory {
+    width: 100%;
+    min-width: 0;
+    text-align: start;
+    padding: 0.5rem;
+    box-sizing: border-box;
+}
+.sp-reference-inventory h3 { margin: 0.25rem 0 0.75rem; }
+.sp-reference-entry, .sp-reference-uninspected {
+    border-block-start: 1px solid rgba(128, 128, 128, .35);
+    padding-block: 0.6rem;
+}
+.sp-reference-inventory summary { cursor: pointer; overflow-wrap: anywhere; }
+.sp-reference-name { font-weight: 600; }
+.sp-reference-status, .sp-reference-type { display: block; font-size: 0.85rem; opacity: .8; }
+.sp-reference-source {
+    display: inline;
+    border: 0;
+    background: transparent;
+    font: inherit;
+    text-align: start;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+    padding: 0.25rem;
+}
+.sp-reference-source:focus-visible, .sp-reference-inventory summary:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+.sp-reference-occurrence { margin-block: 0.65rem; padding-inline-start: 0.5rem; }
+.sp-reference-operation { font-size: 0.85rem; margin-inline-end: 0.35rem; }
+.sp-reference-path { display: block; font-size: 0.75rem; overflow-wrap: anywhere; white-space: normal; }
+.sp-reference-context { margin-block-start: 0.25rem; font-size: 0.8rem; }
