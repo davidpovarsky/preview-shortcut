@@ -1,0 +1,24 @@
+# preview-shortcut · next/preview-action-parameters-4343abda · 19de4b4c8a · 169 tracked paths (synced 2026-12-21)
+
+.github/  (7)
+  .github/preview-ci/  (1)
+  .github/workflows/  (4)
+.gitignore
+AGENTS.md
+CLAUDE.md
+EVIDENCE_ARCHIVE.md
+LICENSE
+PROJECT_BOARD.md
+README.md
+package.json
+presentation/  (2)
+scripts/  (4)
+src/  (107)
+  src/actions/  (74)
+  src/shortcut-icons/  (13)
+test/  (38)
+  test/fixtures/  (2)
+  test/helpers/  (1)
+tsconfig.json
+vite.config.ts
+yarn.lock
