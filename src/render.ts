@@ -977,7 +977,7 @@ export function renderOutputSurfaceBehavior(WFNoOutputSurfaceBehavior: any, WFRe
 export function renderShortcutOutputSurfaceBehavior(shortcut: ShortcutData): HTMLElement {
     let behavior: string = "Continue"
     let response: string = ""
-    if (shortcut.WFWorkflowNoInputBehavior?.Parameters) {
+    if (shortcut.WFWorkflowNoInputBehavior) {
         switch (shortcut.WFWorkflowNoInputBehavior.Name) {
             case NoInputBehavior.ShowError:
                 behavior = 'Stop and Respond'
