@@ -172,7 +172,10 @@ function renderObjectValue(container: HTMLElement, value?: any) {
         }
     } else if (value.Variable) {
         const variableValue = value.Variable?.Value;
-        if (Object.keys(value).some(key => key !== 'Variable') ||
+        // Native conditional inputs may carry the explicit Variable discriminator.
+        // Every unknown field or mismatched type still keeps the complete value raw.
+        if (Object.keys(value).some(key => key !== 'Variable' && key !== 'Type') ||
+            (Object.prototype.hasOwnProperty.call(value, 'Type') && value.Type !== 'Variable') ||
             !isReferenceEnvelope(value.Variable)) {
             renderRawValue(container, value);
             return;
@@ -271,6 +274,9 @@ export function renderInlineRef(aggrandizements: Aggrandizement[], varName: stri
                 varName = 'Device Details';
                 break;
             case 'ActionOutput':
+                // OutputName is optional on the wire. Never stringify an absent label;
+                // preserve any authored label, including an explicitly empty one.
+                varName ??= 'Action Output';
                 char = 'wand_stars';
                 if (uuid) {
                     const attachmentAction = getActionByUUID(uuid)

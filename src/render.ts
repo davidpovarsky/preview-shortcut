@@ -302,7 +302,11 @@ export function renderActionHeader(actionData: ActionDefinition, ...content: HTM
         container.appendChild(actionTitle);
     }
 
-    const headerListItem = renderListItem(icon, container.innerHTML);
+    // Keep the same wrapper without recreating reference nodes and losing their handlers.
+    const titleContent = document.createElement('div');
+    titleContent.className = 'item-title';
+    titleContent.append(...container.childNodes);
+    const headerListItem = renderListItem(icon, titleContent);
     headerListItem.classList.add('action-header');
 
     return headerListItem;
