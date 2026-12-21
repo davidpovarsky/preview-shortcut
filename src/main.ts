@@ -26,12 +26,14 @@ import {clearActionMetadata, registerActionMetadata} from "~/metadata";
 import type {PresentationDiagnostic} from "~/action-layout";
 
 export {
+    actionMetadataFromCatalog,
+    registerActionCatalog,
     clearActionMetadata,
     hasExternalMetadata,
     metadataFor,
     registerActionMetadata,
 } from "~/metadata";
-export type {ExternalActionMetadata} from "~/metadata";
+export type {ExternalActionMetadata, ExternalMetadataMap, ActionCatalogMetadata} from "~/metadata";
 export {layoutActions} from "~/action-layout";
 export type {ActionLayout, ActionPlacement, PresentationDiagnostic} from "~/action-layout";
 

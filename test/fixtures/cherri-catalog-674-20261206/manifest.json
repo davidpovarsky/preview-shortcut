@@ -1,0 +1,18 @@
+{
+  "schema": "preview-canonical-catalog-fixture/1",
+  "compilerRepository": "davidpovarsky/cherri",
+  "integratedCompilerSource": "4939c84014eb165ad7a47847ea970c74a604e0bd",
+  "catalog": {
+    "file": "catalog.original.json",
+    "sha256": "40bae346ab7046010dd13c1974e5950304a2ac6d5245e1d5bb3c2f1d5b28bc14",
+    "bytes": 396365,
+    "version": "2",
+    "actions": 674
+  },
+  "originalProducer": {
+    "receiptSHA256": "abaf483626dd66509a47e576a06ba4d3087ad84c689131112a6d71b6b87013a6",
+    "sourcePinsSHA256": "0175f57be85c58e3e111d5b410490f78b82362e6ef3d250153c9d4ecac32f29b",
+    "catalogPreservationSHA256": "a16ba580a36b0ded25ff9528d3cab93306841f8ba886ba06712ee887ea829ce8"
+  },
+  "scope": "Exact retained canonical compiler metadata. Presentation facts only; no Apple AX or runtime qualification."
+}
