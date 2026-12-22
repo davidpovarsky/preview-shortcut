@@ -1,14 +1,14 @@
 # Cherri · תצוגה מקדימה
 
 <!-- code-atlas-live-sync-20261221 -->
-## קטלוג חי לענף הנוכחי (`main`)
+## קטלוג חי לענף הנוכחי (`upstream-sync/preview-shortcut-20261222`)
 
-- **מאגר:** `davidpovarsky/preview-shortcut` · **ענף:** `main` · **בסיס מסונכרן:** `692c5938261b` · **תאריך סנכרון:** `2026-12-21`
-- **סה״כ נתיבים במעקב (אחרי ניקיון):** `222` · **תיקיות קוד:** `8`
+- **מאגר:** `davidpovarsky/preview-shortcut` · **ענף:** `upstream-sync/preview-shortcut-20261222` · **בסיס מסונכרן:** `bff4f9fc11e2` · **תאריך סנכרון:** `2026-12-22`
+- **סה״כ נתיבים במעקב (אחרי ניקיון):** `223` · **תיקיות קוד:** `8`
 - **קבצי הקטלוג החי:** [תיקיות מימוש](.github/code-atlas/current/MODULES.md) · [עץ מלא](.github/code-atlas/current/TREE.txt) · [מפתח נתיבים](.github/code-atlas/current/paths.tsv) · [הצהרות קוד](.github/code-atlas/current/symbols.tsv)
 - **כללי נקיות וראיות:** [`EVIDENCE_ARCHIVE.md`](EVIDENCE_ARCHIVE.md) · [`.github/workflows/evidence-hygiene-guard.yml`](.github/workflows/evidence-hygiene-guard.yml)
 
-### עץ ברמה העליונה (main)
+### עץ ברמה העליונה (upstream-sync/preview-shortcut-20261222)
 
 ```text
   .github/  (7)
@@ -20,6 +20,7 @@
   LICENSE
   PROJECT_BOARD.md
   README.md
+  UPSTREAM_FORK.md
   docs/  (8)
   package.json
   presentation/  (2)
@@ -31,14 +32,14 @@
   yarn.lock
 ```
 
-### התפלגות נתיבים (main)
+### התפלגות נתיבים (upstream-sync/preview-shortcut-20261222)
 
 | סוג משוער | כמות | דוגמאות |
 |---|---:|---|
 | מימוש | 112 | `scripts/export-presentation.mjs` · `scripts/validate-project-board.sh` |
 | בדיקות | 59 | `test/action-layout.test.ts` · `test/app-intent-descriptor.test.ts` |
 | משאבים ונכסים | 24 | `.gitignore` · `LICENSE` |
-| תיעוד | 11 | `AGENTS.md` · `CLAUDE.md` |
+| תיעוד | 12 | `AGENTS.md` · `CLAUDE.md` |
 | בנייה וכלים | 8 | `.github/FUNDING.yml` · `.github/preview-ci/owned_source_process.py` |
 | מסכים וממשק | 4 | `scripts/qualify-built-preview.mjs` · `scripts/qualify-combined-preview.py` |
 | שירותים וליבה | 4 | `src/actions/delete-stored-content.ts` · `src/actions/get-stored-content.ts` |
