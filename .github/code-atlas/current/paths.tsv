@@ -7,13 +7,14 @@ path	size	category
 .github/workflows/qualify-combined-preview.yml	1202	בנייה וכלים
 .github/workflows/vite.yml	1501	בנייה וכלים
 .gitignore	755	משאבים ונכסים
-AGENTS.md	3569	תיעוד
-CLAUDE.md	2255	תיעוד
-CODE_ATLAS.md	9106	תיעוד
-EVIDENCE_ARCHIVE.md	1509	תיעוד
+AGENTS.md	4265	תיעוד
+CLAUDE.md	2951	תיעוד
+CODE_ATLAS.md	11026	תיעוד
+EVIDENCE_ARCHIVE.md	1770	תיעוד
 LICENSE	1070	משאבים ונכסים
 PROJECT_BOARD.md	11394	תיעוד
 README.md	16063	תיעוד
+UPSTREAM_FORK.md	1597	תיעוד
 docs/exact-app-intent-descriptors.md	1099	תיעוד
 docs/images/dark-mode.png	79358	משאבים ונכסים
 docs/images/details.png	145534	משאבים ונכסים
@@ -132,7 +133,7 @@ src/colors.ts	203	מימוש
 src/dictionary-value.ts	3875	מימוש
 src/element.ts	1052	מימוש
 src/generic-card.ts	1893	מימוש
-src/main.ts	11891	מימוש
+src/main.ts	12324	מימוש
 src/metadata.ts	12845	מימוש
 src/panel-navigation.ts	5054	מימוש
 src/presentation.ts	599	מימוש
@@ -154,7 +155,7 @@ src/shortcut-icons/ios18-glyphs.png	572005	משאבים ונכסים
 src/shortcut-icons/ios26-glyphs.png	670876	משאבים ונכסים
 src/shortcut-icons/shortcut-icons.css	39168	משאבים ונכסים
 src/shortcut-input.ts	4134	מימוש
-src/style.css	25356	משאבים ונכסים
+src/style.css	24322	משאבים ונכסים
 src/token-string.ts	4291	מימוש
 src/value.ts	14967	מימוש
 src/variable-flow-panel.ts	8415	מימוש

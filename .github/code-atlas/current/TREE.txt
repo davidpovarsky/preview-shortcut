@@ -1,4 +1,4 @@
-# preview-shortcut · main · 692c593826 · 222 tracked paths (synced 2026-12-21)
+# preview-shortcut · upstream-sync/preview-shortcut-20261222 · bff4f9fc11 · 223 tracked paths (synced 2026-12-22)
 
 .github/  (7)
   .github/preview-ci/  (1)
@@ -11,6 +11,7 @@ EVIDENCE_ARCHIVE.md
 LICENSE
 PROJECT_BOARD.md
 README.md
+UPSTREAM_FORK.md
 docs/  (8)
   docs/images/  (5)
 package.json

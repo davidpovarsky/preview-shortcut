@@ -1,6 +1,6 @@
-# preview-shortcut · מפת תיקיות מימוש חיה (main)
+# preview-shortcut · מפת תיקיות מימוש חיה (upstream-sync/preview-shortcut-20261222)
 
-[חזרה ל־CODE_ATLAS](../../../CODE_ATLAS.md) · ענף `main` · גרסה `692c593826` · סונכרן `2026-12-21`
+[חזרה ל־CODE_ATLAS](../../../CODE_ATLAS.md) · ענף `upstream-sync/preview-shortcut-20261222` · גרסה `bff4f9fc11` · סונכרן `2026-12-22`
 
 | תיקייה | קובצי קוד | תחומים | דוגמה |
 |---|---:|---|---|
